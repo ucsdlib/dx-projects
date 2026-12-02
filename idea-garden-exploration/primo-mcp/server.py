@@ -26,9 +26,9 @@ async def search_catalogue(
         str,
         Field(min_length=2, max_length=200, description="Search words, e.g. 'climate adaptation'"),
     ],
-    limit: Annotated[int, Field(ge=1, le=10, description="Number of results, 1-10")] = 5,
+    limit: Annotated[int, Field(ge=1, le=10, description="Number of results, 1-10. Sorted by relevance to query")] = 5,
 ) -> SearchResult:
-    """Search the library catalogue (Primo). Returns brief records with permalinks."""
+    """Search the library catalogue (UCLS). Returns brief records with links to the records in the catalogue."""
     try:
         return await primo_client.search_catalogue(query, min(limit, settings.max_results))
     except primo_client.PrimoError as err:
