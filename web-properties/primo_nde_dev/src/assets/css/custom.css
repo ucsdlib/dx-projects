@@ -27,6 +27,16 @@ div[_ngcontent-ng-c3115022433]{
 }
 /* Browzine Info Card END*/
 
+/* Browse Start Search Content Card */
+nde-browse-search-container div[_ngcontent-ng-c122109031].browse-page{
+    div[_ngcontent-ng-c122109031]{
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+}
+/* Browse End Search Content Card */
+
 
 /* Media Query Handles */
 /* NO RESULTS COMP */
