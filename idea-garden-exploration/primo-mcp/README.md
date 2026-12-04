@@ -1,6 +1,8 @@
 # primo-mcp
 
-> **Status: exploration and testing only.** Not production-ready and not for patron use.
+> **Status: archived. Work in this repository has ended and it is no longer supported.** Development continues at [ucsdlib/ucsd-primo-mcp](https://github.com/ucsdlib/ucsd-primo-mcp). Please use that repository instead.
+>
+> This code was exploration and testing only. It is not production-ready and not for patron use.
 
 ## About this project
 
@@ -153,6 +155,4 @@ If you already use [uv](https://docs.astral.sh/uv/), you can skip the steps abov
 
 ## What's next
 
-This only works in a local development environment for now. In this case it runs on one machine and is used with Claude. Nothing is hosted, and it isn't available to patrons or other AI systems.
-
-Collaboration with library peers is underway to host this server and make it available to more agentic systems. A more technical README (configuration, architecture, deployment) will be added once the project nears a shareable proof of concept.
+Work in this repository has ended and it will no longer be supported. The project continues at [ucsdlib/ucsd-primo-mcp](https://github.com/ucsdlib/ucsd-primo-mcp), where future development, hosting plans and documentation will live.
