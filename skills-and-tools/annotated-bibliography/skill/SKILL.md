@@ -20,7 +20,7 @@ The skill prepares and supports human reading. It does not replace source engage
 
 ## Operating Workflow
 
-1. **Intake.** Build a working question, scope brief, and breadth decision. Ask two to four material clarifications only when needed; otherwise proceed with a stated default.
+1. **Intake.** Classify the request into one of three intake modes and follow it. **Clarify** (vague scope): two to four material questions with concrete options and stated defaults; search nothing; end the turn. **Plan + confirm** (clear scope, ambiguous depth or deep-work markers): run one broad search probe, present a probe-informed plan with a stated default, and proceed unless the user redirects. **Plan + proceed** (clear scope, ordinary depth): proceed directly, stating the plan in one or two lines at the top of the response. See the Intake Policy in `references/interaction-model.md`.
 2. **Landscape.** For most ordinary requests, run a focused UC Library Search pass first. Identify descriptive themes and source-backed questions before deep work. Skip the landscape for research-paper-scoped questions, explicit full-bibliography requests, or complete re-run briefs.
 3. **Selection.** Present a scannable overview and one primary next-step offer: reading list, full annotated bibliography, refinement, or a user-defined path. Mention the search log only when the user asks for audit detail.
 4. **Deep work.** Reuse relevant landscape sources before searching again. A reading list is curated, not exhaustive unless requested and supported. Full bibliographies use the existing fidelity-first annotation structure.
@@ -47,7 +47,7 @@ In test mode, create and maintain a manifest with `scripts/update_run_log.py`, l
 
 Before responding, verify:
 
-1. The working question, breadth basis, and material scope are clear.
+1. The working question, breadth basis, and material scope are clear, and the request was classified into an intake mode consistent with its clarity and depth signals.
 2. Search decisions, skips, fallbacks, and coverage limitations are recorded.
 3. Themes and questions have source provenance; generated directions are labeled separately.
 4. Claims, quotes, access levels, and confidence ratings are faithful to retrieved evidence.

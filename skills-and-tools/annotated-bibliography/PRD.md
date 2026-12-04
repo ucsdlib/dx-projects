@@ -1,6 +1,6 @@
 # Reading List Product Requirements Document
 
-**Version:** 0.4 draft
+**Version:** 0.5 draft
 **Date:** 2026-11-24
 **Skill:** `annotated-bibliography`
 **Working product name:** Reading List
@@ -121,12 +121,34 @@ The concept: the first reply to any new question is a **fast first round** — s
 
 Requirements:
 
-1. **First-substantive-response target.** The first reply to a new question arrives within about a minute (search execution time permitting). It contains real content — the working question, initial themes or candidate sources — not a placeholder or a pure plan.
+1. **First-substantive-response target.** The first reply to a new question arrives within about two minutes (search execution time permitting). It contains real content — the working question plus either initial themes or candidate sources, or a probe-informed plan when depth is ambiguous (see 7.5) — never a bare acknowledgment.
 2. **Verification on commit.** Crossref checks, quote extraction, and confidence calibration are deferred to the turn where the user selects a direction or source set. The fast first round labels provisional items in plain language (access level, "details verified once you pick a direction") so honesty is never sacrificed for speed.
 3. **Duration tracks stated urgency, not a fixed depth rule.** Later turns may legitimately run faster than the first — state reuse and batched execution are the reuse dividend, not a failure. The failure to avoid is a first round whose cost ignores the user's stated urgency (a "handful of sources, skim tonight" request paying comprehensive-verification prices). Where verification must happen upfront (the user needs a citable list immediately), the expectation statement says so before work begins.
 4. **Interim messages remain the fallback, not the fix.** Live progress notes are required for any turn expected to exceed roughly two minutes, but the fast first round reduces the need for them by arriving quickly.
 5. **Fidelity is not negotiable for speed.** The fast first round never presents unverified metadata as verified, never inflates source counts (see the S02 user-cap finding), and never drops the plain-language limitation statement. Speed comes from deferring work, not from silent thinning.
 6. **Timing is auditable.** The manifest records the first-response duration (or whether the target was met) and any verification-deferral decisions, so timing regressions surface in testing rather than in user complaints.
+
+### 7.5 Adaptive intake (clarify, plan, proceed)
+
+Intake adapts to how much the prompt already says, not to a fixed ritual. The same request can need a question back, a plan to confirm, or an immediate start — and the skill should pick the right one from the prompt itself.
+
+Three intake modes:
+
+1. **Clarify (vague scope).** The prompt is too thin to search responsibly ("I want readings on cats"). Ask two to four material questions with concrete options and stated defaults, and end the turn — no searching. This mode is near-instant and acts as a hard gate: the next turn begins only after the user answers or declines.
+2. **Plan + confirm (ambiguous depth or Deep markers).** Scope is clear but depth, effort, or deliverable is ambiguous, or the request carries deep-work markers. Run one broad UC Library Search probe (optionally one component probe), then present a probe-informed plan: the working interpretation, what the probe found so far, the proposed approach, a plain-language time expectation, and a one-line description of the deliverable. This is a soft gate — state the default and proceed with it; the user can redirect in one line, including mid-run through harness steering.
+3. **Plan + proceed (clear scope, ordinary depth).** Today's default behavior with the plan made explicit: one or two lines at the top of the overview response stating the interpretation and what was searched. No gate; the user can redirect at any point.
+
+The probe hybrid is what makes Plan + confirm cheap: probe results are kept as landscape state, so confirming the plan costs nothing — the full overview continues from where the probe started. This replaces the earlier rule that planning happens before any search; a plan grounded in one real search is both faster to trust and cheaper to confirm than a plan made blind.
+
+Requirements:
+
+1. **Mode selection is part of intake.** Classify each request into clarify, plan + confirm, or plan + proceed from the prompt's scope clarity and depth signals. Record the mode and its basis (`intake_mode`, depth basis, purpose) in the manifest.
+2. **Clarify mode searches nothing.** If the prompt is too vague to search responsibly, questions come first; searching a guessed scope wastes the user's time and the skill's effort budget.
+3. **Plans are probe-informed.** A Plan + confirm plan is grounded in one broad UC Library Search probe (optionally one component probe), never composed blind. "What I see so far" claims must trace to probe results.
+4. **Gates match stakes.** Informational gates (plan + proceed) for clear ordinary requests; soft gates (offer + stated default) for Deep work or ambiguous depth. Never a hard gate where a one-line redirect preserves user control; never silent deep work.
+5. **Timing target.** A probe-informed plan lands within about two minutes (see 7.4). If the post-plan work will take longer, the plan says so in plain language before it starts.
+6. **Deliverable preview.** Where the plan involves a deliverable choice, include one plain sentence on what a reading list gives the user versus a full annotated bibliography. No examples; one sentence.
+7. **Messaging mechanics.** The skill reaches the user through five channels: end-of-turn questions (hard gate), interim text messages mid-turn, mid-run user steering, staged file artifacts, and the final response. There is no native progress bar. Intake design uses the lightest channel that keeps the user in control: clarify ends the turn; plan + confirm and long runs use interim messages; plan + proceed waits for the response.
 
 ## 8. Testing Plan
 
@@ -138,7 +160,8 @@ Phase 3 adds:
 2. **Non-linear interaction test:** from one landscape, branch from a theme, then a specific source, then redirect; verify state preservation and adaptive offers.
 3. **Effort-signaling test:** issue a Deep request; verify the expectation statement appears before search, the budget is logged, and actual-vs-budgeted queries are recorded.
 4. **Clarification-discipline test:** count sequential clarification turns across several scenarios; more than two without search fails.
-5. **Fast-first-round test:** on a fresh topic, time the first substantive reply (target: about a minute, provisional labeling present); then escalate in the same session and verify state preservation and that the first round's duration tracks the user's stated urgency rather than a fixed verification depth.
+5. **Fast-first-round test:** on a fresh topic, time the first substantive reply (target: about two minutes, provisional labeling present); then escalate in the same session and verify state preservation and that the first round's duration tracks the user's stated urgency rather than a fixed verification depth.
+6. **Intake-mode test (round 4):** run three scenarios exercising all three modes — a vague query that should trigger Clarify (questions, no search), an ambiguous-depth request that should trigger Plan + confirm (probe-informed plan, soft gate), and a detailed ordinary request that should trigger Plan + proceed (one or two lines of plan at the top, no gate). Include the first-ever exercise of the clarification path, which no prior round has covered.
 
 ## 9. Success Criteria
 
@@ -160,7 +183,8 @@ Phase 3 adds:
 1. A user can identify the next available path within one screen of any response.
 2. A user initiating deep work knows it will take minutes, not seconds, before it starts.
 3. Clarification never exceeds four material questions before search, or two sequential turns after a landscape.
-4. The first substantive reply to a new question arrives within about a minute; any expected longer turn says so before it starts.
+4. The first substantive reply to a new question arrives within about two minutes; any expected longer turn says so before it starts.
+5. A vague prompt receives focused clarifying questions rather than a search on guessed scope; a detailed prompt never faces a blocking question before work begins.
 
 ## 10. Decisions and Open Questions
 
@@ -174,3 +198,4 @@ Open questions for phase 3 testing:
 4. How should the effort budget respond when adaptive screening finds unexpectedly rich results mid-run?
 5. Does the harness support skill-name aliases for the eventual `reading-list` rename?
 6. How much verification can safely move to the committed turn without weakening trust — and which checks, if any, must stay in the fast first round (for example, DOI resolution for the handful of sources shown)?
+7. What exactly distinguishes a **reading list** from a **bibliography** as deliverables? The current definitions live in the Section 2 naming rules and two separate templates; tightening them is prerequisite to making the intake plan's one-line deliverable preview precise. Flagged by Doug as future work during the 7.3/7.4 intake discussion.

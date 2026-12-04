@@ -10,6 +10,7 @@ Maintain lightweight in-conversation state for every run. It need not be written
 |---|---|
 | `run_id` | Distinguishes one run from another in the same session. |
 | `working_question` | The concise question or topic actually being addressed. |
+| `intake_mode` | Clarify, plan-confirm, or plan-proceed, with the basis for the classification (scope clarity, depth signals). |
 | `context` | Clarifications, audience, discipline, time frame, source-type constraints, and other scope inputs. |
 | `breadth_tier` | Focused, comprehensive, or exhaustive, with its selection basis. |
 | `output_mode` | Landscape, reading list, full bibliography, search log, refinement, or undefined. |
@@ -38,7 +39,7 @@ Manifest maintenance is bookkeeping. Do not narrate it in user-facing responses 
 Minimum manifest content:
 
 1. `schema_version`, `run_id`, creation and update timestamps.
-2. Working question, scope brief, and breadth-tier decision.
+2. Working question, scope brief, breadth-tier decision, intake mode and its basis.
 3. Query records with tool, text, purpose, pages screened, fidelity estimates, and adaptive decisions.
 4. Source records with stable IDs, full citations, primary link and source, library link when available, access level, source type, study design, evidence base, credibility, confidence, connection type, and linked queries.
 5. Theme and question records with stable IDs, provenance, supporting source IDs, and support type.
@@ -78,29 +79,43 @@ The reference log is a fidelity aid, not proof of file access. Treat it as model
 
 Serialize at checkpoints when needed. Do not let manifest maintenance delay or displace fidelity, verification, or user-facing work.
 
-## Clarification Policy
+## Intake Policy
 
-- Proceed without clarification when the prompt already contains enough scope to search responsibly.
-- Otherwise ask two to four concise questions in one turn.
+Classify every request into one of three intake modes from its scope clarity and depth signals. Record `intake_mode` and its basis in run state and the manifest.
+
+### Clarify (vague scope)
+
+Use when the prompt is too thin to search responsibly ("I want readings on cats").
+
+- Ask two to four concise questions in one turn and end the turn. Search nothing; searching a guessed scope wastes the user's time and the effort budget.
 - Ask only for material information: refined question, discipline, time frame, perspective, research output, intended audience, source-type constraints, or breadth.
-- Offer concrete defaults when possible.
-- Do not ask about tier and clarification separately unless necessary.
+- Offer concrete defaults when possible. Do not ask about tier and clarification separately unless necessary.
 - If the user declines to answer, proceed with the recommended default and record the basis.
+- Useful questions: "Do you want a quick overview, an annotated reading list, or an exhaustive survey?"; "Should the search prioritize recent work, historical work, empirical studies, theory, policy, or a mix?"; "Should it include practitioner and policy sources, or focus primarily on scholarly work?"; "Is there a discipline, population, geography, or time period that must be included or excluded?"
 
-Useful intake questions:
+### Plan + confirm (ambiguous depth or deep-work markers)
 
-1. “Do you want a quick overview, an annotated reading list, or an exhaustive survey?”
-2. “Should the search prioritize recent work, historical work, empirical studies, theory, policy, or a mix?”
-3. “Should it include practitioner and policy sources, or focus primarily on scholarly work?”
-4. “Is there a discipline, population, geography, or time period that must be included or excluded?”
+Use when scope is clear but depth, effort, or deliverable is ambiguous, or the request carries deep-work markers ("literature review," "publication-grade," "thorough").
 
-Open with a one-line working question and note that the user may correct it. If no clarification is needed, state the working question, constraints, and chosen tier in one line and proceed.
+- Run one broad UC Library Search probe (optionally one component probe) before presenting the plan. Keep the probe's results as landscape state so confirming the plan costs nothing — the full overview continues from where the probe started.
+- Present a probe-informed plan using the Intake Plan template in `response-templates.md`: working interpretation, what the probe found so far (every claim traceable to probe results), proposed approach, plain-language time expectation, one-line deliverable description, and the stated default.
+- Soft gate: state the default and proceed with it. The user can redirect in one line, including mid-run through harness steering. Never block on an unanswered question here.
+
+### Plan + proceed (clear scope, ordinary depth)
+
+Use when the prompt already contains enough scope to search responsibly and the request is ordinary depth.
+
+- Proceed directly. Make the plan explicit in one or two lines at the top of the response: how the request is being interpreted and what was searched. No gate; the user can redirect at any point.
+
+### Messaging mechanics
+
+The skill reaches the user through five channels: end-of-turn questions (hard gate), interim text messages mid-turn, mid-run user steering, staged file artifacts, and the final response. There is no native progress bar. Use the lightest channel that keeps the user in control: Clarify ends the turn; Plan + confirm and long runs use interim messages (required when a turn is expected to exceed roughly two minutes); Plan + proceed waits for the response.
 
 ## Stages
 
 | Stage | Input | Responsibility | Output |
 |---|---|---|---|
-| Intake | User prompt and context | Confirm scope and choose breadth | Working question and scope brief |
+| Intake | User prompt and context | Classify into clarify / plan-confirm / plan-proceed; build working question, scope brief, and breadth decision | Intake mode, working question, and scope brief |
 | Landscape | Scope brief and UC Library Search strategy | Screen a focused result set and map themes and questions | Landscape response and run state |
 | Selection | Landscape response | Offer reusable follow-up paths | User-selected path |
 | Deep work | Selected path and existing source set | Produce reading list, bibliography, or targeted expansion | Requested output with provenance |
