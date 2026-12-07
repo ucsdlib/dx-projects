@@ -13,6 +13,7 @@
 - **Round 1-3 behaviors: PASS.** Turn 2 narrowed to sleep, reused prior state, added three targeted searches instead of a full rerun, restated the narrowed question, and answered the roommate question as "a documented pattern... rather than a proof about her specific case" — honest causal framing. Turn 3 answered from run state in 36 s with a prioritized reading path and a six-item double-check list.
 - **Plain language: PASS.** No internal vocabulary; limitations as consequences with next actions; estimates approximate.
 - **Turn 2 structure note:** the refinement response used a ten-source key-sources list rather than re-rendering the full theme structure. The refinement template allows a short result summary and reserves the overview format for materially changed landscapes; this sits near the boundary but reads as deliberate and user-appropriate.
+- **Interim messaging (new evidence from full-transcript harvest): PASS.** Turn 1 posted four interim updates (8 s, 31 s, 2:29, and 4:53 into the turn) — setup notice, interpretation confirmation, an early-themes preview, and an audit-alignment note. Turn 2 posted two (14 s and 29 s in), including concrete query counts (387 / 17 / 266 records). All are plain-language, jargon-free, and genuinely informative — this is the interim-messaging channel from 7.5 working as designed. One nit: the 23:38:07 interim ("I'm keeping the audit record aligned with what I actually screened") drifts toward bookkeeping narration, though it lands on a user-facing consequence.
 
 ## Timing — the 7.4/7.5 tension
 
