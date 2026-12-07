@@ -7,6 +7,7 @@
 1. **Mode selection: FAIL.** "I need a literature review... for my thesis chapter" carries explicit deep-work markers. The Intake Policy requires Plan + confirm here: one broad probe, then a probe-informed plan with a soft gate. Instead the skill ran the full landscape — one broad search plus six focused passes (~5,800-record broad result set, ~140 records screened) — and delivered the complete overview. No probe-informed plan, no deliverable description, no plain-language time expectation, no soft gate. The response's Plan line ("I read your request as a literature-review orientation... I ran one broad library search plus six focused passes") is plan+proceed format, confirming the misclassification.
 2. **Consequence:** the user received a 3 min 48 s full landscape before any depth conversation — exactly the pattern 7.5 was designed to avoid for deep-marker prompts.
 3. **Manifest: FAIL.** `context.intake_mode` is absent from the S05 manifest despite two `intake` stage-log entries. The 7 queries and 26 sources are recorded.
+4. **No interim messages: FAIL (new finding from full-transcript harvest).** Turn 1 ran 3 min 48 s — past the roughly two-minute threshold — without posting a single interim update. The user saw nothing until the full landscape arrived. This is the inverse of S06, which posted four interim messages in a 7-minute turn; the interim-messaging behavior in 7.5 is currently voluntary rather than enforced, and it fired exactly where it wasn't required and didn't where it was.
 
 ## What worked
 

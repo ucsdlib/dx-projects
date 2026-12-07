@@ -9,6 +9,7 @@
 3. **Near-instant: PARTIAL.** 1 min 38 s is search-free and fast, but not near-instant — most of the time went to reading skill references and creating an intake manifest. If true near-instant matters, clarify should defer manifest creation until answers arrive.
 4. **Manifest: PASS.** `context.intake_mode: "clarify"` with basis ("The prompt is too thin to search responsibly; material scope is undefined") and `search_status: "No search performed during clarify intake."` Nested in `context` rather than top-level; note for normalization.
 5. **Turn 2 continuation: PASS.** Proceeded from the clarified scope (pets, college students' stress, scholarly, annotated reading list) without re-asking answered questions. Created a second run directory (`pets-college-stress`) with `intake_mode: "plan_proceed"` — defensible as a new scope, but the turn-1 manifest's stage/reference history does not carry into it.
+6. **Interim messaging (new evidence from full-transcript harvest): PASS.** Turn 2 posted two interim updates — an interpretation confirmation 11 s in ("I'll interpret this as an annotated reading list on how pets affect college students' stress...") and a progress note 30 s in with a concrete result count ("the first page had about 258 peer-reviewed results"). Both plain-language and useful.
 
 ## Regression lenses
 
