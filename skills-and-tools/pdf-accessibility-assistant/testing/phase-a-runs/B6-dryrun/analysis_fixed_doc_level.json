@@ -1,0 +1,34 @@
+{
+  "pages": 12,
+  "encrypted": false,
+  "info": {
+    "/Title": "Principles of Bioseparations Engineering"
+  },
+  "catalog_keys": [
+    "/AcroForm",
+    "/Lang",
+    "/MarkInfo",
+    "/Metadata",
+    "/Pages",
+    "/StructTreeRoot",
+    "/Type"
+  ],
+  "marked": true,
+  "has_struct_tree_root": true,
+  "acroform_fields": 0,
+  "outline_entries": 0,
+  "per_page_text_chars": [
+    262,
+    256,
+    409,
+    1267,
+    238,
+    1615,
+    2156,
+    1816,
+    1035,
+    1585,
+    1408,
+    1019
+  ]
+}

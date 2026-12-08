@@ -1,0 +1,202 @@
+ocrmypdf 17.15.1
+Running: ['tesseract', '--version']
+Found tesseract 5.5.5
+Running: ['tesseract', '--version']
+Running: ['tesseract', '--version']
+Running: ['tesseract', '--list-langs']
+stdout/stderr = List of available languages in "/opt/homebrew/share/tessdata/" (162):
+afr
+amh
+ara
+asm
+aze
+aze_cyrl
+bel
+ben
+bod
+bos
+bre
+bul
+cat
+ceb
+ces
+chi_sim
+chi_sim_vert
+chi_tra
+chi_tra_vert
+chr
+cos
+cym
+dan
+deu
+div
+dzo
+ell
+eng
+enm
+epo
+equ
+est
+eus
+fao
+fas
+fil
+fin
+fra
+frk
+frm
+fry
+gla
+gle
+glg
+grc
+guj
+hat
+heb
+hin
+hrv
+hun
+hye
+iku
+ind
+isl
+ita
+ita_old
+jav
+jpn
+jpn_vert
+kan
+kat
+kat_old
+kaz
+khm
+kir
+kmr
+kor
+kor_vert
+lao
+lat
+lav
+lit
+ltz
+mal
+mar
+mkd
+mlt
+mon
+mri
+msa
+mya
+nep
+nld
+nor
+oci
+ori
+osd
+pan
+pol
+por
+pus
+que
+ron
+rus
+san
+script/Arabic
+script/Armenian
+script/Bengali
+script/Canadian_Aboriginal
+script/Cherokee
+script/Cyrillic
+script/Devanagari
+script/Ethiopic
+script/Fraktur
+script/Georgian
+script/Greek
+script/Gujarati
+script/Gurmukhi
+script/HanS
+script/HanS_vert
+script/HanT
+script/HanT_vert
+script/Hangul
+script/Hangul_vert
+script/Hebrew
+script/Japanese
+script/Japanese_vert
+script/Kannada
+script/Khmer
+script/Lao
+script/Latin
+script/Malayalam
+script/Myanmar
+script/Oriya
+script/Sinhala
+script/Syriac
+script/Tamil
+script/Telugu
+script/Thaana
+script/Thai
+script/Tibetan
+script/Vietnamese
+sin
+slk
+slv
+snd
+spa
+spa_old
+sqi
+srp
+srp_latn
+sun
+swa
+swe
+syr
+tam
+tat
+tel
+tgk
+tha
+tir
+ton
+tur
+uig
+ukr
+urd
+uzb
+uzb_cyrl
+vie
+yid
+yor
+
+pikepdf mmap enabled
+os.symlink(/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/example-pdfs/bb1775915b_2.jpg.pdf, /var/folders/m1/1bvrq_sn0n36xm3nn18x_srm0000gp/T/ocrmypdf.io.alnubl1r/origin)
+Gathering info with 1 thread workers
+pikepdf mmap enabled
+Using Tesseract OpenMP thread limit 3
+pikepdf mmap enabled
+    1 Rasterize with png16m, rotation 0, mediabox (0.0, 0.0, 612.0, 792.0)
+    1 Rasterizing page 1 with the pypdfium2 rasterizer
+    1 resolution (599.9988, 599.9988)
+    1 OCR image needs no changes, linking to /var/folders/m1/1bvrq_sn0n36xm3nn18x_srm0000gp/T/ocrmypdf.io.alnubl1r/000001_rasterize.png
+    1 os.symlink(/var/folders/m1/1bvrq_sn0n36xm3nn18x_srm0000gp/T/ocrmypdf.io.alnubl1r/000001_rasterize.png, /var/folders/m1/1bvrq_sn0n36xm3nn18x_srm0000gp/T/ocrmypdf.io.alnubl1r/000001_ocr.png)
+    1 Running: ['tesseract', '-l', 'eng', '/var/folders/m1/1bvrq_sn0n36xm3nn18x_srm0000gp/T/ocrmypdf.io.alnubl1r/000001_ocr.png', '/var/folders/m1/1bvrq_sn0n36xm3nn18x_srm0000gp/T/ocrmypdf.io.alnubl1r/000001_ocr_hocr', 'hocr', 'txt']
+/var/folders/m1/1bvrq_sn0n36xm3nn18x_srm0000gp/T/ocrmypdf.io.alnubl1r/sidecar.txt -> /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-b-runs/B4/ocr-output-verbose.txt
+Parsing 1 pages with HocrParser
+Final size summary of the biggest document sections:
+- pages: 194.0B
+Postprocessing...
+Running: ['tesseract', '--version']
+xref 10: treating as an optimization candidate
+Running: ['gs', '--version']
+Optimizable images: JPEGs: 0 PNGs: 0
+xref 10: treating as an optimization candidate
+xref 10: marking this JPEG as deflatable
+xref 10: treating as an optimization candidate
+xref 10: found image compressed as /FlateDecode /DCTDecode, marked for JPEG optimization
+Optimizable images: JBIG2: 0
+os.symlink(/var/folders/m1/1bvrq_sn0n36xm3nn18x_srm0000gp/T/ocrmypdf.io.alnubl1r/optimize.opt.pdf, /var/folders/m1/1bvrq_sn0n36xm3nn18x_srm0000gp/T/ocrmypdf.io.alnubl1r/optimize.pdf)
+Running: ['jbig2', '--version']
+Running: ['pngquant', '--version']
+Image optimization ratio: 1.04 savings: 4.2%
+Total file size ratio: 1.02 savings: 2.2%
+/var/folders/m1/1bvrq_sn0n36xm3nn18x_srm0000gp/T/ocrmypdf.io.alnubl1r/optimize.pdf -> /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-b-runs/B4/bb1775915b_2.jpg.ocr2.pdf

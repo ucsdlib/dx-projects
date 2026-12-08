@@ -1,0 +1,14 @@
+{
+  "changes": [
+    {
+      "field": "/ViewerPreferences /DisplayDocTitle",
+      "old": null,
+      "new": true
+    }
+  ],
+  "verification": {
+    "displayDocTitle": true
+  },
+  "source": "working-copy-modified.pdf",
+  "output": "working-copy-modified.pdf"
+}

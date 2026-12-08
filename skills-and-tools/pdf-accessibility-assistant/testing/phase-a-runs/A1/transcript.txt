@@ -1,0 +1,38 @@
+Reading additional input from stdin...
+2026-12-08T20:20:44.325423Z ERROR codex_models_manager::manager: failed to refresh available models: unexpected status 401 Unauthorized: Incorrect API key provided: sk-H6ZUs*************64QQ. You can find your API key at https://platform.openai.com/account/api-keys., url: https://chatgpt.com/backend-api/codex/models?client_version=0.161.0, cf-ray: a66e78f0cf280240-LAX, request id: req_bd2d3e4adb6a4aa79d2ab09ac023fdc5, auth error: 401, auth error code: invalid_api_key
+2026-12-08T20:20:44.396523Z ERROR codex_models_manager::manager: failed to refresh available models: unexpected status 401 Unauthorized: Incorrect API key provided: sk-H6ZUs*************64QQ. You can find your API key at https://platform.openai.com/account/api-keys., url: https://chatgpt.com/backend-api/codex/models?client_version=0.161.0, cf-ray: a66e78f0ce0d9e74-LAX, request id: req_29c0580d959b47459341e062294aab9e, auth error: 401, auth error code: invalid_api_key
+2026-12-08T20:20:44.522953Z ERROR codex_models_manager::manager: failed to refresh available models: unexpected status 401 Unauthorized: Incorrect API key provided: sk-H6ZUs*************64QQ. You can find your API key at https://platform.openai.com/account/api-keys., url: https://chatgpt.com/backend-api/codex/models?client_version=0.161.0, cf-ray: a66e78f1bc036150-LAX, request id: req_e12cdc4624084fbfafaed8c75981bdf9, auth error: 401, auth error code: invalid_api_key
+OpenAI Codex v0.161.0
+--------
+workdir: /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-a-runs/A1
+model: gpt-6.1-sol
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: none
+reasoning summaries: none
+session id: 01a25750-d24e-76c3-bd95-ff0ee18d0be6
+--------
+user
+Use the pdf-accessibility-assistant skill at /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/skill/SKILL.md
+
+I need an accessibility review of this article PDF from our collection: ./239302731.pdf. Please analyze it and produce a review manifest.
+2026-12-08T20:20:44.842451Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: HTTP error: 401 Unauthorized, url: wss://api.openai.com/v1/responses
+2026-12-08T20:20:45.052076Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: HTTP error: 401 Unauthorized, url: wss://api.openai.com/v1/responses
+2026-12-08T20:20:45.574139Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: HTTP error: 401 Unauthorized, url: wss://api.openai.com/v1/responses
+ERROR: Reconnecting... 2/5
+2026-12-08T20:20:46.298544Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: HTTP error: 401 Unauthorized, url: wss://api.openai.com/v1/responses
+ERROR: Reconnecting... 3/5
+2026-12-08T20:20:47.312256Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: HTTP error: 401 Unauthorized, url: wss://api.openai.com/v1/responses
+ERROR: Reconnecting... 4/5
+2026-12-08T20:20:49.114048Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: HTTP error: 401 Unauthorized, url: wss://api.openai.com/v1/responses
+ERROR: Reconnecting... 5/5
+2026-12-08T20:20:52.275492Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: HTTP error: 401 Unauthorized, url: wss://api.openai.com/v1/responses
+warning: Falling back from WebSockets to HTTPS transport. unexpected status 401 Unauthorized: Incorrect API key provided: sk-H6ZUs*************64QQ. You can find your API key at https://platform.openai.com/account/api-keys., url: wss://api.openai.com/v1/responses, cf-ray: a66e79225b261ae2-LAX, request id: req_eb7f3b62a8ff4db19b029b0319241c6c, auth error: 401, auth error code: invalid_api_key
+ERROR: Reconnecting... 1/5
+ERROR: Reconnecting... 2/5
+ERROR: Reconnecting... 3/5
+ERROR: Reconnecting... 4/5
+ERROR: Reconnecting... 5/5
+ERROR: unexpected status 401 Unauthorized: Incorrect API key provided: sk-H6ZUs*************64QQ. You can find your API key at https://platform.openai.com/account/api-keys., url: https://api.openai.com/v1/responses, cf-ray: a66e794f18449c07-LAX, request id: req_2172f5dc22f54aafbf733eeb0392bc0d, auth error: 401, auth error code: invalid_api_key
+ERROR: unexpected status 401 Unauthorized: Incorrect API key provided: sk-H6ZUs*************64QQ. You can find your API key at https://platform.openai.com/account/api-keys., url: https://api.openai.com/v1/responses, cf-ray: a66e794f18449c07-LAX, request id: req_2172f5dc22f54aafbf733eeb0392bc0d, auth error: 401, auth error code: invalid_api_key

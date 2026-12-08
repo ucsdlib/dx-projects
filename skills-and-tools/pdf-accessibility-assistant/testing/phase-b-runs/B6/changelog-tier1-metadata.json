@@ -1,0 +1,21 @@
+{
+  "changes": [
+    {
+      "field": "/Title",
+      "old": "FRONT MATTER",
+      "new": "Principles of Bioseparations Engineering"
+    },
+    {
+      "field": "/Lang",
+      "old": null,
+      "new": "en"
+    }
+  ],
+  "verification": {
+    "title": "Principles of Bioseparations Engineering",
+    "lang": "en",
+    "marked": null,
+    "structtree_intact": true
+  },
+  "original_untouched": "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/example-pdfs/239266096.pdf"
+}

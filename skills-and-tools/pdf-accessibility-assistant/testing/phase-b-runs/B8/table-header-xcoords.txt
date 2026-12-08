@@ -1,0 +1,33 @@
+### PAGE 10 TABLE 3 (y<520)
+y=  510.2  [x=72]according [x=72]and [x=72]calculation [x=72]comprehensive [x=72]evaluation [x=72]evaluation [x=72]first-level [x=72]fuzzy [x=72]is [x=72]method [x=72]process [x=72]same, [x=72]the [x=72]the [x=72]to
+y=  494.2  [x=85]The [x=85]comprehensive [x=85]comprehensive [x=85]evaluation [x=85]evaluation [x=85]fuzzy [x=85]is [x=85]level, [x=85]of [x=85]second-level [x=85]target [x=85]the [x=85]the [x=85]the
+y=  478.2  [x=85](2) [x=85]Second-level [x=85]comprehensive [x=85]evaluation [x=85]fuzzy
+y=  445.9  [x=304]0.0457 [x=304]0.1095 [x=304]0.2411 [x=304]0.2581 [x=304]0.3563 [x=304]2.922 [x=304]SH3
+y=  429.3  [x=140]Health [x=140]Safety [x=140]and [x=304]0.0361 [x=304]0.0743 [x=304]0.1735 [x=304]0.3199 [x=304]0.3892 [x=304]3.049 [x=304]SH2
+y=  412.6  [x=304]0.0079 [x=304]0.0624 [x=304]0.2361 [x=304]0.3127 [x=304]0.4038 [x=304]2.883 [x=304]SH1
+y=  396.0  [x=304]0.0134 [x=304]0.0618 [x=304]0.1733 [x=304]0.2854 [x=304]0.4537 [x=304]2.978 [x=304]EB5
+y=  379.2  [x=304]0.0128 [x=304]0.0713 [x=304]0.1293 [x=304]0.2582 [x=304]0.5045 [x=304]2.682 [x=304]EB4
+y=  362.6  [x=95]Benefits [x=95]Economic [x=95]Sustainability [x=95]and [x=304]0.0216 [x=304]0.0421 [x=304]0.0815 [x=304]0.2151 [x=304]0.3418 [x=304]1.932 [x=304]EB3
+y=  345.9  [x=304]0.0264 [x=304]0.0765 [x=304]0.3124 [x=304]0.3627 [x=304]0.4206 [x=304]3.604 [x=304]EB2
+y=  329.3  [x=304]0.0948 [x=304]0.1694 [x=304]0.1857 [x=304]0.2568 [x=304]0.3458 [x=304]3.498 [x=304]EB1
+y=  312.6  [x=306]0.0513 [x=306]0.1469 [x=306]0.2573 [x=306]0.4284 [x=306]0.4375 [x=306]4.327 [x=306]OI4
+y=  296.0  [x=306]0.0124 [x=306]0.0851 [x=306]0.1024 [x=306]0.2235 [x=306]0.5134 [x=306]3.059 [x=306]OI3
+y=  287.5  [x=121]Integration [x=121]Openness [x=121]and
+y=  279.2  [x=306]0.0151 [x=306]0.0231 [x=306]0.0643 [x=306]0.0815 [x=306]0.2831 [x=306]1.403 [x=306]OI2
+y=  262.6  [x=306]0.0048 [x=306]0.0216 [x=306]0.1251 [x=306]0.2743 [x=306]0.7724 [x=306]3.777 [x=306]OI1
+y=  245.9  [x=304]0.0035 [x=304]0.0238 [x=304]0.2934 [x=304]0.3881 [x=304]0.4261 [x=304]3.578 [x=304]SD3
+y=  229.3  [x=148]Design [x=148]Spatial [x=304]0.0291 [x=304]0.1013 [x=304]0.1015 [x=304]0.3251 [x=304]0.4536 [x=304]3.529 [x=304]SD2
+y=  212.6  [x=304]0.0249 [x=304]0.0857 [x=304]0.1133 [x=304]0.2563 [x=304]0.5197 [x=304]3.611 [x=304]SD1
+y=  196.0  [x=347]Better [x=347]General [x=347]Poor [x=347]Very [x=347]Very [x=347]bad [x=347]good
+y=  187.5  [x=149]Code [x=149]Criterion [x=149]layer [x=651]Evaluation [x=651]value
+y=  179.2  [x=378]Fuzzy [x=378]comprehensive [x=378]evaluation [x=378]result [x=378]vector
+y=  154.6  [x=239]3: [x=239]First-level [x=239]Table [x=239]comprehensive [x=239]evaluation [x=239]fuzzy [x=239]result
+y=  122.2  [x=72](OI2), [x=72]1.403 [x=72]Collaboration [x=72]Facilitation [x=72]Interdisciplinary [x=72]a [x=72]close [x=72]for [x=72]is [x=72]level. [x=72]of [x=72]points [x=72]poor [x=72]to [x=72]very [x=72]which
+y=  106.2  [x=72]an [x=72]average [x=72]comprehensive [x=72]comprehensive [x=72]evaluation, [x=72]have [x=72]however, [x=72]indicators, [x=72]level [x=72]lowest [x=72]nine [x=72]of [x=72]rating [x=72]the [x=72]with
+y=   90.2  [x=72]3.52 [x=72]The [x=72]a [x=72]achieves [x=72]all [x=72]are [x=72]better [x=72]comprehensive [x=72]evaluation [x=72]level. [x=72]more [x=72]overall [x=72]points, [x=72]remaining [x=72]than [x=72]values [x=72]which
+y=   65.6  [x=72]Analysis [x=72]Architectural [x=72]Based [x=72]Calculation [x=72]Campus [x=72]Concept [x=72]Data [x=72]Design [x=72]Integration [x=72]Modern [x=72]The [x=72]Vertical [x=72]and [x=72]and [x=72]of [x=72]on [x=72]“Compound”
+
+### PAGE 12 TABLE 4 HEADER (y 740-775)
+y=  766.7  [x=205]B [x=205]Err [x=205]Sd
+y=  758.4  [x=96]Model [x=450]P [x=450]Standardized [x=450]coefficient [x=450]t
+y=  750.1  [x=207]Non-standardized [x=207]coefficient

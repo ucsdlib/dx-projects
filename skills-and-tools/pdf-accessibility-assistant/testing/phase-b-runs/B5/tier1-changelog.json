@@ -1,0 +1,21 @@
+{
+  "changes": [
+    {
+      "field": "/Title",
+      "old": "Microsoft Word - W-226",
+      "new": "The Integration of Vertical \u201cCompound\u201d Concept and Modern Campus Architectural Design Based on Data Calculation and Analysis--Taking Beijing Jiaotong University Xiongan Campus An Assessment Center as an Example"
+    },
+    {
+      "field": "/Lang",
+      "old": null,
+      "new": "en"
+    }
+  ],
+  "verification": {
+    "title": "The Integration of Vertical \u201cCompound\u201d Concept and Modern Campus Architectural Design Based on Data Calculation and Analysis--Taking Beijing Jiaotong University Xiongan Campus An Assessment Center as an Example",
+    "lang": "en",
+    "marked": null,
+    "structtree_intact": false
+  },
+  "original_untouched": "working-copy.pdf"
+}

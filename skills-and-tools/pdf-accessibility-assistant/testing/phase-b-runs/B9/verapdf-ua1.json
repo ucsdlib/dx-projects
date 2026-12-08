@@ -1,0 +1,1685 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-b-runs/B9/bb77264071_1_working.pdf",
+  "size" : 14380893
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 98,
+    "failedRules" : 8,
+    "passedChecks" : 161105,
+    "failedChecks" : 24708,
+    "tags" : [ "artifact", "metadata", "syntax", "text", "lang", "structure", "font" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.2",
+      "testNumber" : 34,
+      "status" : "failed",
+      "failedChecks" : 11957,
+      "tags" : [ "text", "lang" ],
+      "description" : "Natural language for text in page content shall be determined",
+      "object" : "SETextItem",
+      "test" : "gContainsCatalogLang == true || Lang != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[1]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[2]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[2]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[3]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[3]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[4]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[5]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[6]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[7]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[8]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[1]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[2]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[3]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[4]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[5]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[5]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[6]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[7]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[7]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[8]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[9]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[9]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[10]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[2]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[3]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[4]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[5]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[6]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[1]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[2]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[2]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[3]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[4]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[5]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[6]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[7]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[2]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[3]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[4]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[5]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[6]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[1]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[2]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[3]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[4]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[5]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[6]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[7]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[8]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[9]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[3]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[4]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[5]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[5]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[6]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[7]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[8]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[9]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[9]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[10]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[11]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[12]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[13]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[14]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[15]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[16]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[16]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[16]/contentItem[2]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[17]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[2]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[3]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[4]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[5]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[6]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[19]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[20]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[20]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[20]/contentItem[2]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[20]/contentItem[3]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[21]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[22]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[22]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[22]/contentItem[2]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[22]/contentItem[3]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[22]/contentItem[4]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[23]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[24]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[24]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[24]/contentItem[2]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[25]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[26]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[26]/contentItem[1]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[26]/contentItem[2]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 3,
+      "status" : "failed",
+      "failedChecks" : 12335,
+      "tags" : [ "artifact" ],
+      "description" : "Content shall be marked as Artifact or tagged as real content",
+      "object" : "SESimpleContentItem",
+      "test" : "isTaggedContent == true || parentsTags.contains('Artifact') == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[0]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[1]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[2]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[2]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[3]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[3]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[4]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[5]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[6]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[7]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](687 0 obj PDPage)/contentStream[0](690 0 obj PDSemanticContentStream)/content[8]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](1 0 obj PDPage)/contentStream[0](3 0 obj PDSemanticContentStream)/content[0]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](1 0 obj PDPage)/contentStream[0](3 0 obj PDSemanticContentStream)/content[0]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[0]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[0]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[1]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[2]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[3]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[4]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[5]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[5]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[6]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[7]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[7]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[8]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[9]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[9]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[10]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[2]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[3]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[4]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[5]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](5 0 obj PDPage)/contentStream[0](7 0 obj PDSemanticContentStream)/content[11]/contentItem[6]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[0]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[1]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[2]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[2]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[3]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[4]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[5]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[6]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](9 0 obj PDPage)/contentStream[0](11 0 obj PDSemanticContentStream)/content[7]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[2]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[3]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[4]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[5]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[0]/contentItem[6]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[1]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[2]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[3]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[4]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[5]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[6]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[7]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[8]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[2]/contentItem[9]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[3]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[4]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[5]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[5]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[6]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[7]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[8]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[9]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[9]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[10]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[11]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[12]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[13]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[14]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[15]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[16]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[16]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[16]/contentItem[2]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[17]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[2]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[3]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[4]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[5]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[18]/contentItem[6]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[19]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[20]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[20]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[20]/contentItem[2]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[20]/contentItem[3]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[21]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[22]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[22]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[22]/contentItem[2]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[22]/contentItem[3]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[22]/contentItem[4]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](13 0 obj PDPage)/contentStream[0](15 0 obj PDSemanticContentStream)/content[23]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 10,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "syntax" ],
+      "description" : "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+      "object" : "CosDocument",
+      "test" : "DisplayDocTitle == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root",
+        "errorMessage" : "ViewerPreferences dictionary is not present in the document Catalog, or DisplayDocTitle key is set to false or is not present in the ViewerPreferences dictionary (ViewerPreferences = null, DisplayDocTitle = null)",
+        "errorArguments" : [ null, null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.21.8",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 411,
+      "tags" : [ "font" ],
+      "description" : "A PDF/UA compliant document shall not contain a reference to the .notdef glyph from any of the text showing operators, regardless of text rendering mode, in any content stream",
+      "object" : "Glyph",
+      "test" : "name != \".notdef\"",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[71]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 118 3 2011342562 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[73]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 2011342562 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[75]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 73 3 2011342562 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[75]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 2011342562 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[122]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1949126165 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[122]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1949126165 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[242]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 2114270481 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[242]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 2114270481 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[242]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 2114270481 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[352]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 119 3 216746962 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[354]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 216746962 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[356]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 73 3 216746962 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[356]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 8226 3 216746962 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[356]/usedGlyphs[3](HiddenHorzOCR HiddenHorzOCR 32 3 216746962 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[409]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 2063009760 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[409]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 2063009760 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[582]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 790229674 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[582]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 790229674 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[930]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 152848959 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[930]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 152848959 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[930]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 152848959 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[975]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1132379993 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[975]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1132379993 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[992]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 761863997 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](29 0 obj PDPage)/contentStream[0](31 0 obj PDSemanticContentStream)/operators[992]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 761863997 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[9](34 0 obj PDPage)/contentStream[0](36 0 obj PDSemanticContentStream)/operators[359]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1541075662 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[9](34 0 obj PDPage)/contentStream[0](36 0 obj PDSemanticContentStream)/operators[359]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1541075662 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[47]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1610372241 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[47]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1610372241 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[51]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1884422865 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[51]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1884422865 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[170]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 1596009860 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[170]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1596009860 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[354]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 38 3 1710228600 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[356]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 1710228600 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[356]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1710228600 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[460]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 15910024 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[460]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 15910024 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[468]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 39 3 1420623741 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[468]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 1420623741 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[468]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 1420623741 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[571]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 183 3 476973576 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[571]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 126 3 476973576 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[571]/usedGlyphs[3](HiddenHorzOCR HiddenHorzOCR 32 3 476973576 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[587]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 371440613 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[587]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 371440613 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[693]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 2026371507 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[693]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 2026371507 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[693]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 2026371507 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[742]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 85 3 1904273153 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[742]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 126 3 1904273153 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[742]/usedGlyphs[3](HiddenHorzOCR HiddenHorzOCR 32 3 1904273153 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[823]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 115086468 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[823]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 115086468 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[833]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 800456240 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[833]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 800456240 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[960]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 10132 3 1560670039 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[960]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1560670039 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[970]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 602858680 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[970]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 602858680 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[1102]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 1244775150 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[1102]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 1244775150 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](43 0 obj PDPage)/contentStream[0](45 0 obj PDSemanticContentStream)/operators[1102]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 1244775150 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](56 0 obj PDPage)/contentStream[0](58 0 obj PDSemanticContentStream)/operators[325]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 2128195220 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](56 0 obj PDPage)/contentStream[0](58 0 obj PDSemanticContentStream)/operators[325]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 2128195220 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](56 0 obj PDPage)/contentStream[0](58 0 obj PDSemanticContentStream)/operators[423]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1418851979 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](56 0 obj PDPage)/contentStream[0](58 0 obj PDSemanticContentStream)/operators[423]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1418851979 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](56 0 obj PDPage)/contentStream[0](58 0 obj PDSemanticContentStream)/operators[578]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 46 3 1601756706 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](56 0 obj PDPage)/contentStream[0](58 0 obj PDSemanticContentStream)/operators[578]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 116 3 1601756706 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](56 0 obj PDPage)/contentStream[0](58 0 obj PDSemanticContentStream)/operators[578]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 101 3 1601756706 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](56 0 obj PDPage)/contentStream[0](58 0 obj PDSemanticContentStream)/operators[580]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9632 3 1601756706 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](56 0 obj PDPage)/contentStream[0](58 0 obj PDSemanticContentStream)/operators[580]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1601756706 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](56 0 obj PDPage)/contentStream[0](58 0 obj PDSemanticContentStream)/operators[837]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1919576980 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](56 0 obj PDPage)/contentStream[0](58 0 obj PDSemanticContentStream)/operators[837]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1919576980 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[16](65 0 obj PDPage)/contentStream[0](67 0 obj PDSemanticContentStream)/operators[107]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 456314134 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[16](65 0 obj PDPage)/contentStream[0](67 0 obj PDSemanticContentStream)/operators[107]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 456314134 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](70 0 obj PDPage)/contentStream[0](72 0 obj PDSemanticContentStream)/operators[150]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 1312348533 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](70 0 obj PDPage)/contentStream[0](72 0 obj PDSemanticContentStream)/operators[152]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 1312348533 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](70 0 obj PDPage)/contentStream[0](72 0 obj PDSemanticContentStream)/operators[154]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 114 3 1312348533 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](70 0 obj PDPage)/contentStream[0](72 0 obj PDSemanticContentStream)/operators[154]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1312348533 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](70 0 obj PDPage)/contentStream[0](72 0 obj PDSemanticContentStream)/operators[618]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 810169941 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](70 0 obj PDPage)/contentStream[0](72 0 obj PDSemanticContentStream)/operators[618]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 810169941 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](75 0 obj PDPage)/contentStream[0](77 0 obj PDSemanticContentStream)/operators[474]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 145105559 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](75 0 obj PDPage)/contentStream[0](77 0 obj PDSemanticContentStream)/operators[474]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 145105559 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](75 0 obj PDPage)/contentStream[0](77 0 obj PDSemanticContentStream)/operators[520]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 93 3 663215704 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](75 0 obj PDPage)/contentStream[0](77 0 obj PDSemanticContentStream)/operators[522]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 10132 3 663215704 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](75 0 obj PDPage)/contentStream[0](77 0 obj PDSemanticContentStream)/operators[522]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 663215704 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](75 0 obj PDPage)/contentStream[0](77 0 obj PDSemanticContentStream)/operators[552]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1871580398 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](75 0 obj PDPage)/contentStream[0](77 0 obj PDSemanticContentStream)/operators[552]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1871580398 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[22](92 0 obj PDPage)/contentStream[0](94 0 obj PDSemanticContentStream)/operators[1229]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 319061373 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[22](92 0 obj PDPage)/contentStream[0](94 0 obj PDSemanticContentStream)/operators[1229]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 319061373 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[23](97 0 obj PDPage)/contentStream[0](99 0 obj PDSemanticContentStream)/operators[692]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 2010221835 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[23](97 0 obj PDPage)/contentStream[0](99 0 obj PDSemanticContentStream)/operators[692]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 2010221835 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](104 0 obj PDSemanticContentStream)/operators[78]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 227100877 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](104 0 obj PDSemanticContentStream)/operators[78]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 227100877 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](104 0 obj PDSemanticContentStream)/operators[88]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 339126187 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](104 0 obj PDSemanticContentStream)/operators[90]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 339126187 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](104 0 obj PDSemanticContentStream)/operators[92]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 33 3 339126187 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](104 0 obj PDSemanticContentStream)/operators[92]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 339126187 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](104 0 obj PDSemanticContentStream)/operators[373]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 770950500 0 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "6.2",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "syntax" ],
+      "description" : "The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true",
+      "object" : "CosDocument",
+      "test" : "Marked == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root",
+        "errorMessage" : "MarkInfo dictionary is not present in the document catalog, or Marked entry is set to false or is not present in the MarkInfo dictionary (MarkInfo = null, Marked = null)",
+        "errorArguments" : [ null, null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 9,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document",
+      "object" : "MainXMPPackage",
+      "test" : "dc_title != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](683 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "Metadata stream does not contain dc:title",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "5",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema",
+      "object" : "MainXMPPackage",
+      "test" : "containsPDFUAIdentification == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](683 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "The document metadata stream doesn't contain PDF/UA Identification Schema",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 11,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "structure" ],
+      "description" : "The logical structure of the conforming file shall be described by a structure hierarchy rooted in the StructTreeRoot entry of the document catalog dictionary, as described in ISO 32000-1:2008, 14.7",
+      "object" : "PDDocument",
+      "test" : "containsStructTreeRoot == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]",
+        "errorMessage" : "StructTreeRoot entry is not present in the document catalog",
+        "errorArguments" : [ ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1796769416008,
+  "finish" : 1796769416561,
+  "difference" : 553,
+  "duration" : "00:00:00.553"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796769415967,
+    "finish" : 1796769416583,
+    "difference" : 616,
+    "duration" : "00:00:00.616"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "nonCompliantPdfaCount" : 1,
+    "compliantPdfaCount" : 0,
+    "successfulJobCount" : 1
+  }
+}}}

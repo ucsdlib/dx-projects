@@ -1,0 +1,3 @@
+interface:
+  display_name: "PDF Accessibility Assistant"
+  short_description: "Analyze PDFs for accessibility, propose tiered fixes, and produce review handoffs"

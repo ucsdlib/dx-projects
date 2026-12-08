@@ -1,0 +1,102 @@
+{
+  "parent_tree": true,
+  "parts": [
+    {
+      "index": 0,
+      "k": {
+        "/K": "0",
+        "/P": "{'/K': IndirectObject(100, 0, 4471483024), '/P': IndirectObject(86, 0, 4471483024), '/S': '/Part'}",
+        "/S": "/Part",
+        "/Pg": "{'/CropBox': [90, 99, 505, 743], '/Parent': IndirectObject(115, 0, 4471483024), '/StructParents': 0, '/Contents': IndirectObject(12, 0, 4471483024), '/Rotate': 0, '/MediaBox': [0, 0, 595, 842], '/Thumb': IndirectObject(105, 0, 4471483024), '/Resources': {'/ColorSpace': IndirectObject(59, 0, 4471483024), '/Font': IndirectObject(60, 0, 4471483024), '/ProcSet': ['/PDF', '/Text'], '/ExtGState': IndirectObject(11, 0, 4471483024), '/Properties': IndirectObject(7204, 0, 4471483024)}, '/Type': '/Page'}"
+      }
+    },
+    {
+      "index": 1,
+      "k": {
+        "/K": "0",
+        "/P": "{'/K': IndirectObject(98, 0, 4471483024), '/P': IndirectObject(86, 0, 4471483024), '/S': '/Part'}",
+        "/S": "/Part",
+        "/Pg": "{'/CropBox': [90, 99, 505.22, 743], '/Parent': IndirectObject(115, 0, 4471483024), '/StructParents': 1, '/Contents': [IndirectObject(7207, 0, 4471483024), IndirectObject(25, 0, 4471483024), IndirectObject(7208, 0, 4471483024)], '/Rotate': 0, '/MediaBox': [0, 0, 595.22, 842], '/Thumb': IndirectObject(106, 0, 4471483024), '/Resources': IndirectObject(24, 0, 4471483024), '/Type': '/Page'}"
+      }
+    },
+    {
+      "index": 2,
+      "k": {
+        "/K": "0",
+        "/P": "{'/K': IndirectObject(96, 0, 4471483024), '/P': IndirectObject(86, 0, 4471483024), '/S': '/Part'}",
+        "/S": "/Part",
+        "/Pg": "{'/CropBox': [90, 99, 505.22, 743], '/Parent': IndirectObject(115, 0, 4471483024), '/StructParents': 2, '/Contents': [IndirectObject(7212, 0, 4471483024), IndirectObject(28, 0, 4471483024), IndirectObject(7213, 0, 4471483024)], '/Rotate': 0, '/MediaBox': [0, 0, 595.22, 842], '/Thumb': IndirectObject(107, 0, 4471483024), '/Resources': IndirectObject(27, 0, 4471483024), '/Type': '/Page'}"
+      }
+    },
+    {
+      "index": 3,
+      "k": [
+        {
+          "/K": "0",
+          "/P": "{'/K': [IndirectObject(95, 0, 4471483024), IndirectObject(93, 0, 4471483024)], '/P': IndirectObject(86, 0, 4471483024), '/S': '/Part'}",
+          "/S": "/Part",
+          "/Pg": "{'/CropBox': [90, 99, 505.22, 743], '/Parent': IndirectObject(115, 0, 4471483024), '/StructParents': 3, '/Contents': [IndirectObject(7217, 0, 4471483024), IndirectObject(31, 0, 4471483024), IndirectObject(7218, 0, 4471483024)], '/Rotate': 0, '/MediaBox': [0, 0, 595.22, 842], '/Thumb': IndirectObject(108, 0, 4471483024), '/Resources': IndirectObject(30, 0, 4471483024), '/Type': '/Page'}"
+        },
+        {
+          "/K": "0",
+          "/P": "{'/K': [IndirectObject(95, 0, 4471483024), IndirectObject(93, 0, 4471483024)], '/P': IndirectObject(86, 0, 4471483024), '/S': '/Part'}",
+          "/S": "/Part",
+          "/Pg": "{'/CropBox': [90, 99, 505.22, 743], '/Parent': IndirectObject(116, 0, 4471483024), '/StructParents': 4, '/Contents': [IndirectObject(7222, 0, 4471483024), IndirectObject(34, 0, 4471483024), IndirectObject(7223, 0, 4471483024)], '/Rotate': 0, '/MediaBox': [0, 0, 595.22, 842], '/Thumb': IndirectObject(109, 0, 4471483024), '/Resources': IndirectObject(33, 0, 4471483024), '/Type': '/Page'}"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "k": [
+        {
+          "/K": "0",
+          "/P": "{'/K': [IndirectObject(90, 0, 4471483024), IndirectObject(91, 0, 4471483024), IndirectObject(92, 0, 4471483024), IndirectObject(88, 0, 4471483024)], '/P': IndirectObject(86, 0, 4471483024), '/S': '/Part'}",
+          "/S": "/Part",
+          "/Pg": "{'/CropBox': [90, 99, 505.22, 743], '/Parent': IndirectObject(116, 0, 4471483024), '/StructParents': 5, '/Contents': [IndirectObject(7227, 0, 4471483024), IndirectObject(37, 0, 4471483024), IndirectObject(7228, 0, 4471483024)], '/Rotate': 0, '/MediaBox': [0, 0, 595.22, 842], '/Thumb': IndirectObject(110, 0, 4471483024), '/Resources': IndirectObject(36, 0, 4471483024), '/Type': '/Page'}"
+        },
+        {
+          "/K": "0",
+          "/P": "{'/K': [IndirectObject(90, 0, 4471483024), IndirectObject(91, 0, 4471483024), IndirectObject(92, 0, 4471483024), IndirectObject(88, 0, 4471483024)], '/P': IndirectObject(86, 0, 4471483024), '/S': '/Part'}",
+          "/S": "/Part",
+          "/Pg": "{'/CropBox': [90, 99, 505.22, 743], '/Parent': IndirectObject(116, 0, 4471483024), '/StructParents': 6, '/Contents': [IndirectObject(7232, 0, 4471483024), IndirectObject(40, 0, 4471483024), IndirectObject(7233, 0, 4471483024)], '/Rotate': 0, '/MediaBox': [0, 0, 595.22, 842], '/Thumb': IndirectObject(111, 0, 4471483024), '/Resources': IndirectObject(39, 0, 4471483024), '/Type': '/Page'}"
+        },
+        {
+          "/K": "0",
+          "/P": "{'/K': [IndirectObject(90, 0, 4471483024), IndirectObject(91, 0, 4471483024), IndirectObject(92, 0, 4471483024), IndirectObject(88, 0, 4471483024)], '/P': IndirectObject(86, 0, 4471483024), '/S': '/Part'}",
+          "/S": "/Part",
+          "/Pg": "{'/CropBox': [90, 99, 505.22, 743], '/Parent': IndirectObject(116, 0, 4471483024), '/StructParents': 7, '/Contents': [IndirectObject(7237, 0, 4471483024), IndirectObject(42, 0, 4471483024), IndirectObject(7238, 0, 4471483024)], '/Rotate': 0, '/MediaBox': [0, 0, 595.22, 842], '/Thumb': IndirectObject(112, 0, 4471483024), '/Resources': {'/Font': {'/TT0': IndirectObject(81, 0, 4471483024), '/TT1': IndirectObject(80, 0, 4471483024), '/F3': IndirectObject(7188, 0, 4471483024)}, '/ProcSet': ['/PDF', '/Text'], '/ExtGState': {'/GS0': IndirectObject(66, 0, 4471483024)}, '/Properties': IndirectObject(7239, 0, 4471483024)}, '/Type': '/Page'}"
+        },
+        {
+          "/K": "0",
+          "/P": "{'/K': [IndirectObject(90, 0, 4471483024), IndirectObject(91, 0, 4471483024), IndirectObject(92, 0, 4471483024), IndirectObject(88, 0, 4471483024)], '/P': IndirectObject(86, 0, 4471483024), '/S': '/Part'}",
+          "/S": "/Part",
+          "/Pg": "{'/CropBox': [90, 99, 505.22, 743], '/Parent': IndirectObject(116, 0, 4471483024), '/StructParents': 8, '/Contents': [IndirectObject(7242, 0, 4471483024), IndirectObject(45, 0, 4471483024), IndirectObject(7243, 0, 4471483024)], '/Rotate': 0, '/MediaBox': [0, 0, 595.22, 842], '/Thumb': IndirectObject(113, 0, 4471483024), '/Resources': IndirectObject(44, 0, 4471483024), '/Type': '/Page'}"
+        }
+      ]
+    }
+  ],
+  "xmp_head": "<?xpacket begin=\"\u00ef\u00bb\u00bf\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 4.0-c321 44.398116, Tue Aug 04 2009 14:24:39\">\n   <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n      <rdf:Description rdf:about=\"\"\n            xmlns:xap=\"http://ns.adobe.com/xap/1.0/\">\n         <xap:ModifyDate>2012-04-17T11:46:07+08:00</xap:ModifyDate>\n         <xap:CreateDate>2012-04-17T11:43:12+08:00</xap:CreateDate>\n         <xap:MetadataDate>2012-04-17T11:46:07+08:00</xap:MetadataDate>\n         <xap:CreatorTool>PageMaker 7.0</xap:CreatorTool>\n      </rdf:Description>\n      <rdf:Description rdf:about=\"\"\n            xmlns:dc=\"http://purl.org/dc/elements/1.1/\">\n         <dc:format>application/pdf</dc:format>\n         <dc:title>\n            <rdf:Alt>\n               <rdf:li xml:lang=\"x-default\">HueyLing - Principles of Bioseparations.pmd</rdf:li>\n            </rdf:Alt>\n         </dc:title>\n         <dc:creator>\n            <rdf:Seq>\n               <rdf:li>Administrator</rdf:li>\n            </rdf:Seq>\n         </dc:creator>\n      </rdf:Description>\n      <rdf:Description rdf:about=\"\"\n            xmlns:xapMM=\"http://ns.adobe.com/xap/1.0/mm/\">\n         <xapMM:DocumentID>uuid:4748e4fe-7e4d-4c94-b7b0-49dd9b96320d</xapMM:DocumentID>\n         <xapMM:InstanceID>uuid:62de5dae-3262-4197-924a-12226ca9999a</xapMM:InstanceID>\n      </rdf:Description>\n      <rdf:Description rdf:about=\"\"\n            xmlns:pdf=\"http://ns.adobe.com/pdf/1.3/\">\n         <pdf:Producer>AFPL Ghostscript 8.50</pdf:Producer>\n      </rdf:Description>\n   </rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                             ",
+  "images": [
+    {
+      "page": 1,
+      "name": "/im3",
+      "w": 1703,
+      "h": 2673,
+      "filter": "/CCITTFaxDecode"
+    },
+    {
+      "page": 2,
+      "name": "/Im0",
+      "w": 1700,
+      "h": 2671,
+      "filter": "/CCITTFaxDecode"
+    },
+    {
+      "page": 3,
+      "name": "/im5",
+      "w": 1700,
+      "h": 2671,
+      "filter": "/CCITTFaxDecode"
+    }
+  ]
+}

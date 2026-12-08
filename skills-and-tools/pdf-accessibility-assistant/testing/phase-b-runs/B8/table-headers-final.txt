@@ -1,0 +1,75 @@
+### PAGE 10 TABLE 3 HEADER BAND
+y=  712.3  [x=54]an [x=54]average [x=54]comprehensive [x=54]comprehensive [x=54]evaluation, [x=54]have [x=54]however, [x=54]indicators, [x=54]level [x=54]lowest [x=54]nine [x=54]of [x=54]rating [x=54]the [x=54]with
+y=  700.3  [x=54](OI2), [x=54]1.403 [x=54]Collaboration [x=54]Facilitation [x=54]Interdisciplinary [x=54]a [x=54]close [x=54]for [x=54]is [x=54]level. [x=54]of [x=54]points [x=54]poor [x=54]to [x=54]very [x=54]which
+y=  676.1  [x=179]3: [x=179]First-level [x=179]Table [x=179]comprehensive [x=179]evaluation [x=179]fuzzy [x=179]result
+y=  657.6  [x=284]Fuzzy [x=284]comprehensive [x=284]evaluation [x=284]result [x=284]vector
+y=  651.4  [x=112]Code [x=112]Criterion [x=112]layer [x=488]Evaluation [x=488]value
+y=  645.0  [x=260]Better [x=260]General [x=260]Poor [x=260]Very [x=260]Very [x=260]bad [x=260]good
+y=  632.5  [x=228]0.0249 [x=228]0.0857 [x=228]0.1133 [x=228]0.2563 [x=228]0.5197 [x=228]3.611 [x=228]SD1
+y=  620.0  [x=111]Design [x=111]Spatial [x=228]0.0291 [x=228]0.1013 [x=228]0.1015 [x=228]0.3251 [x=228]0.4536 [x=228]3.529 [x=228]SD2
+
+### PAGE 12 TABLE 4 REGION (full page scan)
+y=  742.8  [x=54]Analysis [x=54]Architectural [x=54]Based [x=54]Calculation [x=54]Campus [x=54]Concept [x=54]Data [x=54]Design [x=54]Integration [x=54]Modern [x=54]The [x=54]Vertical [x=54]and [x=54]and [x=54]of [x=54]on [x=54]“Compound”
+y=  725.3  [x=54]3) [x=54]A. [x=54]IV. [x=54]Research [x=54]modeling
+y=  714.0  [x=54]Quantile [x=54]be [x=54]built [x=54]by [x=54]can [x=54]dependent [x=54]estimating [x=54]from [x=54]independent [x=54]models [x=54]of [x=54]quantile [x=54]regression [x=54]the [x=54]the [x=54]the [x=54]variable
+y=  702.0  [x=54](0<1), [x=54]Quantile [x=54][17]. [x=54]by [x=54]conditions [x=54]different [x=54]different [x=54]different [x=54]giving [x=54]of [x=54]proportions [x=54]quantile [x=54]under [x=54]values [x=54]variable
+y=  690.0  [x=54]and [x=54]as: [x=54]be [x=54]be [x=54]can [x=54]can [x=54]equation [x=54]functions [x=54]obtained [x=54]quantile [x=54]regression [x=54]the [x=54]vector [x=54]written
+y=  676.9  [x=215](1 [x=215]) [x=215]min [x=215]| [x=215]| [x=215]| [x=215]| [x=253] [x=253] [x=253] [x=253] [x=266]x [x=266]x [x=266]y [x=266]y [x=275] [x=275] [x=275] [x=275] [x=288] [x=288]
+y=  673.9  [x=237] [x=237] [x=270]i [x=270]i [x=270]i [x=270]i
+y=  671.4  [x=221] [x=398](19)
+y=  667.1  [x=232]i [x=232]i [x=232]x [x=232]x [x=232]y [x=232]y [x=233]: [x=233]: [x=238]i [x=238]i [x=238]i [x=238]i [x=240] [x=240] [x=247] [x=247] [x=248] [x=248]
+y=  652.1  [x=54]where [x=88] [x=88] [x=99]( [x=99]) [x=113]as: [x=113]calibration [x=113]defined [x=113]function, [x=113]is [x=113]the
+y=  636.4  [x=248] [x=254] [x=254] [x=254] [x=254] [x=265]( [x=265]) [x=265], [x=265]0 [x=280] [x=280] [x=305]if
+y=  628.1  [x=248] [x=365](20)
+y=  621.2  [x=248] [x=254] [x=254] [x=254] [x=254] [x=254] [x=265]( [x=265]) [x=265], [x=265]0 [x=265]1 [x=280] [x=280] [x=280] [x=282]（ [x=282]） [x=331]if
+y=  606.5  [x=143] [x=259]ˆ [x=292]
+y=  603.7  [x=64]Given [x=64]a [x=64]of [x=64]value [x=151], [x=151]a [x=151]can [x=151]find [x=151]of [x=151]one [x=151]set [x=256] [x=268]for [x=297] [x=303]And [x=303]as [x=303]can [x=303]estimated [x=303]quantile [x=303]solution. [x=303]the [x=303]the [x=303]we [x=303]write
+y=  601.1  [x=262]
+y=  588.2  [x=54]equation [x=54]for [x=54]regression [x=162] [x=170]as:
+y=  573.6  [x=245]u [x=245]x [x=245]x [x=245]x [x=245]y [x=245]y [x=255] [x=255] [x=255] [x=268] [x=268] [x=270] [x=270] [x=270] [x=298]( [x=298]) [x=298], [x=298]| [x=369](21)
+y=  570.4  [x=250]i [x=250]i [x=250]i [x=250]i [x=250]i [x=250]i [x=276] [x=276] [x=276]
+y=  556.9  [x=54]where [x=87] [x=97]( [x=97]) [x=97]| [x=102]x [x=102]y [x=128]denotes [x=128]the [x=192] [x=200]equation [x=200]mean [x=200]of [x=200]quantile [x=330]y [x=338]condition [x=338]is [x=338]regression [x=338]that [x=338]the [x=338]the [x=338]under [x=338]vector
+y=  554.3  [x=92] [x=106]i [x=106]i [x=334]i
+y=  541.0  [x=56]x [x=64].
+y=  538.3  [x=60]i
+y=  526.6  [x=64]Based [x=64]above [x=64]analysis, [x=64]and [x=64]combining [x=64]explanatory [x=64]explanatory [x=64]on [x=64]selected [x=64]the [x=64]the [x=64]the [x=64]variables [x=64]variables,
+y=  514.6  [x=54]as: [x=54]established [x=54]is [x=54]model [x=54]quantile [x=54]regression
+y=  501.1  [x=152]CP [x=152]Control [x=152]RE [x=152]SACS [x=152]TS [x=152]VC [x=152]a [x=152]b [x=152]c [x=152]d [x=152]e [x=152]f [x=186] [x=186] [x=186] [x=186] [x=186] [x=186] [x=186] [x=388] [x=447] [x=461](22)
+y=  498.6  [x=175]i [x=175]i [x=175]i [x=175]i [x=175]i [x=175]i [x=175]i [x=175]i [x=175]i [x=175]i [x=175]i [x=175]i [x=177], [x=177], [x=177], [x=177], [x=177], [x=177], [x=177], [x=177], [x=177], [x=177], [x=177], [x=177], [x=179] [x=179] [x=179] [x=179] [x=179] [x=179] [x=179] [x=179] [x=179] [x=179] [x=179] [x=179] [x=179]
+y=  485.2  [x=54]where [x=88]SACS [x=120]at [x=120]composite [x=120]design [x=120]evaluation [x=120]is [x=120]of [x=120]the [x=120]the [x=120]the [x=340] [x=348]quartile, [x=395]CP [x=395]RE [x=395]TS [x=395]VC [x=415], [x=415], [x=415], [x=485]individual [x=485]is [x=485]the
+y=  482.5  [x=111]i [x=113], [x=115] [x=407]i [x=407]i [x=407]i [x=407]i [x=409], [x=409], [x=409], [x=409], [x=411] [x=411] [x=411] [x=411]
+y=  469.1  [x=54]explanatory [x=54]variables, [x=161]Control [x=203]are [x=203]control [x=203]the [x=203]variables, [x=333]b [x=333]f [x=348]~ [x=372]are [x=372]coefficients [x=372]each [x=372]of [x=372]regression [x=372]the
+y=  466.4  [x=192]i [x=194], [x=196] [x=337]i [x=337]i [x=339], [x=339], [x=341] [x=341]
+y=  453.0  [x=54]variable, [x=98]a [x=108]a [x=108]and [x=108]constant [x=108]is [x=108]term, [x=221] [x=235]a [x=235]disturbance [x=235]is [x=235]randomized [x=235]term.
+y=  450.4  [x=103] [x=226]i [x=228], [x=229]
+y=  426.1  [x=54]Analysis [x=54]Assessment [x=54]B. [x=54]Center [x=54]Design [x=54]IV. [x=54]Regression [x=54]Security [x=54]of
+y=  415.6  [x=54]1) [x=54]B. [x=54]Benchmark [x=54]IV. [x=54]regression [x=54]results
+y=  404.3  [x=54]Based [x=54]baseline [x=54]data [x=54]from [x=54]linear [x=54]model [x=54]obtained [x=54]of [x=54]on [x=54]questionnaire, [x=54]regression [x=54]regression [x=54]results [x=54]the [x=54]the [x=54]the [x=54]the
+y=  392.3  [x=54]Assessment [x=54]Security [x=54]analyze [x=54]combined [x=54]design [x=54]factors [x=54]influencing [x=54]linear [x=54]model [x=54]of [x=54]regression [x=54]the [x=54]the [x=54]the [x=54]the [x=54]to [x=54]with
+y=  380.3  [x=54]4. [x=54]As [x=54]Beijiao [x=54]Campus [x=54]Center [x=54]Table [x=54]University [x=54]Xiongan [x=54]among [x=54]are [x=54]be [x=54]can [x=54]from [x=54]in [x=54]of [x=54]on [x=54]seen [x=54]shown [x=54]table, [x=54]the [x=54]the
+y=  368.3  [x=54]Campus [x=54]NJTU, [x=54]Xiongan [x=54]as [x=54]assessment [x=54]center [x=54]design [x=54]factors [x=54]four [x=54]influencing [x=54]listed [x=54]of [x=54]of [x=54]of [x=54]safety [x=54]the [x=54]the [x=54]the [x=54]the
+y=  356.3  [x=54](RE) [x=54]a [x=54]and [x=54]degree [x=54]environment [x=54]geographical [x=54]has [x=54]influence, [x=54]its [x=54]large [x=54]of [x=54]regression [x=54]relatively [x=54]unstandardized
+y=  344.3  [x=54]1 [x=54]1.038, [x=54]change [x=54]coefficient [x=54]design [x=54]environment, [x=54]every [x=54]for [x=54]geographical [x=54]i.e., [x=54]in [x=54]of [x=54]percentage [x=54]point [x=54]reaches [x=54]the [x=54]the
+y=  332.3  [x=54]1.038 [x=54]Campus [x=54]NJTU [x=54]Xiongan [x=54]assessment [x=54]by [x=54]center [x=54]exhibits [x=54]improve [x=54]of [x=54]of [x=54]percentage [x=54]points, [x=54]safety [x=54]the [x=54]which [x=54]will
+y=  320.3  [x=54](CP), [x=54](VC), [x=54]1% [x=54]And [x=54]a [x=54]and [x=54]and [x=54]at [x=54]campus [x=54]conditions [x=54]influence [x=54]level. [x=54]planning [x=54]positive [x=54]significant [x=54]site [x=54]student [x=54]the
+y=  308.3  [x=54](TS) [x=54]An [x=54]Assessment [x=54]Center [x=54]Xiongan [x=54]affect [x=54]all [x=54]and [x=54]design [x=54]faculty [x=54]needs [x=54]of [x=54]on [x=54]positively [x=54]significantly [x=54]the [x=54]the [x=54]the
+y=  296.3  [x=54]1% [x=54]Campus [x=54]NJTU [x=54]NJTU [x=54]Therefore, [x=54]at [x=54]environment [x=54]fully [x=54]geographical [x=54]integrate [x=54]is [x=54]it [x=54]level. [x=54]necessary [x=54]of [x=54]of [x=54]the [x=54]the [x=54]to
+y=  284.3  [x=54]Campus, [x=54]Xiongan [x=54]and [x=54]and [x=54]and [x=54]campus [x=54]comply [x=54]conditions, [x=54]fully [x=54]needs [x=54]of [x=54]planning [x=54]satisfy [x=54]site [x=54]students [x=54]the [x=54]the [x=54]with
+y=  272.3  [x=54]Campus. [x=54]NJTU [x=54]Xiongan [x=54]a [x=54]as [x=54]assessment [x=54]build [x=54]building [x=54]center [x=54]faculty, [x=54]for [x=54]of [x=54]reasonable [x=54]safety [x=54]so [x=54]the [x=54]to
+y=  248.0  [x=223]4: [x=223]Benchmark [x=223]Table [x=223]regression [x=223]result
+y=  229.4  [x=155]Non-standardized [x=155]coefficient
+y=  223.2  [x=72]Model [x=338]P [x=338]Standardized [x=338]coefficient [x=338]t
+y=  217.0  [x=154]B [x=154]Err [x=154]Sd
+y=  204.5  [x=70](Con_) [x=70]- [x=70]0.000 [x=70]0.451 [x=70]5.742 [x=70]9.874
+y=  192.0  [x=77]0.002 [x=77]0.128 [x=77]0.224 [x=77]1.038 [x=77]3.992 [x=77]RE
+y=  179.5  [x=77]0.000 [x=77]0.057 [x=77]0.135 [x=77]0.672 [x=77]5.168 [x=77]CP
+y=  167.0  [x=77]0.003 [x=77]0.113 [x=77]0.142 [x=77]0.394 [x=77]7.342 [x=77]VC
+y=  154.4  [x=78]0.001 [x=78]0.139 [x=78]0.205 [x=78]0.815 [x=78]6.053 [x=78]TS
+y=  131.2  [x=54]2) [x=54]B. [x=54]IV. [x=54]Quantile [x=54]analysis [x=54]regression
+y=  119.9  [x=54]In [x=54]analyze [x=54]chooses [x=54]different [x=54]dynamic [x=54]factors, [x=54]five [x=54]further [x=54]influencing [x=54]order [x=54]paper [x=54]quartiles, [x=54]the [x=54]this [x=54]to [x=54]trends [x=54]under
+y=  107.9  [x=54]10%, [x=54]20%, [x=54]40%, [x=54]70% [x=54]90%, [x=54]and [x=54]and [x=54]as [x=54]combines [x=54]established [x=54]in [x=54]model [x=54]quartile [x=54]regression [x=54]such [x=54]the [x=54]the [x=54]them [x=54]with
+y=   95.9  [x=54]3 [x=54]Figure [x=54]a [x=54]as [x=54]coefficients [x=54]each [x=54]exploring [x=54]factor. [x=54]for [x=54]influencing [x=54]means [x=54]of [x=54]of [x=54]previous [x=54]regression [x=54]section [x=54]the [x=54]trend
+y=   83.9  [x=54](d) [x=54]3(a) [x=54]Figures [x=54]bye-year [x=54]conversation, [x=54]different [x=54]dynamic [x=54]factors [x=54]in [x=54]influencing [x=54]of [x=54]of [x=54]shows [x=54]the [x=54]the [x=54]to [x=54]trends [x=54]which
+y=   71.9  [x=54](CP), [x=54](RE), [x=54](VC) [x=54]and [x=54]campus [x=54]conditions [x=54]dynamic [x=54]environment [x=54]geographical [x=54]of [x=54]planning [x=54]show [x=54]the [x=54]the [x=54]trends [x=54]venue
+y=   59.9  [x=54](TS), [x=54]The [x=54]and [x=54]changes [x=54]corresponding [x=54]curves [x=54]demand [x=54]faculty [x=54]figure [x=54]in [x=54]in [x=54]indicate [x=54]respectively. [x=54]student [x=54]the [x=54]the [x=54]the
+y=   45.1  [x=544]2044
