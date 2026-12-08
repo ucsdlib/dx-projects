@@ -1,0 +1,1654 @@
+{
+ "page_count": 3,
+ "pages": [
+  {
+   "page": 1,
+   "mediabox": [
+    595.276,
+    790.866
+   ],
+   "form_xobjects": [
+    "/Fm0",
+    "/Fm1",
+    "/Fm10",
+    "/Fm11",
+    "/Fm2",
+    "/Fm3",
+    "/Fm4",
+    "/Fm5",
+    "/Fm6",
+    "/Fm7",
+    "/Fm8",
+    "/Fm9"
+   ],
+   "runs": [
+    {
+     "text": "nature metabolism",
+     "x": 39.7,
+     "y": 21.7,
+     "size": 1.0
+    },
+    {
+     "text": " Volume 8 | July 2026 | 1452\u20131454 | ",
+     "x": 414.6,
+     "y": 21.3,
+     "size": 1.0
+    },
+    {
+     "text": "1452",
+     "x": 414.6,
+     "y": 21.3,
+     "size": 1.0
+    },
+    {
+     "text": "https://doi.org/10.1038/s42255-026-01561-5",
+     "x": 392.5,
+     "y": 688.4,
+     "size": 1.0
+    },
+    {
+     "text": "News & views",
+     "x": 39.7,
+     "y": 735.4,
+     "size": 1.0
+    },
+    {
+     "text": "Post-translational modifications",
+     "x": 39.7,
+     "y": 688.3,
+     "size": 1.0
+    },
+    {
+     "text": "Pyruvate leaves its mark on chromatin",
+     "x": 39.7,
+     "y": 656.8,
+     "size": 1.0
+    },
+    {
+     "text": "Xin Li & Xiang David Li",
+     "x": 39.7,
+     "y": 613.0,
+     "size": 1.0
+    },
+    {
+     "text": "Lysine pyruvylation, a newly discovered \n",
+     "x": 39.7,
+     "y": 592.7,
+     "size": 1.0
+    },
+    {
+     "text": "histone modification installed by HAT1 \n",
+     "x": 39.7,
+     "y": 577.7,
+     "size": 1.0
+    },
+    {
+     "text": "and p300 and removed by SIRT3, connects \n",
+     "x": 39.7,
+     "y": 562.7,
+     "size": 1.0
+    },
+    {
+     "text": "the glycolytic metabolite pyruvate to \n",
+     "x": 39.7,
+     "y": 547.7,
+     "size": 1.0
+    },
+    {
+     "text": "transcriptional regulation, shedding light on \n",
+     "x": 39.7,
+     "y": 532.7,
+     "size": 1.0
+    },
+    {
+     "text": "metabolism\u2013epigenetics crosstalk.\n",
+     "x": 39.7,
+     "y": 517.7,
+     "size": 1.0
+    },
+    {
+     "text": "Histone post-translational modifications (for example, methylation \n",
+     "x": 39.7,
+     "y": 488.1,
+     "size": 1.0
+    },
+    {
+     "text": "and acetylation) constitute a fundamental mechanism of epigenetic \n",
+     "x": 39.7,
+     "y": 477.4,
+     "size": 1.0
+    },
+    {
+     "text": "regulation1. Most of the histone post-translational modifications are \n",
+     "x": 39.7,
+     "y": 466.6,
+     "size": 1.0
+    },
+    {
+     "text": "dynamically orchestrated by dedicated enzymes known as writers and \n",
+     "x": 39.7,
+     "y": 455.9,
+     "size": 1.0
+    },
+    {
+     "text": "erasers2. The catalytic activities of these histone-modifying enzymes \n",
+     "x": 39.7,
+     "y": 445.1,
+     "size": 1.0
+    },
+    {
+     "text": "highly depend on cellular metabolites acting as essential cofactors. For \n",
+     "x": 39.7,
+     "y": 434.4,
+     "size": 1.0
+    },
+    {
+     "text": "example, ",
+     "x": 39.7,
+     "y": 423.6,
+     "size": 1.0
+    },
+    {
+     "text": "S",
+     "x": 74.9,
+     "y": 423.6,
+     "size": 1.0
+    },
+    {
+     "text": "-adenosylmethionine is the universal methyl donor used by \n",
+     "x": 79.2,
+     "y": 423.6,
+     "size": 1.0
+    },
+    {
+     "text": "methyltransferases, whereas histone acyltransferases use various acyl \n",
+     "x": 39.7,
+     "y": 412.9,
+     "size": 1.0
+    },
+    {
+     "text": "coenzyme A (CoA) molecules to deposit cognate acylation marks. By \n",
+     "x": 39.7,
+     "y": 402.1,
+     "size": 1.0
+    },
+    {
+     "text": "modulating the dynamics of histone post-translational modifications, \n",
+     "x": 39.7,
+     "y": 391.4,
+     "size": 1.0
+    },
+    {
+     "text": "cellular metabolism intimately coordinates the functional outcomes of \n",
+     "x": 39.7,
+     "y": 380.6,
+     "size": 1.0
+    },
+    {
+     "text": "the genome without altering its underlying DNA sequence. In the past \n",
+     "x": 39.7,
+     "y": 369.9,
+     "size": 1.0
+    },
+    {
+     "text": "decade, the continuous documentation of novel short-chain acylation \n",
+     "x": 39.7,
+     "y": 359.1,
+     "size": 1.0
+    },
+    {
+     "text": "marks on histone lysine residues has dramatically expanded our under-\n",
+     "x": 306.1,
+     "y": 595.6,
+     "size": 1.0
+    },
+    {
+     "text": "standing of how fluctuating metabolic states can reprogramme the \n",
+     "x": 306.1,
+     "y": 584.9,
+     "size": 1.0
+    },
+    {
+     "text": "epigenome under physiological and pathological conditions. Indeed, \n",
+     "x": 306.1,
+     "y": 574.1,
+     "size": 1.0
+    },
+    {
+     "text": "the intricate crosstalk between cellular metabolism and epigenetics \n",
+     "x": 306.1,
+     "y": 563.4,
+     "size": 1.0
+    },
+    {
+     "text": "has emerged as a compelling frontier in biology3\u20137.\n",
+     "x": 306.1,
+     "y": 552.6,
+     "size": 1.0
+    },
+    {
+     "text": "Pyruvate is arguably a central metabolic hub that links cytosolic \n",
+     "x": 323.2,
+     "y": 541.9,
+     "size": 1.0
+    },
+    {
+     "text": "glycolysis and mitochondrial oxidative metabolism. It can be reduced \n",
+     "x": 306.1,
+     "y": 531.1,
+     "size": 1.0
+    },
+    {
+     "text": "to lactate when mitochondrial oxidation is limited (for example, in \n",
+     "x": 306.1,
+     "y": 520.4,
+     "size": 1.0
+    },
+    {
+     "text": "hypoxia), serving as a metabolic shunt that regenerates nicotinamide \n",
+     "x": 306.1,
+     "y": 509.6,
+     "size": 1.0
+    },
+    {
+     "text": "adenine dinucleotide (NAD+) to sustain glycolytic adenosine triphos-\n",
+     "x": 306.1,
+     "y": 498.9,
+     "size": 1.0
+    },
+    {
+     "text": "phate (ATP) production. Altered pyruvate utilization and enhanced \n",
+     "x": 306.1,
+     "y": 488.1,
+     "size": 1.0
+    },
+    {
+     "text": "lactate formation are, therefore, characteristic features of metaboli-\n",
+     "x": 306.1,
+     "y": 477.4,
+     "size": 1.0
+    },
+    {
+     "text": "cally reprogrammed cells, as most classically exemplified by aerobic \n",
+     "x": 306.1,
+     "y": 466.6,
+     "size": 1.0
+    },
+    {
+     "text": "glycolysis in tumours, known as the Warburg effect8. Pioneering studies \n",
+     "x": 306.1,
+     "y": 455.9,
+     "size": 1.0
+    },
+    {
+     "text": "have established that the lactate-derived modification of histones (that \n",
+     "x": 306.1,
+     "y": 445.1,
+     "size": 1.0
+    },
+    {
+     "text": "is, lysine lactylation; Kla) results in a bona fide epigenetic mark regulat-\n",
+     "x": 306.1,
+     "y": 434.4,
+     "size": 1.0
+    },
+    {
+     "text": "ing gene expression9. Despite being the immediate precursor of lactate, \n",
+     "x": 306.1,
+     "y": 423.6,
+     "size": 1.0
+    },
+    {
+     "text": "whether pyruvate can similarly give rise to histone modifications and \n",
+     "x": 306.1,
+     "y": 412.9,
+     "size": 1.0
+    },
+    {
+     "text": "thus participate in epigenetic regulation has remained elusive. In the \n",
+     "x": 306.1,
+     "y": 402.1,
+     "size": 1.0
+    },
+    {
+     "text": "current issue of ",
+     "x": 306.1,
+     "y": 391.4,
+     "size": 1.0
+    },
+    {
+     "text": "Nature Metabolism",
+     "x": 306.1,
+     "y": 391.4,
+     "size": 1.0
+    },
+    {
+     "text": ", Song et al. fill this research gap by \n",
+     "x": 306.1,
+     "y": 391.4,
+     "size": 1.0
+    },
+    {
+     "text": "systematically defining histone lysine pyruvylation (Kpy), from the \n",
+     "x": 306.1,
+     "y": 380.6,
+     "size": 1.0
+    },
+    {
+     "text": "identification of the histone mark to the delineation of its regulatory \n",
+     "x": 306.1,
+     "y": 369.9,
+     "size": 1.0
+    },
+    {
+     "text": "machinery and its role in transcriptional control10 (Fig. 1).",
+     "x": 306.1,
+     "y": 359.1,
+     "size": 1.0
+    },
+    {
+     "text": " Check for updates",
+     "x": 490.8,
+     "y": 612.8,
+     "size": 1.0
+    },
+    {
+     "text": "Glucose\n",
+     "x": 85.3,
+     "y": 259.7,
+     "size": 1.0
+    },
+    {
+     "text": "Glycolysis\n",
+     "x": 99.5,
+     "y": 198.8,
+     "size": 1.0
+    },
+    {
+     "text": "Pyruvate\n",
+     "x": 84.1,
+     "y": 124.7,
+     "size": 1.0
+    },
+    {
+     "text": "SIRT3\n",
+     "x": 249.9,
+     "y": 231.0,
+     "size": 1.0
+    },
+    {
+     "text": "HAT1/p300\n",
+     "x": 250.9,
+     "y": 171.5,
+     "size": 1.0
+    },
+    {
+     "text": "NucleusCytosol",
+     "x": 278.3,
+     "y": 323.6,
+     "size": 1.0
+    },
+    {
+     "text": "Lysine pyruvylation\n",
+     "x": 452.2,
+     "y": 298.5,
+     "size": 1.0
+    },
+    {
+     "text": "Gene\n",
+     "x": 471.4,
+     "y": 220.0,
+     "size": 1.0
+    },
+    {
+     "text": "expression\n",
+     "x": 471.4,
+     "y": 212.5,
+     "size": 1.0
+    },
+    {
+     "text": "HAT1/p300Pyruvyl-CoA",
+     "x": 419.0,
+     "y": 104.8,
+     "size": 1.0
+    },
+    {
+     "text": "Short-chain\n",
+     "x": 176.6,
+     "y": 137.3,
+     "size": 1.0
+    },
+    {
+     "text": "acyl-CoA ligases?",
+     "x": 176.6,
+     "y": 129.8,
+     "size": 1.0
+    },
+    {
+     "text": "=",
+     "x": 382.7,
+     "y": 299.1,
+     "size": 1.0
+    },
+    {
+     "text": "O\n",
+     "x": 265.7,
+     "y": 138.7,
+     "size": 1.0
+    },
+    {
+     "text": "O\n",
+     "x": 275.0,
+     "y": 111.7,
+     "size": 1.0
+    },
+    {
+     "text": "S",
+     "x": 284.7,
+     "y": 127.9,
+     "size": 1.0
+    },
+    {
+     "text": "CoA",
+     "x": 293.9,
+     "y": 122.5,
+     "size": 1.0
+    },
+    {
+     "text": "O\n",
+     "x": 126.1,
+     "y": 138.7,
+     "size": 1.0
+    },
+    {
+     "text": "O\n",
+     "x": 135.4,
+     "y": 111.7,
+     "size": 1.0
+    },
+    {
+     "text": "OH",
+     "x": 144.8,
+     "y": 127.9,
+     "size": 1.0
+    },
+    {
+     "text": "N\n",
+     "x": 391.7,
+     "y": 271.8,
+     "size": 1.0
+    },
+    {
+     "text": "H",
+     "x": 391.7,
+     "y": 266.8,
+     "size": 1.0
+    },
+    {
+     "text": "HN",
+     "x": 415.4,
+     "y": 320.4,
+     "size": 1.0
+    },
+    {
+     "text": "O",
+     "x": 410.2,
+     "y": 261.0,
+     "size": 1.0
+    },
+    {
+     "text": "O",
+     "x": 428.9,
+     "y": 336.6,
+     "size": 1.0
+    },
+    {
+     "text": "O",
+     "x": 438.3,
+     "y": 309.6,
+     "size": 1.0
+    },
+    {
+     "text": "Fig. 1 | Kpy is a newly identified histone post-translational modification.",
+     "x": 39.5,
+     "y": 77.4,
+     "size": 1.0
+    },
+    {
+     "text": "Pyruvate, the product of cytosolic glycolysis, can be converted into pyruvyl-\n",
+     "x": 39.5,
+     "y": 67.3,
+     "size": 1.0
+    },
+    {
+     "text": "CoA by cellular short-chain acyl-CoA ligases that are yet to be identified. The \n",
+     "x": 39.5,
+     "y": 57.3,
+     "size": 1.0
+    },
+    {
+     "text": "acyltransferases HAT1 and p300 utilize pyruvyl-CoA as the acyl donor to install \n",
+     "x": 39.5,
+     "y": 47.3,
+     "size": 1.0
+    },
+    {
+     "text": "pyruvylation marks at histone lysine residues, whereas the deacylase SIRT3 is \n",
+     "x": 306.3,
+     "y": 77.3,
+     "size": 1.0
+    },
+    {
+     "text": "responsible for the removal of Kpy. This novel epigenetic modification has been \n",
+     "x": 306.3,
+     "y": 67.3,
+     "size": 1.0
+    },
+    {
+     "text": "found to participate in the regulation of transcriptional programs.",
+     "x": 306.3,
+     "y": 57.3,
+     "size": 1.0
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "mediabox": [
+    595.276,
+    790.866
+   ],
+   "form_xobjects": [
+    "/Fm0"
+   ],
+   "runs": [
+    {
+     "text": "nature metabolism",
+     "x": 39.7,
+     "y": 21.7,
+     "size": 1.0
+    },
+    {
+     "text": " Volume 8 | July 2026 | 1452\u20131454 | ",
+     "x": 414.2,
+     "y": 21.7,
+     "size": 1.0
+    },
+    {
+     "text": "1453",
+     "x": 414.2,
+     "y": 21.7,
+     "size": 1.0
+    },
+    {
+     "text": "News & views",
+     "x": 39.7,
+     "y": 735.4,
+     "size": 1.0
+    },
+    {
+     "text": "Using high-performance liquid chromatography\u2013tandem mass \n",
+     "x": 56.7,
+     "y": 670.9,
+     "size": 1.0
+    },
+    {
+     "text": "spectrometry to analyse tryptic peptide mixtures derived from \n",
+     "x": 39.7,
+     "y": 660.1,
+     "size": 1.0
+    },
+    {
+     "text": "extracted histones, Song et al. pinpointed a +70.0049-Da mass shift \n",
+     "x": 39.7,
+     "y": 649.4,
+     "size": 1.0
+    },
+    {
+     "text": "at histone H3 lysine 23 (H3K23), indicative of a pyruvyl moiety. A \n",
+     "x": 39.7,
+     "y": 638.6,
+     "size": 1.0
+    },
+    {
+     "text": "synthetic H3K23py reference peptide exhibited chromatographic \n",
+     "x": 39.7,
+     "y": 627.9,
+     "size": 1.0
+    },
+    {
+     "text": "retention and mass spectrometric fragmentation patterns identical \n",
+     "x": 39.7,
+     "y": 617.1,
+     "size": 1.0
+    },
+    {
+     "text": "to those of the in vivo-derived counterpart. Such an observation firmly \n",
+     "x": 39.7,
+     "y": 606.4,
+     "size": 1.0
+    },
+    {
+     "text": "validated that the mass shift indeed arose from the addition of a pyru-\n",
+     "x": 39.7,
+     "y": 595.6,
+     "size": 1.0
+    },
+    {
+     "text": "vyl moiety to the lysine \u03b5-amino group; in other words, it unequivocally \n",
+     "x": 39.7,
+     "y": 584.9,
+     "size": 1.0
+    },
+    {
+     "text": "demonstrated the endogenous existence of histone Kpy. This result \n",
+     "x": 39.7,
+     "y": 574.1,
+     "size": 1.0
+    },
+    {
+     "text": "was further consolidated by the detection of additional Kpy sites \n",
+     "x": 39.7,
+     "y": 563.4,
+     "size": 1.0
+    },
+    {
+     "text": "across the N-terminal tails of core histones beyond H3K23. The Kpy \n",
+     "x": 39.7,
+     "y": 552.6,
+     "size": 1.0
+    },
+    {
+     "text": "marks showed stoichiometries that were generally lower than those \n",
+     "x": 39.7,
+     "y": 541.9,
+     "size": 1.0
+    },
+    {
+     "text": "of the corresponding lysine acetylation (Kac) marks, yet higher than \n",
+     "x": 39.7,
+     "y": 531.1,
+     "size": 1.0
+    },
+    {
+     "text": "those of the Kla marks.\n",
+     "x": 39.7,
+     "y": 520.4,
+     "size": 1.0
+    },
+    {
+     "text": "To facilitate broader biological investigations, the team devel-\n",
+     "x": 56.7,
+     "y": 509.6,
+     "size": 1.0
+    },
+    {
+     "text": "oped a highly specific pan-Kpy antibody, the application of which \n",
+     "x": 39.7,
+     "y": 498.9,
+     "size": 1.0
+    },
+    {
+     "text": "suggested that histone Kpy is an evolutionarily conserved modifica-\n",
+     "x": 39.7,
+     "y": 488.1,
+     "size": 1.0
+    },
+    {
+     "text": "tion spanning from bacteria to humans. They also provided multiple \n",
+     "x": 39.7,
+     "y": 477.4,
+     "size": 1.0
+    },
+    {
+     "text": "lines of evidence that histone Kpy levels were sensitive to changes in \n",
+     "x": 39.7,
+     "y": 466.6,
+     "size": 1.0
+    },
+    {
+     "text": "the intracellular pyruvate pool. Specifically, by using various chemical \n",
+     "x": 39.7,
+     "y": 455.9,
+     "size": 1.0
+    },
+    {
+     "text": "probes to perturb related metabolic pathways, Song et al. showed that \n",
+     "x": 39.7,
+     "y": 445.1,
+     "size": 1.0
+    },
+    {
+     "text": "histone Kpy levels fluctuated in tandem with pyruvate availability \u2014  \n",
+     "x": 39.7,
+     "y": 434.4,
+     "size": 1.0
+    },
+    {
+     "text": "diminishing on the blockade of pyruvate formation and accumulat-\n",
+     "x": 39.7,
+     "y": 423.6,
+     "size": 1.0
+    },
+    {
+     "text": "ing on the attenuation of pyruvate consumption. This tight coupling \n",
+     "x": 39.7,
+     "y": 412.9,
+     "size": 1.0
+    },
+    {
+     "text": "was further highlighted by the detection of enhanced histone Kpy \n",
+     "x": 39.7,
+     "y": 402.1,
+     "size": 1.0
+    },
+    {
+     "text": "deposition under pathophysiological conditions known to upregulate \n",
+     "x": 39.7,
+     "y": 391.4,
+     "size": 1.0
+    },
+    {
+     "text": "glycolysis (thereby favouring pyruvate formation), such as hypoxia and \n",
+     "x": 39.7,
+     "y": 380.6,
+     "size": 1.0
+    },
+    {
+     "text": "growth factor stimulation.\n",
+     "x": 39.7,
+     "y": 369.9,
+     "size": 1.0
+    },
+    {
+     "text": "Building on the previous knowledge that classical Kac-regulating \n",
+     "x": 56.7,
+     "y": 359.1,
+     "size": 1.0
+    },
+    {
+     "text": "enzymes may also be active towards non-acetyl short-chain \n",
+     "x": 39.7,
+     "y": 348.4,
+     "size": 1.0
+    },
+    {
+     "text": "acylations11,12, Song et al. next asked whether this holds true for his-\n",
+     "x": 39.7,
+     "y": 337.6,
+     "size": 1.0
+    },
+    {
+     "text": "tone Kpy. By manipulating the activities and/or expression levels of \n",
+     "x": 39.7,
+     "y": 326.9,
+     "size": 1.0
+    },
+    {
+     "text": "known Kac writers and erasers, they revealed that the histone acetyl-\n",
+     "x": 39.7,
+     "y": 316.1,
+     "size": 1.0
+    },
+    {
+     "text": "transferases HAT1 and p300 functioned as the principal Kpy writers, \n",
+     "x": 39.7,
+     "y": 305.4,
+     "size": 1.0
+    },
+    {
+     "text": "whereas the NAD+-dependent deacetylase SIRT3 acted as the primary \n",
+     "x": 39.7,
+     "y": 294.6,
+     "size": 1.0
+    },
+    {
+     "text": "Kpy eraser. Kinetics analysis using purified recombinant proteins \n",
+     "x": 39.7,
+     "y": 283.9,
+     "size": 1.0
+    },
+    {
+     "text": "showed that these enzymes processed Kpy-related substrates with \n",
+     "x": 39.7,
+     "y": 273.1,
+     "size": 1.0
+    },
+    {
+     "text": "parameters comparable to those of Kac. Of particular interest, a pre-\n",
+     "x": 39.7,
+     "y": 262.4,
+     "size": 1.0
+    },
+    {
+     "text": "requisite for acyltransferase-mediated pyruvylation is the availability \n",
+     "x": 39.7,
+     "y": 251.6,
+     "size": 1.0
+    },
+    {
+     "text": "of its cognate acyl donor, namely pyruvyl-CoA. As a highly noteworthy \n",
+     "x": 39.7,
+     "y": 240.9,
+     "size": 1.0
+    },
+    {
+     "text": "finding, the authors successfully detected endogenous pyruvyl-CoA, \n",
+     "x": 39.7,
+     "y": 230.1,
+     "size": 1.0
+    },
+    {
+     "text": "a metabolite that has rarely been described previously, in mamma-\n",
+     "x": 39.7,
+     "y": 219.4,
+     "size": 1.0
+    },
+    {
+     "text": "lian cells. Striking a rather measured tone, the authors speculate that \n",
+     "x": 39.7,
+     "y": 208.6,
+     "size": 1.0
+    },
+    {
+     "text": "this underappreciated cofactor might be generated through the pro-\n",
+     "x": 39.7,
+     "y": 197.9,
+     "size": 1.0
+    },
+    {
+     "text": "miscuous catalysis of certain cellular short-chain acyl-CoA ligases. \n",
+     "x": 39.7,
+     "y": 187.1,
+     "size": 1.0
+    },
+    {
+     "text": "Although the exact biogenesis pathways await further confirmation, \n",
+     "x": 39.7,
+     "y": 176.4,
+     "size": 1.0
+    },
+    {
+     "text": "this tentative model did outline a plausible biochemical route linking \n",
+     "x": 39.7,
+     "y": 165.6,
+     "size": 1.0
+    },
+    {
+     "text": "the pyruvate pool to histone Kpy in a well-controlled manner mediated \n",
+     "x": 39.7,
+     "y": 154.9,
+     "size": 1.0
+    },
+    {
+     "text": "by certain acyltransferases.\n",
+     "x": 39.7,
+     "y": 144.1,
+     "size": 1.0
+    },
+    {
+     "text": "By integrating the readouts of the pan-Kpy antibody-enabled \n",
+     "x": 56.7,
+     "y": 133.4,
+     "size": 1.0
+    },
+    {
+     "text": "cleavage under targets and tagmentation (CUT&Tag) sequencing and \n",
+     "x": 39.7,
+     "y": 122.6,
+     "size": 1.0
+    },
+    {
+     "text": "RNA sequencing in HEK 293T cells, Song et al. illustrated that histone \n",
+     "x": 39.7,
+     "y": 111.9,
+     "size": 1.0
+    },
+    {
+     "text": "Kpy was densely enriched at promoter regions near the transcription \n",
+     "x": 39.7,
+     "y": 101.1,
+     "size": 1.0
+    },
+    {
+     "text": "start sites of active genes. Upon pyruvate depletion induced by glyco-\n",
+     "x": 39.7,
+     "y": 90.4,
+     "size": 1.0
+    },
+    {
+     "text": "lytic inhibition, the loss of histone Kpy at these promoters occurred in \n",
+     "x": 39.7,
+     "y": 79.6,
+     "size": 1.0
+    },
+    {
+     "text": "concordance with the transcriptional downregulation of associated \n",
+     "x": 39.7,
+     "y": 68.9,
+     "size": 1.0
+    },
+    {
+     "text": "genes. These results implicated histone Kpy as an epigenetic mark for \n",
+     "x": 39.7,
+     "y": 58.1,
+     "size": 1.0
+    },
+    {
+     "text": "active transcription. Considering that broad perturbation of glycolysis \n",
+     "x": 39.7,
+     "y": 47.4,
+     "size": 1.0
+    },
+    {
+     "text": "would simultaneously lower the intracellular levels of pyruvate and \n",
+     "x": 306.1,
+     "y": 670.9,
+     "size": 1.0
+    },
+    {
+     "text": "lactate, the authors used oxamate treatment to manipulate these two \n",
+     "x": 306.1,
+     "y": 660.1,
+     "size": 1.0
+    },
+    {
+     "text": "closely related metabolites in opposite directions, thereby functionally \n",
+     "x": 306.1,
+     "y": 649.4,
+     "size": 1.0
+    },
+    {
+     "text": "uncoupling histone Kpy from Kla. Through this approach, they identi-\n",
+     "x": 306.1,
+     "y": 638.6,
+     "size": 1.0
+    },
+    {
+     "text": "fied specific gene subsets whose activation was driven predominantly \n",
+     "x": 306.1,
+     "y": 627.9,
+     "size": 1.0
+    },
+    {
+     "text": "by histone Kpy but was less dependent on histone Kla (or Kac), under-\n",
+     "x": 306.1,
+     "y": 617.1,
+     "size": 1.0
+    },
+    {
+     "text": "scoring a distinct role of histone Kpy in transcriptional regulation.\n",
+     "x": 306.1,
+     "y": 606.4,
+     "size": 1.0
+    },
+    {
+     "text": "By identifying Kpy as a novel histone epigenetic mark, Song et al. \n",
+     "x": 323.2,
+     "y": 595.6,
+     "size": 1.0
+    },
+    {
+     "text": "expand the functional scope of pyruvate beyond its conventional meta-\n",
+     "x": 306.1,
+     "y": 584.9,
+     "size": 1.0
+    },
+    {
+     "text": "bolic roles. As this new frontier takes shape, it poses exciting questions \n",
+     "x": 306.1,
+     "y": 574.1,
+     "size": 1.0
+    },
+    {
+     "text": "and new challenges for the field. For instance, the possible effects of \n",
+     "x": 306.1,
+     "y": 563.4,
+     "size": 1.0
+    },
+    {
+     "text": "histone Kpy on nucleosome stability or even higher-order chromatin \n",
+     "x": 306.1,
+     "y": 552.6,
+     "size": 1.0
+    },
+    {
+     "text": "organization, and whether epigenetic reader domains that specifi-\n",
+     "x": 306.1,
+     "y": 541.9,
+     "size": 1.0
+    },
+    {
+     "text": "cally or promiscuously recognize this mark among other short-chain \n",
+     "x": 306.1,
+     "y": 531.1,
+     "size": 1.0
+    },
+    {
+     "text": "acylations exist. We would like to further point out that the field faces \n",
+     "x": 306.1,
+     "y": 520.4,
+     "size": 1.0
+    },
+    {
+     "text": "a saturation point: an increasing number of distinct lysine acylation \n",
+     "x": 306.1,
+     "y": 509.6,
+     "size": 1.0
+    },
+    {
+     "text": "types have been reported, yet most of them are frequently governed or \n",
+     "x": 306.1,
+     "y": 498.9,
+     "size": 1.0
+    },
+    {
+     "text": "recognized by the same machinery that controls or reads Kac. Conse-\n",
+     "x": 306.1,
+     "y": 488.1,
+     "size": 1.0
+    },
+    {
+     "text": "quently, simply reporting another acyl mark is becoming less impact-\n",
+     "x": 306.1,
+     "y": 477.4,
+     "size": 1.0
+    },
+    {
+     "text": "ful unless it illuminates new enzymology, signalling principles, or \n",
+     "x": 306.1,
+     "y": 466.6,
+     "size": 1.0
+    },
+    {
+     "text": "pathophysiological functions. In their study, Song et al. make such an \n",
+     "x": 306.1,
+     "y": 455.9,
+     "size": 1.0
+    },
+    {
+     "text": "effort by coupling glycolytic pyruvate availability to the fluctuation of \n",
+     "x": 306.1,
+     "y": 445.1,
+     "size": 1.0
+    },
+    {
+     "text": "histone Kpy and its downstream effect on transcriptional programs. Of \n",
+     "x": 306.1,
+     "y": 434.4,
+     "size": 1.0
+    },
+    {
+     "text": "note, the authors also identified a collection of non-histone Kpy sites, \n",
+     "x": 306.1,
+     "y": 423.6,
+     "size": 1.0
+    },
+    {
+     "text": "aligning well with a recent independent study reporting that the pyru-\n",
+     "x": 306.1,
+     "y": 412.9,
+     "size": 1.0
+    },
+    {
+     "text": "vylation of STAT1 suppresses type I interferon signalling and antiviral \n",
+     "x": 306.1,
+     "y": 402.1,
+     "size": 1.0
+    },
+    {
+     "text": "immunity13. More importantly, Song et al. detected consistently higher \n",
+     "x": 306.1,
+     "y": 391.4,
+     "size": 1.0
+    },
+    {
+     "text": "global Kpy levels in tumour tissues than in matched adjacent normal \n",
+     "x": 306.1,
+     "y": 380.6,
+     "size": 1.0
+    },
+    {
+     "text": "tissues from patients with oesophageal squamous cell carcinoma. \n",
+     "x": 306.1,
+     "y": 369.9,
+     "size": 1.0
+    },
+    {
+     "text": "Together, these observations demonstrate protein pyruvylation as \n",
+     "x": 306.1,
+     "y": 359.1,
+     "size": 1.0
+    },
+    {
+     "text": "a widespread and versatile post-translational modification affecting \n",
+     "x": 306.1,
+     "y": 348.4,
+     "size": 1.0
+    },
+    {
+     "text": "diverse biological processes. They also highlight the need to study Kpy \n",
+     "x": 306.1,
+     "y": 337.6,
+     "size": 1.0
+    },
+    {
+     "text": "in different biological models, particularly those related to disease, to \n",
+     "x": 306.1,
+     "y": 326.9,
+     "size": 1.0
+    },
+    {
+     "text": "better define its functions and pathological relevance. In the longer \n",
+     "x": 306.1,
+     "y": 316.1,
+     "size": 1.0
+    },
+    {
+     "text": "term, such endeavours will probably offer new therapeutic vulner-\n",
+     "x": 306.1,
+     "y": 305.4,
+     "size": 1.0
+    },
+    {
+     "text": "abilities in human diseases associated with malfunctions of Kpy by \n",
+     "x": 306.1,
+     "y": 294.6,
+     "size": 1.0
+    },
+    {
+     "text": "targeting the proteins responsible for the writing, erasing and reading \n",
+     "x": 306.1,
+     "y": 283.9,
+     "size": 1.0
+    },
+    {
+     "text": "of this mark.",
+     "x": 306.1,
+     "y": 273.1,
+     "size": 1.0
+    },
+    {
+     "text": "Xin Li\u2009",
+     "x": 306.1,
+     "y": 251.6,
+     "size": 1.0
+    },
+    {
+     "text": "  \u20091",
+     "x": 335.5,
+     "y": 251.6,
+     "size": 1.0
+    },
+    {
+     "text": " & Xiang David Li\u2009",
+     "x": 348.4,
+     "y": 251.6,
+     "size": 1.0
+    },
+    {
+     "text": "  \u20092",
+     "x": 418.8,
+     "y": 251.6,
+     "size": 1.0
+    },
+    {
+     "text": "1Institute of Chemical Biology, Shenzhen Bay Laboratory, Shenzhen, \n",
+     "x": 306.1,
+     "y": 244.3,
+     "size": 1.0
+    },
+    {
+     "text": "China. 2Department of Chemistry, State Key Laboratory of Synthetic \n",
+     "x": 306.1,
+     "y": 230.1,
+     "size": 1.0
+    },
+    {
+     "text": "Chemistry, Hong Kong SAR, China.  ",
+     "x": 306.1,
+     "y": 219.3,
+     "size": 1.0
+    },
+    {
+     "text": "\u2009e-mail: lixin@szbl.ac.cn; xiangli@hku.hk",
+     "x": 315.3,
+     "y": 208.6,
+     "size": 1.0
+    },
+    {
+     "text": "Published online: 3 July 2026",
+     "x": 306.1,
+     "y": 187.1,
+     "size": 1.0
+    },
+    {
+     "text": "References",
+     "x": 306.1,
+     "y": 167.6,
+     "size": 1.0
+    },
+    {
+     "text": "1. Kouzarides, T. ",
+     "x": 306.1,
+     "y": 159.6,
+     "size": 1.0
+    },
+    {
+     "text": "Cell",
+     "x": 355.8,
+     "y": 159.6,
+     "size": 1.0
+    },
+    {
+     "text": "128",
+     "x": 367.8,
+     "y": 159.6,
+     "size": 1.0
+    },
+    {
+     "text": ", 693\u2013705 (2007).\n",
+     "x": 377.5,
+     "y": 159.6,
+     "size": 1.0
+    },
+    {
+     "text": "2. Kouzarides, T. ",
+     "x": 306.1,
+     "y": 151.6,
+     "size": 1.0
+    },
+    {
+     "text": "Cell",
+     "x": 355.8,
+     "y": 151.6,
+     "size": 1.0
+    },
+    {
+     "text": "131",
+     "x": 367.8,
+     "y": 151.6,
+     "size": 1.0
+    },
+    {
+     "text": ", 822 (2007).\n",
+     "x": 376.4,
+     "y": 151.6,
+     "size": 1.0
+    },
+    {
+     "text": "3. Lu, C. & Thompson, C. B. ",
+     "x": 306.1,
+     "y": 143.6,
+     "size": 1.0
+    },
+    {
+     "text": "Cell Metab.",
+     "x": 317.5,
+     "y": 143.6,
+     "size": 1.0
+    },
+    {
+     "text": "16",
+     "x": 416.8,
+     "y": 143.6,
+     "size": 1.0
+    },
+    {
+     "text": ", 9\u201317 (2012).\n",
+     "x": 416.8,
+     "y": 143.6,
+     "size": 1.0
+    },
+    {
+     "text": "4. Sabari, B. R., Zhang, D., Allis, C. D. & Zhao, Y. ",
+     "x": 306.1,
+     "y": 135.6,
+     "size": 1.0
+    },
+    {
+     "text": "Nat. Rev. Mol. Cell Biol.",
+     "x": 317.5,
+     "y": 135.6,
+     "size": 1.0
+    },
+    {
+     "text": "18",
+     "x": 498.7,
+     "y": 135.6,
+     "size": 1.0
+    },
+    {
+     "text": ",  \n",
+     "x": 498.7,
+     "y": 135.6,
+     "size": 1.0
+    },
+    {
+     "text": "90\u2013101 (2017).\n",
+     "x": 317.5,
+     "y": 127.6,
+     "size": 1.0
+    },
+    {
+     "text": "5. Li, X., Egervari, G., Wang, Y., Berger, S. L. & Lu, Z. ",
+     "x": 306.1,
+     "y": 119.6,
+     "size": 1.0
+    },
+    {
+     "text": "Nat. Rev. Mol. Cell Biol.",
+     "x": 317.5,
+     "y": 119.6,
+     "size": 1.0
+    },
+    {
+     "text": "19",
+     "x": 510.1,
+     "y": 119.6,
+     "size": 1.0
+    },
+    {
+     "text": ",  \n",
+     "x": 516.3,
+     "y": 119.6,
+     "size": 1.0
+    },
+    {
+     "text": "563\u2013578 (2018).\n",
+     "x": 317.5,
+     "y": 111.6,
+     "size": 1.0
+    },
+    {
+     "text": "6. Dai, Z., Ramesh, V. & Locasale, J. W. ",
+     "x": 306.1,
+     "y": 103.6,
+     "size": 1.0
+    },
+    {
+     "text": "Nat. Rev. Genet.",
+     "x": 317.5,
+     "y": 103.6,
+     "size": 1.0
+    },
+    {
+     "text": "21",
+     "x": 456.8,
+     "y": 103.6,
+     "size": 1.0
+    },
+    {
+     "text": ", 737\u2013753 (2020).\n",
+     "x": 456.8,
+     "y": 103.6,
+     "size": 1.0
+    },
+    {
+     "text": "7. Diehl, K. L. & Muir, T. W. ",
+     "x": 306.1,
+     "y": 95.6,
+     "size": 1.0
+    },
+    {
+     "text": "Nat. Chem. Biol.",
+     "x": 317.5,
+     "y": 95.6,
+     "size": 1.0
+    },
+    {
+     "text": "16",
+     "x": 424.7,
+     "y": 95.6,
+     "size": 1.0
+    },
+    {
+     "text": ", 620\u2013629 (2020).\n",
+     "x": 424.7,
+     "y": 95.6,
+     "size": 1.0
+    },
+    {
+     "text": "8. Vander Heiden, M. G., Cantley, L. C. & Thompson, C. B. ",
+     "x": 306.1,
+     "y": 87.6,
+     "size": 1.0
+    },
+    {
+     "text": "Science",
+     "x": 317.5,
+     "y": 87.6,
+     "size": 1.0
+    },
+    {
+     "text": "324",
+     "x": 488.0,
+     "y": 87.6,
+     "size": 1.0
+    },
+    {
+     "text": ", 1029\u20131033 (2009).\n",
+     "x": 498.9,
+     "y": 87.6,
+     "size": 1.0
+    },
+    {
+     "text": "9. Zhang, D. et al. ",
+     "x": 306.1,
+     "y": 79.6,
+     "size": 1.0
+    },
+    {
+     "text": "Nature",
+     "x": 317.5,
+     "y": 79.6,
+     "size": 1.0
+    },
+    {
+     "text": "574",
+     "x": 378.0,
+     "y": 79.6,
+     "size": 1.0
+    },
+    {
+     "text": ", 575\u2013580 (2019).\n",
+     "x": 388.1,
+     "y": 79.6,
+     "size": 1.0
+    },
+    {
+     "text": "10. Song, X. et al. ",
+     "x": 306.1,
+     "y": 71.6,
+     "size": 1.0
+    },
+    {
+     "text": "Nat. Metab.",
+     "x": 317.5,
+     "y": 71.6,
+     "size": 1.0
+    },
+    {
+     "text": " https://doi.org/10.1038/s42255-026-01556-2 (2026).\n",
+     "x": 317.5,
+     "y": 71.6,
+     "size": 1.0
+    },
+    {
+     "text": "11. Zhao, S., Zhang, X. & Li, H. ",
+     "x": 306.1,
+     "y": 63.6,
+     "size": 1.0
+    },
+    {
+     "text": "Curr. Opin. Struct. Biol.",
+     "x": 317.5,
+     "y": 63.6,
+     "size": 1.0
+    },
+    {
+     "text": "53",
+     "x": 451.7,
+     "y": 63.6,
+     "size": 1.0
+    },
+    {
+     "text": ", 169\u2013177 (2018).\n",
+     "x": 451.7,
+     "y": 63.6,
+     "size": 1.0
+    },
+    {
+     "text": "12. Wang, M. & Lin, H. ",
+     "x": 306.1,
+     "y": 55.6,
+     "size": 1.0
+    },
+    {
+     "text": "Annu. Rev. Biochem.",
+     "x": 317.5,
+     "y": 55.6,
+     "size": 1.0
+    },
+    {
+     "text": "90",
+     "x": 423.1,
+     "y": 55.6,
+     "size": 1.0
+    },
+    {
+     "text": ", 245\u2013285 (2021).\n",
+     "x": 423.1,
+     "y": 55.6,
+     "size": 1.0
+    },
+    {
+     "text": "13. Zuo, Y. et al. ",
+     "x": 306.1,
+     "y": 47.6,
+     "size": 1.0
+    },
+    {
+     "text": "Cell",
+     "x": 317.5,
+     "y": 47.6,
+     "size": 1.0
+    },
+    {
+     "text": "189",
+     "x": 362.8,
+     "y": 47.6,
+     "size": 1.0
+    },
+    {
+     "text": ", 1975\u20131989.e19 (2026).",
+     "x": 372.8,
+     "y": 47.6,
+     "size": 1.0
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "mediabox": [
+    595.276,
+    790.866
+   ],
+   "form_xobjects": [
+    "/XO1"
+   ],
+   "runs": [
+    {
+     "text": "nature metabolism",
+     "x": 39.7,
+     "y": 21.7,
+     "size": 1.0
+    },
+    {
+     "text": " Volume 8 | July 2026 | 1452\u20131454 | ",
+     "x": 414.0,
+     "y": 21.3,
+     "size": 1.0
+    },
+    {
+     "text": "1454",
+     "x": 414.0,
+     "y": 21.3,
+     "size": 1.0
+    },
+    {
+     "text": "News & views",
+     "x": 39.7,
+     "y": 735.4,
+     "size": 1.0
+    },
+    {
+     "text": "Acknowledgements",
+     "x": 39.7,
+     "y": 670.9,
+     "size": 1.0
+    },
+    {
+     "text": "We acknowledge the support from the National Natural Science Foundation of China \n",
+     "x": 39.7,
+     "y": 662.9,
+     "size": 1.0
+    },
+    {
+     "text": "(22425702 to X.D.L. and 22577080 to X.L.). X.L. thanks the Shenzhen Science and \n",
+     "x": 39.7,
+     "y": 654.9,
+     "size": 1.0
+    },
+    {
+     "text": "Technology Program (QNXMB20250701094331043), the Guangdong Pearl River Funding \n",
+     "x": 39.7,
+     "y": 646.9,
+     "size": 1.0
+    },
+    {
+     "text": "(2023QN10C205), the National Key R&D Program of China (2022YFA1304800) and the  \n",
+     "x": 39.7,
+     "y": 638.9,
+     "size": 1.0
+    },
+    {
+     "text": "Natural Science Foundation of Guangdong Province (2026A1515011296). X.D.L. thanks the  \n",
+     "x": 39.7,
+     "y": 630.9,
+     "size": 1.0
+    },
+    {
+     "text": "Hong Kong Research Grants Council Collaborative Research Fund (CRF C7088-25G,  \n",
+     "x": 306.1,
+     "y": 672.5,
+     "size": 1.0
+    },
+    {
+     "text": "C6053-25G and C7035-23G to X.D.L.) and the General Research Fund (GRF 17107123, \n",
+     "x": 306.1,
+     "y": 664.5,
+     "size": 1.0
+    },
+    {
+     "text": "17302524, 17102124, 17104923 and 17311025 to X.D.L.).",
+     "x": 306.1,
+     "y": 656.5,
+     "size": 1.0
+    },
+    {
+     "text": "Competing interests",
+     "x": 306.1,
+     "y": 638.7,
+     "size": 1.0
+    },
+    {
+     "text": "The authors declare no competing interests.",
+     "x": 306.1,
+     "y": 630.7,
+     "size": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "changes": [
+    {
+      "field": "/ViewerPreferences /DisplayDocTitle",
+      "old": null,
+      "new": true
+    },
+    {
+      "field": "XMP dc:title (x-default)",
+      "old": "HueyLing - Principles of Bioseparations.pmd",
+      "new": "Principles of Bioseparations Engineering"
+    },
+    {
+      "field": "XMP pdf:Producer (docinfo /Producer syncs)",
+      "old": "AFPL Ghostscript 8.50",
+      "new": "pikepdf 10.18.4"
+    },
+    {
+      "field": "XMP pdfuaid:part (PDF/UA-1 identification)",
+      "old": null,
+      "new": 1
+    }
+  ],
+  "file": "improved.pdf"
+}

@@ -1,0 +1,78 @@
+{
+  "file": "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/example-pdfs/Shah Z 120726.pdf",
+  "pages": 15,
+  "title": "Microsoft Word - W-226",
+  "producer": "Microsoft: Print To PDF",
+  "creator": null,
+  "lang": null,
+  "marked": null,
+  "has_structtree": false,
+  "structure_meaningful": false,
+  "structure_tag_counts": {},
+  "structure_top_elements": [],
+  "has_acroform": false,
+  "encrypted": false,
+  "outline_entries": 0,
+  "pages_text": [
+    {
+      "page": 1,
+      "extractable_chars": 4722
+    },
+    {
+      "page": 2,
+      "extractable_chars": 5534
+    },
+    {
+      "page": 3,
+      "extractable_chars": 5997
+    },
+    {
+      "page": 4,
+      "extractable_chars": 1912
+    },
+    {
+      "page": 5,
+      "extractable_chars": 3603
+    },
+    {
+      "page": 6,
+      "extractable_chars": 3691
+    },
+    {
+      "page": 7,
+      "extractable_chars": 3261
+    },
+    {
+      "page": 8,
+      "extractable_chars": 4435
+    },
+    {
+      "page": 9,
+      "extractable_chars": 4186
+    },
+    {
+      "page": 10,
+      "extractable_chars": 2775
+    },
+    {
+      "page": 11,
+      "extractable_chars": 5132
+    },
+    {
+      "page": 12,
+      "extractable_chars": 4140
+    },
+    {
+      "page": 13,
+      "extractable_chars": 3462
+    },
+    {
+      "page": 14,
+      "extractable_chars": 5486
+    },
+    {
+      "page": 15,
+      "extractable_chars": 3375
+    }
+  ]
+}

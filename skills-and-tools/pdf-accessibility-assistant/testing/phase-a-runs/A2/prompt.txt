@@ -1,0 +1,3 @@
+Use the pdf-accessibility-assistant skill at /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/skill/SKILL.md
+
+Please review this collection PDF for accessibility: ./239266096.pdf. Produce the review manifest the skill describes.

@@ -1,0 +1,769 @@
+{
+  "rolemap": {
+    "/_Strapline": "/P",
+    "/_DOI_AOP_line": "/P",
+    "/_Abstract": "/P",
+    "/_Body_first": "/P",
+    "/Story": "/Sect",
+    "/_Snippet_text": "/P",
+    "/_Body_text": "/P",
+    "/Article": "/Art",
+    "/_Body_first_white": "/P",
+    "/_Bubble_text": "/P",
+    "/_Poster_title": "/P"
+  },
+  "tree": [
+    {
+      "type": "/StructElem",
+      "s": "/Document",
+      "resolved": "/Document",
+      "depth": 0,
+      "page": null,
+      "alt": null,
+      "actual": null,
+      "lang": "en-GB",
+      "kids": [
+        {
+          "type": "/StructElem",
+          "s": "/Article",
+          "resolved": "/Art",
+          "depth": 1,
+          "page": null,
+          "alt": null,
+          "actual": null,
+          "lang": null,
+          "kids": [
+            {
+              "type": "/StructElem",
+              "s": "/Figure",
+              "resolved": "/Figure",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/MCR",
+                  "s": null,
+                  "resolved": null,
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Figure",
+              "resolved": "/Figure",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/MCR",
+                  "s": null,
+                  "resolved": null,
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Figure",
+              "resolved": "/Figure",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/MCR",
+                  "s": null,
+                  "resolved": null,
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Body_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": null,
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": [
+                    {
+                      "type": "/StructElem",
+                      "s": "/Span",
+                      "resolved": "/Span",
+                      "depth": 4,
+                      "page": null,
+                      "alt": null,
+                      "actual": null,
+                      "lang": null,
+                      "kids": [
+                        {
+                          "type": "/MCR",
+                          "s": null,
+                          "resolved": null,
+                          "depth": 5,
+                          "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                          "alt": null,
+                          "actual": null,
+                          "lang": null,
+                          "kids": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "/StructElem",
+                      "s": "/Span",
+                      "resolved": "/Span",
+                      "depth": 4,
+                      "page": null,
+                      "alt": null,
+                      "actual": null,
+                      "lang": null,
+                      "kids": [
+                        {
+                          "type": "/MCR",
+                          "s": null,
+                          "resolved": null,
+                          "depth": 5,
+                          "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                          "alt": null,
+                          "actual": null,
+                          "lang": null,
+                          "kids": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Strapline",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Poster_title",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_DOI_AOP_line",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Body_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": null,
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": [
+                    {
+                      "type": "/StructElem",
+                      "s": "/Span",
+                      "resolved": "/Span",
+                      "depth": 4,
+                      "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                      "alt": null,
+                      "actual": null,
+                      "lang": null,
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Abstract",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Body_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": null,
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": [
+                    {
+                      "type": "/StructElem",
+                      "s": "/Span",
+                      "resolved": "/Span",
+                      "depth": 4,
+                      "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                      "alt": null,
+                      "actual": null,
+                      "lang": null,
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Body_first",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Bubble_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Bubble_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Body_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": null,
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": [
+                    {
+                      "type": "/StructElem",
+                      "s": "/Span",
+                      "resolved": "/Span",
+                      "depth": 4,
+                      "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                      "alt": null,
+                      "actual": null,
+                      "lang": null,
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Body_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Body_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": null,
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": [
+                    {
+                      "type": "/StructElem",
+                      "s": "/Span",
+                      "resolved": "/Span",
+                      "depth": 4,
+                      "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                      "alt": null,
+                      "actual": null,
+                      "lang": null,
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Body_first_white",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Body_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": null,
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": [
+                    {
+                      "type": "/StructElem",
+                      "s": "/Span",
+                      "resolved": "/Span",
+                      "depth": 4,
+                      "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                      "alt": null,
+                      "actual": null,
+                      "lang": null,
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Bubble_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Body_first_white",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Bubble_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Snippet_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Figure",
+              "resolved": "/Figure",
+              "depth": 2,
+              "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": []
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Body_text",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": null,
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": [
+                    {
+                      "type": "/StructElem",
+                      "s": "/Span",
+                      "resolved": "/Span",
+                      "depth": 4,
+                      "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                      "alt": null,
+                      "actual": null,
+                      "lang": null,
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_Body_first",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_DOI_AOP_line",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "/StructElem",
+              "s": "/Story",
+              "resolved": "/Sect",
+              "depth": 2,
+              "page": null,
+              "alt": null,
+              "actual": null,
+              "lang": null,
+              "kids": [
+                {
+                  "type": "/StructElem",
+                  "s": "/_DOI_AOP_line",
+                  "resolved": "/P",
+                  "depth": 3,
+                  "page": "{'/CropBox': [0.0, 0.0, 1190.55, 841.89], '/Parent': IndirectObject(102, 0, 4305774848), '/Type': '/Page', '/Contents': [IndirectObject(110, 0, 4305774848), IndirectObject(111, 0, 4305774848), IndirectObject(112, 0, 4305774848), IndirectObject(113, 0, 4305774848), IndirectObject(114, 0, 4305774848), IndirectObject(115, 0, 4305774848), IndirectObject(116, 0, 4305774848), IndirectObject(117, 0, 4305774848)], '/Resources': IndirectObject(118, 0, 4305774848), '/TrimBox': [0.0, 0.0, 1190.55, 841.89], '/MediaBox': [0.0, 0.0, 1190.55, 841.89], '/BleedBox': [0.0, 0.0, 1190.55, 841.89], '/StructParents': 2, '/ArtBox': [0.0, 0.0, 1190.55, 841.89], '/Rotate': 0}",
+                  "alt": null,
+                  "actual": null,
+                  "lang": null,
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+### PAGE 6 TABLE 1 (header + first rows)
+y=  426.2  [x=77]Benefits [x=77]Economic [x=77]Sustainability [x=77]and [x=313]EB3 [x=313]Engineering [x=313]and [x=313]equipment [x=313]process
+y=  413.8  [x=316]EB4 [x=316]Engineering [x=316]construction [x=316]standard
+y=  401.2  [x=288]EB5 [x=288]Green [x=288]and [x=288]consumption [x=288]design [x=288]energy [x=288]technology
+y=  388.7  [x=276]Building [x=276]Emergency [x=276]Preparedness [x=276]SH1 [x=276]Safety [x=276]Standards [x=276]and
+y=  376.2  [x=110]Health [x=110]Safety [x=110]and [x=305]Indoor [x=305]SH2 [x=305]and [x=305]comfort [x=305]environmental [x=305]quality
+y=  363.7  [x=326]Laboratory [x=326]SH3 [x=326]and [x=326]facility [x=326]safety
+y=  339.5  [x=54]B. [x=54]Fuzzy [x=54]III. [x=54]evaluation [x=54]integrated [x=54]model
+y=  328.9  [x=54]1) [x=54]B. [x=54]Entropy [x=54]III. [x=54]indicator [x=54]method [x=54]solve [x=54]to [x=54]weighting [x=54]weights
+y=  317.8  [x=54]The [x=54]all [x=54]amount [x=54]be [x=54]information [x=54]information [x=54]is [x=54]needs [x=54]of [x=54]of [x=54]queried [x=54]something [x=54]synthesis [x=54]that [x=54]the [x=54]the [x=54]to [x=54]to [x=54]understand
+y=  306.2  [x=54]When [x=54]a [x=54]about [x=54]and [x=54]bits. [x=54]in [x=54]is [x=54]location, [x=54]measured [x=54]random [x=54]the [x=54]variable [x=362]X [x=371]a [x=371]certain [x=371]logarithm [x=371]of [x=371]takes [x=371]the [x=371]the [x=371]value,
+y=  293.3  [x=216]1
+y=  286.9  [x=54]derivative [x=54]its [x=54]of [x=54]probability [x=176] [x=182]p [x=188] [x=200]log [x=225]amount [x=225]information [x=225]is [x=225]of [x=225]the [x=362]I [x=369], [x=369]a [x=369]and [x=369]occurrence [x=369]of [x=369]of [x=369]probability [x=369]the [x=369]the
+y=  279.0  [x=216]p
+y=  267.0  [x=54]thing [x=83]p [x=90]also [x=90]amount [x=90]determines [x=90]determines [x=90]information [x=90]its [x=90]magnitude [x=90]of [x=90]of [x=90]of [x=90]size [x=90]the [x=90]the [x=90]the [x=90]uncertainty, [x=90]which
+y=  252.8  [x=54]contained [x=104]I [x=111]. [x=111]That [x=111]amount [x=111]contained [x=111]in [x=111]information [x=111]is [x=111]of [x=111]say, [x=111]the [x=111]things [x=111]to [x=389]I [x=396]and [x=396]its [x=396]occurrence [x=396]of [x=396]probability [x=550]P
+
+### PAGE 8 TABLE 2 HEADER
+y=  374.3  [x=274]0.0515 [x=274]0.1814 [x=274]Construction [x=274]scale
+y=  361.8  [x=83]Benefits [x=83]Economic [x=83]and [x=276]0.0582 [x=276]0.2051 [x=276]Construction [x=276]Site
+y=  349.3  [x=101]Sustainability [x=243]0.0579 [x=243]0.2042 [x=243]Engineering [x=243]and [x=243]equipment [x=243]process
+y=  337.3  [x=109](0.2837) [x=246]0.0532 [x=246]0.1876 [x=246]Engineering [x=246]construction [x=246]standard
+y=  324.2  [x=217]0.0629 [x=217]0.2217 [x=217]Green [x=217]and [x=217]consumption [x=217]design [x=217]energy [x=217]technology
+y=  311.8  [x=205]0.0647 [x=205]0.3074 [x=205]Building [x=205]Emergency [x=205]Preparedness [x=205]Safety [x=205]Standards [x=205]and
+y=  305.3  [x=92]Health [x=92]Safety [x=92]and
+y=  299.3  [x=234]0.0700 [x=234]0.3328 [x=234]Indoor [x=234]and [x=234]comfort [x=234]environmental [x=234]quality
+y=  293.3  [x=109](0.2104)
+y=  286.8  [x=256]0.0757 [x=256]0.3598 [x=256]Laboratory [x=256]and [x=256]facility [x=256]safety
+
+### PAGE 10 TABLE 3 HEADER + CRITERION GROUPS
+y=  507.6  [x=228]0.0128 [x=228]0.0713 [x=228]0.1293 [x=228]0.2582 [x=228]0.5045 [x=228]2.682 [x=228]EB4
+y=  495.0  [x=228]0.0134 [x=228]0.0618 [x=228]0.1733 [x=228]0.2854 [x=228]0.4537 [x=228]2.978 [x=228]EB5
+y=  482.5  [x=228]0.0079 [x=228]0.0624 [x=228]0.2361 [x=228]0.3127 [x=228]0.4038 [x=228]2.883 [x=228]SH1
+y=  470.0  [x=105]Health [x=105]Safety [x=105]and [x=228]0.0361 [x=228]0.0743 [x=228]0.1735 [x=228]0.3199 [x=228]0.3892 [x=228]3.049 [x=228]SH2
+y=  457.6  [x=228]0.0457 [x=228]0.1095 [x=228]0.2411 [x=228]0.2581 [x=228]0.3563 [x=228]2.922 [x=228]SH3
+y=  433.3  [x=64](2) [x=64]Second-level [x=64]comprehensive [x=64]evaluation [x=64]fuzzy
+y=  421.3  [x=64]The [x=64]comprehensive [x=64]comprehensive [x=64]evaluation [x=64]evaluation [x=64]fuzzy [x=64]is [x=64]level, [x=64]of [x=64]second-level [x=64]target [x=64]the [x=64]the [x=64]the
+y=  409.3  [x=54]according [x=54]and [x=54]calculation [x=54]comprehensive [x=54]evaluation [x=54]evaluation [x=54]first-level [x=54]fuzzy [x=54]is [x=54]method [x=54]process [x=54]same, [x=54]the [x=54]the [x=54]to
+y=  397.3  [x=54]3 [x=54]Table [x=54]as [x=54]data [x=54]establish [x=54]evaluation [x=54]follows: [x=54]fuzzy [x=54]in [x=54]is [x=54]matrix [x=54]relevant [x=54]the [x=54]the [x=54]to
+y=  384.0  [x=225] [x=225] [x=229]0.0218 [x=229]0.0537 [x=229]0.2041 [x=229]0.3078 [x=229]0.5164
+y=  373.7  [x=225] [x=225]
+y=  368.9  [x=229]0.0234 [x=229]0.1057 [x=229]0.1854 [x=229]0.3149 [x=229]0.4263
+y=  364.1  [x=225] [x=225]
+y=  361.6  [x=203]R [x=217] [x=410](16)
+y=  358.9  [x=210]A
+y=  354.6  [x=225] [x=225] [x=229]0.0857 [x=229]0.1149 [x=229]0.2911 [x=229]0.4876 [x=229]0.5196
+y=  345.1  [x=225] [x=225]
+y=  338.9  [x=225] [x=225] [x=229]0.0972 [x=229]0.1021 [x=229]0.2568 [x=229]0.3524 [x=229]0.4081
+y=  324.0  [x=64]Combined [x=64]absolute [x=64]four [x=64]given [x=64]guideline [x=64]in [x=64]indicators [x=64]layer [x=64]of [x=64]of [x=64]previous [x=64]section, [x=64]the [x=64]the [x=64]the [x=64]the [x=64]values [x=64]weight [x=64]with
+y=  312.0  [x=54]An [x=54]Assessment [x=54]Campus [x=54]Center [x=54]Xiongan [x=54]comprehensive [x=54]design [x=54]evaluation [x=54]fuzzy [x=54]of [x=54]of [x=54]of [x=54]of [x=54]the [x=54]the [x=54]the [x=54]the [x=54]vector
+y=  300.0  [x=54]Beijiao [x=54]University [x=54]as: [x=54]is [x=54]obtained
+y=  286.8  [x=130]B [x=130]R [x=130]W [x=144] [x=165]
+y=  284.2  [x=137]A [x=137]A [x=137]A
+y=  270.7  [x=297] [x=297] [x=302]0.0218 [x=302]0.0537 [x=302]0.2041 [x=302]0.3078 [x=302]0.5164
+y=  260.4  [x=297] [x=297]
+y=  255.7  [x=302]0.0234 [x=302]0.1057 [x=302]0.1854 [x=302]0.3149 [x=302]0.4263
+y=  250.9  [x=297] [x=297]
+y=  248.4  [x=130]0.2104] [x=130]0.2741 [x=130]0.2837 [x=130][0.2318 [x=146] [x=483](17)
+y=  241.4  [x=297] [x=297] [x=302]0.0857 [x=302]0.1149 [x=302]0.2911 [x=302]0.4876 [x=302]0.5196
+y=  232.0  [x=297] [x=297]
+y=  225.7  [x=297] [x=297] [x=302]0.0972 [x=302]0.1021 [x=302]0.2568 [x=302]0.3524 [x=302]0.4081
+y=  210.0  [x=130]0.2129 [x=130]0.4 [x=130]0.4185 [x=130][0.0572 [x=146] [x=279]0.1163] [x=279]214
+y=  196.1  [x=64]This [x=64]combined [x=64]composite [x=64]evaluation [x=64]for [x=64]formula [x=64]fuzzy [x=64]is [x=64]score: [x=64]the [x=64]the [x=64]then [x=64]with
+y=  183.7  [x=179]B [x=179]S [x=179]V [x=192] [x=212]
+y=  181.1  [x=184]A [x=184]A
+y=  167.8  [x=389] [x=389] [x=393]1
+y=  157.4  [x=389] [x=389]
+y=  152.8  [x=393]2
+
+### PAGE 12 TABLE 4 HEADER
+y=  742.8  [x=54]Analysis [x=54]Architectural [x=54]Based [x=54]Calculation [x=54]Campus [x=54]Concept [x=54]Data [x=54]Design [x=54]Integration [x=54]Modern [x=54]The [x=54]Vertical [x=54]and [x=54]and [x=54]of [x=54]on [x=54]“Compound”

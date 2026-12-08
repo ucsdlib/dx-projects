@@ -1,0 +1,21 @@
+### PAGE 6: Table 1 caption + header (y 395-448)
+y=  404.3 x= 411.2  'Interdisciplinary cooperation promotion OI2 '
+y=  412.8 x= 128.3  'Openness and Integration '
+y=  421.1 x= 351.7  'The integration of educational concepts and architectural design OI3 '
+y=  437.8 x= 352.5  'The harmonious integration of architecture and the environment OI4 '
+
+### PAGE 8: Table 2 caption + header (y 380-435)
+y=  391.7 x= 132.5  'Criterion layer Scheme layer Absolute weight Relative weight '
+y=  408.3 x= 379.0  'Functionality 0.3521 0.0816 '
+y=  417.0 x= 131.4  'Spatial Design '
+y=  425.0 x= 387.0  'Flexibility 0.2527 0.0586 '
+y=  433.0 x= 145.9  '(0.2318) '
+
+### PAGE 12: Table 4 caption + header + first 2 rows (y 715-800)
+y=  725.3 x= 297.8  'Table 4: Benchmark regression result '
+y=  750.1 x= 206.7  'Non-standardized coefficient '
+y=  758.4 x=  95.7  'Model '
+y=  758.4 x= 450.1  'Standardized coefficient t P '
+y=  766.7 x= 205.0  'B Sd Err '
+y=  783.4 x=  93.9  '(Con_) 5.742 0.451 - 9.874 0.000 '
+y=  800.0 x= 102.7  'RE 1.038 0.128 0.224 3.992 0.002 '
