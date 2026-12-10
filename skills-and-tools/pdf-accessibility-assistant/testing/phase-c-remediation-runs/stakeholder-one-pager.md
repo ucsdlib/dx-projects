@@ -1,65 +1,42 @@
-# Making Our PDFs Accessible: Project Overview and First End-to-End Test
+# Triton AI PDF Accessibility Assistant
 
-We built and tested a TritonAI skill that analyzes PDFs, OCR's text when necessary, proposes accessibility fixes, and applies them with human approval.
+The [pdf-accessibility-assistant](https://github.com/ucsdlib/dx-projects/tree/main/skills-and-tools/pdf-accessibility-assistant/skill) skill analyzes PDFs, OCRs scanned text, proposes accessibility fixes, and applies them with human approval.
 
 We used automated testing to evaluate the skill's ability to improve accessibility on a set of 7 complex PDFs sourced from recent ILL transactions and our digital collections. Of these 7 PDFs, 6 were viable candidates for automated remediation, and one was a scanned, non-OCR'd hymnal with extensive musical notation. 
 
-The skill correctly declined to attempt to comprehensively remediate the musical notation document, fixing 2 simple accessibility issues (title and language) and flagging the remaining 16 issues for human review. This confirms that the skill was able to follow its directions not to create compliance-only remediations that pass review but do not create more accessible documents.
-
-Of the remaining documents, the skill resolved 70 of 81 (86%) of the Adobe-reported accessibility issues. 
-
 ## Automated Testing Results
 
+We used Adobe Acrobat's accessibility checker to count accessibility errors before and after automated testing.
 
 | Document | Errors before | Errors after |
 |---|---|---|
-| Scholarly article, 30 pages | 18 | 4 |
-| Book front matter, 12 pages | 6 | 2 |
-| Scholarly article with 4 data tables, 15 pages | 17 | 1 |
-| Scanned letter w/o OCR | 18 | 1 |
-| Conference poster | 5 | 2 |
-| Short article, 3 pages | 17 | 1 |
-| Scanned hymnal (musical notation) | 18 | 16 |
+| [Scholarly article, 30 pages](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/example-pdfs/adobe-accessibility-review/239302731.pdf) ([after](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/improved-pdfs/C1-239302731-improved.pdf)) | 18 | 4 |
+| [Book front matter, 12 pages](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/example-pdfs/adobe-accessibility-review/239266096.pdf) ([after](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/improved-pdfs/C2-239266096-improved.pdf)) | 6 | 2 |
+| [Scholarly article with 4 data tables, 15 pages](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/example-pdfs/adobe-accessibility-review/Shah%20Z%20120726.pdf) ([after](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/improved-pdfs/C3-Shah-Z-120726-improved.pdf)) | 17 | 1 |
+| [Scanned letter (no text layer)](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/example-pdfs/adobe-accessibility-review/bb1775915b_2.jpg.pdf) ([after](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/improved-pdfs/C4-bb1775915b_2-improved.pdf)) | 18 | 1 |
+| [Conference poster](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/example-pdfs/adobe-accessibility-review/239269195.pdf) ([after](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/improved-pdfs/C5-239269195-improved.pdf)) | 5 | 2 |
+| [Short article, 3 pages](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/example-pdfs/adobe-accessibility-review/239302742.pdf) ([after](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/improved-pdfs/C6-239302742-improved.pdf)) | 17 | 1 |
+| [Scanned hymnal (musical notation)](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/example-pdfs/adobe-accessibility-review/bb77264071_1.pdf) ([after](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/improved-pdfs/C7-bb77264071_1-improved.pdf)) | 18 | 16 |
 | **Total** | **99** | **27** |
 
-Technical notes:
+### Testing notes
 
-- installation currently requires several open source command-line dependencies (Python libraries, veraPDF, ocrmypdf, a JVM-based tagging engine, qpdf)
+- For the musical notation document, the skill fixed 2 simple accessibility issues (title and language) and flagged the remaining 16 issues for human review. This confirms that the skill was able to follow its directions not to create compliance-only remediations for documents it can't accurately remediate.
+- Of the remaining documents, the skill resolved 70 of 81 (86%) of the Adobe-reported accessibility issues: 64 by the tool alone and 6 with human-approved values.
+- Most remaining errors are items that need human judgment to close: Acrobat flags reading order and color contrast as manual-check items on every document (these are separate from the error counts above), and the tab-order and alt-text edge cases need a human pass in Acrobat. The skill did not claim to fix these.
+
+## Technical notes:
+
+- Installation currently requires several open source command-line dependencies (Python libraries, veraPDF, ocrmypdf, a JVM-based tagging engine, qpdf). See the [README](https://github.com/ucsdlib/dx-projects/blob/main/skills-and-tools/pdf-accessibility-assistant/README.md) for detailed information on dependencies.
 - Windows support is untested even though most components have Windows builds
-- the skill currently runs one document at a time, and requires human review, but the underlying scripts and engines are batchable.
+- The skill currently runs one document at a time, and requires human review, but the underlying scripts and engines are batchable.
 
-Use cases:
-- ILL staff running the skill on PDFs before sending them to users
+## Use cases:
+- ILL staff remediating PDFs before sending to users
 - TDX staff using it to accelerate their accessibility work
-- potentially batch processing to remove core accessibility issues from tens of thousands of collection PDFs as a first tier of improvement, with other methods taking over from there for documents that do not reach full accessibility through batch work alone.
+- Potentially batch processing to remove core accessibility issues from digital collectiosn PDFs as a first tier of improvement, with other methods taking over from there for documents that do not reach full accessibility through batch work alone.
 
-Questions:
-- What's next?
-
----
-
-Long version:
-
-The Library's digital collections and licensed materials include thousands of PDFs, and remediating them by hand in Acrobat is slow, detailed work. No automated remediation tool is currently approved by UC San Diego, and most existing tools blur the line between fixes a machine can safely make (titles, language settings, structural tagging) and judgments that require a person (what an image shows, what a document is about).
-
-`pdf-accessibility-assistant` is a TritonAI skill for improving the accessibility of PDFs. It analyzes a PDF, proposes fixes in tiers, and applies human-approved fixes.
-
-So far, we have used automated testing in stages: conversation-level behavior tests, a capability probe for writing structure tags, and then the end-to-end test summarized here, with Adobe Acrobat verifying the before-and-after.
-
-Seven PDFs from our test collection went through the workflow. First, we used Adobe Acrobat to count each document's errors, finding 99 accessibility errors across the set. Then the tool did the mechanical work: it scanned each PDF, rebuilt the internal document structure, wrote document titles and language settings, described images using evidence from the documents themselves, and produced readable text for scanned documents that had not yet been OCR'd. Finally, we simulated a human reviewer checking the tool's work, approving the corrections, and declining anything the tool could not verify. After all three steps, the error count was reduced from 99 to 27.
-
-| Document | Errors before | Errors after |
-|---|---|---|
-| Scholarly article, 30 pages | 18 | 4 |
-| Book front matter, 12 pages | 6 | 2 |
-| Article with 4 data tables, 15 pages | 17 | 1 |
-| Scanned letter, 1966 | 18 | 1 |
-| Conference poster | 5 | 2 |
-| Short article, 3 pages | 17 | 1 |
-| Scanned hymnal, 1942 | 18 | 16 |
-| **Total** | **99** | **27** |
-
-The full set took about 45 minutes, including the simulated human review time.
-
-
-
+## Open Questions:
+- What additional internal testing needs to happen before sharing this with staff for their review?
+- Are the dependencies supportable for both Windows and macOS staff computers?
+- Can the tool work in "batch" mode? If so, how do we handle human-in-the-loop reviews?
