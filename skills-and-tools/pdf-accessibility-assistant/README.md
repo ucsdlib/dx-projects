@@ -56,7 +56,7 @@ verapdf --version
 
 This installs veraPDF 1.30.x with no Gatekeeper issues. On Intel Macs, omit `arch -arm64`. If `brew` is not on your PATH yet, see <https://brew.sh>.
 
-The tagging engine additionally needs a Java runtime (`brew install openjdk`, or a JDK from <https://adoptium.net>); verify with `opendataloader-pdf --version`.
+The tagging engine additionally needs a Java runtime (`brew install openjdk@21`, or a JDK from <https://adoptium.net>); verify the pair with `command -v opendataloader-pdf` and `java -version` (the CLI has no `--version` flag).
 
 **Alternative (manual installer):**
 
