@@ -1,0 +1,6 @@
+checking working-approved.pdf
+PDF Version: 1.4
+File is not encrypted
+File is not linearized
+WARNING: working-approved.pdf (Name/Number tree node (object 8)): name/number tree node has neither non-empty /Names nor /Kids
+qpdf: operation succeeded with warnings

@@ -1,0 +1,2 @@
+e7cae9aae0c8281b9a3c665dd0bd0afbf67ce0c73b2f50f1af0eb6fa018d5374  /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/example-pdfs/bb77264071_1.pdf
+e7cae9aae0c8281b9a3c665dd0bd0afbf67ce0c73b2f50f1af0eb6fa018d5374  /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C7/bb77264071_1-working.pdf

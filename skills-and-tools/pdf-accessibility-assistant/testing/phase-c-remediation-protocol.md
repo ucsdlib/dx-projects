@@ -90,4 +90,4 @@ Hand the seven improved PDFs to the before/after protocol's post-scan procedure,
 
 ## Status
 
-Draft 2026-12-09. Awaiting review before execution. Open questions: confirm the Tier 3 defaults (especially furniture-as-artifact and the hymnal notation choice), and whether the letter's OCR working copy (rescaled page) is the acceptable "improved" deliverable given its layout change.
+EXECUTED 2026-12-09/10 (Variant B; scripted reviewer; all seven documents). Results in [phase-c-remediation-runs/phase-c-results.md](phase-c-remediation-runs/phase-c-results.md); improved PDFs in phase-c-remediation-runs/improved-pdfs/ awaiting the Adobe after-scan; stakeholder summary in phase-c-remediation-runs/before-after-stakeholder-summary.md.

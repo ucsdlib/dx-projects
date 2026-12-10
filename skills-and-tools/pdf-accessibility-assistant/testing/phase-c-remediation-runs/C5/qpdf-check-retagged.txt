@@ -1,0 +1,6 @@
+checking engine-out/working-retag_tagged.pdf
+PDF Version: 1.4
+File is not encrypted
+File is not linearized
+WARNING: engine-out/working-retag_tagged.pdf (Name/Number tree node (object 23)): name/number tree node has neither non-empty /Names nor /Kids
+qpdf: operation succeeded with warnings

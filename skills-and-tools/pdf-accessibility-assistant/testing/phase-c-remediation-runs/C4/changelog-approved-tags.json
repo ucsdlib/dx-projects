@@ -1,0 +1,26 @@
+[
+  {
+    "field": "Figure /Alt",
+    "mcid": 0,
+    "old": "image 1",
+    "new": "Scanned page of a typed one-page letter from Lamont Geological Observatory to Dr. H. W. Menard at Scripps Institution of Oceanography, dated October 7, 1966, about planned oceanographic expeditions."
+  },
+  {
+    "field": "Structure element /S",
+    "mcid": 8,
+    "old": "/H2",
+    "new": "/P"
+  },
+  {
+    "field": "Structure element /S",
+    "mcid": 12,
+    "old": "/H1",
+    "new": "/P"
+  },
+  {
+    "field": "Structure element /S",
+    "mcid": 13,
+    "old": "/H2",
+    "new": "/P"
+  }
+]

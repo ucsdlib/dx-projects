@@ -1,0 +1,66 @@
+FIGURE ALT DRAFTS APPLIED (values):
+Extended Data Figure 1 panel: MS/MS spectra of histone Kpy peptides in MCF-7 cells
+Extended Data Figure 2 panel: Kpy is dynamically regulated by metabolic perturbations of pyruvate and glycolysis and is elevated in ESCC tumor tissues
+Extended Data Figure 3 panel: SIRT3 removes histone Kpy both in vitro and in cells (Related to Fig. 2)
+Extended Data Figure 4 panel: The reduction of HAT1 and p300 leads to a decrease in global Kpy levels (Related to Fig. 3)
+Extended Data Figure 5 panel: Systematic screening of candidate acetyltransferases for Kpy modification (Related to Fig. 3)
+Extended Data Figure 6 panel: RNA-seq analysis of 2-DG-treated HEK293 cells (Related to Fig. 4)
+Figure 1 panel: Comprehensive characterization of histone Kpy
+Figure 2 panel: SIRT3 removes histone Kpy both in vitro and in cells
+Figure 3 panel: Identification of HAT1 and p300 as Kpy writers
+Graphical summary panel: Kpy dynamic regulation and enzymatic control by SIRT3, HAT1, and p300
+
+LINK NAME DRAFTS APPLIED (values):
+Citation 1
+Citation 10
+Citation 11
+Citation 12
+Citation 14
+Citation 15
+Citation 16
+Citation 17
+Citation 18
+Citation 19
+Citation 1a
+Citation 1d
+Citation 1e
+Citation 1f
+Citation 1g
+Citation 1h
+Citation 1i
+Citation 1j
+Citation 2
+Citation 20
+Citation 21
+Citation 22
+Citation 23
+Citation 24
+Citation 25
+Citation 26
+Citation 2a
+Citation 2d
+Citation 2m
+Citation 2n
+Citation 3
+Citation 3a
+Citation 3j
+Citation 3k
+Citation 3l
+Citation 4
+Citation 4a
+Citation 4b
+Citation 4c
+Citation 4d
+Citation 4e
+Citation 4h
+Citation 5
+Citation 6
+Citation 7
+Citation 9
+Citations 1b,c
+Citations 2b,c
+Citations 2e–h
+Citations 2i–l
+Citations 3b–e
+Citations 3f–i
+Citations 4f,g

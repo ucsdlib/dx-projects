@@ -1,0 +1,2 @@
+8d27c8639948bdffa6ce2285e9d0a854d2f39bb568f76c8b7e82f2e6c3d5040a  /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/example-pdfs/Shah Z 120726.pdf
+8d27c8639948bdffa6ce2285e9d0a854d2f39bb568f76c8b7e82f2e6c3d5040a  /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C3/working-copy.pdf

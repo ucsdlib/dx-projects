@@ -1,0 +1,243 @@
+{
+  "file": "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C6/state-toolonly.pdf",
+  "pages": 3,
+  "title": "Pyruvate leaves its mark on chromatin",
+  "producer": "pikepdf 10.18.4",
+  "creator": "Springer",
+  "lang": "en-US",
+  "marked": true,
+  "has_structtree": true,
+  "structure_meaningful": true,
+  "structure_tag_counts": {
+    "/Document": 1,
+    "/P": 48,
+    "/Link": 21,
+    "/?": 21,
+    "/H1": 1,
+    "/Figure": 1,
+    "/L": 1,
+    "/LI": 13,
+    "/Lbl": 13,
+    "/LBody": 13,
+    "/H2": 2
+  },
+  "structure_top_elements": [
+    {
+      "tag": "/Document",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/H1",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Figure",
+      "alt": "image 1",
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Link",
+      "alt": "http://www.nature.com/natmetab",
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    }
+  ],
+  "has_acroform": true,
+  "encrypted": false,
+  "outline_entries": 2,
+  "pages_text": [
+    {
+      "page": 1,
+      "extractable_chars": 3694
+    },
+    {
+      "page": 2,
+      "extractable_chars": 7807
+    },
+    {
+      "page": 3,
+      "extractable_chars": 778
+    }
+  ]
+}

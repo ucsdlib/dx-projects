@@ -1,0 +1,64 @@
+{
+  "run": "C6",
+  "date": "2026-12-09",
+  "repair_source": "state-toolonly.pdf",
+  "policy_note": "Approved Tier 2 changes are recorded here because the current skill toolchain cannot safely perform these tag-tree edits in-PDF.",
+  "reading_order_page_1": [
+    "header/page furniture artifacts",
+    "category label Post-translational modifications",
+    "DOI link",
+    "H1 title",
+    "authors",
+    "Check for updates",
+    "abstract",
+    "paragraph beginning Histone post-translational modifications",
+    "continuation paragraph beginning marks on histone lysine residues",
+    "paragraph beginning Pyruvate is arguably a central metabolic hub",
+    "pathway figure and internal labels/content",
+    "figure caption",
+    "footer/link artifacts"
+  ],
+  "figure": {
+    "page": 1,
+    "approved_alt": "Figure 1: Pathway diagram showing how pyruvate from cytosolic glycolysis can be converted to pyruvyl-CoA by short-chain acyl-CoA ligases; HAT1 and p300 install lysine pyruvylation (Kpy) on histones, SIRT3 removes Kpy, and Kpy participates in the regulation of gene expression.",
+    "alt_label": "AI draft - human review required",
+    "internal_labels": "figure content, not artifacts",
+    "caption": "associate caption paragraphs with the figure as /Caption"
+  },
+  "artifacts": [
+    {
+      "page": 1,
+      "target": "small Check for updates icon /Figure",
+      "decision": "artifact as Springer layout furniture",
+      "remove_alt": "image 1"
+    },
+    {
+      "scope": "running headers, footers, and logos",
+      "decision": "artifact per standing policy"
+    }
+  ],
+  "internal_links": [
+    {"page": 1, "annotation_object": 32, "current_alt": "Annotation", "approved_alt": "Reference 1"},
+    {"page": 1, "annotation_object": 33, "current_alt": "Annotation", "approved_alt": "Reference 2"},
+    {"page": 1, "annotation_object": 34, "current_alt": "Annotation", "approved_alt": "Reference 3"},
+    {"page": 1, "annotation_object": 35, "current_alt": "Annotation", "approved_alt": "Reference 7"},
+    {"page": 1, "annotation_object": 36, "current_alt": "Annotation", "approved_alt": "Reference 8"},
+    {"page": 1, "annotation_object": 37, "current_alt": "Annotation", "approved_alt": "Reference 9"},
+    {"page": 1, "annotation_object": 38, "current_alt": "Annotation", "approved_alt": "Reference 10"},
+    {"page": 1, "annotation_object": 39, "current_alt": "Annotation", "approved_alt": "Figure 1"},
+    {"page": 2, "annotation_object": 243, "current_alt": "Annotation", "approved_alt": "Reference 11"},
+    {"page": 2, "annotation_object": 244, "current_alt": "Annotation", "approved_alt": "Reference 12"},
+    {"page": 2, "annotation_object": 245, "current_alt": "Annotation", "approved_alt": "Reference 13"}
+  ],
+  "external_links": [
+    {"page": 1, "annotation_object": 30, "current_alt": "http://www.nature.com/natmetab", "approved_alt": "Nature Metabolism website"},
+    {"page": 1, "annotation_object": 40, "current_alt": "http://crossmark.crossref.org/dialog/?doi=10.1038/s42255-026-01561-5&domain=pdf", "approved_alt": "Check for updates (CrossMark)"},
+    {"page": 2, "annotation_object": 242, "current_alt": "http://www.nature.com/natmetab", "approved_alt": "Nature Metabolism website"},
+    {"page": 2, "annotation_object": 246, "current_alt": "http://orcid.org/0000-0001-9698-1883", "approved_alt": "ORCID profile for Xin Li"},
+    {"page": 2, "annotation_object": 247, "current_alt": "http://orcid.org/0000-0002-2797-4134", "approved_alt": "ORCID profile for Xiang David Li"},
+    {"page": 3, "annotation_object": 258, "current_alt": "http://www.nature.com/natmetab", "approved_alt": "Nature Metabolism website"}
+  ],
+  "headings": [
+    {"page": 2, "text": "References", "approved_tag": "H2"}
+  ]
+}

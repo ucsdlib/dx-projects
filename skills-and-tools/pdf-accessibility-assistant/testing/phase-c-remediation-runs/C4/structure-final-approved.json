@@ -1,0 +1,113 @@
+{
+  "file": "bb1775915b_2.jpg.ocr.tagged.approved.pdf",
+  "pages": 1,
+  "title": "Lamont Geological Observatory to Scripps Institution of Oceanography, 1966-10-07",
+  "producer": "pikepdf 10.18.4",
+  "creator": null,
+  "lang": "en-US",
+  "marked": true,
+  "has_structtree": true,
+  "structure_meaningful": true,
+  "structure_tag_counts": {
+    "/Document": 1,
+    "/Figure": 1,
+    "/H1": 1,
+    "/P": 14
+  },
+  "structure_top_elements": [
+    {
+      "tag": "/Document",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/Figure",
+      "alt": "Scanned page of a typed one-page letter from Lamont Geological Observatory to Dr. H. W. Menard at Scripps Institution of Oceanography, dated October 7, 1966, about planned oceanographic expeditions.",
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/H1",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    }
+  ],
+  "has_acroform": false,
+  "encrypted": false,
+  "outline_entries": 0,
+  "pages_text": [
+    {
+      "page": 1,
+      "extractable_chars": 928
+    }
+  ]
+}

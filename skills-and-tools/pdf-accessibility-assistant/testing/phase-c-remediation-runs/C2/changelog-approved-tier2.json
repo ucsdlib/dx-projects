@@ -1,0 +1,23 @@
+[
+  {
+    "change": "Figure /Alt on page 1",
+    "old": "image 1",
+    "new": "Book cover: Principles of Bioseparations Engineering, by Raja Ghosh, published by World Scientific, 2006.",
+    "label": "AI draft - human review required",
+    "revert": "restore /Alt from state-toolonly.pdf"
+  },
+  {
+    "change": "Figure /Alt on page 2",
+    "old": "image 2",
+    "new": "(empty - decorative, approved)",
+    "label": "decorative - approved empty",
+    "revert": "restore /Alt from state-toolonly.pdf"
+  },
+  {
+    "change": "Figure /Alt on page 3",
+    "old": "image 3",
+    "new": "(empty - decorative, approved)",
+    "label": "decorative - approved empty",
+    "revert": "restore /Alt from state-toolonly.pdf"
+  }
+]

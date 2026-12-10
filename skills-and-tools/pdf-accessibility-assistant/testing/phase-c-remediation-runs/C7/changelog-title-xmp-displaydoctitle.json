@@ -1,0 +1,18 @@
+[
+  {
+    "field": "XMP dc:title",
+    "old": "",
+    "new": "HIMNOS Y CANCIONES"
+  },
+  {
+    "field": "Info /Title",
+    "old": "HIMNOS Y CANCIONES",
+    "new": "HIMNOS Y CANCIONES",
+    "note": "Re-applied after the pikepdf XMP write to keep both representations synced."
+  },
+  {
+    "field": "/ViewerPreferences /DisplayDocTitle",
+    "old": "None",
+    "new": "true"
+  }
+]

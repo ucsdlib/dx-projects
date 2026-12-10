@@ -1,0 +1,2104 @@
+{
+  "headings": [
+    {
+      "tag": "/H1",
+      "page": 1,
+      "alt": null,
+      "actual_text": null,
+      "text": "The Integration of Vertical \u201cCompound\u201d Concept and Modern  Campus Architectural Design Based on Data Calculation and  Analysis--Taking Beijing Jiaotong University Xiongan Campus  An Assessment Center as an Example "
+    },
+    {
+      "tag": "/H2",
+      "page": 7,
+      "alt": null,
+      "actual_text": null,
+      "text": "\uf028 \uf029 \uf028\uf029\uf028\uf029"
+    },
+    {
+      "tag": "/H1",
+      "page": 7,
+      "alt": null,
+      "actual_text": null,
+      "text": "\uf028\uf029"
+    },
+    {
+      "tag": "/H2",
+      "page": 8,
+      "alt": null,
+      "actual_text": null,
+      "text": "\uf05b \uf05d"
+    },
+    {
+      "tag": "/H3",
+      "page": 12,
+      "alt": null,
+      "actual_text": null,
+      "text": "\uf066\uf062\uf066\uf062"
+    }
+  ],
+  "tables": [
+    {
+      "tag": "/Table",
+      "page": 4,
+      "alt": null,
+      "actual_text": null,
+      "rows": [
+        [
+          {
+            "tag": "/TH",
+            "text": "",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Both"
+          },
+          {
+            "tag": "/TH",
+            "text": "",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Column"
+          },
+          {
+            "tag": "/TH",
+            "text": "",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Column"
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ]
+      ]
+    },
+    {
+      "tag": "/Table",
+      "page": 4,
+      "alt": null,
+      "actual_text": null,
+      "rows": [
+        [
+          {
+            "tag": "/TH",
+            "text": "",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Both"
+          },
+          {
+            "tag": "/TH",
+            "text": "",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Column"
+          },
+          {
+            "tag": "/TH",
+            "text": "",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Column"
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ]
+      ]
+    },
+    {
+      "tag": "/Table",
+      "page": 6,
+      "alt": null,
+      "actual_text": null,
+      "rows": [
+        [
+          {
+            "tag": "/TH",
+            "text": "Criterion layer",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Both"
+          },
+          {
+            "tag": "/TH",
+            "text": "Scheme layer",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Column"
+          },
+          {
+            "tag": "/TH",
+            "text": "Code",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Column"
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Spatial Design ",
+            "rowspan": 3,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "Functionality",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "SD1",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Flexibility",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "SD2",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "research and teaching efficiency",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "SD3",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Openness and Integration ",
+            "rowspan": 4,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "Communication, interaction and public services",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "OI1",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Interdisciplinary cooperation promotion",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "OI2",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "The integration of educational concepts and architectural de",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "OI3",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "The harmonious integration of architecture and the environme",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "OI4",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Economic Benefits and Sustainability ",
+            "rowspan": 5,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "Construction scale",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "EB1",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Construction Site",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "EB2",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Engineering and process equipment",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "EB3",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Engineering construction standard",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "EB4",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Green technology and energy consumption design",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "EB5",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Safety and Health ",
+            "rowspan": 3,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "Building Safety Standards and Emergency Preparedness",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "SH1",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Indoor environmental quality and comfort",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "SH2",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Laboratory and facility safety",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "SH3",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ]
+      ]
+    },
+    {
+      "tag": "/Table",
+      "page": 8,
+      "alt": null,
+      "actual_text": null,
+      "rows": [
+        [
+          {
+            "tag": "/TH",
+            "text": "Criterion layer",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Both"
+          },
+          {
+            "tag": "/TH",
+            "text": "Scheme layer",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Column"
+          },
+          {
+            "tag": "/TH",
+            "text": "Absolute weight",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Column"
+          },
+          {
+            "tag": "/TH",
+            "text": "Relative weight",
+            "rowspan": null,
+            "colspan": null,
+            "scope": "/Column"
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Spatial Design  (0.2318) ",
+            "rowspan": 3,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "Functionality",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3521",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0816",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Flexibility",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2527",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0586",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "research and teaching efficiency",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3952",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0916",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Openness and Integration  (0.2741) ",
+            "rowspan": 4,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "Communication, interaction and public services",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2831",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0776",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Interdisciplinary cooperation promotion",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2158",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0592",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "The integration of educational concepts and architectural  d",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2532",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0694",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "The harmonious integration of architecture and the  environm",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2479",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0679",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Economic Benefits and  Sustainability  (0.2837) ",
+            "rowspan": 5,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "Construction scale",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1814",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0515",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Construction Site",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2051",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0582",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Engineering and process equipment",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2042",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0579",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Engineering construction standard",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1876",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0532",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Green technology and energy consumption design",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2217",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0629",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Safety and Health  (0.2104) ",
+            "rowspan": 3,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "Building Safety Standards and Emergency Preparedness",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3074",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0647",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Indoor environmental quality and comfort",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3328",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0700",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Laboratory and facility safety",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3598",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0757",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ]
+      ]
+    },
+    {
+      "tag": "/Table",
+      "page": 10,
+      "alt": null,
+      "actual_text": null,
+      "rows": [
+        [
+          {
+            "tag": "/TH",
+            "text": "Criterion layer",
+            "rowspan": 2,
+            "colspan": null,
+            "scope": "/Both"
+          },
+          {
+            "tag": "/TH",
+            "text": "Code",
+            "rowspan": 2,
+            "colspan": null,
+            "scope": "/Column"
+          },
+          {
+            "tag": "/TH",
+            "text": "Fuzzy comprehensive evaluation result vector ",
+            "rowspan": null,
+            "colspan": 5,
+            "scope": "/Column"
+          },
+          {
+            "tag": "/TH",
+            "text": "Evaluation value ",
+            "rowspan": 2,
+            "colspan": null,
+            "scope": "/Column"
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Very bad",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "Poor",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "General",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "Better",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "Very good",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Spatial Design ",
+            "rowspan": 3,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "SD1",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0249",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0857",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2563",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.5197",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1133",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "3.611",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "SD2",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0291",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1013",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3251",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.4536",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1015",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "3.529",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "SD3",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0035",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2934",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3881",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.4261",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0238",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "3.578",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Openness and Integration ",
+            "rowspan": 4,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "OI1",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0048",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1251",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.7724",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2743",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0216",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "3.777",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "OI2",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0231",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0643",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2831",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0815",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0151",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "1.403",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "OI3",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1024",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0851",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2235",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.5134",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0124",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "3.059",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "OI4",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0513",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2573",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.4375",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.4284",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1469",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "4.327",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Economic Benefits and Sustainability ",
+            "rowspan": 5,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "EB1",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0948",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1694",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3458",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1857",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2568",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "3.498",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "EB2",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0765",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3124",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3627",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.4206",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0264",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "3.604",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "EB3",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0421",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2151",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3418",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0815",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0216",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "1.932",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "EB4",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0713",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2582",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.5045",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1293",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0128",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "2.682",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "EB5",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0618",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1733",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.4537",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2854",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0134",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "2.978",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "Safety and Health ",
+            "rowspan": 3,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "SH1",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0624",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3127",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.4038",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2361",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0079",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "2.883",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "SH2",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0743",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1735",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3892",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3199",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0361",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "3.049",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "SH3",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.1095",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2411",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.3563",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.2581",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.0457",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "2.922",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ]
+      ]
+    },
+    {
+      "tag": "/Table",
+      "page": 12,
+      "alt": null,
+      "actual_text": null,
+      "rows": [
+        [
+          {
+            "tag": "/TH",
+            "text": "Model ",
+            "rowspan": 2,
+            "colspan": null,
+            "scope": "/Both"
+          },
+          {
+            "tag": "/TH",
+            "text": "Non-standardized coefficient ",
+            "rowspan": null,
+            "colspan": 2,
+            "scope": "/Column"
+          },
+          {
+            "tag": "/TH",
+            "text": "Standardized coefficient",
+            "rowspan": 2,
+            "colspan": null,
+            "scope": "/Column"
+          },
+          {
+            "tag": "/TH",
+            "text": "t",
+            "rowspan": 2,
+            "colspan": null,
+            "scope": "/Column"
+          },
+          {
+            "tag": "/TH",
+            "text": "P",
+            "rowspan": 2,
+            "colspan": null,
+            "scope": "/Column"
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "B",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "Sd Err",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "(Con_)",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "5.742",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.451",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "-",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "9.874",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.000",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "RE",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "1.038",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.128",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.224",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "3.992",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.002",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "CP",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.672",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.135",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.057",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "5.168",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.000",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "VC",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.394",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.142",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.113",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "7.342",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.003",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ],
+        [
+          {
+            "tag": "/TD",
+            "text": "TS",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.815",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.139",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.205",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "6.053",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          },
+          {
+            "tag": "/TD",
+            "text": "0.001",
+            "rowspan": null,
+            "colspan": null,
+            "scope": null
+          }
+        ]
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "tag": "/Figure",
+      "page": 1,
+      "alt": "image 1",
+      "actual_text": null,
+      "text": ""
+    },
+    {
+      "tag": "/Figure",
+      "page": 4,
+      "alt": "image 2",
+      "actual_text": null,
+      "text": ""
+    },
+    {
+      "tag": "/Figure",
+      "page": 13,
+      "alt": "image 3",
+      "actual_text": null,
+      "text": ""
+    },
+    {
+      "tag": "/Figure",
+      "page": 13,
+      "alt": "image 4",
+      "actual_text": null,
+      "text": ""
+    },
+    {
+      "tag": "/Figure",
+      "page": 13,
+      "alt": "image 5",
+      "actual_text": null,
+      "text": ""
+    }
+  ],
+  "captions": [],
+  "art": [
+    {
+      "tag": "/Art",
+      "page": 3,
+      "alt": null,
+      "actual_text": null,
+      "text": "1."
+    },
+    {
+      "tag": "/Art",
+      "page": 4,
+      "alt": null,
+      "actual_text": null,
+      "text": "2,"
+    },
+    {
+      "tag": "/Art",
+      "page": 6,
+      "alt": null,
+      "actual_text": null,
+      "text": "1,"
+    },
+    {
+      "tag": "/Art",
+      "page": 8,
+      "alt": null,
+      "actual_text": null,
+      "text": "2."
+    },
+    {
+      "tag": "/Art",
+      "page": 9,
+      "alt": null,
+      "actual_text": null,
+      "text": "3."
+    },
+    {
+      "tag": "/Art",
+      "page": 10,
+      "alt": null,
+      "actual_text": null,
+      "text": ""
+    },
+    {
+      "tag": "/Art",
+      "page": 12,
+      "alt": null,
+      "actual_text": null,
+      "text": "4."
+    },
+    {
+      "tag": "/Art",
+      "page": 12,
+      "alt": null,
+      "actual_text": null,
+      "text": ""
+    }
+  ]
+}

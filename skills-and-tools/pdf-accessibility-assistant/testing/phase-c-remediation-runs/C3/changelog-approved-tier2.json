@@ -1,0 +1,10 @@
+[
+  {
+    "change": "Figure /Alt on page 4",
+    "old": "image 2",
+    "new": "Site and structural system diagram of the Safety Assessment Center of the BJTU Xiong'an Campus, drawn with X-Y axes and a north orientation arrow; the hatched area marks the building site.",
+    "label": "AI draft - human review required",
+    "grounding": "caption 'Figure 1: The structural system of the Safety Assessment center' (p.4) + embedded X/Y/North labels",
+    "revert": "restore /Alt from state-toolonly.pdf"
+  }
+]

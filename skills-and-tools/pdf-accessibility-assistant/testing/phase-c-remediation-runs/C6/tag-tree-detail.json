@@ -1,0 +1,1766 @@
+[
+  {
+    "sequence": 0,
+    "tag": "/Document",
+    "page": null,
+    "parent": "/Document",
+    "depth": 0,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 1,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 2,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 3,
+    "tag": "/Link",
+    "page": 1,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "https://doi.org/10.1038/s42255-026-01561-5",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 4,
+    "tag": "?",
+    "page": 1,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 5,
+    "tag": "/H1",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 6,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 7,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 8,
+    "tag": "/Figure",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": "image 1",
+    "actualText": null,
+    "keys": [
+      "/A",
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 9,
+    "tag": "/Link",
+    "page": 1,
+    "parent": "/Figure",
+    "depth": 2,
+    "alt": "http://crossmark.crossref.org/dialog/?doi=10.1038/s42255-026-01561-5&domain=pdf",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 10,
+    "tag": "?",
+    "page": 1,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 11,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 12,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 13,
+    "tag": "/Link",
+    "page": 1,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "Annotation",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 14,
+    "tag": "?",
+    "page": 1,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 15,
+    "tag": "/Link",
+    "page": 1,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "Annotation",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 16,
+    "tag": "?",
+    "page": 1,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 17,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 18,
+    "tag": "/Link",
+    "page": 1,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "Annotation",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 19,
+    "tag": "?",
+    "page": 1,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 20,
+    "tag": "/Link",
+    "page": 1,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "Annotation",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 21,
+    "tag": "?",
+    "page": 1,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 22,
+    "tag": "/Link",
+    "page": 1,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "Annotation",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 23,
+    "tag": "?",
+    "page": 1,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 24,
+    "tag": "/Link",
+    "page": 1,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "Annotation",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 25,
+    "tag": "?",
+    "page": 1,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 26,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 27,
+    "tag": "/Link",
+    "page": 1,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "Annotation",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 28,
+    "tag": "?",
+    "page": 1,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 29,
+    "tag": "/Link",
+    "page": 1,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "Annotation",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 30,
+    "tag": "?",
+    "page": 1,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 31,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 32,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 33,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 34,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 35,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 36,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 37,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 38,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 39,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 40,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 41,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 42,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 43,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 44,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 45,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 46,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 47,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 48,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 49,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 50,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 51,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 52,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 53,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 54,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 55,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 56,
+    "tag": "/P",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 57,
+    "tag": "/Link",
+    "page": 1,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": "http://www.nature.com/natmetab",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 58,
+    "tag": "?",
+    "page": 1,
+    "parent": "/Link",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 59,
+    "tag": "/P",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 60,
+    "tag": "/P",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 61,
+    "tag": "/P",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 62,
+    "tag": "/Link",
+    "page": 2,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "Annotation",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 63,
+    "tag": "?",
+    "page": 2,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 64,
+    "tag": "/Link",
+    "page": 2,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "Annotation",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 65,
+    "tag": "?",
+    "page": 2,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 66,
+    "tag": "/P",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 67,
+    "tag": "/P",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 68,
+    "tag": "/P",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 69,
+    "tag": "/Link",
+    "page": 2,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "Annotation",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 70,
+    "tag": "?",
+    "page": 2,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 71,
+    "tag": "/P",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 72,
+    "tag": "/Link",
+    "page": 2,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "http://orcid.org/0000-0001-9698-1883",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 73,
+    "tag": "?",
+    "page": 2,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 74,
+    "tag": "/Link",
+    "page": 2,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "http://orcid.org/0000-0002-2797-4134",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 75,
+    "tag": "?",
+    "page": 2,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 76,
+    "tag": "/P",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 77,
+    "tag": "/P",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 78,
+    "tag": "/Link",
+    "page": 2,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "mailto:lixin@szbl.ac.cn",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 79,
+    "tag": "?",
+    "page": 2,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 80,
+    "tag": "/Link",
+    "page": 2,
+    "parent": "/P",
+    "depth": 2,
+    "alt": "mailto:xiangli@hku.hk",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 81,
+    "tag": "?",
+    "page": 2,
+    "parent": "/Link",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 82,
+    "tag": "/P",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 83,
+    "tag": "/P",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 84,
+    "tag": "/L",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/A",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 85,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 86,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 87,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 88,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 89,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 90,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 91,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 92,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 93,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 94,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 95,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 96,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 97,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 98,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 99,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 100,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 101,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 102,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 103,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 104,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 105,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 106,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 107,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 108,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 109,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 110,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 111,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 112,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 113,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 114,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 115,
+    "tag": "/Link",
+    "page": 2,
+    "parent": "/LBody",
+    "depth": 4,
+    "alt": "https://doi.org/10.1038/s42255-026-01556-2",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 116,
+    "tag": "?",
+    "page": 2,
+    "parent": "/Link",
+    "depth": 5,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 117,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 118,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 119,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 120,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 121,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 122,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 123,
+    "tag": "/LI",
+    "page": 2,
+    "parent": "/L",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 124,
+    "tag": "/Lbl",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 125,
+    "tag": "/LBody",
+    "page": 2,
+    "parent": "/LI",
+    "depth": 3,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 126,
+    "tag": "/Link",
+    "page": 2,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": "http://www.nature.com/natmetab",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 127,
+    "tag": "?",
+    "page": 2,
+    "parent": "/Link",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 128,
+    "tag": "/H2",
+    "page": 3,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 129,
+    "tag": "/P",
+    "page": 3,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 130,
+    "tag": "/P",
+    "page": 3,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 131,
+    "tag": "/H2",
+    "page": 3,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": [
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 132,
+    "tag": "/P",
+    "page": 3,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  },
+  {
+    "sequence": 133,
+    "tag": "/Link",
+    "page": 3,
+    "parent": "/Document",
+    "depth": 1,
+    "alt": "http://www.nature.com/natmetab",
+    "actualText": null,
+    "keys": [
+      "/Alt",
+      "/K",
+      "/P",
+      "/Pg",
+      "/S",
+      "/Type"
+    ]
+  },
+  {
+    "sequence": 134,
+    "tag": "?",
+    "page": 3,
+    "parent": "/Link",
+    "depth": 2,
+    "alt": null,
+    "actualText": null,
+    "keys": null
+  }
+]

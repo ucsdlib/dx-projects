@@ -1,0 +1,22 @@
+{
+  "file": "working-ocr.pdf",
+  "pages": 1,
+  "title": null,
+  "producer": "Tesseract 5.5.5",
+  "creator": null,
+  "lang": null,
+  "marked": null,
+  "has_structtree": false,
+  "structure_meaningful": false,
+  "structure_tag_counts": {},
+  "structure_top_elements": [],
+  "has_acroform": false,
+  "encrypted": false,
+  "outline_entries": 0,
+  "pages_text": [
+    {
+      "page": 1,
+      "extractable_chars": 928
+    }
+  ]
+}

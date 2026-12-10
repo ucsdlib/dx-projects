@@ -1,0 +1,100 @@
+{
+  "file": "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C2/239266096-working.pdf",
+  "pages": 12,
+  "title": "FRONT MATTER",
+  "producer": null,
+  "creator": null,
+  "lang": null,
+  "marked": null,
+  "has_structtree": true,
+  "structure_meaningful": false,
+  "structure_tag_counts": {
+    "/Document": 1,
+    "/Part": 14
+  },
+  "structure_top_elements": [
+    {
+      "tag": "/Document",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/Part",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/Part",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/Part",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/Part",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/Part",
+      "alt": null,
+      "page": null
+    }
+  ],
+  "has_acroform": true,
+  "encrypted": false,
+  "outline_entries": 0,
+  "pages_text": [
+    {
+      "page": 1,
+      "extractable_chars": 262
+    },
+    {
+      "page": 2,
+      "extractable_chars": 256
+    },
+    {
+      "page": 3,
+      "extractable_chars": 409
+    },
+    {
+      "page": 4,
+      "extractable_chars": 1267
+    },
+    {
+      "page": 5,
+      "extractable_chars": 238
+    },
+    {
+      "page": 6,
+      "extractable_chars": 1613
+    },
+    {
+      "page": 7,
+      "extractable_chars": 2144
+    },
+    {
+      "page": 8,
+      "extractable_chars": 1812
+    },
+    {
+      "page": 9,
+      "extractable_chars": 1035
+    },
+    {
+      "page": 10,
+      "extractable_chars": 1585
+    },
+    {
+      "page": 11,
+      "extractable_chars": 1407
+    },
+    {
+      "page": 12,
+      "extractable_chars": 1019
+    }
+  ]
+}

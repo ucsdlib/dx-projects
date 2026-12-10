@@ -1,0 +1,6 @@
+checking /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C6/state-toolonly.pdf
+PDF Version: 1.4
+File is not encrypted
+File is not linearized
+WARNING: /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C6/state-toolonly.pdf (Name/Number tree node (object 16)): name/number tree node has neither non-empty /Names nor /Kids
+qpdf: operation succeeded with warnings

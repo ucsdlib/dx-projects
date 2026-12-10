@@ -1,0 +1,22 @@
+Dec 09, 2026 7:26:03 PM org.opendataloader.pdf.processors.DocumentProcessor preprocessing
+INFO: File name: /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C3/working-copy.pdf
+Dec 09, 2026 7:26:03 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Number of pages: 15
+Dec 09, 2026 7:26:03 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Author: user
+Dec 09, 2026 7:26:03 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Title: Microsoft Word - W-226
+Dec 09, 2026 7:26:03 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Creation date: D:20250805201117+05'00'
+Dec 09, 2026 7:26:03 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Modification date: D:20250805201117+05'00'
+Dec 09, 2026 7:26:03 PM org.opendataloader.pdf.processors.DocumentProcessor processDocument
+INFO: Processing 15 pages with 1 threads
+Dec 09, 2026 7:26:03 PM org.opendataloader.pdf.processors.ListProcessor calculateList
+INFO: List item is connected with different lists
+Dec 09, 2026 7:26:03 PM org.opendataloader.pdf.processors.ListProcessor calculateList
+INFO: List item is connected with different lists
+Dec 09, 2026 7:26:03 PM org.opendataloader.pdf.processors.ListProcessor calculateList
+INFO: List item is connected with different lists
+Dec 09, 2026 7:26:04 PM org.opendataloader.pdf.processors.AutoTaggingProcessor createTaggedPDF
+INFO: Created /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C3/working-copy_tagged.pdf

@@ -1,0 +1,42 @@
+{
+  "file": "working-approved.pdf",
+  "pages": 1,
+  "title": "Obsessive\u2013compulsive disorder",
+  "producer": "iText\u00ae 5.3.5 \u00a92000-2012 1T3XT BVBA (AGPL-version)",
+  "creator": "Springer",
+  "lang": null,
+  "marked": true,
+  "has_structtree": true,
+  "structure_meaningful": true,
+  "structure_tag_counts": {
+    "/Document": 1,
+    "/Table": 1,
+    "/TR": 2,
+    "/TH": 1,
+    "/H1": 1,
+    "/P": 103,
+    "/TD": 1,
+    "/H2": 6
+  },
+  "structure_top_elements": [
+    {
+      "tag": "/Document",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/Table",
+      "alt": null,
+      "page": "'/Page'}"
+    }
+  ],
+  "has_acroform": true,
+  "encrypted": false,
+  "outline_entries": 0,
+  "pages_text": [
+    {
+      "page": 1,
+      "extractable_chars": 4073
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "changes": [
+    {
+      "field": "/ViewerPreferences /DisplayDocTitle",
+      "old": "None",
+      "new": "true"
+    },
+    {
+      "field": "/Tabs",
+      "old": "None",
+      "new": "/S"
+    }
+  ],
+  "verification": {
+    "display_doctitle": "True",
+    "tabs": "/S",
+    "lang": "en-GB",
+    "structtree_intact": true
+  }
+}

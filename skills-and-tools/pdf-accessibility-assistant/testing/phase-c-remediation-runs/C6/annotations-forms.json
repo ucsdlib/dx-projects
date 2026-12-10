@@ -1,0 +1,275 @@
+[
+  {
+    "page": 1,
+    "media": "RectangleObject([0.0, 0.0, 595.276, 790.866])",
+    "rotate": 0,
+    "annots": [
+      {
+        "index": 0,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": "http://www.nature.com/natmetab",
+        "rect": [
+          39.685,
+          32.6333,
+          147.735,
+          18.7034
+        ]
+      },
+      {
+        "index": 1,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": "https://doi.org/10.1038/s42255-026-01561-5",
+        "rect": [
+          392.502,
+          697.362,
+          561.26,
+          686.362
+        ]
+      },
+      {
+        "index": 2,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": null,
+        "rect": [
+          79.2701,
+          474.52,
+          81.3442,
+          464.34
+        ]
+      },
+      {
+        "index": 3,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": null,
+        "rect": [
+          66.8932,
+          453.02,
+          69.576,
+          442.84
+        ]
+      },
+      {
+        "index": 4,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": null,
+        "rect": [
+          482.852,
+          560.52,
+          485.56,
+          550.34
+        ]
+      },
+      {
+        "index": 5,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": null,
+        "rect": [
+          488.282,
+          560.52,
+          490.53,
+          550.34
+        ]
+      },
+      {
+        "index": 6,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": null,
+        "rect": [
+          487.76,
+          463.77,
+          490.54,
+          453.59
+        ]
+      },
+      {
+        "index": 7,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": null,
+        "rect": [
+          377.626,
+          431.52,
+          380.156,
+          421.34
+        ]
+      },
+      {
+        "index": 8,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": null,
+        "rect": [
+          484.311,
+          367.02,
+          489.612,
+          356.84
+        ]
+      },
+      {
+        "index": 9,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": null,
+        "rect": [
+          509.017,
+          367.02,
+          512.383,
+          356.84
+        ]
+      },
+      {
+        "index": 10,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": "http://crossmark.crossref.org/dialog/?doi=10.1038/s42255-026-01561-5&domain=pdf",
+        "rect": [
+          477.987,
+          623.148,
+          492.845,
+          608.292
+        ]
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "media": "RectangleObject([0.0, 0.0, 595.276, 790.866])",
+    "rotate": 0,
+    "annots": [
+      {
+        "index": 0,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": "http://www.nature.com/natmetab",
+        "rect": [
+          39.685,
+          32.6333,
+          147.735,
+          18.7034
+        ]
+      },
+      {
+        "index": 1,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": null,
+        "rect": [
+          79.0607,
+          345.52,
+          83.2736,
+          335.34
+        ]
+      },
+      {
+        "index": 2,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": null,
+        "rect": [
+          84.6659,
+          345.52,
+          89.4979,
+          335.34
+        ]
+      },
+      {
+        "index": 3,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": null,
+        "rect": [
+          342.403,
+          399.27,
+          347.004,
+          389.09
+        ]
+      },
+      {
+        "index": 4,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": "http://orcid.org/0000-0001-9698-1883",
+        "rect": [
+          327.295,
+          260.624,
+          335.508,
+          248.766
+        ]
+      },
+      {
+        "index": 5,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": "http://orcid.org/0000-0002-2797-4134",
+        "rect": [
+          410.622,
+          260.624,
+          418.835,
+          248.766
+        ]
+      },
+      {
+        "index": 6,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": "mailto:lixin@szbl.ac.cn",
+        "rect": [
+          342.585,
+          217.504,
+          401.277,
+          205.766
+        ]
+      },
+      {
+        "index": 7,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": "mailto:xiangli@hku.hk",
+        "rect": [
+          405.212,
+          217.504,
+          460.696,
+          205.766
+        ]
+      },
+      {
+        "index": 8,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": "https://doi.org/10.1038/s42255-026-01556-2",
+        "rect": [
+          387.879,
+          78.241,
+          507.925,
+          70.051
+        ]
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "media": "RectangleObject([0.0, 0.0, 595.276, 790.866])",
+    "rotate": 0,
+    "annots": [
+      {
+        "index": 0,
+        "subtype": "/Link",
+        "contents": null,
+        "uri": "http://www.nature.com/natmetab",
+        "rect": [
+          39.685,
+          32.6333,
+          147.735,
+          18.7034
+        ]
+      }
+    ]
+  }
+]

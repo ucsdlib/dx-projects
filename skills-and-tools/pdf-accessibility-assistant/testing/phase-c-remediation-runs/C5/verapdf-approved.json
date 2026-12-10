@@ -1,0 +1,303 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C5/working-approved.pdf",
+  "size" : 240810
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 104,
+    "failedRules" : 2,
+    "passedChecks" : 23440,
+    "failedChecks" : 43,
+    "tags" : [ "metadata", "font" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.21.7",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 42,
+      "tags" : [ "font" ],
+      "description" : "The Font dictionary of all fonts shall define the map of all used character codes to Unicode values, either via a ToUnicode entry, or other mechanisms as defined in ISO 14289-1, 7.21.7",
+      "object" : "Glyph",
+      "test" : "toUnicode != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[1](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 71 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[3](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 72 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[5](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 84 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[7](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 124 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[8](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 10 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[9](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 69 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[11](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 79 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[12](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 82 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[13](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 87 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[14](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 78 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[16](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 75 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[17](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 81 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[18](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 80 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[19](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 85 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[20](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 11 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[21](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 16 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[0](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 72 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[4](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 74 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[5](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 71 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[6](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 84 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[7](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 124 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[8](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 85 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[9](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 86 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[10](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 87 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[11](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 70 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[12](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 91 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[13](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 16 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[0](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 81 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[2](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 124 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[3](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 78 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[4](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 75 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[5](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 72 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[6](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 71 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[7](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 16 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[5](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 69 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[6](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 81 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[7](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 79 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[8](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 82 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[10](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 78 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[12](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 75 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[13](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 88 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](16 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[15](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 2 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "5",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema",
+      "object" : "MainXMPPackage",
+      "test" : "containsPDFUAIdentification == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](6 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "The document metadata stream doesn't contain PDF/UA Identification Schema",
+        "errorArguments" : [ ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1796874810829,
+  "finish" : 1796874811230,
+  "difference" : 401,
+  "duration" : "00:00:00.401"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796874810802,
+    "finish" : 1796874811243,
+    "difference" : 441,
+    "duration" : "00:00:00.441"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "nonCompliantPdfaCount" : 1,
+    "compliantPdfaCount" : 0,
+    "successfulJobCount" : 1
+  }
+}}}
