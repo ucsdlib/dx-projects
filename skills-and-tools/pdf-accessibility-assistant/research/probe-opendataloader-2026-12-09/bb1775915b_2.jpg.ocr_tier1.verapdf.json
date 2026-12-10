@@ -1,0 +1,63 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/research/probe-opendataloader-2026-12-09/bb1775915b_2.jpg.ocr_tier1.pdf",
+  "size" : 273229
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 106,
+    "failedRules" : 0,
+    "passedChecks" : 2360,
+    "failedChecks" : 0,
+    "ruleSummaries" : [ ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is compliant with Validation Profile requirements.",
+  "compliant" : true
+} ],"processingTime":{
+  "start" : 1796870393080,
+  "finish" : 1796870393235,
+  "difference" : 155,
+  "duration" : "00:00:00.155"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796870393059,
+    "finish" : 1796870393242,
+    "difference" : 183,
+    "duration" : "00:00:00.183"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "nonCompliantPdfaCount" : 0,
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "compliantPdfaCount" : 1,
+    "successfulJobCount" : 1
+  },
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false
+}}}

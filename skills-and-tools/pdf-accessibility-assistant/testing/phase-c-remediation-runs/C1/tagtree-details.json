@@ -1,0 +1,973 @@
+{
+ "rolemap": {},
+ "unknown_tags": {
+  "/?": 132
+ },
+ "headings": [
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 1,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 1,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 2,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 2,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 2,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 4,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 4,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 4,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 4,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 6,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 6,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 6,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 6,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 7,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 8,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 8,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 8,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 8,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 8,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 8,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 8,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 9,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 9,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 9,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 9,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 9,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 9,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 9,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 9,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 10,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 10,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 10,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 10,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 10,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 10,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 11,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 11,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 11,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 11,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 11,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 11,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 11,
+   "actual": ""
+  },
+  {
+   "tag": "/H4",
+   "resolved": "/H4",
+   "page": 12,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 14,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 14,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 14,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 16,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 16,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 16,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 16,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 16,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 16,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 16,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 16,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 16,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 16,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 16,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 16,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 18,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 18,
+   "actual": ""
+  },
+  {
+   "tag": "/H3",
+   "resolved": "/H3",
+   "page": 20,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 21,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 21,
+   "actual": ""
+  },
+  {
+   "tag": "/H2",
+   "resolved": "/H2",
+   "page": 21,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 24,
+   "actual": ""
+  },
+  {
+   "tag": "/H1",
+   "resolved": "/H1",
+   "page": 24,
+   "actual": ""
+  }
+ ],
+ "figures": [
+  {
+   "page": 1,
+   "alt": "image 1"
+  },
+  {
+   "page": 2,
+   "alt": "image 2"
+  },
+  {
+   "page": 2,
+   "alt": "image 3"
+  },
+  {
+   "page": 2,
+   "alt": "image 4"
+  },
+  {
+   "page": 2,
+   "alt": "image 5"
+  },
+  {
+   "page": 2,
+   "alt": "image 6"
+  },
+  {
+   "page": 2,
+   "alt": "image 7"
+  },
+  {
+   "page": 2,
+   "alt": "image 8"
+  },
+  {
+   "page": 2,
+   "alt": "image 9"
+  },
+  {
+   "page": 2,
+   "alt": "image 10"
+  },
+  {
+   "page": 2,
+   "alt": "image 11"
+  },
+  {
+   "page": 2,
+   "alt": "image 12"
+  },
+  {
+   "page": 2,
+   "alt": "image 13"
+  },
+  {
+   "page": 2,
+   "alt": "image 14"
+  },
+  {
+   "page": 2,
+   "alt": "image 15"
+  },
+  {
+   "page": 2,
+   "alt": "image 16"
+  },
+  {
+   "page": 2,
+   "alt": "image 17"
+  },
+  {
+   "page": 2,
+   "alt": "image 18"
+  },
+  {
+   "page": 4,
+   "alt": "image 19"
+  },
+  {
+   "page": 4,
+   "alt": "image 20"
+  },
+  {
+   "page": 4,
+   "alt": "image 21"
+  },
+  {
+   "page": 4,
+   "alt": "image 22"
+  },
+  {
+   "page": 4,
+   "alt": "image 23"
+  },
+  {
+   "page": 4,
+   "alt": "image 24"
+  },
+  {
+   "page": 4,
+   "alt": "image 25"
+  },
+  {
+   "page": 4,
+   "alt": "image 26"
+  },
+  {
+   "page": 4,
+   "alt": "image 27"
+  },
+  {
+   "page": 4,
+   "alt": "image 28"
+  },
+  {
+   "page": 4,
+   "alt": "image 29"
+  },
+  {
+   "page": 4,
+   "alt": "image 30"
+  },
+  {
+   "page": 4,
+   "alt": "image 31"
+  },
+  {
+   "page": 4,
+   "alt": "image 32"
+  },
+  {
+   "page": 4,
+   "alt": "image 33"
+  },
+  {
+   "page": 4,
+   "alt": "image 34"
+  },
+  {
+   "page": 4,
+   "alt": "image 35"
+  },
+  {
+   "page": 4,
+   "alt": "image 36"
+  },
+  {
+   "page": 4,
+   "alt": "image 37"
+  },
+  {
+   "page": 4,
+   "alt": "image 38"
+  },
+  {
+   "page": 4,
+   "alt": "image 39"
+  },
+  {
+   "page": 4,
+   "alt": "image 40"
+  },
+  {
+   "page": 4,
+   "alt": "image 41"
+  },
+  {
+   "page": 4,
+   "alt": "image 42"
+  },
+  {
+   "page": 4,
+   "alt": "image 43"
+  },
+  {
+   "page": 4,
+   "alt": "image 44"
+  },
+  {
+   "page": 4,
+   "alt": "image 45"
+  },
+  {
+   "page": 4,
+   "alt": "image 46"
+  },
+  {
+   "page": 4,
+   "alt": "image 47"
+  },
+  {
+   "page": 4,
+   "alt": "image 48"
+  },
+  {
+   "page": 4,
+   "alt": "image 49"
+  },
+  {
+   "page": 4,
+   "alt": "image 50"
+  },
+  {
+   "page": 4,
+   "alt": "image 51"
+  },
+  {
+   "page": 4,
+   "alt": "image 52"
+  },
+  {
+   "page": 4,
+   "alt": "image 53"
+  },
+  {
+   "page": 4,
+   "alt": "image 54"
+  },
+  {
+   "page": 4,
+   "alt": "image 55"
+  },
+  {
+   "page": 4,
+   "alt": "image 56"
+  },
+  {
+   "page": 4,
+   "alt": "image 57"
+  },
+  {
+   "page": 4,
+   "alt": "image 58"
+  },
+  {
+   "page": 4,
+   "alt": "image 59"
+  },
+  {
+   "page": 4,
+   "alt": "image 60"
+  },
+  {
+   "page": 4,
+   "alt": "image 61"
+  },
+  {
+   "page": 4,
+   "alt": "image 62"
+  },
+  {
+   "page": 4,
+   "alt": "image 63"
+  },
+  {
+   "page": 4,
+   "alt": "image 64"
+  },
+  {
+   "page": 4,
+   "alt": "image 65"
+  },
+  {
+   "page": 4,
+   "alt": "image 66"
+  },
+  {
+   "page": 4,
+   "alt": "image 67"
+  },
+  {
+   "page": 4,
+   "alt": "image 68"
+  },
+  {
+   "page": 4,
+   "alt": "image 69"
+  },
+  {
+   "page": 6,
+   "alt": "image 70"
+  },
+  {
+   "page": 6,
+   "alt": "image 71"
+  },
+  {
+   "page": 6,
+   "alt": "image 72"
+  },
+  {
+   "page": 6,
+   "alt": "image 73"
+  },
+  {
+   "page": 6,
+   "alt": "image 74"
+  },
+  {
+   "page": 14,
+   "alt": "image 75"
+  },
+  {
+   "page": 14,
+   "alt": "image 76"
+  },
+  {
+   "page": 16,
+   "alt": "image 77"
+  },
+  {
+   "page": 16,
+   "alt": "image 78"
+  },
+  {
+   "page": 16,
+   "alt": "image 79"
+  },
+  {
+   "page": 18,
+   "alt": "image 80"
+  },
+  {
+   "page": 20,
+   "alt": "image 81"
+  },
+  {
+   "page": 21,
+   "alt": "image 82"
+  },
+  {
+   "page": 22,
+   "alt": "image 83"
+  },
+  {
+   "page": 24,
+   "alt": "image 84"
+  },
+  {
+   "page": 24,
+   "alt": "image 85"
+  },
+  {
+   "page": 24,
+   "alt": "image 86"
+  },
+  {
+   "page": 24,
+   "alt": "image 87"
+  },
+  {
+   "page": 24,
+   "alt": "image 88"
+  },
+  {
+   "page": 24,
+   "alt": "image 89"
+  },
+  {
+   "page": 24,
+   "alt": "image 90"
+  },
+  {
+   "page": 24,
+   "alt": "image 91"
+  },
+  {
+   "page": 24,
+   "alt": "image 92"
+  },
+  {
+   "page": 24,
+   "alt": "image 93"
+  },
+  {
+   "page": 24,
+   "alt": "image 94"
+  },
+  {
+   "page": 24,
+   "alt": "image 95"
+  },
+  {
+   "page": 24,
+   "alt": "image 96"
+  },
+  {
+   "page": 24,
+   "alt": "image 97"
+  },
+  {
+   "page": 24,
+   "alt": "image 98"
+  },
+  {
+   "page": 24,
+   "alt": "image 99"
+  },
+  {
+   "page": 24,
+   "alt": "image 100"
+  },
+  {
+   "page": 24,
+   "alt": "image 101"
+  },
+  {
+   "page": 24,
+   "alt": "image 102"
+  },
+  {
+   "page": 24,
+   "alt": "image 103"
+  },
+  {
+   "page": 24,
+   "alt": "image 104"
+  },
+  {
+   "page": 24,
+   "alt": "image 105"
+  },
+  {
+   "page": 24,
+   "alt": "image 106"
+  },
+  {
+   "page": 24,
+   "alt": "image 107"
+  },
+  {
+   "page": 24,
+   "alt": "image 108"
+  },
+  {
+   "page": 24,
+   "alt": "image 109"
+  },
+  {
+   "page": 24,
+   "alt": "image 110"
+  },
+  {
+   "page": 25,
+   "alt": "image 111"
+  }
+ ],
+ "links_sample": [
+  {
+   "page": 1,
+   "alt": "https://doi.org/10.1038/s42255-026-01556-2"
+  },
+  {
+   "page": 1,
+   "alt": "http://orcid.org/0000-0001-6998-8131"
+  },
+  {
+   "page": 1,
+   "alt": "http://crossmark.crossref.org/dialog/?doi=10.1038/s42255-026-01556-2&domain=pdf"
+  },
+  {
+   "page": 1,
+   "alt": "Annotation"
+  },
+  {
+   "page": 1,
+   "alt": "Annotation"
+  },
+  {
+   "page": 1,
+   "alt": "Annotation"
+  },
+  {
+   "page": 1,
+   "alt": "Annotation"
+  },
+  {
+   "page": 1,
+   "alt": "Annotation"
+  },
+  {
+   "page": 1,
+   "alt": "Annotation"
+  },
+  {
+   "page": 1,
+   "alt": "Annotation"
+  },
+  {
+   "page": 1,
+   "alt": "Annotation"
+  },
+  {
+   "page": 1,
+   "alt": "mailto:hhuang@simm.ac.cn"
+  },
+  {
+   "page": 1,
+   "alt": "http://www.nature.com/natmetab"
+  },
+  {
+   "page": 2,
+   "alt": "http://www.nature.com/natmetab"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  },
+  {
+   "page": 3,
+   "alt": "Annotation"
+  }
+ ],
+ "links_total": 102
+}

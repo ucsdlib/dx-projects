@@ -1,0 +1,1651 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/research/probe-opendataloader-2026-12-09/bb77264071_1_tagged.pdf",
+  "size" : 14730449
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 100,
+    "failedRules" : 6,
+    "passedChecks" : 253843,
+    "failedChecks" : 12637,
+    "tags" : [ "metadata", "syntax", "text", "lang", "structure", "font" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.21.8",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 411,
+      "tags" : [ "font" ],
+      "description" : "A PDF/UA compliant document shall not contain a reference to the .notdef glyph from any of the text showing operators, regardless of text rendering mode, in any content stream",
+      "object" : "Glyph",
+      "test" : "name != \".notdef\"",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[83]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 118 3 739210872 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[85]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 739210872 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[87]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 73 3 739210872 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[87]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 739210872 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[138]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1536728519 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[138]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1536728519 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[268]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 1691629865 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[268]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 1691629865 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[268]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 1691629865 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[394]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 119 3 715289224 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[396]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 715289224 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[398]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 73 3 715289224 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[398]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 8226 3 715289224 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[398]/usedGlyphs[3](HiddenHorzOCR HiddenHorzOCR 32 3 715289224 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[453]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1346354118 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[453]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1346354118 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[646]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 741883443 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[646]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 741883443 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[1040]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 1400582895 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[1040]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 1400582895 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[1040]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 1400582895 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[1087]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1256893889 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[1087]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1256893889 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[1104]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 2108318195 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](558 0 obj PDPage)/contentStream[0](679 0 obj PDSemanticContentStream)/operators[1104]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 2108318195 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[9](39 0 obj PDPage)/contentStream[0](40 0 obj PDSemanticContentStream)/operators[415]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 669700766 9 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[9](39 0 obj PDPage)/contentStream[0](40 0 obj PDSemanticContentStream)/operators[415]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 669700766 9 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[55]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 990684641 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[55]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 990684641 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[59]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1538462491 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[59]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1538462491 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[186]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 1450712470 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[186]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1450712470 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[378]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 38 3 102052782 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[380]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 102052782 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[380]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 102052782 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[488]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1503614751 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[488]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1503614751 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[498]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 39 3 66845334 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[498]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 66845334 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[498]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 66845334 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[607]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 183 3 775574071 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[607]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 126 3 775574071 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[607]/usedGlyphs[3](HiddenHorzOCR HiddenHorzOCR 32 3 775574071 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[623]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 1226298219 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[623]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1226298219 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[735]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 689448569 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[735]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 689448569 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[735]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 689448569 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[784]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 85 3 1759915172 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[784]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 126 3 1759915172 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[784]/usedGlyphs[3](HiddenHorzOCR HiddenHorzOCR 32 3 1759915172 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[873]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1296654536 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[873]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1296654536 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[883]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 2000410491 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[883]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 2000410491 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[1020]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 10132 3 232726781 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[1020]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 232726781 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[1030]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 1767532961 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[1030]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1767532961 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[1170]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 1908999587 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[1170]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 1908999587 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](321 0 obj PDPage)/contentStream[0](322 0 obj PDSemanticContentStream)/operators[1170]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 1908999587 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](559 0 obj PDPage)/contentStream[0](614 0 obj PDSemanticContentStream)/operators[383]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1361921411 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](559 0 obj PDPage)/contentStream[0](614 0 obj PDSemanticContentStream)/operators[383]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1361921411 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](559 0 obj PDPage)/contentStream[0](614 0 obj PDSemanticContentStream)/operators[489]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1179689991 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](559 0 obj PDPage)/contentStream[0](614 0 obj PDSemanticContentStream)/operators[489]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1179689991 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](559 0 obj PDPage)/contentStream[0](614 0 obj PDSemanticContentStream)/operators[666]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 46 3 1585711807 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](559 0 obj PDPage)/contentStream[0](614 0 obj PDSemanticContentStream)/operators[666]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 116 3 1585711807 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](559 0 obj PDPage)/contentStream[0](614 0 obj PDSemanticContentStream)/operators[666]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 101 3 1585711807 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](559 0 obj PDPage)/contentStream[0](614 0 obj PDSemanticContentStream)/operators[668]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9632 3 1585711807 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](559 0 obj PDPage)/contentStream[0](614 0 obj PDSemanticContentStream)/operators[668]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1585711807 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](559 0 obj PDPage)/contentStream[0](614 0 obj PDSemanticContentStream)/operators[955]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 923360749 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](559 0 obj PDPage)/contentStream[0](614 0 obj PDSemanticContentStream)/operators[955]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 923360749 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[16](561 0 obj PDPage)/contentStream[0](38 0 obj PDSemanticContentStream)/operators[131]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 1096343229 16 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[16](561 0 obj PDPage)/contentStream[0](38 0 obj PDSemanticContentStream)/operators[131]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1096343229 16 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](134 0 obj PDPage)/contentStream[0](135 0 obj PDSemanticContentStream)/operators[184]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 408909888 17 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](134 0 obj PDPage)/contentStream[0](135 0 obj PDSemanticContentStream)/operators[186]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 408909888 17 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](134 0 obj PDPage)/contentStream[0](135 0 obj PDSemanticContentStream)/operators[188]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 114 3 408909888 17 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](134 0 obj PDPage)/contentStream[0](135 0 obj PDSemanticContentStream)/operators[188]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 408909888 17 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](134 0 obj PDPage)/contentStream[0](135 0 obj PDSemanticContentStream)/operators[706]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1206180304 17 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](134 0 obj PDPage)/contentStream[0](135 0 obj PDSemanticContentStream)/operators[706]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1206180304 17 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](287 0 obj PDPage)/contentStream[0](288 0 obj PDSemanticContentStream)/operators[550]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 362432678 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](287 0 obj PDPage)/contentStream[0](288 0 obj PDSemanticContentStream)/operators[550]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 362432678 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](287 0 obj PDPage)/contentStream[0](288 0 obj PDSemanticContentStream)/operators[598]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 93 3 161672347 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](287 0 obj PDPage)/contentStream[0](288 0 obj PDSemanticContentStream)/operators[600]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 10132 3 161672347 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](287 0 obj PDPage)/contentStream[0](288 0 obj PDSemanticContentStream)/operators[600]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 161672347 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](287 0 obj PDPage)/contentStream[0](288 0 obj PDSemanticContentStream)/operators[632]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 2091586824 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](287 0 obj PDPage)/contentStream[0](288 0 obj PDSemanticContentStream)/operators[632]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 2091586824 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[22](563 0 obj PDPage)/contentStream[0](643 0 obj PDSemanticContentStream)/operators[1389]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1403815002 22 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[22](563 0 obj PDPage)/contentStream[0](643 0 obj PDSemanticContentStream)/operators[1389]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1403815002 22 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[23](564 0 obj PDPage)/contentStream[0](689 0 obj PDSemanticContentStream)/operators[784]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 653774328 23 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[23](564 0 obj PDPage)/contentStream[0](689 0 obj PDSemanticContentStream)/operators[784]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 653774328 23 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](103 0 obj PDSemanticContentStream)/operators[94]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1446676917 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](103 0 obj PDSemanticContentStream)/operators[94]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1446676917 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](103 0 obj PDSemanticContentStream)/operators[106]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 655059806 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](103 0 obj PDSemanticContentStream)/operators[108]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 655059806 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](103 0 obj PDSemanticContentStream)/operators[110]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 33 3 655059806 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](103 0 obj PDSemanticContentStream)/operators[110]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 655059806 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](102 0 obj PDPage)/contentStream[0](103 0 obj PDSemanticContentStream)/operators[429]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 1058921154 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.2",
+      "testNumber" : 22,
+      "status" : "failed",
+      "failedChecks" : 264,
+      "tags" : [ "lang", "structure" ],
+      "description" : "Natural language for text in Alt attribute shall be determined",
+      "object" : "PDStructElem",
+      "test" : "Alt == null || containsLang == true || parentLang != null || gContainsCatalogLang == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[0](704 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[3](707 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[4](708 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[7](711 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[10](714 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[12](716 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[24](728 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[46](750 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[49](753 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[51](755 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[75](779 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[77](781 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[84](787 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[85](788 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[87](790 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[88](791 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[89](792 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[91](794 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[92](795 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[94](797 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[95](798 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[99](802 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[103](806 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[107](810 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[108](811 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[110](813 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[111](814 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[115](818 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[116](819 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[118](821 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[119](822 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[125](828 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[127](830 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[129](832 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[131](834 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[157](860 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[159](862 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[163](866 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[164](867 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[175](877 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[176](878 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[178](880 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[181](883 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[184](886 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[185](887 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[186](888 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[188](890 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[189](891 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[192](894 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[201](903 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[204](906 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[206](908 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[225](926 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[231](932 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[232](933 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[249](950 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[261](962 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[262](963 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[274](975 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[275](976 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[280](981 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[290](991 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[294](995 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[303](1004 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[308](1009 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[311](1012 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[313](1014 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[317](1018 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[320](1021 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[335](1036 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[343](1044 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[345](1046 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[346](1047 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[352](1053 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[354](1055 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[355](1056 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[358](1059 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[365](1066 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[366](1067 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[369](1070 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[370](1071 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[374](1075 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[375](1076 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[399](1099 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[421](1120 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[428](1127 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[446](1145 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[452](1151 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[455](1154 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[461](1160 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[462](1161 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[467](1166 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[476](1175 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[477](1176 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[480](1179 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[481](1180 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[482](1181 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[488](1187 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[495](1194 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](637 0 obj PDStructTreeRoot)/K[0](697 0 obj SEDocument Document)/K[498](1197 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "5",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema",
+      "object" : "MainXMPPackage",
+      "test" : "containsPDFUAIdentification == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](596 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "The document metadata stream doesn't contain PDF/UA Identification Schema",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 9,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document",
+      "object" : "MainXMPPackage",
+      "test" : "dc_title != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](596 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "Metadata stream does not contain dc:title",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 10,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "syntax" ],
+      "description" : "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+      "object" : "CosDocument",
+      "test" : "DisplayDocTitle == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root",
+        "errorMessage" : "ViewerPreferences dictionary is not present in the document Catalog, or DisplayDocTitle key is set to false or is not present in the ViewerPreferences dictionary (ViewerPreferences = null, DisplayDocTitle = null)",
+        "errorArguments" : [ null, null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.2",
+      "testNumber" : 34,
+      "status" : "failed",
+      "failedChecks" : 11959,
+      "tags" : [ "text", "lang" ],
+      "description" : "Natural language for text in page content shall be determined",
+      "object" : "SETextItem",
+      "test" : "gContainsCatalogLang == true || Lang != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](556 0 obj PDPage)/contentStream[0](646 0 obj PDSemanticContentStream)/content[3]{mcid:1}/contentItem[0]{mcid:1}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](556 0 obj PDPage)/contentStream[0](646 0 obj PDSemanticContentStream)/content[5]{mcid:2}/contentItem[0]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](556 0 obj PDPage)/contentStream[0](646 0 obj PDSemanticContentStream)/content[5]{mcid:2}/contentItem[1]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](556 0 obj PDPage)/contentStream[0](646 0 obj PDSemanticContentStream)/content[7]{mcid:3}/contentItem[0]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](556 0 obj PDPage)/contentStream[0](646 0 obj PDSemanticContentStream)/content[7]{mcid:3}/contentItem[1]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](556 0 obj PDPage)/contentStream[0](646 0 obj PDSemanticContentStream)/content[9]{mcid:4}/contentItem[0]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](556 0 obj PDPage)/contentStream[0](646 0 obj PDSemanticContentStream)/content[11]{mcid:5}/contentItem[0]{mcid:5}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](556 0 obj PDPage)/contentStream[0](646 0 obj PDSemanticContentStream)/content[13]{mcid:6}/contentItem[0]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](556 0 obj PDPage)/contentStream[0](646 0 obj PDSemanticContentStream)/content[15]{mcid:7}/contentItem[0]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](556 0 obj PDPage)/contentStream[0](646 0 obj PDSemanticContentStream)/content[17]{mcid:8}/contentItem[0]{mcid:8}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[5]{mcid:1}/contentItem[0]{mcid:1}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[7]{mcid:2}/contentItem[0]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[9]{mcid:3}/contentItem[0]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[11]{mcid:4}/contentItem[0]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[13]{mcid:5}/contentItem[0]{mcid:5}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[13]{mcid:5}/contentItem[1]{mcid:5}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[15]{mcid:6}/contentItem[0]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[17]{mcid:7}/contentItem[0]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[17]{mcid:7}/contentItem[1]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[19]{mcid:9}/contentItem[0]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[21]{mcid:10}/contentItem[0]{mcid:10}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[21]{mcid:10}/contentItem[1]{mcid:10}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[23]{mcid:11}/contentItem[0]{mcid:11}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[25]{mcid:12}/contentItem[0]{mcid:12}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[25]{mcid:12}/contentItem[1]{mcid:12}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[25]{mcid:12}/contentItem[2]{mcid:12}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[25]{mcid:12}/contentItem[3]{mcid:12}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[25]{mcid:12}/contentItem[4]{mcid:12}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[25]{mcid:12}/contentItem[5]{mcid:12}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](173 0 obj PDPage)/contentStream[0](174 0 obj PDSemanticContentStream)/content[25]{mcid:12}/contentItem[6]{mcid:12}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](290 0 obj PDPage)/contentStream[0](291 0 obj PDSemanticContentStream)/content[3]{mcid:1}/contentItem[0]{mcid:1}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](290 0 obj PDPage)/contentStream[0](291 0 obj PDSemanticContentStream)/content[5]{mcid:2}/contentItem[0]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](290 0 obj PDPage)/contentStream[0](291 0 obj PDSemanticContentStream)/content[5]{mcid:2}/contentItem[1]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](290 0 obj PDPage)/contentStream[0](291 0 obj PDSemanticContentStream)/content[7]{mcid:3}/contentItem[0]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](290 0 obj PDPage)/contentStream[0](291 0 obj PDSemanticContentStream)/content[9]{mcid:4}/contentItem[0]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](290 0 obj PDPage)/contentStream[0](291 0 obj PDSemanticContentStream)/content[11]{mcid:5}/contentItem[0]{mcid:5}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](290 0 obj PDPage)/contentStream[0](291 0 obj PDSemanticContentStream)/content[13]{mcid:6}/contentItem[0]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](290 0 obj PDPage)/contentStream[0](291 0 obj PDSemanticContentStream)/content[15]{mcid:7}/contentItem[0]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[3]{mcid:1}/contentItem[0]{mcid:1}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[5]{mcid:2}/contentItem[0]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[5]{mcid:2}/contentItem[1]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[5]{mcid:2}/contentItem[2]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[7]{mcid:4}/contentItem[0]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[7]{mcid:4}/contentItem[1]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[9]{mcid:5}/contentItem[0]{mcid:5}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[11]{mcid:6}/contentItem[0]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[11]{mcid:6}/contentItem[1]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[11]{mcid:6}/contentItem[2]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[11]{mcid:6}/contentItem[3]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[11]{mcid:6}/contentItem[4]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[13]{mcid:10}/contentItem[0]{mcid:10}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[13]{mcid:10}/contentItem[1]{mcid:10}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[13]{mcid:10}/contentItem[2]{mcid:10}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[13]{mcid:10}/contentItem[3]{mcid:10}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[15]{mcid:11}/contentItem[0]{mcid:11}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[17]{mcid:12}/contentItem[0]{mcid:12}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[19]{mcid:13}/contentItem[0]{mcid:13}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[21]{mcid:14}/contentItem[0]{mcid:14}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[21]{mcid:14}/contentItem[1]{mcid:14}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[23]{mcid:15}/contentItem[0]{mcid:15}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[25]{mcid:16}/contentItem[0]{mcid:16}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[27]{mcid:17}/contentItem[0]{mcid:17}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[29]{mcid:18}/contentItem[0]{mcid:18}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[29]{mcid:18}/contentItem[1]{mcid:18}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[31]{mcid:19}/contentItem[0]{mcid:19}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[33]{mcid:20}/contentItem[0]{mcid:20}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[35]{mcid:21}/contentItem[0]{mcid:21}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[37]{mcid:22}/contentItem[0]{mcid:22}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[39]{mcid:23}/contentItem[0]{mcid:23}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[41]{mcid:24}/contentItem[0]{mcid:24}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[43]{mcid:25}/contentItem[0]{mcid:25}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[43]{mcid:25}/contentItem[1]{mcid:25}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[43]{mcid:25}/contentItem[2]{mcid:25}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[45]{mcid:26}/contentItem[0]{mcid:26}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[47]{mcid:27}/contentItem[0]{mcid:27}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[47]{mcid:27}/contentItem[1]{mcid:27}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[49]{mcid:33}/contentItem[0]{mcid:33}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[49]{mcid:33}/contentItem[1]{mcid:33}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[49]{mcid:33}/contentItem[2]{mcid:33}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[49]{mcid:33}/contentItem[3]{mcid:33}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[49]{mcid:33}/contentItem[4]{mcid:33}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[51]{mcid:3}/contentItem[0]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[53]{mcid:7}/contentItem[0]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[55]{mcid:8}/contentItem[0]{mcid:8}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[57]{mcid:9}/contentItem[0]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[59]{mcid:28}/contentItem[0]{mcid:28}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[61]{mcid:29}/contentItem[0]{mcid:29}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[63]{mcid:30}/contentItem[0]{mcid:30}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[65]{mcid:31}/contentItem[0]{mcid:31}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[67]{mcid:32}/contentItem[0]{mcid:32}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[69]{mcid:34}/contentItem[0]{mcid:34}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[69]{mcid:34}/contentItem[1]{mcid:34}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[71]{mcid:35}/contentItem[0]{mcid:35}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[73]{mcid:36}/contentItem[0]{mcid:36}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[75]{mcid:37}/contentItem[0]{mcid:37}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[75]{mcid:37}/contentItem[1]{mcid:37}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[77]{mcid:38}/contentItem[0]{mcid:38}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[79]{mcid:39}/contentItem[0]{mcid:39}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[81]{mcid:40}/contentItem[0]{mcid:40}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](395 0 obj PDPage)/contentStream[0](396 0 obj PDSemanticContentStream)/content[81]{mcid:40}/contentItem[1]{mcid:40}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1796870405587,
+  "finish" : 1796870406214,
+  "difference" : 627,
+  "duration" : "00:00:00.627"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796870405555,
+    "finish" : 1796870406232,
+    "difference" : 677,
+    "duration" : "00:00:00.677"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "nonCompliantPdfaCount" : 1,
+    "compliantPdfaCount" : 0,
+    "successfulJobCount" : 1
+  }
+}}}

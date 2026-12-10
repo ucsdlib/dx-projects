@@ -1,0 +1,2 @@
+6523a69ee214856378c76012c39c9a6e5b4ce783f8aa13c879b0093139e06b5d  testing/phase-c-remediation-runs/C7/bb77264071_1-working-metadata-final.pdf
+6523a69ee214856378c76012c39c9a6e5b4ce783f8aa13c879b0093139e06b5d  testing/phase-c-remediation-runs/improved-pdfs/C7-bb77264071_1-improved.pdf

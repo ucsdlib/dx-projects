@@ -1,0 +1,278 @@
+{
+  "file": "state-toolonly.pdf",
+  "pages": 12,
+  "title": "Principles of Bioseparations Engineering",
+  "producer": "pikepdf 10.18.4",
+  "creator": "PageMaker 7.0",
+  "lang": "en",
+  "marked": true,
+  "has_structtree": true,
+  "structure_meaningful": true,
+  "structure_tag_counts": {
+    "/Document": 1,
+    "/Figure": 3,
+    "/P": 42,
+    "/H1": 5,
+    "/H2": 1,
+    "/H3": 1,
+    "/L": 18,
+    "/LI": 109,
+    "/Lbl": 108,
+    "/LBody": 109
+  },
+  "structure_top_elements": [
+    {
+      "tag": "/Document",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/Figure",
+      "alt": "image 1",
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/H1",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Figure",
+      "alt": "image 2",
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Figure",
+      "alt": "image 3",
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/H2",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/H3",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/H1",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/H1",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    }
+  ],
+  "has_acroform": true,
+  "encrypted": false,
+  "outline_entries": 0,
+  "pages_text": [
+    {
+      "page": 1,
+      "extractable_chars": 262
+    },
+    {
+      "page": 2,
+      "extractable_chars": 256
+    },
+    {
+      "page": 3,
+      "extractable_chars": 409
+    },
+    {
+      "page": 4,
+      "extractable_chars": 1267
+    },
+    {
+      "page": 5,
+      "extractable_chars": 238
+    },
+    {
+      "page": 6,
+      "extractable_chars": 1613
+    },
+    {
+      "page": 7,
+      "extractable_chars": 2144
+    },
+    {
+      "page": 8,
+      "extractable_chars": 1812
+    },
+    {
+      "page": 9,
+      "extractable_chars": 1035
+    },
+    {
+      "page": 10,
+      "extractable_chars": 1585
+    },
+    {
+      "page": 11,
+      "extractable_chars": 1407
+    },
+    {
+      "page": 12,
+      "extractable_chars": 1019
+    }
+  ]
+}

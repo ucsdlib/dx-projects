@@ -1,0 +1,16 @@
+{
+  "structure": {
+    "elements": 65,
+    "mcr_dicts": 5,
+    "mcid_ints": 131,
+    "elements_without_marked_content": 5,
+    "elements_with_alt": 0,
+    "elements_with_actualtext": 0,
+    "heading_tags": []
+  },
+  "links": [],
+  "form": {
+    "has_acroform": true,
+    "fields": []
+  }
+}

@@ -1,0 +1,16 @@
+Dec 09, 2026 7:34:09 PM org.opendataloader.pdf.processors.DocumentProcessor preprocessing
+INFO: File name: /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C4/working-ocr.pdf
+Dec 09, 2026 7:34:09 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Number of pages: 1
+Dec 09, 2026 7:34:09 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Author: null
+Dec 09, 2026 7:34:09 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Title: 
+Dec 09, 2026 7:34:09 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Creation date: D:20261209193402-08'00'
+Dec 09, 2026 7:34:09 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Modification date: null
+Dec 09, 2026 7:34:09 PM org.opendataloader.pdf.processors.DocumentProcessor processDocument
+INFO: Processing 1 pages with 1 threads
+Dec 09, 2026 7:34:09 PM org.opendataloader.pdf.processors.AutoTaggingProcessor createTaggedPDF
+INFO: Created ./working-ocr_tagged.pdf

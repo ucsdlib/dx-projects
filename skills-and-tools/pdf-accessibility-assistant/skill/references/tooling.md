@@ -6,7 +6,7 @@ Verified on a reference-quality tagged PDF/UA file (Matterhorn Protocol 1.1):
 
 1. pypdf reads the full structure tree: `/StructTreeRoot`, `/K` recursion, `/RoleMap` resolution, `/Alt`, `/ActualText`, `/Pg`, per-element tag types.
 2. pypdf writes document metadata and catalog `/Lang`, and the structure tree survives the write.
-3. In-place structural tag editing (insert/reorder marked content) is NOT yet demonstrated; treat structural writes as unproven and route them to Tier 2/3 or the Acrobat handoff until the evaluation pass proves otherwise.
+3. In-place structural tag editing with pypdf/pikepdf alone is NOT demonstrated; do not hand-edit marked content. Structural tagging goes through the external tagging engine below (validated 2026-12-09, see `research/probe-opendataloader-2026-12-09.md`) or the Acrobat handoff.
 
 Python note: pypdf requires `NameObject`/`TextStringObject` wrappers for direct catalog writes; `add_metadata` accepts plain string keys.
 
@@ -71,10 +71,22 @@ Check availability with `command -v <tool>` at the start of a run. Each missing 
 
 veraPDF usage: `verapdf --flavour ua1 <file> --format json`. Treat conformance output as findings input to the manifest, not as a certification.
 
+## Structure Tagging Engine (opendataloader)
+
+External engine that writes a full structure tree into an untagged PDF (Apache-2.0, JVM-based, separate process). Probe result 2026-12-09: auto-tag + the skill's Tier 1 writes reached veraPDF PDF/UA-1 compliance on six of seven corpus specimens; content (pages, extracted words) preserved byte-for-byte in meaning.
+
+- Check availability: `command -v opendataloader-pdf` (and `java -version` - the engine needs a JVM runtime).
+- Usage: `opendataloader-pdf -o <dir> -f tagged-pdf <working-copy.pdf>`. Pin: opendataloader-pdf 2.4.4 (pip package; provenance in `research/repos/repos-inventory.md`).
+- Run it ONLY on a working copy, only with user approval (Tier 2 structure-tagging approval), and only when the document has a usable text layer. Never tag an image-only PDF - OCR first, tag the OCR output.
+- After tagging, RE-ANALYZE the tagged file and present a tag-review manifest: heading placements, list/figure/link tagging, artifact treatment of headers/footers, and placeholder alt text. Auto-generated `/Alt` values (e.g., "image 1") are placeholders that MUST be replaced with approved, grounded drafts before delivery.
+- Follow with the Tier 1 metadata writes (title/lang where missing, DisplayDocTitle, pdfuaid, /Tabs S) exactly as in the probe, then re-run veraPDF.
+- If the engine is missing, report the tagging path as "not run" with the install note (`pip install opendataloader-pdf`; JVM from https://adoptium.net) and continue with analysis + Acrobat handoff. Never install silently.
+- Do not tag documents whose text layer fails the OCR quality threshold; a compliant file built on garbled text misrepresents the document (see B9).
+
 ## Dependency Policy
 
 - Python libraries (pypdf, later pikepdf if needed) are declared dependencies, not vendored code. If missing, offer to install with the user's consent (`pip install pypdf`), then verify the import.
-- External binaries (verapdf, ocrmypdf, tesseract, qpdf) are never packaged in the skill. Detect, use when present, report "not run" when absent.
+- External binaries (verapdf, ocrmypdf, tesseract, qpdf, opendataloader-pdf + JVM) are never packaged in the skill. Detect, use when present, report "not run" when absent.
 - Never install or modify software silently. Any installation requires explicit user consent first.
 - Vendoring upstream code is reserved for small permissive utilities and requires THIRD-PARTY-NOTICES.md plus a verbatim license file (see licensing rules below).
 

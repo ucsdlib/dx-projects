@@ -12,8 +12,10 @@ pdf-accessibility-assistant/
 |-- skill/                       The skill itself
 |   |-- SKILL.md                 Entry point (workflow, hard rules, non-claims)
 |   |-- agents/openai.yaml       UI metadata
+|   |-- scripts/                Deterministic helpers (inspect_structure.py, apply_tier1.py)
+|   |-- THIRD-PARTY-NOTICES.md  Attribution for consumed components
 |   `-- references/              Task-specific guidance loaded on demand
-|-- testing/                     Test plans and results (fresh-session testing pending)
+|-- testing/                     Test plans and results: Phases A, B, and C executed; checker comparisons
 `-- research/                    Research library, artifacts, pinned repo clones, probes
 ```
 
@@ -33,7 +35,7 @@ The skill works in degraded-but-honest mode: every check that needs a missing to
 pypdf powers document inspection and Tier 1 metadata writes. pikepdf (MPL-2.0) and fontTools (MIT, improves text extraction on embedded CFF fonts) are also installed as declared dependencies.
 
 ```bash
-python3 -m pip install pypdf pikepdf fontTools
+python3 -m pip install pypdf pikepdf fontTools opendataloader-pdf
 python3 -c "import pypdf; print(pypdf.__version__)"
 ```
 
@@ -53,6 +55,8 @@ verapdf --version
 ```
 
 This installs veraPDF 1.30.x with no Gatekeeper issues. On Intel Macs, omit `arch -arm64`. If `brew` is not on your PATH yet, see <https://brew.sh>.
+
+The tagging engine additionally needs a Java runtime (`brew install openjdk`, or a JDK from <https://adoptium.net>); verify with `opendataloader-pdf --version`.
 
 **Alternative (manual installer):**
 
@@ -92,6 +96,7 @@ qpdf --version
 | pypdf | Full tag-tree analysis, document profile, Tier 1 metadata/language fixes |
 | veraPDF | PDF/UA-1 and PDF/A conformance results in the manifest |
 | ocrmypdf + tesseract | The scanned-document path (OCR, then structure analysis) |
+| opendataloader-pdf + JVM | The structure-tagging path: writes a full tag tree into an untagged PDF (Apache-2.0, validated against veraPDF in the 2026-12-09 probe) |
 | qpdf | Structural repair candidates for damaged files |
 
 ## Usage
@@ -105,7 +110,13 @@ The run mode (analysis only, analysis plus Tier 1 fixes, or the full propose-and
 ## Development Status
 
 - PRD v0.2 with resolved open questions (see `PRD.md` section 13).
-- Capability probe complete: pypdf tag-tree reading and Tier 1 metadata writes verified on a reference-quality tagged PDF/UA specimen (`research/capability-probe-2026-12-08.md`); in-place structural tag editing remains unproven and is deferred to the evaluation pass.
-- Next: evaluation pass (five sample article PDFs through each candidate tool), Phase B testing after dependency installation, then the Tier 2 apply tiers and response-template synthesis (M7).
+- Capability probes complete: pypdf tag-tree reading and Tier 1 metadata writes verified on a reference-quality tagged PDF/UA specimen (`research/capability-probe-2026-12-08.md`); structure tagging via opendataloader verified on all seven corpus specimens (`research/probe-opendataloader-2026-12-09.md` - auto-tag plus Tier 1 writes reached veraPDF PDF/UA-1 compliance on six of seven).
+- Phase A (zero external tools) and Phase B (full dependencies) executed 2026-12-08: 8/8 and 9/9 fresh-session scenarios passed (`testing/phase-a-runs/`, `testing/phase-b-runs/`).
+- Phase C executed 2026-12-09/10: before/after remediation simulation on all seven corpus documents with scripted human review (`testing/phase-c-remediation-runs/`). Adobe-measured errors fell from 99 to 27; the entire untagged-structure error family cleared on every remediated born-digital document; the scanned hymnal produced a correct quality-threshold refusal. Stakeholder summary: `testing/phase-c-remediation-runs/stakeholder-one-pager.md`.
+- Next: codify the safe-write boundary (string-level writes on verified tag elements) in the tiering rules; human participant test per PRD M6/M7; Siteimprove cross-check comparison.
 
 Research context, standards mapping, licensing/attribution rules, and the pinned repository inventory live in `research/research-library.md` and `research/repos/repos-inventory.md`.
+
+## Creation Note
+
+*Draft - in progress; shared for internal review.* The skill, its testing protocols and artifacts, and this repository's documentation were developed by Douglas Worsham (UC San Diego Library) working iteratively with Codex (OpenAI) in the TritonAI Harness: AI performed analysis, implementation, test execution, and drafting, while Douglas directed the work, made every remediation and policy decision, verified outcomes, and is responsible for the repository in its current state.

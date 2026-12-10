@@ -1,0 +1,62 @@
+[
+ {
+  "page": 2,
+  "start": "Fig. 1 | Comprehensive characterization of histone Kpy. a, An illustration of \nlysine pyruvylation. b, Extracted ion chromatograms from HPLC–MS/MS analysis \nof a Kpy-containing histone peptide (H3K23py) isolated from MCF-7 cells (in \nvivo), its synthetic counterpart and co-elution of their equimolar mixture. c, \nMS/MS spectra of the histone Kpy peptide derived from MCF-7 cells (in vivo), \nthe synt"
+ },
+ {
+  "page": 3,
+  "start": "Fig. 2 | SIRT3 removes histone Kpy both in vitro and in cells. a, A schematic \nrepresentation of the enzymatic regulatory paradigm governing histone \nmodifications via ‘writer’ and ‘eraser’ activities. b,c, Global Kpy and histone Kac \nlevels were measured in HEK293T cells following treatment with HDAC inhibitors \nNAM (b) and NaBu (c) for 24 h. d, An in vitro enzymatic assay demonstrating \nsubstrat"
+ },
+ {
+  "page": 5,
+  "start": "Fig. 3 | Identification of HAT1 and p300 as Kpy ‘writers’. a, The screening \nstrategy employed for the identification of enzymatic catalysts responsible for \nKpy deposition. b,c, The conditional knockdown of p300 (b) and HAT1 (c) was \nachieved via DOX-inducible shRNA expression in HEK293T cells. Levels of Kpy, \nKac and Kla were analysed by immunoblotting with the indicated antibodies. \nWhole-cell "
+ },
+ {
+  "page": 7,
+  "start": "Fig. 4 | Genome-wide profiling and functional characterization of histone \nKpy in HEK293T cells. a, The chromosomal distribution of histone Kpy peaks \nidentified by CUT&Tag analysis, demonstrating promoter-proximal enrichment \n(±3 kb from TSSs). b, A transcriptional correlation analysis. Expressed genes \nwere stratified into tertiles on the basis of RNA-seq expression levels (high/\nmedium/low), re"
+ },
+ {
+  "page": 14,
+  "start": "Extended Data Fig. 1 | See next page for caption."
+ },
+ {
+  "page": 15,
+  "start": "Extended Data Fig. 1 | MS/MS spectra of histone Kpy peptides in MCF-7 cells. \na, MS/MS spectra of the endogenous ‘heavy’ and the synthetic ‘light’ H3K23py \npeptide; b, Representative MS/MS spectra of histone Kpy sites, including \nH3K23py, H3K122py and H4K31py. c, Landscape of Kpy, Kac, and Kla on core \nhistones; d, Direct comparison of Kpy, Kla and Kac abundance based on semi-\nquantitative analysi"
+ },
+ {
+  "page": 16,
+  "start": "Extended Data Fig. 2 | See next page for caption."
+ },
+ {
+  "page": 17,
+  "start": "Extended Data Fig. 2 | Kpy is dynamically regulated by metabolic \nperturbations of pyruvate and glycolysis and is elevated in ESCC tumor \ntissues. Related to Fig. 1. a, Schematic representation of glycolytic pathway \nregulation and pyruvate metabolism modulation by specific pharmacological \nagents, illustrating intervention points that affect pyruvate homeostasis.  \nb-d, Western blotting analysis "
+ },
+ {
+  "page": 18,
+  "start": "Extended Data Fig. 3 | See next page for caption."
+ },
+ {
+  "page": 19,
+  "start": "Extended Data Fig. 3 | SIRT3 removes histone Kpy both in vitro and in cells. \nRelated to Fig. 2. a, HepG2 cells were cultured with indicated doses of NAM for \n24 h. Global Kpy and Kac were analyzed by immunoblots. Whole-cell extracts \nwere probed for the presence of H3 and β-actin by Western blot. b, Time-course \nanalysis of NaBu (1 mM) treatment on global Kpy, Kla and histone Kac levels \nin HepG2"
+ },
+ {
+  "page": 20,
+  "start": "Extended Data Fig. 4 | The reduction of HAT1 and p300 leads to a decrease in \nglobal Kpy levels. Related to Fig. 3. a, MS/MS spectra of the pyruvyl-CoA derived \nfrom 293T cells (endogenous), synthetic standard, and their mixture. b-j, HAT1 \n(b), p300 (c), PCAF (d), GCN5 (e), Tip60 (f), MOF (g), KAT6A (h), KAT6B (i) and \nHBO1 (j) were stably knocked down by shRNA in HEK293T cells. The levels of Kpy"
+ },
+ {
+  "page": 21,
+  "start": "Extended Data Fig. 5 | Systematic screening of candidate acetyltransferases \nfor Kpy modification. Related to Fig. 3. a-g, HEK293T cells were transfected with \nFlag-tagged PCAF (a), GCN5 (b), Tip60 (c), MOF (d), KAT6A (e), KAT6B (f) and \nHBO1 (g) for 48 hours. The levels of Kpy and Kac were analyzed by immunoblots \nwith indicated antibodies. Whole-cell extracts were probed for the presence of \nFla"
+ },
+ {
+  "page": 22,
+  "start": "Extended Data Fig. 6 | See next page for caption."
+ },
+ {
+  "page": 23,
+  "start": "Extended Data Fig. 6 | RNA-seq analysis of 2-DG-treated HEK293 cells. Related \nto Fig. 4. a, Principal component analysis (PCA) of RNA-seq data showing \ndistinct segregation between control (n = 4) and 2-DG-treated (n = 4) samples. \nb, Reactome pathway enrichment analysis of differentially expressed genes \nupon 2-DG treatment (Gene Set Enrichment Analysis of 2-DG-treated vs. control \nHEK293T cells"
+ },
+ {
+  "page": 24,
+  "start": "Extended Data Fig. 7 | Graphical summary of Kpy dynamic regulation and enzymatic control by SIRT3, HAT1, and p300."
+ }
+]

@@ -1,0 +1,6 @@
+checking working-copy.pdf
+PDF Version: 1.4
+File is not encrypted
+File is not linearized
+WARNING: working-copy.pdf (Name/Number tree node (object 103)): name/number tree node has neither non-empty /Names nor /Kids
+qpdf: operation succeeded with warnings

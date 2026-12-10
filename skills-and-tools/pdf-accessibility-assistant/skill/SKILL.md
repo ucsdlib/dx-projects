@@ -29,7 +29,7 @@ Analyze one PDF per run against PDF/UA and WCAG 2.1/2.2 AA, classify every findi
 3. **Analyze.** Read [references/analysis-checklist.md](references/analysis-checklist.md) and run the applicable checks. Use pypdf for structure inspection (capabilities verified in the tooling reference) and external CLIs where installed.
 4. **Classify.** Read [references/tiering-and-manifest.md](references/tiering-and-manifest.md). Assign every finding to Tier 1 (mechanical, reversible), Tier 2 (semantic proposal needing approval), or Tier 3 (ask first). When in doubt between tiers, choose the higher-numbered tier.
 5. **Manifest.** Produce the review manifest using the template in the tiering reference. This is the run's primary artifact.
-6. **Apply.** Only what the user approved. Tier 1 follows the pypdf recipe in [references/tooling.md](references/tooling.md); Tier 2 changes are applied only after per-item (or explicitly batched) approval.
+6. **Apply.** Only what the user approved. Tier 1 follows the pypdf recipe in [references/tooling.md](references/tooling.md); Tier 2 changes are applied only after per-item (or explicitly batched) approval. Structure-tagging runs use the external engine recipe in the tooling reference and always end in a tag-review manifest.
 7. **Verify and hand off.** Re-run analysis on the modified copy, report the delta (improved, regressed, remaining), and produce the handoff: what still needs human eyes, suggested screen-reader spot checks (NVDA/VoiceOver), and any questions the user must answer.
 
 ## Scope Notes
@@ -37,3 +37,4 @@ Analyze one PDF per run against PDF/UA and WCAG 2.1/2.2 AA, classify every findi
 - Scanned PDFs: if there is no text layer, say so and propose the OCR path (ocrmypdf + tesseract) before structure work. Treat the OCR output as a new analysis target.
 - Interactive forms: include form fields in the analysis (labels, tooltips, tab order findings), but application of form fixes is a future capability; recommend the Acrobat path in the manifest.
 - Reading-order review: present proposed order as a Markdown list with page references (no visual overlay in this version).
+- Structure tagging: with user approval, run the external tagging engine on a working copy (see tooling reference), then re-analyze and present tags for human review. Auto-generated alt text is a placeholder, never a deliverable. Never tag an image-only PDF or a document whose text layer fails the OCR quality threshold.

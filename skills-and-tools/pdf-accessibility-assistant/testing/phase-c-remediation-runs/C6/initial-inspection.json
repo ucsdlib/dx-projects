@@ -1,0 +1,30 @@
+{
+  "file": "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C6/working-copy.pdf",
+  "pages": 3,
+  "title": "Pyruvate leaves its mark on chromatin",
+  "producer": null,
+  "creator": "Springer",
+  "lang": "en-US",
+  "marked": null,
+  "has_structtree": false,
+  "structure_meaningful": false,
+  "structure_tag_counts": {},
+  "structure_top_elements": [],
+  "has_acroform": true,
+  "encrypted": false,
+  "outline_entries": 2,
+  "pages_text": [
+    {
+      "page": 1,
+      "extractable_chars": 3694
+    },
+    {
+      "page": 2,
+      "extractable_chars": 7807
+    },
+    {
+      "page": 3,
+      "extractable_chars": 778
+    }
+  ]
+}

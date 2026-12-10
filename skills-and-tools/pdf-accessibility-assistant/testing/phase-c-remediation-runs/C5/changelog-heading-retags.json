@@ -1,0 +1,13 @@
+{
+ "note": "Cumulative log of approved heading /S retags (run twice: first six, then title after hyphen-normalization fix). Each write was preceded by text verification against the element's marked content.",
+ "applied": [
+  {"element_objgen": [264, 0], "text": "EPIDEMIOLOGY", "old": "/H1", "new": "/H2", "revert": "set /S back to /H1 on objgen 264,0"},
+  {"element_objgen": [265, 0], "text": "MECHANISMS", "old": "/H1", "new": "/H2", "revert": "set /S back to /H1 on objgen 265,0"},
+  {"element_objgen": [266, 0], "text": "OUTLOOK", "old": "/P", "new": "/H2", "revert": "set /S back to /P on objgen 266,0"},
+  {"element_objgen": [267, 0], "text": "MANAGEMENT", "old": "/P", "new": "/H2", "revert": "set /S back to /P on objgen 267,0"},
+  {"element_objgen": [268, 0], "text": "QUALITY OF LIFE", "old": "/P", "new": "/H2", "revert": "set /S back to /P on objgen 268,0"},
+  {"element_objgen": [269, 0], "text": "DIAGNOSIS", "old": "/H1", "new": "/H2", "revert": "set /S back to /H1 on objgen 269,0"},
+  {"element_objgen": [25, 0], "text": "OBSESSIVE-COMPULSIVE DISORDER (U+2010 hyphen)", "old": "/P", "new": "/H1", "revert": "set /S back to /P on objgen 25,0"}
+ ],
+ "unmatched": []
+}

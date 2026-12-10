@@ -1,0 +1,3728 @@
+[
+ {
+  "page": 1,
+  "tag": "/Figure",
+  "depth": 1,
+  "mcids": [
+   0
+  ],
+  "text": "",
+  "alt": "image 1"
+ },
+ {
+  "page": 1,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   1
+  ],
+  "text": "by UNIVERSITY OF CALIFORNIA @ SAN DIEGO on 12/08/26. Re-use and distribution is strictly not permitted, except for Open Access articles.",
+  "alt": null
+ },
+ {
+  "page": 1,
+  "tag": "/H1",
+  "depth": 1,
+  "mcids": [
+   2,
+   3,
+   4
+  ],
+  "text": "PRINCIPLE S  OF BIOSEPARATION S ENGINEERIN G",
+  "alt": null
+ },
+ {
+  "page": 1,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   5
+  ],
+  "text": "Principles of Bioseparations Engineering Downloaded from www.worldscientific.com",
+  "alt": null
+ },
+ {
+  "page": 2,
+  "tag": "/Figure",
+  "depth": 1,
+  "mcids": [
+   0
+  ],
+  "text": "",
+  "alt": "image 2"
+ },
+ {
+  "page": 2,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   1
+  ],
+  "text": "by UNIVERSITY OF CALIFORNIA @ SAN DIEGO on 12/08/26. Re-use and distribution is strictly not permitted, except for Open Access articles.",
+  "alt": null
+ },
+ {
+  "page": 2,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   2
+  ],
+  "text": "This page  is  intentionally left blank",
+  "alt": null
+ },
+ {
+  "page": 2,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   3
+  ],
+  "text": "Principles of Bioseparations Engineering Downloaded from www.worldscientific.com",
+  "alt": null
+ },
+ {
+  "page": 3,
+  "tag": "/Figure",
+  "depth": 1,
+  "mcids": [
+   0
+  ],
+  "text": "",
+  "alt": "image 3"
+ },
+ {
+  "page": 3,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   1
+  ],
+  "text": "by UNIVERSITY OF CALIFORNIA @ SAN DIEGO on 12/08/26. Re-use and distribution is strictly not permitted, except for Open Access articles.",
+  "alt": null
+ },
+ {
+  "page": 3,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   2
+  ],
+  "text": "Principles of Bioseparations Engineering Downloaded from www.worldscientific.com",
+  "alt": null
+ },
+ {
+  "page": 3,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   3,
+   4,
+   5
+  ],
+  "text": "PRINCIPLE S  OF BIOSEPARATION S ENGINEERIN G",
+  "alt": null
+ },
+ {
+  "page": 3,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   6
+  ],
+  "text": "RAJ A  GHOS H",
+  "alt": null
+ },
+ {
+  "page": 3,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   7
+  ],
+  "text": "McMaste r  University ,  Canad a",
+  "alt": null
+ },
+ {
+  "page": 3,
+  "tag": "/H2",
+  "depth": 1,
+  "mcids": [
+   8
+  ],
+  "text": "Y| *  Worl d  Scientifi c",
+  "alt": null
+ },
+ {
+  "page": 3,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   9
+  ],
+  "text": "NE W  JERSE Y  \u0095  LONDO N  \u0095  SINGAPOR E  \u0095  BEIJIN G  \u0095  SHANGHA I  \u0095  HON G  KON G  \u0095  TAIPE I  \u0095  CHENNA I",
+  "alt": null
+ },
+ {
+  "page": 4,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   0
+  ],
+  "text": "Published by",
+  "alt": null
+ },
+ {
+  "page": 4,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "text": "World Scientific Publishing Co. Pte. Ltd. 5 Toh Tuck Link, Singapore 596224 USA office: 27 Warren Street, Suite 401-402, Hackensack, NJ 07601 UK office:   57 Shelton Street, Covent Garden, London WC2H 9HE",
+  "alt": null
+ },
+ {
+  "page": 4,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   5,
+   6
+  ],
+  "text": "British Library Cataloguing-in-Publication Data A catalogue record for this book is available from the British Library.",
+  "alt": null
+ },
+ {
+  "page": 4,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   7,
+   8
+  ],
+  "text": "Cover: Image courtesy of Millipore Corporation.",
+  "alt": null
+ },
+ {
+  "page": 4,
+  "tag": "/H3",
+  "depth": 1,
+  "mcids": [
+   9
+  ],
+  "text": "PRINCIPLES  OF  BIOSEPARATIONS  ENGINEERING",
+  "alt": null
+ },
+ {
+  "page": 4,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   10
+  ],
+  "text": "Copyright \u00a9 2006 by World Scientific Publishing Co. Pte. Ltd.",
+  "alt": null
+ },
+ {
+  "page": 4,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   11,
+   12,
+   13
+  ],
+  "text": "All rights reserved. This book, or parts thereof, may not be reproduced in any form or by any means, electronic or mechanical, including photocopying, recording or any information storage and retrieval system now known or to be invented, without written permission from the Publisher.",
+  "alt": null
+ },
+ {
+  "page": 4,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   14,
+   15,
+   16
+  ],
+  "text": "For photocopying of material in this volume, please pay a copying fee through the Copyright Clearance Center, Inc., 222 Rosewood Drive, Danvers, MA 01923, USA. In this case permission to photocopy is not required from the publisher.",
+  "alt": null
+ },
+ {
+  "page": 4,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   17,
+   18
+  ],
+  "text": "ISBN 981-256-892-1",
+  "alt": null
+ },
+ {
+  "page": 4,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   19
+  ],
+  "text": "Printed in Singapore.",
+  "alt": null
+ },
+ {
+  "page": 5,
+  "tag": "/H1",
+  "depth": 1,
+  "mcids": [
+   0
+  ],
+  "text": "To my wife, Sutapa",
+  "alt": null
+ },
+ {
+  "page": 6,
+  "tag": "/H1",
+  "depth": 1,
+  "mcids": [
+   0
+  ],
+  "text": "Acknowledgemen ts",
+  "alt": null
+ },
+ {
+  "page": 6,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   1
+  ],
+  "text": "The aut h or acknowledges  with  thanks the as sistance prov id ed by  thei ndi vi dual s   and  or gani sat io ns  nam ed bel ow:",
+  "alt": null
+ },
+ {
+  "page": 6,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   2
+  ],
+  "text": "Christine Za rdecki  of RCSB  Protein Data Bank for kind permission to use images  of   protein  and  DNA structures  (Fig ures 2.1 ,  2 . 2  and  2.3  of th is book )",
+  "alt": null
+ },
+ {
+  "page": 6,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   3
+  ],
+  "text": "Stan ley Go ldberg and  Marc  Lu stig   of   Glen Mills In c. and An dre  Wrysch   W.  A.   of Bachofen AG  for providingme  wi th  Fi gures  4. 5, 4. 10  and  4. 11  of this  boo k   an d fo r th eir enth us iastic su ppo rt  for th is pro j ect",
+  "alt": null
+ },
+ {
+  "page": 6,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   4
+  ],
+  "text": "Dom i ni c Spri ci go  of  IK A\u00ae  - W ER KE  Gm bH & Co . KG  for  pr ovidingme  wi th   Fi gu re 4. 7 of   this  bo ok",
+  "alt": null
+ },
+ {
+  "page": 6,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   5
+  ],
+  "text": "Kev in  McLaug h lin of Sh imad zu Scien tific In st ru ments fo r  pr ov id ing   me with   Fi gu re 9. 4 of   this  bo ok",
+  "alt": null
+ },
+ {
+  "page": 6,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   6
+  ],
+  "text": "Gen e   Lauffer  of  Men a rd i fo rki nd   pe rm issi on  to   use im ag es of  filtratio n   devi ces  fro m  th eir website (Figu r es 10 .7  an d 10 .10   of  th is  b ook )",
+  "alt": null
+ },
+ {
+  "page": 6,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   7
+  ],
+  "text": "Dan a  Hu bb ard,  Su san   Ch eah  an d  Sh ann on  Meirzo n  of  Millip ore  Corp oratio n   fo r  pr ov id ing  me  w ith  Fi gures  11 .4  (A , B and C) ,  11 .12 ,  11.13  an d   11 .14  of  th is   b ook",
+  "alt": null
+ },
+ {
+  "page": 6,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   8
+  ],
+  "text": "PCI  Mem branes fo r   pr ov id ingme  w ith  Fig u re 11 .15 of  th is  b ook",
+  "alt": null
+ },
+ {
+  "page": 6,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   9
+  ],
+  "text": "Sh ui chi  Ogawa of  Asahi   Ka sei  for  ki nd  pe rm i ssi on to  us e im age of memb ran e   filtratio n   devi ce fro m  th eir web s ite  (Fi g ure  11 .16 of th is boo k)",
+  "alt": null
+ },
+ {
+  "page": 6,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   10,
+   11
+  ],
+  "text": "Patricia Stan cati of   Sartoriu s fo r prov id ing me w ith   Figu re  11 .39 of  th is boo k Sand ra Cov e lli an d  Mich ael Killeen  of  Pall Co rpo r ati on  fo r pro vidi ng  me with   Fig ure   11 .41 of  th is  bo ok",
+  "alt": null
+ },
+ {
+  "page": 6,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   12
+  ],
+  "text": "vii",
+  "alt": null
+ },
+ {
+  "page": 7,
+  "tag": "/H1",
+  "depth": 1,
+  "mcids": [
+   0
+  ],
+  "text": "Preface",
+  "alt": null
+ },
+ {
+  "page": 7,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   1
+  ],
+  "text": "Bioseparations engineeri ng  refers to  the sy ste m atic study   of the  scientific and  engineering  principles utilized for large-scal e purification  of biol ogical products:  biop harma ceuticals, biochem i cals, foods,   nutraceuticals and diagnostic reag ents.  Bioseparations engineering, both  as an academic topic as well as an industrial pra c tice has undergone  significant growth and increas e in im portance in the past de ca de. Its     entry  in to academ ia as ata ught course took place as  usually   happe ns with  any  new topi c: at the postgraduate le vel.  It is now  taught as a regular  course in many  u ndergrad u ate chem ical and  biom olecular engineering  program s. It  is also taught either  as  a separate co urse or indeed as a  co m ponent of  bioprocess engineering  in alm o st  all  undergraduat e  and  postgraduate program s in biotechnolog y.",
+  "alt": null
+ },
+ {
+  "page": 7,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   2,
+   3
+  ],
+  "text": "Most projects start with so me necessity   and this book  is no exception.  In the y ear 1999, as a new faculty  memb er  at Oxfo rd University I was  assigned to  teach the re latively  new  C5A Bioprocess Engineering and  C5B Separations  courses for undergraduate engineering  students.  Both these courses were  expected to  have significant  biosepar ations   engineering  content and the  ma in challe nge I faced at that tim ew as the   lack of a satisfactory  u ndergradua te level text book . I had  learnt  bioseparations engineering  in the early  90s reading the seminal book on  this topic by  Belter, Cussler  and Hu ( Bioseparations: Downstream  Processing for Biotechnology, John Wiley and Sons ).  However, this book   had been published in 198 8 and by  en d  of the  m illennium  was  slightl y   dated. I therefore started de vel oping my  own course  notes and handouts.   These have formed the building  blocks   of this book and so in a sense,     I effectively   started writing this  book  in  1999. This  is intended  to be    an undergrad u ate level text boo k, suita ble for a one  sem e ster co urse on  bioseparations engineering.",
+  "alt": null
+ },
+ {
+  "page": 7,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   4
+  ],
+  "text": "ix",
+  "alt": null
+ },
+ {
+  "page": 8,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   0
+  ],
+  "text": "Chapters 1 to 3 are inte nded to provide the reader with the basic   biological and engineering prerequisites. Most bioseparation processe s   are  carried out in a  mu lti- step fashi on, each  step con s isting of adi screte  separation te chnique. These te chniques have been  cl assified into  broad  categories in the rem a ining chapters of the book , i.e.  chapters 4 to 12.",
+  "alt": null
+ },
+ {
+  "page": 8,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   1
+  ],
+  "text": "The last paragraph of a preface  is usually reserved for  acknowledgements. I wo uld like to  th ank my  family  memb ers:  my   parents, my  wife,  my  sister and parents in-law for their encourage m ent   and unstin tin g supp ort. My  wife has been a constant  source of mo ral and   material support thro ugh ou t this project.   I am  particularly  grateful to  her  for painstakingl y  proof-reading the  ma nuscript,  ma king it better in the  process. Without her help,  it would  have  been ver y  di fficult to complete  this book. I  would like to acknow ledge  my  McMaster colleagues  Professors Ca rlos Filipe, R onald Child s, Andrew  Hrymak, Robert  Pelton,  Shipin g Zhu  and Don  Woods for ki nd words of  encouragement and   support. Going international, I woul d like to thank Professor Tony  Fane  of the University   of New South Wales,  Australia and Professor Zhanfeng  Cui of the University  of  Oxford, UK  for their wor ds of advice  at the   early  stages  of this project. Last but ce rtainly   not the lea st: I wo uld like   to acknowled gemy  gradu a te students Dharm e sh Kanani and Lu  Wang  for their help with crossche c king the solutions to the  num eri cal pr oblems   presented in this book.",
+  "alt": null
+ },
+ {
+  "page": 8,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   2
+  ],
+  "text": "Raja Ghosh  Hamilton, ON  April 200 6",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/H1",
+  "depth": 1,
+  "mcids": [
+   0
+  ],
+  "text": "Contents",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   1
+  ],
+  "text": "Prefac e    ix",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/L",
+  "depth": 1,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   2
+  ],
+  "text": "1.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   3
+  ],
+  "text": "Overview of bioseparations engineering   1",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/L",
+  "depth": 4,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   4
+  ],
+  "text": "1.1.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   5
+  ],
+  "text": "In troduct i on     1",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   6
+  ],
+  "text": "1.2.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   7
+  ],
+  "text": "What is se parated in bioseparation?  2",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   8
+  ],
+  "text": "1.3.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   9
+  ],
+  "text": "Eco nom ic im portance  of bioseparation   3",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   10
+  ],
+  "text": "1.4.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   11
+  ],
+  "text": "Nature of  bioseparation    4",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   12
+  ],
+  "text": "1.5.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   13
+  ],
+  "text": "Basis of  separation in bioseparation processes   5",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   14
+  ],
+  "text": "1.6.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   15
+  ],
+  "text": "Phy s ical forms separ at ed in biosepa r ation  6",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   16
+  ],
+  "text": "1.7.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   17
+  ],
+  "text": "Biosepar ation techniq u es    8",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   18
+  ],
+  "text": "1.8.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   19
+  ],
+  "text": "The RIPP schem e    9",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   20
+  ],
+  "text": "1.9.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   21
+  ],
+  "text": "Ex am ple  of bioseparation     10",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   22
+  ],
+  "text": "1.10.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   23
+  ],
+  "text": "Current  trends in the  bioseparation  10",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   24
+  ],
+  "text": "2.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   25
+  ],
+  "text": "Properties  of biol ogical material    13",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/L",
+  "depth": 1,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   26
+  ],
+  "text": "2.1.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   27
+  ],
+  "text": "In troduct i on     13",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   28
+  ],
+  "text": "2.2.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   29
+  ],
+  "text": "Size     13",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   30
+  ],
+  "text": "2.3.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   31
+  ],
+  "text": "Mo lecular weight    17",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   32
+  ],
+  "text": "2.4.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   33
+  ],
+  "text": "Diffusivi ty    19",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   34
+  ],
+  "text": "2.5.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   35
+  ],
+  "text": "Sedim e ntation coefficient    20",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   36
+  ],
+  "text": "2.6.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   37
+  ],
+  "text": "Osm o tic  pressure     21",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   38
+  ],
+  "text": "2.7.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   39
+  ],
+  "text": "Electrostatic charge     22",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   40
+  ],
+  "text": "2.8.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   41
+  ],
+  "text": "So lubili ty     23",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   42
+  ],
+  "text": "2.9.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   43
+  ],
+  "text": "Partition  coefficient     24",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   44
+  ],
+  "text": "2.10.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   45
+  ],
+  "text": "Light  absorption     24",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   46
+  ],
+  "text": "2.11.",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   47
+  ],
+  "text": "Fluores cence    25",
+  "alt": null
+ },
+ {
+  "page": 9,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   48
+  ],
+  "text": "xi",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/L",
+  "depth": 1,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   0
+  ],
+  "text": "3.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   1
+  ],
+  "text": "Mass trans f er    29",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/L",
+  "depth": 4,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   2
+  ],
+  "text": "3.1.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   3
+  ],
+  "text": "In troduct i on     29",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   4
+  ],
+  "text": "3.2.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   5
+  ],
+  "text": "Mo lecular diffusion in   liquid me dium  30",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   6
+  ],
+  "text": "3.3.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   7
+  ],
+  "text": "Measurement of diffusivity    32",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   8
+  ],
+  "text": "3.4.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   9
+  ],
+  "text": "Estim ation of  diffusiv ity    33",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   10
+  ],
+  "text": "3.5.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   11
+  ],
+  "text": "Diffusion of solutes in dense solid  35",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   12
+  ],
+  "text": "3.6.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   13
+  ],
+  "text": "Diffusio n  of solutes in  poro us soli d  35",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   14
+  ],
+  "text": "3.7.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   15
+  ],
+  "text": "Co nvective mass transfer    37",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   16
+  ],
+  "text": "3.8.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   17,
+   18
+  ],
+  "text": "E xperimental determ ination of mass  transfer coe fficient  40",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   19
+  ],
+  "text": "3.9.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   20
+  ],
+  "text": "Estim ati on of m ass tr ansfer coeffic i ent  41",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   21
+  ],
+  "text": "3.10.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   22
+  ],
+  "text": "Inter-phase  mas s  transfer     42",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   23
+  ],
+  "text": "3.11.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   24
+  ],
+  "text": "Unsteady state  ma ss tr ansfer   42",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   25
+  ],
+  "text": "3.12.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   26,
+   27
+  ],
+  "text": "Equilibrium and rate  processe s   45",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   28
+  ],
+  "text": "4.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   29
+  ],
+  "text": "Cell disrup tion     49",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/L",
+  "depth": 4,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   30
+  ],
+  "text": "4.1.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   31
+  ],
+  "text": "In troduct i on     49",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   32
+  ],
+  "text": "4.2.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   33
+  ],
+  "text": "Cells    49",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   34
+  ],
+  "text": "4.3.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   35
+  ],
+  "text": "Cell disr uption  using   bead m ill  53",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   36
+  ],
+  "text": "4.4.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   37
+  ],
+  "text": "Cell disr uption using ro tor-stator mi ll  56",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   38
+  ],
+  "text": "4.5.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   39
+  ],
+  "text": "Cell disr uption  using   French press  56",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   40
+  ],
+  "text": "4.6.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   41
+  ],
+  "text": "Cell disr uption  using   ultrasonic vib r ations  58",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   42
+  ],
+  "text": "4.7.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   43
+  ],
+  "text": "Cell disr uption  using   detergents  61",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   44
+  ],
+  "text": "4.8.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   45
+  ],
+  "text": "Cell disr uption  using   enzy mes  61",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   46
+  ],
+  "text": "4.9.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   47
+  ],
+  "text": "Cell disr uption  using   organic solvents  62",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   48
+  ],
+  "text": "4.10.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   49
+  ],
+  "text": "Cell disruption  by   osm o tic  shock  62",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   50
+  ],
+  "text": "5.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   51
+  ],
+  "text": "Precipitation    65",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/L",
+  "depth": 4,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   52
+  ],
+  "text": "5.1",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   53
+  ],
+  "text": ".  In troduct i on     65",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   54
+  ],
+  "text": "5.2",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   55
+  ],
+  "text": ". Factors utilized for precipitation  66",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   56
+  ],
+  "text": "5.3",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   57
+  ],
+  "text": ". Precipitat i on usin g org a nic solvents  69",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   58
+  ],
+  "text": "5.4",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   59
+  ],
+  "text": ". Precipitat i on usin g anti -chaotropic salts  72",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   60
+  ],
+  "text": "5.5",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   61
+  ],
+  "text": ". Mechani sm  of precipitate form ation  74",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/P",
+  "depth": 7,
+  "mcids": [
+   62
+  ],
+  "text": "6. Centrifugat i on     79",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   63
+  ],
+  "text": "6",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   64
+  ],
+  "text": ".1.  In troduct i on      79",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/L",
+  "depth": 1,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   65
+  ],
+  "text": "6.2.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   66
+  ],
+  "text": "Lab o ratory  centrifu ge    80",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   67
+  ],
+  "text": "6.3.",
+  "alt": null
+ },
+ {
+  "page": 10,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   68
+  ],
+  "text": "Preparative centrifuge    83",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/L",
+  "depth": 1,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   0
+  ],
+  "text": "Contents  xiii",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   1
+  ],
+  "text": "6.4.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   2
+  ],
+  "text": "Ultracentrifugation    87",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/L",
+  "depth": 1,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   3
+  ],
+  "text": "7.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   4
+  ],
+  "text": "Extraction    89",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/L",
+  "depth": 4,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   5
+  ],
+  "text": "7.1.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   6
+  ],
+  "text": "In troduct i on     89",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   7
+  ],
+  "text": "7.2.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   8
+  ],
+  "text": "So lvent sy stem s    89",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   9
+  ],
+  "text": "7.3.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   10
+  ],
+  "text": "Th eor y  of  extraction    90",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   11
+  ],
+  "text": "7.4.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   12
+  ],
+  "text": "Aqueous  two-phase extraction  93",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   13
+  ],
+  "text": "7.5.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   14
+  ],
+  "text": "Batch ext r action    95",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   15
+  ],
+  "text": "7.6.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   16
+  ],
+  "text": "Si ngle-stage continuo us extraction using imm i scible solvents  95",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   17
+  ],
+  "text": "7.7.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   18,
+   19
+  ],
+  "text": "Batch ext r action using  par tially  m iscible solvents  102",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   20
+  ],
+  "text": "7.8.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   21,
+   22
+  ],
+  "text": "Cross-current continu ous extraction using imm i scible solvents    103",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   23
+  ],
+  "text": "7.9.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   24
+  ],
+  "text": "Staged c ounter-current extraction  104",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   25
+  ],
+  "text": "7.10.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   26
+  ],
+  "text": "Differential extraction    109",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   27
+  ],
+  "text": "7.11.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   28
+  ],
+  "text": "Supercritical fluid ex traction  113",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   29
+  ],
+  "text": "8.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   30
+  ],
+  "text": "Adsorptio n     121",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/L",
+  "depth": 4,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   31
+  ],
+  "text": "8.1",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   32
+  ],
+  "text": ".  In troduct i on     121",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   33
+  ],
+  "text": "8.2",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   34
+  ],
+  "text": ". Adsorbe n ts     122",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   35
+  ],
+  "text": "8.3",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   36
+  ],
+  "text": ". Separatio nme chanisms    123",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   37
+  ],
+  "text": "8.4",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   38
+  ],
+  "text": ". Adsorpt i on isotherm s    132",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   39
+  ],
+  "text": "8.5",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   40
+  ],
+  "text": ". Diffusional lim itation s  in adsorption processes  135",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   41
+  ],
+  "text": "8.6",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   42
+  ],
+  "text": ". Batch ad sorption     136",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   43
+  ],
+  "text": "8.7",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   44
+  ],
+  "text": ". Packed bed adsorption     140",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   45
+  ],
+  "text": "8.8",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   46
+  ],
+  "text": ". Other ty pes of adsorption devices  147",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/P",
+  "depth": 7,
+  "mcids": [
+   47
+  ],
+  "text": "9. Chrom a tograph y     151",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   48
+  ],
+  "text": "9",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   49
+  ],
+  "text": ".1.  In troduct i on     151",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   50
+  ],
+  "text": "10.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   51
+  ],
+  "text": "Filtration    181",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/L",
+  "depth": 1,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   52
+  ],
+  "text": "9.2.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   53
+  ],
+  "text": "Chr oma tograph y  sy ste m     152",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   54
+  ],
+  "text": "9.3.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   55
+  ],
+  "text": "Th eor y  of  chromatograph y     158",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   56
+  ],
+  "text": "9.4.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   57
+  ],
+  "text": "Sh ape and  y ield of  a chrom a tograp hic peak  167",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   58
+  ],
+  "text": "9.5.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   59
+  ],
+  "text": "Binar y  ch rom a tograp hy     173",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   60
+  ],
+  "text": "9.6.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   61
+  ],
+  "text": "Hy dr od ynam ic chro matograph y   176",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/L",
+  "depth": 1,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   62
+  ],
+  "text": "10.1.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   63
+  ],
+  "text": "Introd uc tion    181",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   64
+  ],
+  "text": "10.2.",
+  "alt": null
+ },
+ {
+  "page": 11,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   65
+  ],
+  "text": "Theor y   of filtration    181",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/L",
+  "depth": 1,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   0
+  ],
+  "text": "10.3.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   1
+  ],
+  "text": "Filter medium    183",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   2
+  ],
+  "text": "10.4.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   3
+  ],
+  "text": "Driving  force    183",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   4
+  ],
+  "text": "10.5.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   5
+  ],
+  "text": "Constant pressure cak e filtration  184",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   6
+  ],
+  "text": "10.6.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   7
+  ],
+  "text": "Constan t  rate cake filtration  190",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   8
+  ],
+  "text": "10.7.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   9
+  ],
+  "text": "Im provem e nt of filtration efficiency  191",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   10
+  ],
+  "text": "10.8.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   11
+  ],
+  "text": "Mode of  operation     192",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   12
+  ],
+  "text": "10.9.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   13
+  ],
+  "text": "Filtration equipm ent    194",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/L",
+  "depth": 1,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   14
+  ],
+  "text": "11.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   15
+  ],
+  "text": "Mem b ran e  based bioseparation    199",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/L",
+  "depth": 4,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   16
+  ],
+  "text": "11.1.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   17
+  ],
+  "text": "Introd uc tion    199",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   18
+  ],
+  "text": "11.2.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   19
+  ],
+  "text": "Classifi cation of membra ne processes  205",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   20
+  ],
+  "text": "11.3.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   21
+  ],
+  "text": "Mem b rane equipm en t    206",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   22
+  ],
+  "text": "11.4.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   23
+  ],
+  "text": "Ultrafiltration    211",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   24
+  ],
+  "text": "11.5.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   25
+  ],
+  "text": "Microfil tration    232",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   26
+  ],
+  "text": "11.6.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   27
+  ],
+  "text": "Dialy s is     235",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   28
+  ],
+  "text": "11.7.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   29
+  ],
+  "text": "Liqui d  mem bra ne processes  240",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 5,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 6,
+  "mcids": [
+   30
+  ],
+  "text": "11.8.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 6,
+  "mcids": [
+   31
+  ],
+  "text": "Mem b rane chro ma to graph y   242",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   32
+  ],
+  "text": "12.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   33
+  ],
+  "text": "Miscellaneous bioseparation processes  251",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/L",
+  "depth": 1,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   34
+  ],
+  "text": "12.1.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   35
+  ],
+  "text": "Introd uc tion    251",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   36
+  ],
+  "text": "12.2.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   37
+  ],
+  "text": "Electrophoresis    251",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   38
+  ],
+  "text": "12.3.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   39
+  ],
+  "text": "Affinit y  ultrafiltration    255",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LI",
+  "depth": 2,
+  "mcids": [],
+  "text": "",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/Lbl",
+  "depth": 3,
+  "mcids": [
+   40
+  ],
+  "text": "12.4.",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/LBody",
+  "depth": 3,
+  "mcids": [
+   41
+  ],
+  "text": "Field-fl ow fractionation     255",
+  "alt": null
+ },
+ {
+  "page": 12,
+  "tag": "/P",
+  "depth": 1,
+  "mcids": [
+   42
+  ],
+  "text": "Index     257",
+  "alt": null
+ }
+]

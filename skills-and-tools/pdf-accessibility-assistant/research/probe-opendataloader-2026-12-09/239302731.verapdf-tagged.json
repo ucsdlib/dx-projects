@@ -1,0 +1,247 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/research/probe-opendataloader-2026-12-09/239302731_tagged.pdf",
+  "size" : 12010358
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 102,
+    "failedRules" : 4,
+    "passedChecks" : 342050,
+    "failedChecks" : 27,
+    "tags" : [ "metadata", "syntax", "page", "font" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "5",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema",
+      "object" : "MainXMPPackage",
+      "test" : "containsPDFUAIdentification == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](312 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "The document metadata stream doesn't contain PDF/UA Identification Schema",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 10,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "syntax" ],
+      "description" : "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+      "object" : "CosDocument",
+      "test" : "DisplayDocTitle == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root",
+        "errorMessage" : "ViewerPreferences dictionary is not present in the document Catalog, or DisplayDocTitle key is set to false or is not present in the ViewerPreferences dictionary (ViewerPreferences = dictionary(size = 1), DisplayDocTitle = null)",
+        "errorArguments" : [ "dictionary(size = 1)", null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.21.7",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "font" ],
+      "description" : "The Font dictionary of all fonts shall define the map of all used character codes to Unicode values, either via a ToUnicode entry, or other mechanisms as defined in ISO 14289-1, 7.21.7",
+      "object" : "Glyph",
+      "test" : "toUnicode != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[6](291 0 obj PDPage)/contentStream[0](293 0 obj PDSemanticContentStream)/operators[9383]/usedGlyphs[0](XLRXDV+Harding-Regular3 XLRXDV+Harding-Regular3 31 0 2016142571 112 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.18.3",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 24,
+      "tags" : [ "page" ],
+      "description" : "Every page on which there is an annotation shall contain in its page dictionary the key Tabs, and its value shall be S",
+      "object" : "PDPage",
+      "test" : "containsAnnotations == false || Tabs == 'S'",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](1338 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](43 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](1339 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](492 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](30 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[5](1514 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[6](291 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[7](1336 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](1337 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[9](382 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[10](698 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](1234 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[12](1526 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[13](1527 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](1340 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[15](1539 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[16](462 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](810 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](1256 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[19](1341 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[20](1342 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[21](1552 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[22](188 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[23](486 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1796870357316,
+  "finish" : 1796870360194,
+  "difference" : 2878,
+  "duration" : "00:00:02.878"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796870357277,
+    "finish" : 1796870360210,
+    "difference" : 2933,
+    "duration" : "00:00:02.933"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "nonCompliantPdfaCount" : 1,
+    "compliantPdfaCount" : 0,
+    "successfulJobCount" : 1
+  }
+}}}

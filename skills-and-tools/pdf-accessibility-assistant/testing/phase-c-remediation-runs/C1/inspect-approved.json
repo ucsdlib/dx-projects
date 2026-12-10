@@ -1,0 +1,360 @@
+{
+  "file": "working-approved.pdf",
+  "pages": 30,
+  "title": "Lysine pyruvylation couples glycolytic flux to epigenetic regulation",
+  "producer": "pikepdf 10.18.4",
+  "creator": "Springer",
+  "lang": "en-US",
+  "marked": true,
+  "has_structtree": true,
+  "structure_meaningful": true,
+  "structure_tag_counts": {
+    "/Document": 1,
+    "/H1": 19,
+    "/?": 132,
+    "/P": 1827,
+    "/Link": 102,
+    "/Figure": 111,
+    "/Table": 266,
+    "/TR": 725,
+    "/TH": 534,
+    "/TD": 524,
+    "/Caption": 9,
+    "/L": 25,
+    "/LI": 59,
+    "/Lbl": 59,
+    "/H2": 16,
+    "/Art": 12,
+    "/LBody": 48,
+    "/H3": 30,
+    "/H4": 1,
+    "/Sect": 1
+  },
+  "structure_top_elements": [
+    {
+      "tag": "/Document",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/H1",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/H1",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Figure",
+      "alt": "image 1",
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Link",
+      "alt": "http://www.nature.com/natmetab",
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Table",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Table",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Table",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    }
+  ],
+  "has_acroform": true,
+  "encrypted": false,
+  "outline_entries": 2,
+  "pages_text": [
+    {
+      "page": 1,
+      "extractable_chars": 4171
+    },
+    {
+      "page": 2,
+      "extractable_chars": 4355
+    },
+    {
+      "page": 3,
+      "extractable_chars": 9023
+    },
+    {
+      "page": 4,
+      "extractable_chars": 3276
+    },
+    {
+      "page": 5,
+      "extractable_chars": 8811
+    },
+    {
+      "page": 6,
+      "extractable_chars": 3155
+    },
+    {
+      "page": 7,
+      "extractable_chars": 4394
+    },
+    {
+      "page": 8,
+      "extractable_chars": 7973
+    },
+    {
+      "page": 9,
+      "extractable_chars": 7952
+    },
+    {
+      "page": 10,
+      "extractable_chars": 8015
+    },
+    {
+      "page": 11,
+      "extractable_chars": 7585
+    },
+    {
+      "page": 12,
+      "extractable_chars": 6697
+    },
+    {
+      "page": 13,
+      "extractable_chars": 657
+    },
+    {
+      "page": 14,
+      "extractable_chars": 3333
+    },
+    {
+      "page": 15,
+      "extractable_chars": 539
+    },
+    {
+      "page": 16,
+      "extractable_chars": 1347
+    },
+    {
+      "page": 17,
+      "extractable_chars": 1505
+    },
+    {
+      "page": 18,
+      "extractable_chars": 1639
+    },
+    {
+      "page": 19,
+      "extractable_chars": 1771
+    },
+    {
+      "page": 20,
+      "extractable_chars": 1877
+    },
+    {
+      "page": 21,
+      "extractable_chars": 1460
+    },
+    {
+      "page": 22,
+      "extractable_chars": 338
+    },
+    {
+      "page": 23,
+      "extractable_chars": 960
+    },
+    {
+      "page": 24,
+      "extractable_chars": 410
+    },
+    {
+      "page": 25,
+      "extractable_chars": 0
+    },
+    {
+      "page": 26,
+      "extractable_chars": 0
+    },
+    {
+      "page": 27,
+      "extractable_chars": 3
+    },
+    {
+      "page": 28,
+      "extractable_chars": 3
+    },
+    {
+      "page": 29,
+      "extractable_chars": 0
+    },
+    {
+      "page": 30,
+      "extractable_chars": 0
+    }
+  ]
+}

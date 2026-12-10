@@ -1,0 +1,114 @@
+{
+  "file": "working-ocr_tagged.pdf",
+  "pages": 1,
+  "title": null,
+  "producer": "Tesseract 5.5.5",
+  "creator": null,
+  "lang": null,
+  "marked": true,
+  "has_structtree": true,
+  "structure_meaningful": true,
+  "structure_tag_counts": {
+    "/Document": 1,
+    "/Figure": 1,
+    "/H1": 2,
+    "/P": 11,
+    "/H2": 2
+  },
+  "structure_top_elements": [
+    {
+      "tag": "/Document",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/Figure",
+      "alt": "image 1",
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/H1",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/H2",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/H1",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/H2",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "795.63]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "795.63]}"
+    }
+  ],
+  "has_acroform": false,
+  "encrypted": false,
+  "outline_entries": 0,
+  "pages_text": [
+    {
+      "page": 1,
+      "extractable_chars": 928
+    }
+  ]
+}

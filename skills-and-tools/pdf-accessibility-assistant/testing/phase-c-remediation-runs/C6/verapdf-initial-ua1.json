@@ -1,0 +1,1022 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C6/working-copy.pdf",
+  "size" : 789083
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 97,
+    "failedRules" : 9,
+    "passedChecks" : 2693,
+    "failedChecks" : 660,
+    "tags" : [ "annotation", "artifact", "metadata", "alt-text", "syntax", "page", "structure" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.18.1",
+      "testNumber" : 2,
+      "status" : "failed",
+      "failedChecks" : 21,
+      "tags" : [ "annotation", "alt-text" ],
+      "description" : "An annotation (except Widget annotations or hidden annotations, or those having rectangle outside the crop-box) shall have either Contents key or an Alt entry in the enclosing structure element",
+      "object" : "PDAnnot",
+      "test" : "Subtype == 'Widget' || isOutsideCropBox == true || (F & 2) == 2 || (Contents != null && Contents != '') || (Alt != null && Alt != '')",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[0](151 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[1](152 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[2](154 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[3](155 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[4](157 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[5](158 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[6](160 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[7](161 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[8](163 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[9](165 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[10](166 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[0](9 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[1](12 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[2](15 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[3](18 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[4](21 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[5](24 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[6](27 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[7](30 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[8](33 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](92 0 obj PDPage)/annots[0](96 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 11,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "structure" ],
+      "description" : "The logical structure of the conforming file shall be described by a structure hierarchy rooted in the StructTreeRoot entry of the document catalog dictionary, as described in ISO 32000-1:2008, 14.7",
+      "object" : "PDDocument",
+      "test" : "containsStructTreeRoot == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]",
+        "errorMessage" : "StructTreeRoot entry is not present in the document catalog",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "6.2",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "syntax" ],
+      "description" : "The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true",
+      "object" : "CosDocument",
+      "test" : "Marked == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root",
+        "errorMessage" : "MarkInfo dictionary is not present in the document catalog, or Marked entry is set to false or is not present in the MarkInfo dictionary (MarkInfo = null, Marked = null)",
+        "errorArguments" : [ null, null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.18.5",
+      "testNumber" : 2,
+      "status" : "failed",
+      "failedChecks" : 21,
+      "tags" : [ "annotation", "alt-text", "structure" ],
+      "description" : "Links shall contain an alternate description via their Contents key as described in ISO 32000-1:2008, 14.9.3",
+      "object" : "PDLinkAnnot",
+      "test" : "(Contents != null && Contents != '') || isOutsideCropBox == true || (F & 2) == 2",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[0](151 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[1](152 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[2](154 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[3](155 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[4](157 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[5](158 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[6](160 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[7](161 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[8](163 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[9](165 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[10](166 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[0](9 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[1](12 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[2](15 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[3](18 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[4](21 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[5](24 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[6](27 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[7](30 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[8](33 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](92 0 obj PDPage)/annots[0](96 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.18.3",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 3,
+      "tags" : [ "page" ],
+      "description" : "Every page on which there is an annotation shall contain in its page dictionary the key Tabs, and its value shall be S",
+      "object" : "PDPage",
+      "test" : "containsAnnotations == false || Tabs == 'S'",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](92 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.18.5",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 21,
+      "tags" : [ "annotation" ],
+      "description" : "Links shall be tagged according to ISO 32000-1:2008, 14.8.4.4.2, Link Element",
+      "object" : "PDLinkAnnot",
+      "test" : "structParentStandardType == 'Link' || isOutsideCropBox == true || (F & 2) == 2",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[0](151 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[1](152 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[2](154 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[3](155 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[4](157 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[5](158 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[6](160 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[7](161 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[8](163 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[9](165 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/annots[10](166 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[0](9 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[1](12 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[2](15 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[3](18 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[4](21 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[5](24 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[6](27 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[7](30 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](3 0 obj PDPage)/annots[8](33 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](92 0 obj PDPage)/annots[0](96 0 obj PDLinkAnnot)",
+        "errorMessage" : "A Link annotation is an Artifact or is nested within null tag (standard type = null) instead of Link",
+        "errorArguments" : [ null, null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 10,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "syntax" ],
+      "description" : "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+      "object" : "CosDocument",
+      "test" : "DisplayDocTitle == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root",
+        "errorMessage" : "ViewerPreferences dictionary is not present in the document Catalog, or DisplayDocTitle key is set to false or is not present in the ViewerPreferences dictionary (ViewerPreferences = dictionary(size = 1), DisplayDocTitle = null)",
+        "errorArguments" : [ "dictionary(size = 1)", null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 3,
+      "status" : "failed",
+      "failedChecks" : 590,
+      "tags" : [ "artifact" ],
+      "description" : "Content shall be marked as Artifact or tagged as real content",
+      "object" : "SESimpleContentItem",
+      "test" : "isTaggedContent == true || parentsTags.contains('Artifact') == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[2]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[3]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[4]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[5]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[6]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[7]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[8]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[9]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[10]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[11]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[12]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[13]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[14]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[15]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[16]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[17]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[18]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[19]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[20]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[21]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[22]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[23]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[24]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[25]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[26]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[27]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[28]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[29]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[30]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[31]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[32]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[33]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[34]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[35]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[36]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[37]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[38]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[39]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[40]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[41]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[42]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[43]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[44]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[45]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[46]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[47]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[48]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[49]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[50]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[51]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[52]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[53]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[54]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[55]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[56]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[57]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[58]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[59]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[60]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[61]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[62]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[63]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[64]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[65]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[66]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[67]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[68]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[69]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[70]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[71]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[72]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[73]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[74]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[0]/contentItem[75]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[1]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[1]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[1]/contentItem[2]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[1]/contentItem[3]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[1]/contentItem[4]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[1]/contentItem[5]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[2]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[2]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[3]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[4]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[5]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[6]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[7]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[8]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[9]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[10]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[11]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[12]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[13]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[14]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[15]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](148 0 obj PDPage)/contentStream[0](182 0 obj PDSemanticContentStream)/content[3]/contentItem[16]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "5",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema",
+      "object" : "MainXMPPackage",
+      "test" : "containsPDFUAIdentification == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](53 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "The document metadata stream doesn't contain PDF/UA Identification Schema",
+        "errorArguments" : [ ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1796871066377,
+  "finish" : 1796871066667,
+  "difference" : 290,
+  "duration" : "00:00:00.290"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796871066346,
+    "finish" : 1796871066685,
+    "difference" : 339,
+    "duration" : "00:00:00.339"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "nonCompliantPdfaCount" : 1,
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "compliantPdfaCount" : 0,
+    "successfulJobCount" : 1
+  },
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false
+}}}

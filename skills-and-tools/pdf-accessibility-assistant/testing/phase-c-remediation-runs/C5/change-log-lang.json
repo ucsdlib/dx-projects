@@ -1,0 +1,16 @@
+{
+  "changes": [
+    {
+      "field": "/Lang",
+      "old": null,
+      "new": "en-GB"
+    }
+  ],
+  "verification": {
+    "title": "Obsessive\u2013compulsive disorder",
+    "lang": "en-GB",
+    "marked": true,
+    "structtree_intact": true
+  },
+  "original_untouched": "working-copy.pdf"
+}

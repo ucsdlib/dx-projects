@@ -1,0 +1,1790 @@
+[
+  {
+    "seq": 0,
+    "tag": "/Document",
+    "page": null,
+    "depth": 0,
+    "parent": "/Document",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 1,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      0
+    ],
+    "texts": [
+      "Post-translational modi˜ications"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 2,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 3,
+    "tag": "/Link",
+    "page": 1,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      1
+    ],
+    "texts": [
+      "https://doi.org/10.1038/s42255-026-01561-5"
+    ],
+    "alt": "https://doi.org/10.1038/s42255-026-01561-5"
+  },
+  {
+    "seq": 4,
+    "tag": "None",
+    "page": 1,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 5,
+    "tag": "/H1",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      2
+    ],
+    "texts": [
+      "Pyruvate leaves its mark on chromatin"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 6,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      3
+    ],
+    "texts": [
+      "Xin Li & Xiang David Li"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 7,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      4
+    ],
+    "texts": [
+      "Check for updates"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 8,
+    "tag": "/Figure",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [],
+    "texts": [],
+    "alt": "image 1"
+  },
+  {
+    "seq": 9,
+    "tag": "/Link",
+    "page": 1,
+    "depth": 2,
+    "parent": "/Figure",
+    "mcids": [
+      5
+    ],
+    "texts": [
+      ""
+    ],
+    "alt": "http://crossmark.crossref.org/dialog/?doi=10.1038/s42255-026-01561-5&domain=pdf"
+  },
+  {
+    "seq": 10,
+    "tag": "None",
+    "page": 1,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 11,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      6
+    ],
+    "texts": [
+      "Lysine pyruvylation, a newly discovered histone modi˜cation installed by HAT1 and p300 and removed by SIRT3, connects the glycolytic metabolite pyruvate to transcriptional regulation, shedding light on metabolismŒepigenetics crosstalk."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 12,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      7,
+      9,
+      11
+    ],
+    "texts": [
+      "marks on histone lysine residues has dramatically expanded our under-standing of how fluctuating metabolic states can reprogramme the epigenome under physiological and pathological conditions. Indeed, the intricate crosstalk between cellular metabolism and epigenetics has emerged as a compelling frontier in biology",
+      "Œ",
+      "."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 13,
+    "tag": "/Link",
+    "page": 1,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      8
+    ],
+    "texts": [
+      "3"
+    ],
+    "alt": "Annotation"
+  },
+  {
+    "seq": 14,
+    "tag": "None",
+    "page": 1,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 15,
+    "tag": "/Link",
+    "page": 1,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      10
+    ],
+    "texts": [
+      "7"
+    ],
+    "alt": "Annotation"
+  },
+  {
+    "seq": 16,
+    "tag": "None",
+    "page": 1,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 17,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "texts": [
+      "Pyruvate is arguably a central metabolic hub that links cytosolic glycolysis and mitochondrial oxidative metabolism. It can be reduced to lactate when mitochondrial oxidation is limited (for example, in hypoxia), serving as a metabolic shunt that regenerates nicotinamide adenine dinucleotide (NAD+) to sustain glycolytic adenosine triphos-phate (ATP) production. Altered pyruvate utilization and enhanced lactate formation are, therefore, characteristic features of metaboli-cally reprogrammed cells, as most classically exemplified by aerobic glycolysis in tumours, known as the Warburg effect",
+      ". Pioneering studies have established that the lactate-derived modification of histones (that is, lysine lactylation; Kla) results in a bona fide epigenetic mark regulat-ing gene expression",
+      ". Despite being the immediate precursor of lactate, whether pyruvate can similarly give rise to histone modifications and thus participate in epigenetic regulation has remained elusive. In the current issue of Nature Metabolism, Song et al. fill this research gap by systematically defining histone lysine pyruvylation (Kpy), from the identification of the histone mark to the delineation of its regulatory machinery and its role in transcriptional control",
+      "(Fig.",
+      ")."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 18,
+    "tag": "/Link",
+    "page": 1,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      13
+    ],
+    "texts": [
+      "8"
+    ],
+    "alt": "Annotation"
+  },
+  {
+    "seq": 19,
+    "tag": "None",
+    "page": 1,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 20,
+    "tag": "/Link",
+    "page": 1,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      15
+    ],
+    "texts": [
+      "9"
+    ],
+    "alt": "Annotation"
+  },
+  {
+    "seq": 21,
+    "tag": "None",
+    "page": 1,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 22,
+    "tag": "/Link",
+    "page": 1,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      17
+    ],
+    "texts": [
+      "10"
+    ],
+    "alt": "Annotation"
+  },
+  {
+    "seq": 23,
+    "tag": "None",
+    "page": 1,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 24,
+    "tag": "/Link",
+    "page": 1,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      19
+    ],
+    "texts": [
+      "1"
+    ],
+    "alt": "Annotation"
+  },
+  {
+    "seq": 25,
+    "tag": "None",
+    "page": 1,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 26,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      21,
+      23,
+      25
+    ],
+    "texts": [
+      "Histone post-translational modifications (for example, methylation and acetylation) constitute a fundamental mechanism of epigenetic regulation",
+      ". Most of the histone post-translational modifications are dynamically orchestrated by dedicated enzymes known as writers and erasers",
+      ". The catalytic activities of these histone-modifying enzymes highly depend on cellular metabolites acting as essential cofactors. For example, S-adenosylmethionine is the universal methyl donor used by methyltransferases, whereas histone acyltransferases use various acyl coenzyme A (CoA) molecules to deposit cognate acylation marks. By modulating the dynamics of histone post-translational modifications, cellular metabolism intimately coordinates the functional outcomes of the genome without altering its underlying DNA sequence. In the past decade, the continuous documentation of novel short-chain acylation"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 27,
+    "tag": "/Link",
+    "page": 1,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      22
+    ],
+    "texts": [
+      "1"
+    ],
+    "alt": "Annotation"
+  },
+  {
+    "seq": 28,
+    "tag": "None",
+    "page": 1,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 29,
+    "tag": "/Link",
+    "page": 1,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      24
+    ],
+    "texts": [
+      "2"
+    ],
+    "alt": "Annotation"
+  },
+  {
+    "seq": 30,
+    "tag": "None",
+    "page": 1,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 31,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      26
+    ],
+    "texts": [
+      "O"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 32,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      27,
+      28
+    ],
+    "texts": [
+      "\u0005˘\u0012˙ˆ˙˚",
+      "\u0006˛˝˚ˇ˛ˆ"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 33,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      29
+    ],
+    "texts": [
+      "HN"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 34,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      30
+    ],
+    "texts": [
+      "O"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 35,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      31
+    ],
+    "texts": [
+      "’"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 36,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      32
+    ],
+    "texts": [
+      "\u0004˘ˆ\u0017\u0003ˇ\u0002\b˘\u0015˛\u0014˘˚\u0013\u0012\u0017˙\u0003"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 37,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      33
+    ],
+    "texts": [
+      "NH"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 38,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      34
+    ],
+    "texts": [
+      "˜˚˛˝˙ˆˇ"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 39,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      35
+    ],
+    "texts": [
+      "O"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 40,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      36
+    ],
+    "texts": [
+      "\u0011\u0010\u000f\u000e"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 41,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      37
+    ],
+    "texts": [
+      "˜ˇ\u0003ˇˇ\u0001\b\u0015ˇˆˆ\u0017˙\u0003"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 42,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      38
+    ],
+    "texts": [
+      "˜˚˘˝˙˚˘ˆ\u0017ˆ"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 43,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      39
+    ],
+    "texts": [
+      "\u000e\n\t\b\r\u0007\u0007"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 44,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      40,
+      41
+    ],
+    "texts": [
+      "\u0011†˙\u0015\u0012�˝†\u0013\u0017\u0003\u0013˝˘˚�\u0005˙",
+      "˚\u0017“\u0013ˆˇˆ‘"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 45,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      42
+    ],
+    "texts": [
+      "O"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 46,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      43
+    ],
+    "texts": [
+      "O"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 47,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      44
+    ],
+    "texts": [
+      "OH"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 48,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      45
+    ],
+    "texts": [
+      "S"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 49,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      46
+    ],
+    "texts": [
+      "\u0016˘\u0015˛\u0014\u0013\u0012ˇ"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 50,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      47
+    ],
+    "texts": [
+      "CoA"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 51,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      48
+    ],
+    "texts": [
+      "O"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 52,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      49
+    ],
+    "texts": [
+      "O"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 53,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      50
+    ],
+    "texts": [
+      "\u000e\n\t\b\r\u0007\u0007\u0016˘\u0015˛\u0014˘˚�\u0005˙"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 54,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      51
+    ],
+    "texts": [
+      "Fig. 1 | Kpy is a newly identified histone post-translational modification."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 55,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      52
+    ],
+    "texts": [
+      "Pyruvate, the product of cytosolic glycolysis, can be converted into pyruvyl-CoA by cellular short-chain acyl-CoA ligases that are yet to be identified. The acyltransferases HAT1 and p300 utilize pyruvyl-CoA as the acyl donor to install"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 56,
+    "tag": "/P",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      53
+    ],
+    "texts": [
+      "pyruvylation marks at histone lysine residues, whereas the deacylase SIRT3 is responsible for the removal of Kpy. This novel epigenetic modification has been found to participate in the regulation of transcriptional programs."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 57,
+    "tag": "/Link",
+    "page": 1,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [],
+    "texts": [],
+    "alt": "http://www.nature.com/natmetab"
+  },
+  {
+    "seq": 58,
+    "tag": "None",
+    "page": 1,
+    "depth": 2,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 59,
+    "tag": "/P",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      0
+    ],
+    "texts": [
+      "Using high-performance liquid chromatographyŒtandem mass spectrometry to analyse tryptic peptide mixtures derived from extracted histones, Song et al. pinpointed a +70.0049-Da mass shift at histone H3 lysine 23 (H3K23), indicative of a pyruvyl moiety. A synthetic H3K23py reference peptide exhibited chromatographic retention and mass spectrometric fragmentation patterns identical to those of the in vivo-derived counterpart. Such an observation firmly validated that the mass shift indeed arose from the addition of a pyru-vyl moiety to the lysine ˚-amino group; in other words, it unequivocally demonstrated the endogenous existence of histone Kpy. This result was further consolidated by the detection of additional Kpy sites across the N-terminal tails of core histones beyond H3K23. The Kpy marks showed stoichiometries that were generally lower than those of the corresponding lysine acetylation (Kac) marks, yet higher than those of the Kla marks."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 60,
+    "tag": "/P",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      1,
+      2
+    ],
+    "texts": [
+      "To facilitate broader biological investigations, the team devel-oped a highly specific pan-Kpy antibody, the application of which suggested that histone Kpy is an evolutionarily conserved modifica-tion spanning from bacteria to humans. They also provided multiple lines of evidence that histone Kpy levels were sensitive to changes in the intracellular pyruvate pool. Specifically, by using various chemical probes to perturb related metabolic pathways, Song et al. showed that histone Kpy levels fluctuated in tandem with pyruvate availability Š",
+      "diminishing on the blockade of pyruvate formation and accumulat-ing on the attenuation of pyruvate consumption. This tight coupling was further highlighted by the detection of enhanced histone Kpy deposition under pathophysiological conditions known to upregulate glycolysis (thereby favouring pyruvate formation), such as hypoxia and growth factor stimulation."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 61,
+    "tag": "/P",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      3,
+      5,
+      7
+    ],
+    "texts": [
+      "Building on the previous knowledge that classical Kac-regulating enzymes may also be active towards non-acetyl short-chain acylations",
+      ",",
+      ", Song et al. next asked whether this holds true for his-tone Kpy. By manipulating the activities and/or expression levels of known Kac writers and erasers, they revealed that the histone acetyl-transferases HAT1 and p300 functioned as the principal Kpy writers, whereas the NAD+-dependent deacetylase SIRT3 acted as the primary Kpy eraser. Kinetics analysis using purified recombinant proteins showed that these enzymes processed Kpy-related substrates with parameters comparable to those of Kac. Of particular interest, a pre-requisite for acyltransferase-mediated pyruvylation is the availability of its cognate acyl donor, namely pyruvyl-CoA. As a highly noteworthy finding, the authors successfully detected endogenous pyruvyl-CoA, a metabolite that has rarely been described previously, in mamma-lian cells. Striking a rather measured tone, the authors speculate that this underappreciated cofactor might be generated through the pro-miscuous catalysis of certain cellular short-chain acyl-CoA ligases. Although the exact biogenesis pathways await further confirmation, this tentative model did outline a plausible biochemical route linking the pyruvate pool to histone Kpy in a well-controlled manner mediated by certain acyltransferases."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 62,
+    "tag": "/Link",
+    "page": 2,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      4
+    ],
+    "texts": [
+      "11"
+    ],
+    "alt": "Annotation"
+  },
+  {
+    "seq": 63,
+    "tag": "None",
+    "page": 2,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 64,
+    "tag": "/Link",
+    "page": 2,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      6
+    ],
+    "texts": [
+      "12"
+    ],
+    "alt": "Annotation"
+  },
+  {
+    "seq": 65,
+    "tag": "None",
+    "page": 2,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 66,
+    "tag": "/P",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      8
+    ],
+    "texts": [
+      "By integrating the readouts of the pan-Kpy antibody-enabled cleavage under targets and tagmentation (CUT&Tag) sequencing and RNA sequencing in HEK 293T cells, Song et al. illustrated that histone Kpy was densely enriched at promoter regions near the transcription start sites of active genes. Upon pyruvate depletion induced by glyco-lytic inhibition, the loss of histone Kpy at these promoters occurred in concordance with the transcriptional downregulation of associated genes. These results implicated histone Kpy as an epigenetic mark for active transcription. Considering that broad perturbation of glycolysis"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 67,
+    "tag": "/P",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      9
+    ],
+    "texts": [
+      "would simultaneously lower the intracellular levels of pyruvate and lactate, the authors used oxamate treatment to manipulate these two closely related metabolites in opposite directions, thereby functionally uncoupling histone Kpy from Kla. Through this approach, they identi-fied specific gene subsets whose activation was driven predominantly by histone Kpy but was less dependent on histone Kla (or Kac), under-scoring a distinct role of histone Kpy in transcriptional regulation."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 68,
+    "tag": "/P",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      10,
+      12
+    ],
+    "texts": [
+      "By identifying Kpy as a novel histone epigenetic mark, Song et al. expand the functional scope of pyruvate beyond its conventional meta-bolic roles. As this new frontier takes shape, it poses exciting questions and new challenges for the field. For instance, the possible effects of histone Kpy on nucleosome stability or even higher-order chromatin organization, and whether epigenetic reader domains that specifi-cally or promiscuously recognize this mark among other short-chain acylations exist. We would like to further point out that the field faces a saturation point: an increasing number of distinct lysine acylation types have been reported, yet most of them are frequently governed or recognized by the same machinery that controls or reads Kac. Conse-quently, simply reporting another acyl mark is becoming less impact-ful unless it illuminates new enzymology, signalling principles, or pathophysiological functions. In their study, Song et al. make such an effort by coupling glycolytic pyruvate availability to the fluctuation of histone Kpy and its downstream effect on transcriptional programs. Of note, the authors also identified a collection of non-histone Kpy sites, aligning well with a recent independent study reporting that the pyru-vylation of STAT1 suppresses type I interferon signalling and antiviral immunity",
+      ". More importantly, Song et al. detected consistently higher global Kpy levels in tumour tissues than in matched adjacent normal tissues from patients with oesophageal squamous cell carcinoma. Together, these observations demonstrate protein pyruvylation as a widespread and versatile post-translational modification affecting diverse biological processes. They also highlight the need to study Kpy in different biological models, particularly those related to disease, to better define its functions and pathological relevance. In the longer term, such endeavours will probably offer new therapeutic vulner-abilities in human diseases associated with malfunctions of Kpy by targeting the proteins responsible for the writing, erasing and reading of this mark."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 69,
+    "tag": "/Link",
+    "page": 2,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      11
+    ],
+    "texts": [
+      "13"
+    ],
+    "alt": "Annotation"
+  },
+  {
+    "seq": 70,
+    "tag": "None",
+    "page": 2,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 71,
+    "tag": "/P",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "texts": [
+      "Xin Li˚",
+      "1",
+      "& Xiang David Li˚",
+      "2"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 72,
+    "tag": "/Link",
+    "page": 2,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [],
+    "texts": [],
+    "alt": "http://orcid.org/0000-0001-9698-1883"
+  },
+  {
+    "seq": 73,
+    "tag": "None",
+    "page": 2,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 74,
+    "tag": "/Link",
+    "page": 2,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [],
+    "texts": [],
+    "alt": "http://orcid.org/0000-0002-2797-4134"
+  },
+  {
+    "seq": 75,
+    "tag": "None",
+    "page": 2,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 76,
+    "tag": "/P",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      17
+    ],
+    "texts": [
+      "1Institute of Chemical Biology, Shenzhen Bay Laboratory, Shenzhen, China. 2Department of Chemistry, State Key Laboratory of Synthetic Chemistry, Hong Kong SAR, China."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 77,
+    "tag": "/P",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      18,
+      20
+    ],
+    "texts": [
+      "˜e-mail:",
+      ";"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 78,
+    "tag": "/Link",
+    "page": 2,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      19
+    ],
+    "texts": [
+      "lixin@szbl.ac.cn"
+    ],
+    "alt": "mailto:lixin@szbl.ac.cn"
+  },
+  {
+    "seq": 79,
+    "tag": "None",
+    "page": 2,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 80,
+    "tag": "/Link",
+    "page": 2,
+    "depth": 2,
+    "parent": "/P",
+    "mcids": [
+      21
+    ],
+    "texts": [
+      "xiangli@hku.hk"
+    ],
+    "alt": "mailto:xiangli@hku.hk"
+  },
+  {
+    "seq": 81,
+    "tag": "None",
+    "page": 2,
+    "depth": 3,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 82,
+    "tag": "/P",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      22
+    ],
+    "texts": [
+      "Published online: 3 July 2026"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 83,
+    "tag": "/P",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      23
+    ],
+    "texts": [
+      "References"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 84,
+    "tag": "/L",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 85,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 86,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      24
+    ],
+    "texts": [
+      "1."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 87,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      25,
+      26
+    ],
+    "texts": [
+      "Kouzarides, T. Cell",
+      "128, 693Œ705 (2007)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 88,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 89,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      27
+    ],
+    "texts": [
+      "2."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 90,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      28,
+      29
+    ],
+    "texts": [
+      "Kouzarides, T. Cell",
+      "131, 822 (2007)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 91,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 92,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      30
+    ],
+    "texts": [
+      "3."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 93,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      31,
+      32
+    ],
+    "texts": [
+      "Lu, C. & Thompson, C. B. Cell Metab.",
+      "16, 9Œ17 (2012)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 94,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 95,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      33
+    ],
+    "texts": [
+      "4."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 96,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      34,
+      35,
+      36
+    ],
+    "texts": [
+      "Sabari, B. R., Zhang, D., Allis, C. D. & Zhao, Y. Nat. Rev. Mol. Cell Biol.",
+      "18,",
+      "90Œ101 (2017)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 97,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 98,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      37
+    ],
+    "texts": [
+      "5."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 99,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      38,
+      39,
+      40
+    ],
+    "texts": [
+      "Li, X., Egervari, G., Wang, Y., Berger, S. L. & Lu, Z. Nat. Rev. Mol. Cell Biol.",
+      "19,",
+      "563Œ578 (2018)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 100,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 101,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      41
+    ],
+    "texts": [
+      "6."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 102,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      42,
+      43
+    ],
+    "texts": [
+      "Dai, Z., Ramesh, V. & Locasale, J. W. Nat. Rev. Genet.",
+      "21, 737Œ753 (2020)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 103,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 104,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      44
+    ],
+    "texts": [
+      "7."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 105,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      45,
+      46
+    ],
+    "texts": [
+      "Diehl, K. L. & Muir, T. W. Nat. Chem. Biol.",
+      "16, 620Œ629 (2020)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 106,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 107,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      47
+    ],
+    "texts": [
+      "8."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 108,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      48,
+      49
+    ],
+    "texts": [
+      "Vander Heiden, M. G., Cantley, L. C. & Thompson, C. B. Science",
+      "324, 1029Œ1033 (2009)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 109,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 110,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      50
+    ],
+    "texts": [
+      "9."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 111,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      51,
+      52
+    ],
+    "texts": [
+      "Zhang, D. et al. Nature",
+      "574, 575Œ580 (2019)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 112,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 113,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      53
+    ],
+    "texts": [
+      "10."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 114,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      54,
+      56
+    ],
+    "texts": [
+      "Song, X. et al. Nat. Metab.",
+      "(2026)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 115,
+    "tag": "/Link",
+    "page": 2,
+    "depth": 4,
+    "parent": "/LBody",
+    "mcids": [
+      55
+    ],
+    "texts": [
+      "https://doi.org/10.1038/s42255-026-01556-2"
+    ],
+    "alt": "https://doi.org/10.1038/s42255-026-01556-2"
+  },
+  {
+    "seq": 116,
+    "tag": "None",
+    "page": 2,
+    "depth": 5,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 117,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 118,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      57
+    ],
+    "texts": [
+      "11."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 119,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      58,
+      59
+    ],
+    "texts": [
+      "Zhao, S., Zhang, X. & Li, H. Curr. Opin. Struct. Biol.",
+      "53, 169Œ177 (2018)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 120,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 121,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      60
+    ],
+    "texts": [
+      "12."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 122,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      61,
+      62
+    ],
+    "texts": [
+      "Wang, M. & Lin, H. Annu. Rev. Biochem.",
+      "90, 245Œ285 (2021)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 123,
+    "tag": "/LI",
+    "page": 2,
+    "depth": 2,
+    "parent": "/L",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 124,
+    "tag": "/Lbl",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      63
+    ],
+    "texts": [
+      "13."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 125,
+    "tag": "/LBody",
+    "page": 2,
+    "depth": 3,
+    "parent": "/LI",
+    "mcids": [
+      64,
+      65
+    ],
+    "texts": [
+      "Zuo, Y. et al. Cell",
+      "189, 1975Œ1989.e19 (2026)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 126,
+    "tag": "/Link",
+    "page": 2,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [],
+    "texts": [],
+    "alt": "http://www.nature.com/natmetab"
+  },
+  {
+    "seq": 127,
+    "tag": "None",
+    "page": 2,
+    "depth": 2,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  },
+  {
+    "seq": 128,
+    "tag": "/H2",
+    "page": 3,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      0
+    ],
+    "texts": [
+      "Acknowledgements"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 129,
+    "tag": "/P",
+    "page": 3,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      1,
+      2
+    ],
+    "texts": [
+      "We acknowledge the support from the National Natural Science Foundation of China (22425702 to X.D.L. and 22577080 to X.L.). X.L. thanks the Shenzhen Science and Technology Program (QNXMB20250701094331043), the Guangdong Pearl River Funding (2023QN10C205), the National Key R&D Program of China (2022YFA1304800) and the",
+      "Natural Science Foundation of Guangdong Province (2026A1515011296). X.D.L. thanks the"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 130,
+    "tag": "/P",
+    "page": 3,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      3,
+      4
+    ],
+    "texts": [
+      "Hong Kong Research Grants Council Collaborative Research Fund (CRF C7088-25G,",
+      "C6053-25G and C7035-23G to X.D.L.) and the General Research Fund (GRF 17107123, 17302524, 17102124, 17104923 and 17311025 to X.D.L.)."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 131,
+    "tag": "/H2",
+    "page": 3,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      5
+    ],
+    "texts": [
+      "Competing interests"
+    ],
+    "alt": null
+  },
+  {
+    "seq": 132,
+    "tag": "/P",
+    "page": 3,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [
+      6
+    ],
+    "texts": [
+      "The authors declare no competing interests."
+    ],
+    "alt": null
+  },
+  {
+    "seq": 133,
+    "tag": "/Link",
+    "page": 3,
+    "depth": 1,
+    "parent": "/Document",
+    "mcids": [],
+    "texts": [],
+    "alt": "http://www.nature.com/natmetab"
+  },
+  {
+    "seq": 134,
+    "tag": "None",
+    "page": 3,
+    "depth": 2,
+    "parent": "/Link",
+    "mcids": [],
+    "texts": [],
+    "alt": null
+  }
+]

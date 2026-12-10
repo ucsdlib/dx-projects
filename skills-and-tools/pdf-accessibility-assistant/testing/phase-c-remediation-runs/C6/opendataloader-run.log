@@ -1,0 +1,22 @@
+Dec 09, 2026 6:51:34 PM org.opendataloader.pdf.processors.DocumentProcessor preprocessing
+INFO: File name: /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C6/working-copy.pdf
+Dec 09, 2026 6:51:35 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Number of pages: 3
+Dec 09, 2026 6:51:35 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Author: Xin Li
+Dec 09, 2026 6:51:35 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Title: Pyruvate leaves its mark on chromatin
+Dec 09, 2026 6:51:35 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Creation date: D:20260718104059+05'30'
+Dec 09, 2026 6:51:35 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Modification date: D:20260718104135+05'30'
+Dec 09, 2026 6:51:35 PM org.opendataloader.pdf.processors.DocumentProcessor processDocument
+INFO: Processing 3 pages with 1 threads
+Dec 09, 2026 6:51:35 PM org.opendataloader.pdf.processors.ContentFilterProcessor processBackgrounds
+WARNING: Detected background on page 2
+Dec 09, 2026 6:51:35 PM org.opendataloader.pdf.processors.ContentFilterProcessor processBackgrounds
+WARNING: Detected background on page 3
+Dec 09, 2026 6:51:35 PM org.opendataloader.pdf.processors.ContentFilterProcessor processBackgrounds
+WARNING: Detected background on page 1
+Dec 09, 2026 6:51:35 PM org.opendataloader.pdf.processors.AutoTaggingProcessor createTaggedPDF
+INFO: Created /Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C6/opendataloader-output/working-copy_tagged.pdf

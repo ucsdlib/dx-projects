@@ -1,0 +1,1398 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C5/working-copy.pdf",
+  "size" : 533413
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 99,
+    "failedRules" : 7,
+    "passedChecks" : 1607,
+    "failedChecks" : 3274,
+    "tags" : [ "artifact", "metadata", "figure", "alt-text", "syntax", "text", "lang", "structure", "font" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 3,
+      "status" : "failed",
+      "failedChecks" : 3004,
+      "tags" : [ "artifact" ],
+      "description" : "Content shall be marked as Artifact or tagged as real content",
+      "object" : "SESimpleContentItem",
+      "test" : "isTaggedContent == true || parentsTags.contains('Artifact') == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[0]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[1]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[3]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[4]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[5]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[6]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[7]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[8]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[9]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[10]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[11]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[12]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[13]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[14]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[15]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[16]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[17]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[18]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[19]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[20]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[21]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[22]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[23]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[24]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[25]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[26]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[27]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[28]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[29]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[30]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[31]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[32]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[33]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[34]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[35]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[36]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[37]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[38]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[39]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[40]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[41]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[42]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[43]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[44]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[45]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[46]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[47]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[48]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[49]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[50]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[51]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[52]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[53]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[54]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[55]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[56]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[57]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[58]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[59]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[60]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[61]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[62]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[63]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[64]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[65]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[66]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[67]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[68]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[69]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[70]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[71]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[72]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[73]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[74]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[75]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[76]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[77]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[78]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[79]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[80]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[81]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[82]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[83]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[84]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[85]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[86]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[87]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[88]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[89]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[90]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[91]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[92]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[93]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[94]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[95]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[96]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[97]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[98]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[99]",
+        "errorMessage" : "Content is neither marked as Artifact nor tagged as real content",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 10,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "syntax" ],
+      "description" : "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+      "object" : "CosDocument",
+      "test" : "DisplayDocTitle == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root",
+        "errorMessage" : "ViewerPreferences dictionary is not present in the document Catalog, or DisplayDocTitle key is set to false or is not present in the ViewerPreferences dictionary (ViewerPreferences = dictionary(size = 1), DisplayDocTitle = null)",
+        "errorArguments" : [ "dictionary(size = 1)", null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.21.7",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 42,
+      "tags" : [ "font" ],
+      "description" : "The Font dictionary of all fonts shall define the map of all used character codes to Unicode values, either via a ToUnicode entry, or other mechanisms as defined in ISO 14289-1, 7.21.7",
+      "object" : "Glyph",
+      "test" : "toUnicode != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[1](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 71 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[3](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 72 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[5](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 84 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[7](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 124 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[8](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 10 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[9](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 69 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[11](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 79 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[12](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 82 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[13](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 87 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[14](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 78 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[16](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 75 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[17](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 81 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[18](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 80 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[19](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 85 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[20](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 11 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31086]/usedGlyphs[21](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 16 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31193]/usedGlyphs[0](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 72 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31193]/usedGlyphs[4](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 74 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31193]/usedGlyphs[5](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 71 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31193]/usedGlyphs[6](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 84 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31193]/usedGlyphs[7](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 124 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31193]/usedGlyphs[8](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 85 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31193]/usedGlyphs[9](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 86 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31193]/usedGlyphs[10](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 87 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31193]/usedGlyphs[11](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 70 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31193]/usedGlyphs[12](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 91 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31193]/usedGlyphs[13](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 16 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31279]/usedGlyphs[0](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 81 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31279]/usedGlyphs[2](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 124 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31279]/usedGlyphs[3](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 78 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31279]/usedGlyphs[4](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 75 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31279]/usedGlyphs[5](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 72 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31279]/usedGlyphs[6](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 71 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[31279]/usedGlyphs[7](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 16 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[32429]/usedGlyphs[5](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 69 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[32429]/usedGlyphs[6](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 81 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[32429]/usedGlyphs[7](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 79 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[32429]/usedGlyphs[8](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 82 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[32429]/usedGlyphs[10](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 78 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[32429]/usedGlyphs[12](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 75 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[32429]/usedGlyphs[13](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 88 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/operators[32429]/usedGlyphs[15](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 2 0  2 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.2",
+      "testNumber" : 34,
+      "status" : "failed",
+      "failedChecks" : 220,
+      "tags" : [ "text", "lang" ],
+      "description" : "Natural language for text in page content shall be determined",
+      "object" : "SETextItem",
+      "test" : "gContainsCatalogLang == true || Lang != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2589]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2590]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2591]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2592]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2593]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2594]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2595]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2596]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2597]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2598]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2599]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2600]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2601]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2602]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2603]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2604]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2605]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2606]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2607]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2608]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2609]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2610]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2611]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2612]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2613]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2614]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2615]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2616]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2617]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2618]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2619]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2620]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2621]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2622]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2623]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2624]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2625]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2626]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2627]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2628]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2629]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2630]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2631]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2632]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2633]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2634]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2635]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2636]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2637]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2638]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2639]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2640]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2641]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2642]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2643]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2644]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2645]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2646]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2647]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2648]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2649]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2650]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2651]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2652]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2653]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2654]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2655]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2657]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2706]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2707]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2731]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2732]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2733]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2734]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2735]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2736]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2737]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2738]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2739]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2740]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2741]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2742]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2743]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2744]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2745]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2746]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2747]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2748]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2749]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2750]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2751]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2752]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2753]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2754]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2755]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2756]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2757]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2758]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2759]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](44 0 obj PDPage)/contentStream[0]/content[0]/contentItem[2760]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "5",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema",
+      "object" : "MainXMPPackage",
+      "test" : "containsPDFUAIdentification == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](2 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "The document metadata stream doesn't contain PDF/UA Identification Schema",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.2",
+      "testNumber" : 33,
+      "status" : "failed",
+      "failedChecks" : 2,
+      "tags" : [ "metadata", "lang" ],
+      "description" : "Natural language for document metadata shall be determined",
+      "object" : "XMPLangAlt",
+      "test" : "xDefault == false || gContainsCatalogLang == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/indirectObjects[2](91 0)/directObject[0]/metadata[0](95 0 obj PDMetadata)/XMPPackage[0]/Properties[1](http://purl.org/dc/elements/1.1/ - dc:title)",
+        "errorMessage" : "Natural language for document metadata cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](2 0 obj PDMetadata)/XMPPackage[0]/Properties[4](http://purl.org/dc/elements/1.1/ - dc:description)",
+        "errorMessage" : "Natural language for document metadata cannot be determined",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.3",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 4,
+      "tags" : [ "figure", "alt-text", "structure" ],
+      "description" : "Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323",
+      "object" : "SEFigure",
+      "test" : "(Alt != null && Alt != '') || ActualText != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](7 0 obj PDStructTreeRoot)/K[0](9 0 obj SEDocument Document)/K[0](12 0 obj SEArt Article)/K[0](16 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](7 0 obj PDStructTreeRoot)/K[0](9 0 obj SEDocument Document)/K[0](12 0 obj SEArt Article)/K[1](17 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](7 0 obj PDStructTreeRoot)/K[0](9 0 obj SEDocument Document)/K[0](12 0 obj SEArt Article)/K[2](18 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](7 0 obj PDStructTreeRoot)/K[0](9 0 obj SEDocument Document)/K[0](12 0 obj SEArt Article)/K[22](40 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1796873909498,
+  "finish" : 1796873909856,
+  "difference" : 358,
+  "duration" : "00:00:00.358"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796873909471,
+    "finish" : 1796873909874,
+    "difference" : 403,
+    "duration" : "00:00:00.403"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "nonCompliantPdfaCount" : 1,
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "compliantPdfaCount" : 0,
+    "successfulJobCount" : 1
+  },
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false
+}}}

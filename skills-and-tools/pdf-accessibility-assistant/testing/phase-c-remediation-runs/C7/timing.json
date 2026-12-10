@@ -1,0 +1,19 @@
+{
+  "analysis_to_manifest": {
+    "start_epoch": 1796874894,
+    "end_epoch": 1796874974,
+    "wall_clock_seconds": 80
+  },
+  "review_and_decisions": {
+    "start_epoch": 1796874974,
+    "end_epoch": 1796874977,
+    "wall_clock_seconds": 3
+  },
+  "apply_and_verify": {
+    "start_epoch": 1796874977,
+    "end_epoch": 1796875020,
+    "wall_clock_seconds": 43
+  },
+  "timing_basis": "File-system timestamps of the primary artifacts marking each segment boundary.",
+  "timezone": "America/Los_Angeles"
+}

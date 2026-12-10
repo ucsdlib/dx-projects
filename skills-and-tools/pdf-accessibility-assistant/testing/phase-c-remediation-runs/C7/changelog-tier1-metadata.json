@@ -1,0 +1,21 @@
+{
+  "changes": [
+    {
+      "field": "/Title",
+      "old": null,
+      "new": "HIMNOS Y CANCIONES"
+    },
+    {
+      "field": "/Lang",
+      "old": null,
+      "new": "es"
+    }
+  ],
+  "verification": {
+    "title": "HIMNOS Y CANCIONES",
+    "lang": "es",
+    "marked": null,
+    "structtree_intact": false
+  },
+  "original_untouched": "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/testing/phase-c-remediation-runs/C7/bb77264071_1-working.pdf"
+}
