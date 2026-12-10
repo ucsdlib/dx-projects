@@ -130,6 +130,8 @@ Corpus: five representative article PDFs from open-access sources - one publishe
 2. Unit-level: analysis functions against the evaluation corpus; manifest generation; change-log completeness.
 3. Skill-level: fresh-session tests via the `skill-testing-protocol` skill, covering the four use cases in section 4 and the no-invention rule (prompt the skill with an ungrounded image and verify it asks rather than invents).
 4. Human participant test: one or more Library staff run the skill on a real collection PDF; measure review-manifest usefulness and time-to-review versus manual Acrobat remediation.
+5. Manual user test 1 (2026-12-10, recorded in `testing/manual-testing/`): Doug ran the full remediation cycle on a 3-page Springer article. Three exchanges; roughly 8 seconds of total tool time; PDF/UA-1 passed with 0 failed checks after remediation. Findings feed the round-2 requirements in section 14.
+6. Manual test template update: from test 2 onward, record wall-clock time per exchange and human review time per decision round, so UX changes are measured against test 1 baselines rather than impressions.
 
 ## 11. Success Criteria
 
@@ -149,6 +151,7 @@ Corpus: five representative article PDFs from open-access sources - one publishe
 5. M5: Tier 2 proposal queues with per-item approval.
 6. M6: Fresh-session testing complete; human participant test complete; attribution files complete; v1.
 7. M7 (post-B-testing): Synthesize effective-response patterns observed in test transcripts into response templates for the skill - approval requests, question batching format, decline handling, plain-language explanations of rules - so the strongest observed phrasings become reusable skill guidance (decided 2026-12-08).
+8. M8: User experience and efficiency round (added 2026-12-10): implement section 14 requirements (F7-F9) and the dependency-install mode, then re-run the manual test on a fresh document and compare exchange count and human review time against test 1.
 
 ## 13. Open Questions (resolved 2026-12-08)
 
@@ -157,3 +160,51 @@ Corpus: five representative article PDFs from open-access sources - one publishe
 3. OCR quality threshold: attempt to derive the threshold through automated testing. Add OCR-quality test cases to the evaluation corpus (scanned items at varying quality levels); measure structure-proposal accuracy against the text layer and set the ask-first threshold from observed failure modes.
 4. Batch scope: single document first (decided). Batch processing is a wrapper once the single flow is solid.
 5. Forms: deferred to future rounds (decided). Analysis of form fields stays in the checklist; application of form fixes is out of scope for now, with the Acrobat path in the manifest.
+
+## 14. Round 2 Requirements: User Experience and Tool Efficiency (added 2026-12-10)
+
+Source: manual user test 1 (`testing/manual-testing/`, 2026-12-10). Tool time was never the bottleneck (~8 s across the whole run); human attention was. These requirements target the human path.
+
+### F7. Plain-language response layer
+
+Finding: user-facing messages used implementation vocabulary without context (Tier 1/Tier 2, `/Tabs S`, `DisplayDocTitle`, veraPDF rule/check counts, "artifact"), and the 660-failed-checks number read as alarming without a baseline for scale.
+
+Requirements:
+
+- User-facing tier names with the internal tier in parentheses: "automatic fixes (Tier 1)", "proposals for your approval (Tier 2)", "questions I need you to answer (Tier 3)".
+- Each approval request describes what changes in one plain sentence per change family, not per field name.
+- Checker output is translated: lead with what a screen reader would experience ("screen readers cannot tell what this figure shows"), keep raw veraPDF counts as secondary detail.
+- The manifest file keeps full technical detail; the chat carries the plain-language summary. Both remain artifacts.
+
+### F8. In-harness review flow
+
+Finding: completing the cycle required switching between the harness, the 163-line manifest file, and multiple PDF versions. Approving the 21 link descriptions required cross-referencing the numbered proposals against a separate link table. Goal: the user gets through the full workflow inside the harness, or harness plus the PDF open side-by-side, with the manifest file as the durable record rather than the primary review surface.
+
+Requirements:
+
+- Chat presents numbered proposals for per-item or batch approval ("approve all", "approve 2, 4-6") and tracks which decisions remain after each round.
+- Link descriptions are approved in the same view as the proposals that reference them, not in a separate table.
+- When drafting alt text, show the extracted figure image in the chat next to the draft so visual judgment happens in place.
+- Reading-order proposals stay ordered lists with page references; the visual overlay remains a future feature (section 13, question 2).
+- Each exchange states the file the user would open in Acrobat to see the current state, so version confusion is eliminated.
+
+### F9. Tagging pipeline efficiency and anticipation
+
+Finding: the reading-order variant comparison happened after Tier 1 was already applied to the default-order output, forcing a second tagging run, a second semantic JSON pass, and a Tier 1 re-apply (four engine invocations total where two would do). Placeholder alt values ("image 1", "Annotation") surfaced as discoveries after tagging, though the engine always emits them. The engine's header/footer artifact behavior and its treatment of publication labels ("News & views") were only characterized after the fact.
+
+Requirements:
+
+- Reading-order variant comparison and base selection happen before any metadata application: one tagging pass, one semantic pass, one Tier 1 apply.
+- The skill pre-briefs the user that tag review will include replacing engine placeholders for figures and links.
+- During tag review, the skill verifies engine behaviors that determine user decisions (header/footer artifact marking, heading promotion of section labels) and presents them as anticipated items, not post-hoc surprises.
+- Final verification adds a rendered-page check (before/after page renders) so reading-order and visual claims rest on rendered evidence, not structure alone.
+
+### Dependency installation mode (added 2026-12-10)
+
+Requirement: a first-class "install dependencies" mode (trigger: user asks to install or check dependencies). Flow: detect availability of every component; present a plain-language table (component, what it does, installed or not, what unlocks); get one approval; run the pinned, reviewed install recipe (`references/installing-dependencies.md` + script encoding the verified 2026-12-10 macOS recipe: openjdk@21, dedicated venv, opendataloader-pdf 2.4.4); verify each component with a real command, including a tagging smoke test; fall back to manual walkthrough with official URLs for anything that fails. Never silently modify PATH or shell profiles. Document uninstall. Windows remains untested and stated as such.
+
+### Open Questions for M8 (2026-12-10)
+
+1. Reading-order variant generalization: `--reading-order off` beat the default on the manual-test specimen, but this could be Springer-layout-specific. Resolve during M8 by comparing variants on one or two additional corpus specimens before deciding whether variant comparison always runs or is conditional.
+2. In-chat figure display: showing the extracted figure image beside the alt-text draft in the harness needs a feasibility check during M8; if embedding fails, fall back to a cropped page render of the figure region.
+3. M8 build order: dependency-install mode first (unblocks new users and staff testing) or F7/F8/F9 first (improves the existing flow). Both are required before the M8 re-test.
