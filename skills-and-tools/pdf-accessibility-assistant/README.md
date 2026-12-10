@@ -116,3 +116,7 @@ The run mode (analysis only, analysis plus Tier 1 fixes, or the full propose-and
 - Next: codify the safe-write boundary (string-level writes on verified tag elements) in the tiering rules; human participant test per PRD M6/M7; Siteimprove cross-check comparison.
 
 Research context, standards mapping, licensing/attribution rules, and the pinned repository inventory live in `research/research-library.md` and `research/repos/repos-inventory.md`.
+
+## Creation Note
+
+*Draft - in progress; shared for internal review.* The skill, its testing protocols and artifacts, and this repository's documentation were developed by Douglas Worsham (UC San Diego Library) working iteratively with Codex (OpenAI) in the TritonAI Harness: AI performed analysis, implementation, test execution, and drafting, while Douglas directed the work, made every remediation and policy decision, verified outcomes, and is responsible for the repository in its current state.
