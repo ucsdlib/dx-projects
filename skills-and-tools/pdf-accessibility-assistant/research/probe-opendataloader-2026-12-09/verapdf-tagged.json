@@ -1,0 +1,125 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/research/probe-opendataloader-2026-12-09/input_tagged.pdf",
+  "size" : 812015
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 103,
+    "failedRules" : 3,
+    "passedChecks" : 13434,
+    "failedChecks" : 5,
+    "tags" : [ "metadata", "syntax", "page" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "5",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema",
+      "object" : "MainXMPPackage",
+      "test" : "containsPDFUAIdentification == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](108 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "The document metadata stream doesn't contain PDF/UA Identification Schema",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 10,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "syntax" ],
+      "description" : "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+      "object" : "CosDocument",
+      "test" : "DisplayDocTitle == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root",
+        "errorMessage" : "ViewerPreferences dictionary is not present in the document Catalog, or DisplayDocTitle key is set to false or is not present in the ViewerPreferences dictionary (ViewerPreferences = dictionary(size = 1), DisplayDocTitle = null)",
+        "errorArguments" : [ "dictionary(size = 1)", null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.18.3",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 3,
+      "tags" : [ "page" ],
+      "description" : "Every page on which there is an annotation shall contain in its page dictionary the key Tabs, and its value shall be S",
+      "object" : "PDPage",
+      "test" : "containsAnnotations == false || Tabs == 'S'",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](126 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](90 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](127 0 obj PDPage)",
+        "errorMessage" : "A page with annotation(s) contains Tabs key with value null instead of S",
+        "errorArguments" : [ null ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1796870024795,
+  "finish" : 1796870025133,
+  "difference" : 338,
+  "duration" : "00:00:00.338"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796870024766,
+    "finish" : 1796870025146,
+    "difference" : 380,
+    "duration" : "00:00:00.380"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "nonCompliantPdfaCount" : 1,
+    "compliantPdfaCount" : 0,
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "successfulJobCount" : 1
+  },
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false
+}}}

@@ -1,0 +1,593 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/research/probe-opendataloader-2026-12-09/bb77264071_1_tier1.pdf",
+  "size" : 14716728
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 104,
+    "failedRules" : 2,
+    "passedChecks" : 266073,
+    "failedChecks" : 412,
+    "tags" : [ "metadata", "font" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 9,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document",
+      "object" : "MainXMPPackage",
+      "test" : "dc_title != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](3 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "Metadata stream does not contain dc:title",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.21.8",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 411,
+      "tags" : [ "font" ],
+      "description" : "A PDF/UA compliant document shall not contain a reference to the .notdef glyph from any of the text showing operators, regardless of text rendering mode, in any content stream",
+      "object" : "Glyph",
+      "test" : "name != \".notdef\"",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[83]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 118 3 364480205 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[85]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 364480205 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[87]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 73 3 364480205 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[87]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 364480205 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[138]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 7395550 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[138]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 7395550 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[268]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 489070295 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[268]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 489070295 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[268]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 489070295 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[394]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 119 3 2134157671 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[396]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 2134157671 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[398]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 73 3 2134157671 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[398]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 8226 3 2134157671 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[398]/usedGlyphs[3](HiddenHorzOCR HiddenHorzOCR 32 3 2134157671 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[453]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1442077586 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[453]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1442077586 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[646]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1956746660 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[646]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1956746660 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[1040]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 2110068611 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[1040]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 2110068611 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[1040]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 2110068611 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[1087]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 641030345 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[1087]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 641030345 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[1104]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1647402786 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[8](14 0 obj PDPage)/contentStream[0](101 0 obj PDSemanticContentStream)/operators[1104]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1647402786 8 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[9](15 0 obj PDPage)/contentStream[0](103 0 obj PDSemanticContentStream)/operators[415]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1275464847 9 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[9](15 0 obj PDPage)/contentStream[0](103 0 obj PDSemanticContentStream)/operators[415]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1275464847 9 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[55]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1538462491 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[55]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1538462491 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[59]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1423752095 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[59]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1423752095 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[186]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 1366499339 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[186]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1366499339 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[378]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 38 3 1932244589 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[380]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 1932244589 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[380]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1932244589 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[488]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 129371198 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[488]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 129371198 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[498]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 39 3 1701436909 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[498]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 1701436909 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[498]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 1701436909 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[607]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 183 3 1320869181 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[607]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 126 3 1320869181 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[607]/usedGlyphs[3](HiddenHorzOCR HiddenHorzOCR 32 3 1320869181 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[623]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 901815188 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[623]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 901815188 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[735]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 1472036907 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[735]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 1472036907 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[735]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 1472036907 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[784]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 85 3 1395173825 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[784]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 126 3 1395173825 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[784]/usedGlyphs[3](HiddenHorzOCR HiddenHorzOCR 32 3 1395173825 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[873]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 125865913 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[873]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 125865913 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[883]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1800932232 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[883]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1800932232 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[1020]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 10132 3 663716901 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[1020]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 663716901 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[1030]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 1260043537 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[1030]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1260043537 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[1170]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 816804727 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[1170]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 9658 3 816804727 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[11](17 0 obj PDPage)/contentStream[0](107 0 obj PDSemanticContentStream)/operators[1170]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 32 3 816804727 11 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](20 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/operators[383]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 716972621 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](20 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/operators[383]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 716972621 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](20 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/operators[489]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 806572546 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](20 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/operators[489]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 806572546 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](20 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/operators[666]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 46 3 1457417579 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](20 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/operators[666]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 116 3 1457417579 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](20 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/operators[666]/usedGlyphs[2](HiddenHorzOCR HiddenHorzOCR 101 3 1457417579 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](20 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/operators[668]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9632 3 1457417579 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](20 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/operators[668]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1457417579 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](20 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/operators[955]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 783785150 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[14](20 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/operators[955]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 783785150 14 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[16](22 0 obj PDPage)/contentStream[0](117 0 obj PDSemanticContentStream)/operators[131]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 183995527 16 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[16](22 0 obj PDPage)/contentStream[0](117 0 obj PDSemanticContentStream)/operators[131]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 183995527 16 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](23 0 obj PDPage)/contentStream[0](119 0 obj PDSemanticContentStream)/operators[184]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 510445648 17 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](23 0 obj PDPage)/contentStream[0](119 0 obj PDSemanticContentStream)/operators[186]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 510445648 17 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](23 0 obj PDPage)/contentStream[0](119 0 obj PDSemanticContentStream)/operators[188]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 114 3 510445648 17 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](23 0 obj PDPage)/contentStream[0](119 0 obj PDSemanticContentStream)/operators[188]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 510445648 17 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](23 0 obj PDPage)/contentStream[0](119 0 obj PDSemanticContentStream)/operators[706]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1232703108 17 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[17](23 0 obj PDPage)/contentStream[0](119 0 obj PDSemanticContentStream)/operators[706]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1232703108 17 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](24 0 obj PDPage)/contentStream[0](121 0 obj PDSemanticContentStream)/operators[550]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 22790969 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](24 0 obj PDPage)/contentStream[0](121 0 obj PDSemanticContentStream)/operators[550]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 22790969 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](24 0 obj PDPage)/contentStream[0](121 0 obj PDSemanticContentStream)/operators[598]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 93 3 1477520324 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](24 0 obj PDPage)/contentStream[0](121 0 obj PDSemanticContentStream)/operators[600]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 10132 3 1477520324 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](24 0 obj PDPage)/contentStream[0](121 0 obj PDSemanticContentStream)/operators[600]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1477520324 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](24 0 obj PDPage)/contentStream[0](121 0 obj PDSemanticContentStream)/operators[632]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1787083839 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[18](24 0 obj PDPage)/contentStream[0](121 0 obj PDSemanticContentStream)/operators[632]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1787083839 18 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[22](28 0 obj PDPage)/contentStream[0](129 0 obj PDSemanticContentStream)/operators[1389]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1362501759 22 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[22](28 0 obj PDPage)/contentStream[0](129 0 obj PDSemanticContentStream)/operators[1389]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1362501759 22 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[23](29 0 obj PDPage)/contentStream[0](131 0 obj PDSemanticContentStream)/operators[784]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 929985841 23 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[23](29 0 obj PDPage)/contentStream[0](131 0 obj PDSemanticContentStream)/operators[784]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 929985841 23 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](30 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[94]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 126 3 1349373781 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](30 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[94]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 1349373781 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](30 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[106]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 44 3 2123681939 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](30 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[108]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 2123681939 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](30 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[110]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 33 3 2123681939 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](30 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[110]/usedGlyphs[1](HiddenHorzOCR HiddenHorzOCR 32 3 2123681939 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[24](30 0 obj PDPage)/contentStream[0](133 0 obj PDSemanticContentStream)/operators[429]/usedGlyphs[0](HiddenHorzOCR HiddenHorzOCR 9658 3 1004862656 24 true)",
+        "errorMessage" : "The document contains a reference to the .notdef glyph",
+        "errorArguments" : [ ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1796870406677,
+  "finish" : 1796870407298,
+  "difference" : 621,
+  "duration" : "00:00:00.621"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796870406643,
+    "finish" : 1796870407312,
+    "difference" : 669,
+    "duration" : "00:00:00.669"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "nonCompliantPdfaCount" : 1,
+    "compliantPdfaCount" : 0,
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "successfulJobCount" : 1
+  },
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false
+}}}

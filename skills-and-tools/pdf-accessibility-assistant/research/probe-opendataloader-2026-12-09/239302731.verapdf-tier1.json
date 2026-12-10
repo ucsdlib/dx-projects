@@ -1,0 +1,81 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/research/probe-opendataloader-2026-12-09/239302731_tier1.pdf",
+  "size" : 8592456
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 105,
+    "failedRules" : 1,
+    "passedChecks" : 342080,
+    "failedChecks" : 1,
+    "tags" : [ "font" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.21.7",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "font" ],
+      "description" : "The Font dictionary of all fonts shall define the map of all used character codes to Unicode values, either via a ToUnicode entry, or other mechanisms as defined in ISO 14289-1, 7.21.7",
+      "object" : "Glyph",
+      "test" : "toUnicode != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[6](87 0 obj PDPage)/contentStream[0](2730 0 obj PDSemanticContentStream)/operators[9383]/usedGlyphs[0](XLRXDV+Harding-Regular3 XLRXDV+Harding-Regular3 31 0 1332121385 112 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1796870360707,
+  "finish" : 1796870363494,
+  "difference" : 2787,
+  "duration" : "00:00:02.787"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796870360663,
+    "finish" : 1796870363506,
+    "difference" : 2843,
+    "duration" : "00:00:02.843"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "nonCompliantPdfaCount" : 1,
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "compliantPdfaCount" : 0,
+    "successfulJobCount" : 1
+  },
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false
+}}}

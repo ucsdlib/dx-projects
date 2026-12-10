@@ -7,3 +7,8 @@ one-time-staff-upload.json
 # Local pinned evaluation clones; tracked only via repos-inventory.md
 skills-and-tools/pdf-accessibility-assistant/research/repos/*
 !skills-and-tools/pdf-accessibility-assistant/research/repos/repos-inventory.md
+
+# Capability probe: regenerable environments and derived PDFs
+skills-and-tools/pdf-accessibility-assistant/research/probe-opendataloader-2026-12-09/venv/
+skills-and-tools/pdf-accessibility-assistant/research/probe-opendataloader-2026-12-09/jdk-*/
+skills-and-tools/pdf-accessibility-assistant/research/probe-opendataloader-2026-12-09/*.pdf

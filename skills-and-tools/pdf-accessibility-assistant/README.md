@@ -33,7 +33,7 @@ The skill works in degraded-but-honest mode: every check that needs a missing to
 pypdf powers document inspection and Tier 1 metadata writes. pikepdf (MPL-2.0) and fontTools (MIT, improves text extraction on embedded CFF fonts) are also installed as declared dependencies.
 
 ```bash
-python3 -m pip install pypdf pikepdf fontTools
+python3 -m pip install pypdf pikepdf fontTools opendataloader-pdf
 python3 -c "import pypdf; print(pypdf.__version__)"
 ```
 
@@ -53,6 +53,8 @@ verapdf --version
 ```
 
 This installs veraPDF 1.30.x with no Gatekeeper issues. On Intel Macs, omit `arch -arm64`. If `brew` is not on your PATH yet, see <https://brew.sh>.
+
+The tagging engine additionally needs a Java runtime (`brew install openjdk`, or a JDK from <https://adoptium.net>); verify with `opendataloader-pdf --version`.
 
 **Alternative (manual installer):**
 
@@ -92,6 +94,7 @@ qpdf --version
 | pypdf | Full tag-tree analysis, document profile, Tier 1 metadata/language fixes |
 | veraPDF | PDF/UA-1 and PDF/A conformance results in the manifest |
 | ocrmypdf + tesseract | The scanned-document path (OCR, then structure analysis) |
+| opendataloader-pdf + JVM | The structure-tagging path: writes a full tag tree into an untagged PDF (Apache-2.0, validated against veraPDF in the 2026-12-09 probe) |
 | qpdf | Structural repair candidates for damaged files |
 
 ## Usage

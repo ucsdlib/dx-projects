@@ -28,6 +28,7 @@ Each item is presented individually for approval. Batch approval is allowed only
 - Reading-order proposal: ordered Markdown list with page references; user confirms or edits.
 - Heading proposals: derived from typography and layout; user confirms.
 - Table header/scope proposals: user confirms semantics (especially for complex layouts).
+- Structure-tagging run (external engine): running `opendataloader-pdf --format tagged-pdf` on the working copy is a user-approved action, never automatic. Preconditions: usable text layer; not on documents failing the OCR quality threshold. After the run, re-analyze the tagged file and present a tag-review manifest; the run is not complete until the user reviews heading placements, list/figure/link tagging, header/footer artifact treatment, and every alt-text placeholder. Machine-generated alt text is always replaced with approved grounded drafts (rule above applies).
 
 ### Tier 3 - Ask first
 
@@ -53,6 +54,11 @@ Checks run: <list> | Checks not run: <list with reasons>
 | # | Change | Page | Revert |
 |---|---|---|---|
 | 1 | Set /Title to "<value>" | doc | restore original from <path> |
+
+## Applied Changes (Tier 2, user-approved)
+| # | Change | Review status |
+|---|---|---|
+| 1 | Structure tagging run (opendataloader 2.4.4) | tag-review manifest below; approved items applied/recorded |
 
 ## Proposals Awaiting Approval (Tier 2)
 | # | Proposal | Grounding | Page |

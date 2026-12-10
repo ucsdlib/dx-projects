@@ -1,0 +1,696 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/research/probe-opendataloader-2026-12-09/239266096_tagged.pdf",
+  "size" : 569400
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 100,
+    "failedRules" : 6,
+    "passedChecks" : 27964,
+    "failedChecks" : 808,
+    "tags" : [ "metadata", "syntax", "text", "lang", "structure", "font" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.2",
+      "testNumber" : 22,
+      "status" : "failed",
+      "failedChecks" : 3,
+      "tags" : [ "lang", "structure" ],
+      "description" : "Natural language for text in Alt attribute shall be determined",
+      "object" : "PDStructElem",
+      "test" : "Alt == null || containsLang == true || parentLang != null || gContainsCatalogLang == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](78 0 obj PDStructTreeRoot)/K[0](209 0 obj SEDocument Document)/K[0](215 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](78 0 obj PDStructTreeRoot)/K[0](209 0 obj SEDocument Document)/K[4](219 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](78 0 obj PDStructTreeRoot)/K[0](209 0 obj SEDocument Document)/K[8](223 0 obj SEFigure Figure)",
+        "errorMessage" : "Natural language for text in Alt attribute cannot be determined",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.2",
+      "testNumber" : 33,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata", "lang" ],
+      "description" : "Natural language for document metadata shall be determined",
+      "object" : "XMPLangAlt",
+      "test" : "xDefault == false || gContainsCatalogLang == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](31 0 obj PDMetadata)/XMPPackage[0]/Properties[5](http://purl.org/dc/elements/1.1/ - dc:title)",
+        "errorMessage" : "Natural language for document metadata cannot be determined",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.21.4.1",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 6,
+      "tags" : [ "font" ],
+      "description" : "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file, as defined in ISO 32000-1:2008, 9.9",
+      "object" : "PDFont",
+      "test" : "Subtype == \"Type3\" || Subtype == \"Type0\" || renderingMode == 3 || containsFontFile == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](112 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/operators[52]/font[0](Times-Roman)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](21 0 obj PDPage)/contentStream[0](22 0 obj PDSemanticContentStream)/operators[15]/font[0](TimesNewRoman)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](21 0 obj PDPage)/contentStream[0](22 0 obj PDSemanticContentStream)/operators[17]/font[0](TimesNewRoman)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/operators[14]/font[0](Times-Bold)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/operators[21]/font[0](Times-Roman)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/operators[27]/font[0](Times-Italic)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.2",
+      "testNumber" : 34,
+      "status" : "failed",
+      "failedChecks" : 796,
+      "tags" : [ "text", "lang" ],
+      "description" : "Natural language for text in page content shall be determined",
+      "object" : "SETextItem",
+      "test" : "gContainsCatalogLang == true || Lang != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](112 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/content[3]{mcid:2}/contentItem[0]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](112 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/content[3]{mcid:2}/contentItem[1]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](112 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/content[3]{mcid:2}/contentItem[2]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](112 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/content[3]{mcid:2}/contentItem[3]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](112 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/content[5]{mcid:3}/contentItem[0]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](112 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/content[5]{mcid:3}/contentItem[1]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](112 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/content[7]{mcid:4}/contentItem[0]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](112 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/content[7]{mcid:4}/contentItem[1]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](112 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/content[9]{mcid:5}/contentItem[0]{mcid:5}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](112 0 obj PDPage)/contentStream[0](113 0 obj PDSemanticContentStream)/content[11]{mcid:1}/contentItem[0]{mcid:1}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](21 0 obj PDPage)/contentStream[0](22 0 obj PDSemanticContentStream)/content[3]{mcid:2}/contentItem[0]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](21 0 obj PDPage)/contentStream[0](22 0 obj PDSemanticContentStream)/content[3]{mcid:2}/contentItem[1]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](21 0 obj PDPage)/contentStream[0](22 0 obj PDSemanticContentStream)/content[3]{mcid:2}/contentItem[2]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](21 0 obj PDPage)/contentStream[0](22 0 obj PDSemanticContentStream)/content[5]{mcid:3}/contentItem[0]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](21 0 obj PDPage)/contentStream[0](22 0 obj PDSemanticContentStream)/content[7]{mcid:1}/contentItem[0]{mcid:1}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[3]{mcid:3}/contentItem[0]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[3]{mcid:3}/contentItem[1]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[3]{mcid:3}/contentItem[2]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[3]{mcid:3}/contentItem[3]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[5]{mcid:4}/contentItem[0]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[5]{mcid:4}/contentItem[1]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[7]{mcid:5}/contentItem[0]{mcid:5}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[7]{mcid:5}/contentItem[1]{mcid:5}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[9]{mcid:6}/contentItem[0]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[9]{mcid:6}/contentItem[1]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[9]{mcid:6}/contentItem[2]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[9]{mcid:6}/contentItem[3]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[11]{mcid:7}/contentItem[0]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[11]{mcid:7}/contentItem[1]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[11]{mcid:7}/contentItem[2]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[11]{mcid:7}/contentItem[3]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[11]{mcid:7}/contentItem[4]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[11]{mcid:7}/contentItem[5]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[13]{mcid:8}/contentItem[0]{mcid:8}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[13]{mcid:8}/contentItem[1]{mcid:8}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[13]{mcid:8}/contentItem[2]{mcid:8}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[13]{mcid:8}/contentItem[3]{mcid:8}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[13]{mcid:8}/contentItem[4]{mcid:8}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[13]{mcid:8}/contentItem[5]{mcid:8}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[0]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[1]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[2]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[3]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[4]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[5]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[6]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[7]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[8]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[9]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[10]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[11]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[12]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[13]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[14]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[15]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[16]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[17]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[18]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[19]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[20]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[21]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[22]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[23]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[24]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[25]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[15]{mcid:9}/contentItem[26]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[17]{mcid:2}/contentItem[0]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[2](108 0 obj PDPage)/contentStream[0](109 0 obj PDSemanticContentStream)/content[19]{mcid:1}/contentItem[0]{mcid:1}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[1]{mcid:5}/contentItem[0]{mcid:5}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[3]{mcid:6}/contentItem[0]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[5]{mcid:7}/contentItem[0]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[7]{mcid:8}/contentItem[0]{mcid:8}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[9]{mcid:14}/contentItem[0]{mcid:14}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[11]{mcid:15}/contentItem[0]{mcid:15}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[13]{mcid:16}/contentItem[0]{mcid:16}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[15]{mcid:17}/contentItem[0]{mcid:17}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[17]{mcid:18}/contentItem[0]{mcid:18}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[19]{mcid:11}/contentItem[0]{mcid:11}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[21]{mcid:12}/contentItem[0]{mcid:12}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[23]{mcid:13}/contentItem[0]{mcid:13}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[25]{mcid:10}/contentItem[0]{mcid:10}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[27]{mcid:0}/contentItem[0]{mcid:0}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[29]{mcid:1}/contentItem[0]{mcid:1}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[31]{mcid:2}/contentItem[0]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[33]{mcid:3}/contentItem[0]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[35]{mcid:4}/contentItem[0]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[35]{mcid:4}/contentItem[1]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[35]{mcid:4}/contentItem[2]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[37]{mcid:19}/contentItem[0]{mcid:19}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[39]{mcid:9}/contentItem[0]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[39]{mcid:9}/contentItem[1]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[39]{mcid:9}/contentItem[2]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[39]{mcid:9}/contentItem[3]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[213]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](16 0 obj PDPage)/contentStream[0](170 0 obj PDSemanticContentStream)/content[215]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](116 0 obj PDPage)/contentStream[0](117 0 obj PDSemanticContentStream)/content[1]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](116 0 obj PDPage)/contentStream[0](117 0 obj PDSemanticContentStream)/content[3]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](116 0 obj PDPage)/contentStream[0](117 0 obj PDSemanticContentStream)/content[5]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](116 0 obj PDPage)/contentStream[0](117 0 obj PDSemanticContentStream)/content[7]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[4](116 0 obj PDPage)/contentStream[0](117 0 obj PDSemanticContentStream)/content[9]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 10,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "syntax" ],
+      "description" : "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+      "object" : "CosDocument",
+      "test" : "DisplayDocTitle == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root",
+        "errorMessage" : "ViewerPreferences dictionary is not present in the document Catalog, or DisplayDocTitle key is set to false or is not present in the ViewerPreferences dictionary (ViewerPreferences = null, DisplayDocTitle = null)",
+        "errorArguments" : [ null, null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "5",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema",
+      "object" : "MainXMPPackage",
+      "test" : "containsPDFUAIdentification == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](31 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "The document metadata stream doesn't contain PDF/UA Identification Schema",
+        "errorArguments" : [ ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1796870363966,
+  "finish" : 1796870364268,
+  "difference" : 302,
+  "duration" : "00:00:00.302"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796870363937,
+    "finish" : 1796870364287,
+    "difference" : 350,
+    "duration" : "00:00:00.350"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "nonCompliantPdfaCount" : 1,
+    "compliantPdfaCount" : 0,
+    "successfulJobCount" : 1
+  }
+}}}

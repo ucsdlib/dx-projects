@@ -1,0 +1,854 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/Code/dx-projects/skills-and-tools/pdf-accessibility-assistant/research/probe-opendataloader-2026-12-09/239269195_tagged.pdf",
+  "size" : 623769
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 101,
+    "failedRules" : 5,
+    "passedChecks" : 23208,
+    "failedChecks" : 266,
+    "tags" : [ "metadata", "syntax", "text", "lang", "font" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "5",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema",
+      "object" : "MainXMPPackage",
+      "test" : "containsPDFUAIdentification == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](66 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "The document metadata stream doesn't contain PDF/UA Identification Schema",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.2",
+      "testNumber" : 34,
+      "status" : "failed",
+      "failedChecks" : 220,
+      "tags" : [ "text", "lang" ],
+      "description" : "Natural language for text in page content shall be determined",
+      "object" : "SETextItem",
+      "test" : "gContainsCatalogLang == true || Lang != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5179]{mcid:2}/contentItem[0]{mcid:2}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5181]{mcid:3}/contentItem[0]{mcid:3}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5183]{mcid:4}/contentItem[0]{mcid:4}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5185]{mcid:5}/contentItem[0]{mcid:5}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5187]{mcid:6}/contentItem[0]{mcid:6}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5189]{mcid:7}/contentItem[0]{mcid:7}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5191]{mcid:8}/contentItem[0]{mcid:8}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5193]{mcid:9}/contentItem[0]{mcid:9}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5195]{mcid:10}/contentItem[0]{mcid:10}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5197]{mcid:11}/contentItem[0]{mcid:11}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5199]{mcid:12}/contentItem[0]{mcid:12}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5201]{mcid:13}/contentItem[0]{mcid:13}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5203]{mcid:14}/contentItem[0]{mcid:14}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5205]{mcid:15}/contentItem[0]{mcid:15}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5207]{mcid:16}/contentItem[0]{mcid:16}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5209]{mcid:17}/contentItem[0]{mcid:17}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5211]{mcid:18}/contentItem[0]{mcid:18}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5213]{mcid:19}/contentItem[0]{mcid:19}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5215]{mcid:20}/contentItem[0]{mcid:20}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5217]{mcid:21}/contentItem[0]{mcid:21}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5219]{mcid:22}/contentItem[0]{mcid:22}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5221]{mcid:23}/contentItem[0]{mcid:23}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5223]{mcid:24}/contentItem[0]{mcid:24}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5225]{mcid:25}/contentItem[0]{mcid:25}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5227]{mcid:26}/contentItem[0]{mcid:26}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5229]{mcid:27}/contentItem[0]{mcid:27}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5231]{mcid:28}/contentItem[0]{mcid:28}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5233]{mcid:29}/contentItem[0]{mcid:29}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5235]{mcid:30}/contentItem[0]{mcid:30}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5237]{mcid:31}/contentItem[0]{mcid:31}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5239]{mcid:32}/contentItem[0]{mcid:32}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5241]{mcid:33}/contentItem[0]{mcid:33}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5243]{mcid:34}/contentItem[0]{mcid:34}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5245]{mcid:35}/contentItem[0]{mcid:35}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5247]{mcid:36}/contentItem[0]{mcid:36}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5249]{mcid:37}/contentItem[0]{mcid:37}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5251]{mcid:38}/contentItem[0]{mcid:38}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5253]{mcid:39}/contentItem[0]{mcid:39}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5255]{mcid:40}/contentItem[0]{mcid:40}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5257]{mcid:41}/contentItem[0]{mcid:41}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5259]{mcid:42}/contentItem[0]{mcid:42}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5261]{mcid:43}/contentItem[0]{mcid:43}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5263]{mcid:44}/contentItem[0]{mcid:44}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5265]{mcid:45}/contentItem[0]{mcid:45}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5267]{mcid:46}/contentItem[0]{mcid:46}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5269]{mcid:47}/contentItem[0]{mcid:47}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5271]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5273]{mcid:48}/contentItem[0]{mcid:48}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5275]{mcid:49}/contentItem[0]{mcid:49}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5277]{mcid:50}/contentItem[0]{mcid:50}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5279]{mcid:51}/contentItem[0]{mcid:51}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5281]{mcid:52}/contentItem[0]{mcid:52}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5283]{mcid:53}/contentItem[0]{mcid:53}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5285]{mcid:54}/contentItem[0]{mcid:54}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5287]{mcid:55}/contentItem[0]{mcid:55}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5289]{mcid:56}/contentItem[0]{mcid:56}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5291]{mcid:57}/contentItem[0]{mcid:57}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5293]{mcid:58}/contentItem[0]{mcid:58}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5295]{mcid:59}/contentItem[0]{mcid:59}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5297]{mcid:60}/contentItem[0]{mcid:60}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5299]{mcid:61}/contentItem[0]{mcid:61}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5301]{mcid:62}/contentItem[0]{mcid:62}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5303]{mcid:63}/contentItem[0]{mcid:63}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5305]{mcid:64}/contentItem[0]{mcid:64}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5307]{mcid:65}/contentItem[0]{mcid:65}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5309]{mcid:66}/contentItem[0]{mcid:66}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5311]{mcid:67}/contentItem[0]{mcid:67}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5315]{mcid:68}/contentItem[0]{mcid:68}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5413]{mcid:70}/contentItem[0]{mcid:70}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5415]{mcid:69}/contentItem[0]{mcid:69}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5463]{mcid:71}/contentItem[0]{mcid:71}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5465]{mcid:72}/contentItem[0]{mcid:72}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5467]{mcid:73}/contentItem[0]{mcid:73}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5467]{mcid:73}/contentItem[1]{mcid:73}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5469]{mcid:74}/contentItem[0]{mcid:74}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5469]{mcid:74}/contentItem[1]{mcid:74}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5469]{mcid:74}/contentItem[2]{mcid:74}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5469]{mcid:74}/contentItem[3]{mcid:74}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5469]{mcid:74}/contentItem[4]{mcid:74}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5471]/contentItem[0]",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5473]{mcid:75}/contentItem[0]{mcid:75}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5475]{mcid:76}/contentItem[0]{mcid:76}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5477]{mcid:77}/contentItem[0]{mcid:77}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5477]{mcid:77}/contentItem[1]{mcid:77}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5477]{mcid:77}/contentItem[2]{mcid:77}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5477]{mcid:77}/contentItem[3]{mcid:77}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5477]{mcid:77}/contentItem[4]{mcid:77}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5477]{mcid:77}/contentItem[5]{mcid:77}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5477]{mcid:77}/contentItem[6]{mcid:77}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5477]{mcid:77}/contentItem[7]{mcid:77}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5479]{mcid:78}/contentItem[0]{mcid:78}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5479]{mcid:78}/contentItem[1]{mcid:78}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5479]{mcid:78}/contentItem[2]{mcid:78}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5479]{mcid:78}/contentItem[3]{mcid:78}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5479]{mcid:78}/contentItem[4]{mcid:78}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5479]{mcid:78}/contentItem[5]{mcid:78}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5479]{mcid:78}/contentItem[6]{mcid:78}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5481]{mcid:79}/contentItem[0]{mcid:79}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5481]{mcid:79}/contentItem[1]{mcid:79}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/content[5481]{mcid:79}/contentItem[2]{mcid:79}",
+        "errorMessage" : "Natural language for text in page content cannot be determined",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.21.7",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 42,
+      "tags" : [ "font" ],
+      "description" : "The Font dictionary of all fonts shall define the map of all used character codes to Unicode values, either via a ToUnicode entry, or other mechanisms as defined in ISO 14289-1, 7.21.7",
+      "object" : "Glyph",
+      "test" : "toUnicode != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[1](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 71 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[3](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 72 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[5](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 84 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[7](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 124 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[8](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 10 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[9](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 69 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[11](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 79 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[12](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 82 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[13](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 87 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[14](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 78 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[16](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 75 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[17](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 81 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[18](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 80 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[19](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 85 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[20](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 11 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36557]/usedGlyphs[21](BNDOPC+DiverdaSansCom-Black BNDOPC+DiverdaSansCom-Black 16 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[0](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 72 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[4](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 74 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[5](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 71 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[6](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 84 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[7](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 124 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[8](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 85 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[9](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 86 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[10](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 87 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[11](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 70 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[12](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 91 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36676]/usedGlyphs[13](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 16 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[0](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 81 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[2](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 124 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[3](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 78 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[4](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 75 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[5](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 72 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[6](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 71 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[36778]/usedGlyphs[7](BNDOPE+DiverdaSansCom-Light BNDOPE+DiverdaSansCom-Light 16 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[5](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 69 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[6](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 81 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[7](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 79 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[8](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 82 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[10](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 78 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[12](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 75 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[13](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 88 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](11 0 obj PDPage)/contentStream[0]/operators[38120]/usedGlyphs[15](BNDOPD+DiverdaSansCom-Bold BNDOPD+DiverdaSansCom-Bold 2 0 0 0 true)",
+        "errorMessage" : "The glyph can not be mapped to Unicode",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 10,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "syntax" ],
+      "description" : "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+      "object" : "CosDocument",
+      "test" : "DisplayDocTitle == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root",
+        "errorMessage" : "ViewerPreferences dictionary is not present in the document Catalog, or DisplayDocTitle key is set to false or is not present in the ViewerPreferences dictionary (ViewerPreferences = dictionary(size = 1), DisplayDocTitle = null)",
+        "errorArguments" : [ "dictionary(size = 1)", null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.2",
+      "testNumber" : 33,
+      "status" : "failed",
+      "failedChecks" : 2,
+      "tags" : [ "metadata", "lang" ],
+      "description" : "Natural language for document metadata shall be determined",
+      "object" : "XMPLangAlt",
+      "test" : "xDefault == false || gContainsCatalogLang == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/indirectObjects[71](4 0)/directObject[0]/metadata[0](5 0 obj PDMetadata)/XMPPackage[0]/Properties[1](http://purl.org/dc/elements/1.1/ - dc:title)",
+        "errorMessage" : "Natural language for document metadata cannot be determined",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](66 0 obj PDMetadata)/XMPPackage[0]/Properties[4](http://purl.org/dc/elements/1.1/ - dc:description)",
+        "errorMessage" : "Natural language for document metadata cannot be determined",
+        "errorArguments" : [ ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1796870365457,
+  "finish" : 1796870365847,
+  "difference" : 390,
+  "duration" : "00:00:00.390"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796870365433,
+    "finish" : 1796870365862,
+    "difference" : 429,
+    "duration" : "00:00:00.429"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "nonCompliantPdfaCount" : 1,
+    "compliantPdfaCount" : 0,
+    "successfulJobCount" : 1
+  }
+}}}
