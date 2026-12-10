@@ -3,3 +3,7 @@ node_modules/
 .env
 one-time-staff-upload.json
 *.csv
+
+# Local pinned evaluation clones; tracked only via repos-inventory.md
+skills-and-tools/pdf-accessibility-assistant/research/repos/*
+!skills-and-tools/pdf-accessibility-assistant/research/repos/repos-inventory.md
