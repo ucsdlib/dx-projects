@@ -82,7 +82,7 @@ External engine that writes a full structure tree into an untagged PDF (Apache-2
 ### Run sequence (F9, added 2026-12-10)
 
 1. **Pre-brief the user** that the engine emits placeholder values for figures ("image 1") and links ("Annotation"), and that tag review will replace them with approved, grounded drafts. Placeholders are expected engine output, not discoveries.
-2. **Tag twice, decide once, before any metadata write:** run the engine with the default reading order and with `--reading-order off`, then compare both tagged outputs against the rendered pages and visible article flow. Record the comparison (which order matched, evidence) and pick the base. Rationale: applying Tier 1 to a base later discarded forces a full re-tag and re-apply. (Whether this comparison always runs or is conditional is an M8 open question; until resolved, run it on every tagging job.)
+2. **Tag twice, decide once, before any metadata write:** run the engine with the default reading order and with `--reading-order off`, then compare both tagged outputs against the rendered pages and visible article flow. Record the comparison (which order matched, evidence) and pick the base; if the variants are equivalent, keep the default. Rationale and evidence (2026-12-10, two specimens): the default order interleaved two-column layouts (239302742) while `off` matched the printed flow; on a single-column article (Shah Z 120726) the variants tied - see `research/probe-reading-order-variants-2026-12-10.md`. The comparison costs about a second per run; always run it.
 3. **Apply Tier 1 once** to the chosen base (title/lang where missing, DisplayDocTitle, pdfuaid, /Tabs S per `scripts/apply_tier1.py`), then re-run veraPDF.
 4. **Characterize engine behaviors during tag review** so user decisions are anticipated, not post-hoc: header/footer artifact marking, heading promotion of publication/section labels, letter-fragment paragraphs, figure classification (Figure vs. artifact).
 5. **Tag-review manifest** to the user: heading placements, list/figure/link tagging, artifact treatment, placeholder replacements. Placeholder `/Alt` values MUST be replaced with approved grounded drafts before delivery (Class B writes per the tiering reference).
@@ -90,7 +90,7 @@ External engine that writes a full structure tree into an untagged PDF (Apache-2
 
 - After tagging, RE-ANALYZE the tagged file and present a tag-review manifest: heading placements, list/figure/link tagging, artifact treatment of headers/footers, and placeholder alt text. Auto-generated `/Alt` values (e.g., "image 1") are placeholders that MUST be replaced with approved, grounded drafts before delivery.
 - Follow the run sequence above for the Tier 1 metadata writes (title/lang where missing, DisplayDocTitle, pdfuaid, /Tabs S) exactly as in the probe, then re-run veraPDF.
-- If the engine is missing, report the tagging path as "not run" with the install note (`pip install opendataloader-pdf`; JVM from https://adoptium.net) and continue with analysis + Acrobat handoff. Never install silently.
+- If the engine is missing, report the tagging path as "not run" and continue with analysis + Acrobat handoff. Offer the setup in plain language via the missing-tools template (response-templates reference) and the dependency-install flow (installing-dependencies reference). Never install silently.
 - Do not tag documents whose text layer fails the OCR quality threshold; a compliant file built on garbled text misrepresents the document (see B9).
 
 ## Dependency Policy

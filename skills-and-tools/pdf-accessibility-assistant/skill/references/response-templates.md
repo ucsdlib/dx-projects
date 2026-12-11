@@ -137,6 +137,24 @@ Still needs your review: <list>
 
 One file, no version ambiguity. The message ends on the user's next steps: the file to open and what still needs their review. The certification disclaimer is stated once in the opening message, not appended here.
 
+## Template: Missing Tools
+
+```markdown
+**A quick note about this computer's setup**
+
+I can analyze <filename> right now, and here's what I found so far. Some deeper
+checks and fixes need tools that aren't installed on this machine yet
+(<list>, in plain terms: <what each one does>).
+
+Everything I can do without them, I've done - nothing above is held back.
+If you'd like, I can set the missing tools up: it's about five minutes of
+installing free, open-source software, and I'll show you everything before
+anything changes. Just say "set up the tools", or I'll keep going without them
+and mark what I couldn't check.
+```
+
+Lead with what the user still gets, never with what's broken. The offer is concrete (time estimate, what will happen, explicit consent, easy decline), and the run continues in degraded mode either way. This is the chat-facing face of the dependency-install flow in [installing-dependencies.md](installing-dependencies.md); if the user says yes, switch to that reference's detect-present-approve-install-verify sequence.
+
 ## Anti-Patterns
 
 - Narrative paragraphs where a labeled list would scan.

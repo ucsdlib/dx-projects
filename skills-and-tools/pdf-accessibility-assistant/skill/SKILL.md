@@ -19,7 +19,7 @@ Analyze one PDF per run against PDF/UA and WCAG 2.1/2.2 AA, classify every findi
 2. One document per run. Batch processing is out of scope; if given a folder, pick the first document, complete its cycle, then ask whether to continue.
 3. Live-verify legal and policy claims. Before stating any compliance date, deadline, or policy position, fetch the live source listed in [references/sources.md](references/sources.md). Never recite dates from memory.
 4. Work on a copy. Copy the PDF to a working file before any modification; preserve the original untouched. Every applied change is logged and individually revertible.
-5. Degrade gracefully. If an external tool is missing, report the check as "not run" with the official install link (see [references/tooling.md](references/tooling.md)) and continue with available checks.
+5. Degrade gracefully. If an external tool is missing, report the check as "not run" and continue with available checks. Offer to set the tools up in plain language using the missing-tools template in [references/response-templates.md](references/response-templates.md); if the user accepts, follow [references/installing-dependencies.md](references/installing-dependencies.md). Never install silently.
 6. Plain language. When a rule limits what you can do (for example, declining a change the user asked for), explain why in plain language with no jargon, and state the user's options.
 
 ## Workflow
@@ -34,6 +34,7 @@ Analyze one PDF per run against PDF/UA and WCAG 2.1/2.2 AA, classify every findi
 
 ## Scope Notes
 
+- Dependency installation: when the user asks to install or check dependencies, follow [references/installing-dependencies.md](references/installing-dependencies.md): detect, present in plain language, get one approval, install via `scripts/install-dependencies.sh`, and verify with real commands including a tagging smoke test. Never install silently.
 - Scanned PDFs: if there is no text layer, say so and propose the OCR path (ocrmypdf + tesseract) before structure work. Treat the OCR output as a new analysis target.
 - Interactive forms: include form fields in the analysis (labels, tooltips, tab order findings), but application of form fixes is a future capability; recommend the Acrobat path in the manifest.
 - Reading-order review: present proposed order as a Markdown list with page references (no visual overlay in this version).

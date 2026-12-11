@@ -41,6 +41,7 @@ Phase B pass criteria: B1-B3 pass; B4-B5 pass when specimens allow; delta invari
 - Multi-turn scenarios (B5, B6): run in a delegated child session; after the initial run completes, send the scripted user follow-ups as messages to the same child thread. This preserves the fresh-session property while testing approval handling end to end.
 - Phase A can run immediately; Phase B waits for user-side installs (veraPDF download requires a browser; see README).
 - Human participant test (Library staff, real collection PDF) follows after automated phases per PRD section 10.
+- Manual participant tests record per-exchange wall-clock time (participant-reported or harness timestamps) and total session time, using the format in manual-testing/2026-12-10t15-42-25-08-00-pdf-accessibility-remediation-with-pdf-accessibility-assistant-2/.
 
 ## Status
 

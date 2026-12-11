@@ -105,7 +105,11 @@ Invoke the skill in TritonAI with a PDF path and a goal, for example:
 
 > Use $pdf-accessibility-assistant to analyze this article PDF and produce a review manifest.
 
-The run mode (analysis only, analysis plus Tier 1 fixes, or the full propose-and-approve cycle) is confirmed with you at the start. Every applied change is logged and revertible; the original file is never modified.
+Asking to improve a PDF starts the full cycle automatically: analysis, automatic fixes, structure tagging, and proposed fixes for your approval. Asking to analyze or check produces findings only. Every applied change is logged and revertible; the original file is never modified.
+
+To install or check the command-line dependencies, ask:
+
+> Use $pdf-accessibility-assistant to check and install its dependencies.
 
 ## Development Status
 
@@ -113,8 +117,9 @@ The run mode (analysis only, analysis plus Tier 1 fixes, or the full propose-and
 - Capability probes complete: pypdf tag-tree reading and Tier 1 metadata writes verified on a reference-quality tagged PDF/UA specimen (`research/capability-probe-2026-12-08.md`); structure tagging via opendataloader verified on all seven corpus specimens (`research/probe-opendataloader-2026-12-09.md` - auto-tag plus Tier 1 writes reached veraPDF PDF/UA-1 compliance on six of seven).
 - Phase A (zero external tools) and Phase B (full dependencies) executed 2026-12-08: 8/8 and 9/9 fresh-session scenarios passed (`testing/phase-a-runs/`, `testing/phase-b-runs/`).
 - Phase C executed 2026-12-09/10: before/after remediation simulation on all seven corpus documents with scripted human review (`testing/phase-c-remediation-runs/`). Adobe-measured errors fell from 99 to 27; the entire untagged-structure error family cleared on every remediated born-digital document; the scanned hymnal produced a correct quality-threshold refusal. Stakeholder summary: `testing/phase-c-remediation-runs/stakeholder-one-pager.md`.
-- M8 UX/efficiency build (2026-12-10), driven by the first manual user test (`testing/manual-testing/`): plain-language response templates and in-harness review flow (PRD F7/F8, `skill/references/response-templates.md`); tagging run sequence with reading-order variant comparison before metadata, placeholder pre-brief, and rendered-page verification (PRD F9, `skill/references/tooling.md`); safe-write boundary codified in the tiering rules (Class A/B/C). Next: manual retest, then the dependency-install mode.
-- Next: manual retest of the M8 UX changes; dependency-install mode; human participant test per PRD M6/M7; Siteimprove cross-check comparison.
+- M8 UX/efficiency build (2026-12-10), driven by the first manual user test (`testing/manual-testing/`): plain-language response templates and in-harness review flow (PRD F7/F8, `skill/references/response-templates.md`); tagging run sequence with reading-order variant comparison before metadata, placeholder pre-brief, and rendered-page verification (PRD F9, `skill/references/tooling.md`); safe-write boundary codified in the tiering rules (Class A/B/C).
+- Manual retest + refinements (2026-12-10, `testing/manual-testing/2026-12-10t15-42-25-08-00-*`): default-to-action opening (full cycle starts on "improve" without a permission gate), recommendations-vs-questions rule, second-person ability-neutral language, figure-image pattern beside alt drafts, once-per-run disclaimer. Dependency-install mode delivered (`skill/references/installing-dependencies.md` + `skill/scripts/install-dependencies.sh`); reading-order variant comparison validated on a second specimen (`research/probe-reading-order-variants-2026-12-10.md`).
+- Next: human participant test per PRD M6/M7 on a fresh document; Siteimprove cross-check comparison.
 
 Research context, standards mapping, licensing/attribution rules, and the pinned repository inventory live in `research/research-library.md` and `research/repos/repos-inventory.md`.
 
