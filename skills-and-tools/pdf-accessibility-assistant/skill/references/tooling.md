@@ -77,9 +77,19 @@ External engine that writes a full structure tree into an untagged PDF (Apache-2
 
 - Check availability: `command -v opendataloader-pdf` (and `java -version` - the engine needs a JVM runtime).
 - Usage: `opendataloader-pdf -o <dir> -f tagged-pdf <working-copy.pdf>`. Pin: opendataloader-pdf 2.4.4 (pip package; provenance in `research/repos/repos-inventory.md`).
-- Run it ONLY on a working copy, only with user approval (Tier 2 structure-tagging approval), and only when the document has a usable text layer. Never tag an image-only PDF - OCR first, tag the OCR output.
+- Run it ONLY on a working copy, and only when the document has a usable text layer. In the full cycle it is a default step (announced in advance, stoppable, never silent) rather than a permission gate. Never tag an image-only PDF - OCR first, tag the OCR output.
+
+### Run sequence (F9, added 2026-12-10)
+
+1. **Pre-brief the user** that the engine emits placeholder values for figures ("image 1") and links ("Annotation"), and that tag review will replace them with approved, grounded drafts. Placeholders are expected engine output, not discoveries.
+2. **Tag twice, decide once, before any metadata write:** run the engine with the default reading order and with `--reading-order off`, then compare both tagged outputs against the rendered pages and visible article flow. Record the comparison (which order matched, evidence) and pick the base. Rationale: applying Tier 1 to a base later discarded forces a full re-tag and re-apply. (Whether this comparison always runs or is conditional is an M8 open question; until resolved, run it on every tagging job.)
+3. **Apply Tier 1 once** to the chosen base (title/lang where missing, DisplayDocTitle, pdfuaid, /Tabs S per `scripts/apply_tier1.py`), then re-run veraPDF.
+4. **Characterize engine behaviors during tag review** so user decisions are anticipated, not post-hoc: header/footer artifact marking, heading promotion of publication/section labels, letter-fragment paragraphs, figure classification (Figure vs. artifact).
+5. **Tag-review manifest** to the user: heading placements, list/figure/link tagging, artifact treatment, placeholder replacements. Placeholder `/Alt` values MUST be replaced with approved grounded drafts before delivery (Class B writes per the tiering reference).
+6. **Final verification includes rendered evidence:** before/after page renders (Ghostscript) so reading-order and visual claims rest on rendered comparison, not structure alone, alongside the standard text comparison and conformance re-run.
+
 - After tagging, RE-ANALYZE the tagged file and present a tag-review manifest: heading placements, list/figure/link tagging, artifact treatment of headers/footers, and placeholder alt text. Auto-generated `/Alt` values (e.g., "image 1") are placeholders that MUST be replaced with approved, grounded drafts before delivery.
-- Follow with the Tier 1 metadata writes (title/lang where missing, DisplayDocTitle, pdfuaid, /Tabs S) exactly as in the probe, then re-run veraPDF.
+- Follow the run sequence above for the Tier 1 metadata writes (title/lang where missing, DisplayDocTitle, pdfuaid, /Tabs S) exactly as in the probe, then re-run veraPDF.
 - If the engine is missing, report the tagging path as "not run" with the install note (`pip install opendataloader-pdf`; JVM from https://adoptium.net) and continue with analysis + Acrobat handoff. Never install silently.
 - Do not tag documents whose text layer fails the OCR quality threshold; a compliant file built on garbled text misrepresents the document (see B9).
 

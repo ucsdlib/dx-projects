@@ -131,6 +131,7 @@ Corpus: five representative article PDFs from open-access sources - one publishe
 3. Skill-level: fresh-session tests via the `skill-testing-protocol` skill, covering the four use cases in section 4 and the no-invention rule (prompt the skill with an ungrounded image and verify it asks rather than invents).
 4. Human participant test: one or more Library staff run the skill on a real collection PDF; measure review-manifest usefulness and time-to-review versus manual Acrobat remediation.
 5. Manual user test 1 (2026-12-10, recorded in `testing/manual-testing/`): Doug ran the full remediation cycle on a 3-page Springer article. Three exchanges; roughly 8 seconds of total tool time; PDF/UA-1 passed with 0 failed checks after remediation. Findings feed the round-2 requirements in section 14.
+6. Manual user test 2 (2026-12-10, recorded in `testing/manual-testing/2026-12-10t15-42-25-08-00-pdf-accessibility-remediation-with-pdf-accessibility-assistant-2/`): same document after the M8 build. Three exchanges, user-reported turn times 2m41s / 6m48s / 2m06s. The reading-order variant comparison ran per F9 and chose `--reading-order off` with recorded evidence; the figure-image pattern beside the alt draft worked well; the safe-write boundary (23 Class B writes) and rendered-page verification performed as designed. Findings: language should be second-person and ability-neutral; the tagging run should not be a permission gate; recommendations belong with proposals, not questions; the certification disclaimer should appear once per run, not at every turn end.
 6. Manual test template update: from test 2 onward, record wall-clock time per exchange and human review time per decision round, so UX changes are measured against test 1 baselines rather than impressions.
 
 ## 11. Success Criteria
@@ -150,7 +151,7 @@ Corpus: five representative article PDFs from open-access sources - one publishe
 4. M4: Tier 1 auto-apply with change log and revert.
 5. M5: Tier 2 proposal queues with per-item approval.
 6. M6: Fresh-session testing complete; human participant test complete; attribution files complete; v1.
-7. M7 (post-B-testing): Synthesize effective-response patterns observed in test transcripts into response templates for the skill - approval requests, question batching format, decline handling, plain-language explanations of rules - so the strongest observed phrasings become reusable skill guidance (decided 2026-12-08).
+7. M7 (post-B-testing): Synthesize effective-response patterns observed in test transcripts into response templates for the skill - approval requests, question batching format, decline handling, plain-language explanations of rules - so the strongest observed phrasings become reusable skill guidance (decided 2026-12-08; delivered 2026-12-10 as `skill/references/response-templates.md` in the M8 build).
 8. M8: User experience and efficiency round (added 2026-12-10): implement section 14 requirements (F7-F9) and the dependency-install mode, then re-run the manual test on a fresh document and compare exchange count and human review time against test 1.
 
 ## 13. Open Questions (resolved 2026-12-08)
@@ -207,4 +208,12 @@ Requirement: a first-class "install dependencies" mode (trigger: user asks to in
 
 1. Reading-order variant generalization: `--reading-order off` beat the default on the manual-test specimen, but this could be Springer-layout-specific. Resolve during M8 by comparing variants on one or two additional corpus specimens before deciding whether variant comparison always runs or is conditional.
 2. In-chat figure display: showing the extracted figure image beside the alt-text draft in the harness needs a feasibility check during M8; if embedding fails, fall back to a cropped page render of the figure region.
-3. M8 build order: dependency-install mode first (unblocks new users and staff testing) or F7/F8/F9 first (improves the existing flow). Both are required before the M8 re-test.
+3. M8 build order: dependency-install mode first (unblocks new users and staff testing) or F7/F8/F9 first (improves the existing flow). Both are required before the M8 re-test. (Resolved 2026-12-10: F7/F8/F9 first, then retest; dependency-install mode follows.)
+
+### Decisions from Manual Test 2 (2026-12-10)
+
+1. **Default to action.** "Improve", "remediate", and similar requests start the full cycle immediately: automatic fixes and the tagging run proceed without a separate permission gate (announced, stoppable, never silent); analysis-only happens on "analyze", "check", "review", or explicit request. The run-mode question survives only for genuinely ambiguous requests.
+2. **Recommendations are proposals.** Any judgment with a grounded recommendation is a numbered proposal marked "(recommended)" and included in "approve all". The questions section is only for judgments with no grounded recommendation (unverifiable identity mappings, facts outside the document).
+3. **Second-person, ability-neutral language.** "Your review", "your decisions", never "human review" in user-facing text, and never sight metaphors ("human eyes") in an accessibility tool.
+4. **Disclaimer cadence.** The non-compliance statement appears once per run in the opening message; turn endings state the user's next steps (file to open, what still needs their review).
+5. **Figure-image pattern validated** for alt-text review. Multi-image documents need a batching rule (implemented in response-templates: about five proposals per message with a running decision count); whether very large figure sets need a contact sheet remains open.

@@ -1,6 +1,6 @@
 # Analysis Checklist
 
-Run what is possible with available tools; report the rest as "not run." Map every finding to WCAG 2.1/2.2 success criteria and, where known, the PDF/UA clause and Matterhorn failure condition. Use these severity classes: **blocker** (prevents access), **required** (must fix for AA), **recommended** (exceeds AA), **needs-human** (semantic judgment required).
+Run what is possible with available tools; report the rest as "not run." Map every finding to WCAG 2.1/2.2 success criteria and, where known, the PDF/UA clause and Matterhorn failure condition. Use these severity classes: **blocker** (prevents access), **required** (must fix for AA), **recommended** (exceeds AA), **needs-judgment** (semantic judgment required).
 
 ## Document-Level Checks
 
