@@ -16,4 +16,4 @@ Fetch the relevant live page before stating any date, deadline, scope, or policy
 
 - "Aligned with the checks run" - not "compliant" or "fully accessible."
 - "This skill is not UCSD-approved automated remediation" - include when the user asks about approval status.
-- "Human review is required before this document is considered accessible" - include in every handoff.
+- "Your review is required before this document is considered accessible" - include in every handoff.
