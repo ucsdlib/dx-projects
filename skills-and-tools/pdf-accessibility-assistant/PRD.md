@@ -1,6 +1,6 @@
 # PRD: pdf-accessibility-assistant
 
-Status: v0.2 (2026-12-08). Grounded in [research/research-library.md](research/research-library.md); section references below point there. Open questions resolved 2026-12-08 (section 13); capability probe recorded in [research/capability-probe-2026-12-08.md](research/capability-probe-2026-12-08.md). Tool choices marked PROVISIONAL pending the full evaluation pass (research-library section 16).
+Status: v0.3 (2026-12-14). Grounded in [research/research-library.md](research/research-library.md); section references below point there. Open questions resolved 2026-12-08 (section 13); capability probe recorded in [research/capability-probe-2026-12-08.md](research/capability-probe-2026-12-08.md). Tool choices marked PROVISIONAL pending the full evaluation pass (research-library section 16). Section 15 adds the figure-handling round based on the 2026-12-11 figure run.
 
 ## 1. Problem Statement
 
@@ -218,3 +218,109 @@ Requirement: a first-class "install dependencies" mode (trigger: user asks to in
 3. **Second-person, ability-neutral language.** "Your review", "your decisions", never "human review" in user-facing text, and never sight metaphors ("human eyes") in an accessibility tool.
 4. **Disclaimer cadence.** The non-compliance statement appears once per run in the opening message; turn endings state the user's next steps (file to open, what still needs their review).
 5. **Figure-image pattern validated** for alt-text review. Multi-image documents need a batching rule (implemented in response-templates: about five proposals per message with a running decision count); whether very large figure sets need a contact sheet remains open.
+
+## 15. Round 3 Requirements: Scientific Figure Handling (added 2026-12-14)
+
+Source: the 239302731 figure run and its time analysis (`testing/manual-testing/2026-12-11-239302731-figure-run/2026-12-11-239302731-figure-run-time-analysis.md`). The run had 111 `/Figure` nodes, but the expensive part was not 111 independent figures: page 4 had 51 fragments from one composite scientific figure and page 24 had 27 nodes representing one full-page graphical summary. Mapping geometry, creating crops, and drafting 110 values took 36 minutes. The skill needs to reason about visual units and figure families before drafting or presenting proposals.
+
+### Evidence and standards alignment
+
+- Well-Tagged PDF 1.0, section 8.2.5.28, treats a `Figure` as fixed-layout content intended to be consumed as a unit; it should enclose the content used to produce the final appearance and may contain substructures for graphics objects. This supports grouping engine fragments into a semantic visual unit before deciding what text alternatives are sufficient.
+- Matterhorn 13-004 requires alternative or replacement text on `Figure` structure elements. The skill must satisfy that requirement for every retained `Figure` node without treating every fragment as though it were an independent scientific figure.
+- A caption is evidence, not an automatic substitute for alternative text. It is sufficient only when it communicates the same essential information as the visual, including the relevant comparison, trend, or conclusion. A caption that names a figure but omits the visual's informational result is not sufficient by itself.
+
+### Design model
+
+| Term | Definition | Remediation consequence |
+|---|---|---|
+| Visual unit | The smallest complete illustration the document presents for interpretation (whole figure or labeled panel). | This is the primary unit for human review and alt-text drafting. |
+| Fragment | An image, marked-content rectangle, or engine `/Figure` node that represents part of a visual unit. | It inherits grounding from its visual unit and receives a concise role-specific description; it is not independently invented as a new figure. |
+| Figure family | A repeated or related visual pattern sharing presentation, purpose, or informational role (for example, data graphs, maps, photographs, diagrams, or supporting indicators). Domain terms are metadata, not core categories. | One template plus visual-unit-specific labels can ground many fragments efficiently and consistently. |
+| Group | One or more fragments mapped to a visual unit or family. | One proposal may cover the group; the manifest records every affected node ID. |
+
+### F10. Figure inventory and generalized grouping
+
+- Before alt-text drafting, build a persistent figure inventory for every `/Figure` node: page, node key, current `/Alt`, parent path, marked-content IDs, geometry, page caption text, nearest visible labels, and a rendered crop reference.
+- Derive candidate groups from all available evidence: caption proximity, repeated visible labels, geometry, parent tree containment, image statistics, and direct visual inspection. Do not rely on page order or the node count alone.
+- Classify every group on three orthogonal axes. These are roles, not document-type assumptions:
+  1. **Structural role:** whole visual, composite visual, component of a composite, inset/detail, legend or label, logo or navigation graphic, decorative or artifact, unresolved.
+  2. **Content family:** an extensible vocabulary such as data graph, diagram, map, photograph, illustration, icon, text-as-image, mixed, or unknown. Subject-matter vocabulary (for example, immunoblot, floor plan, seating chart, molecular model, or process diagram) is added as document-specific metadata, not baked into the core model.
+  3. **Informational relationship:** primary information, supporting context, repeated series member, comparison/control, navigation or identity, decorative, or unresolved.
+- The core classifier must generalize across collection PDFs: books, maps, newspapers, pamphlets, archival scans, catalogs, posters, and scholarly articles. Domain labels help wording and grouping, but they never determine the skill's structure or review model.
+- Record confidence and the evidence used for each grouping. When evidence is balanced, leave the group unresolved and route it to Tier 3 rather than forcing a guess.
+- The inventory and grouping are proposals, not structural writes. They do not widen the safe-write boundary.
+
+### F11. Alt-text sufficiency strategy
+
+- Use a caption-first strategy. Before drafting new text, associate each visual unit with its printed caption and evaluate whether that caption is already a sufficient principal alternative. If it is, reuse or lightly clean the caption; do not replace a good caption with a weaker paraphrase.
+- If the caption is insufficient, treat it as the base and add only the missing essential information grounded in visible text, surrounding document text, or direct visual inspection. Draft at the visual-unit level, not the engine-fragment level; prefer one grounded whole-figure description, then panel-level descriptions for panels that convey distinct essential information.
+- Sufficiency is judged by whether the alternative conveys the same essential information as the visual, including the relevant comparison, trend, action, location, identity, or interpretation. It is not judged by caption length, formal figure numbering, or the presence of the word "figure."
+- A caption that only names or locates a visual is insufficient by itself. A caption that names the visual and states its key finding or information can be sufficient; the inventory should mark whether the candidate is sufficient, needs supplementation, or requires user judgment.
+- For a composite figure with distinct panels, propose panel-level descriptions. Do not create a separate semantic proposal for every internal image fragment unless the fragment is genuinely meaningful on its own.
+- For repeated series members and supporting components, use a family template with visible conditions, labels, and the visual reference. Example shape: "Scale bar for the site map on page 2" or "Direct Blue loading control for the Fig. 2b NAM comparison." The wording is a draft and must be reviewed.
+- When a fragment carries no visible identifier and cannot be tied to a specific panel from document evidence, say so explicitly in the draft or review note. Never assign an antibody, treatment, or result by pattern matching alone.
+- A description that says only "cropped part of Figure 2" is a placeholder, not a sufficient alternative. It may be acceptable only as a deliberately concise child-fragment description when the whole visual unit has a complete alternative, and the manifest must disclose that tradeoff.
+
+### F12. Fragmented-tree fallback and structural handoff
+
+- The ideal PDF structure has one `Figure` per visual unit, with nested child elements only when they carry distinct semantic value. The current external tagger may emit many fragment nodes instead, and moving or deleting `/K` children remains Class C structural surgery.
+- For the in-place path, preserve the existing tree and use Class B string writes. Map approved group descriptions to all affected `/Figure` nodes. Keep concise role-specific descriptions on child fragments to avoid repetitive, misleading crop-level prose.
+- For a page like the full-page graphical summary, present the structural limitation in the review: the safe in-place path can fill every `Figure` with grounded text, but regrouping the visual as one figure belongs in the Acrobat handoff or source-document path.
+- Record whether the delivered file is (a) the best in-place remediation, (b) an Acrobat-ready structural-handoff candidate, or (c) better regenerated from source. Do not imply that filling fragmented tags makes the ideal structure.
+
+### F13. Grouped review experience
+
+- Present about five proposals per message, grouped by figure family or visual unit, not one proposal per fragment. Show the representative crop, contact sheet, or page render needed to judge the group.
+- State which node IDs a proposal covers in the manifest; the chat needs the human-readable group name and affected figure/panel range, not raw IDs.
+- Approval applies to the named group and its mapped nodes. Partial overrides ("change panel d only") are allowed and logged.
+- Track decisions as groups, not raw fragments. For the 239302731 regression, page 4 should be reviewable as labeled panels and related visual families rather than 51 separate decisions, and page 24 should be reviewable as the graphical summary plus its structural caveat.
+- Provide a "high-confidence" and "needs your judgment" split. High-confidence items may be batch-approved; unresolved groups remain individually reviewable.
+
+### F14. Reusable artifacts and runs
+
+- Persist the figure inventory, grouped alt-text map, crop references, contact sheets, and proposed group decisions in the run directory as working artifacts.
+- If a run resumes or the user asks to revise descriptions, reuse the existing geometry and grouping. Do not recalculate or re-render from scratch unless the PDF version changed.
+- The skill should offer to save the figure inventory as an intermediate deliverable before drafting begins. This lets the user validate the grouping before 100+ writes are proposed.
+
+### F15. Verification
+
+- After application, verify that every retained `Figure` node has non-placeholder alternative text, that the page text is unchanged, and that PDF/UA validation still reports the expected result.
+- Verify one representative rendered crop or page per approved group rather than requiring re-inspection of every fragment. Preserve all crops for audit.
+- For grouped child fragments, verify that the whole-unit description appears in the appropriate node and that child descriptions do not invent facts absent from the caption, visible labels, page text, or visual inspection.
+- The handoff must name remaining structural work, the Acrobat file to open, and the groups whose specificity still depends on user judgment.
+
+### Tooling approach
+
+Use the existing local stack first: pypdf/pikepdf for structure and geometry, Ghostscript for page renders, ImageMagick for crops and contact sheets, opendataloader for the tagging baseline and optional layout JSON, and the harness model for grounded visual inspection. No new dependency is required for the first implementation. (Delivered 2026-12-14: `skill/scripts/figure_inventory.py` plus `skill/references/figures.md` implement the inventory and workflow guidance. The script is deliberately not a classifier; grouping and drafting remain human-reviewed semantic steps.)
+
+### Timed comparison protocol (added 2026-12-14)
+
+Baseline: the 2026-12-11 run on `239302731.pdf` took 13m 03s for initial analysis/tagging, 10m 54s for applying approved changes, and 36m 22s for the figure pass (60m 19s total). The figure pass mapped and drafted 110 remaining fragment descriptions.
+
+Comparison run: use a fresh, no-context session with the same specimen and prompt, `$pdf-accessibility-assistant Please improve 239302731.pdf`, and accept all recommended changes in the same way as the baseline. Record turn elapsed time by phase, number of semantic proposals, figure-node inventory and geometry resolution, grouped decision count, conformance result, and whether artifacts were reused. Primary success signal is reduced figure-pass and total working time without a loss of grounded specificity or review auditability.
+
+### Timed comparison result (2026-12-14)
+
+The comparison was run in a fresh no-context thread using the exact prompt above. It used the same source PDF and recommended-change approval posture as the baseline. The measured result was **26m 51s from the first working action through final verification**, including **3m 54s** when the thread sat at the review gate before the test harness sent the "approve all" message. The corresponding active processing time was **22m 57s**: approximately **16m 22s** to the grouped proposal gate and **6m 35s** to apply and verify the approved Tier 2 writes. Full evidence and artifacts are in `testing/manual-testing/2026-12-14-239302731-timing-run/2026-12-14-239302731-timing-analysis.md`.
+
+| Aspect | Baseline (2026-12-11) | Improved run (2026-12-14) |
+|---|---:|---:|
+| Active work time | 60m 19s, excluding baseline review-gate gaps | 22m 57s, excluding new-run review-gate idle |
+| Figure decision model | 110 raw fragment-level decisions | 12 visual units; 10 unit-level figure drafts |
+| Approved application/verification | 36m 22s figure pass; separate 10m 54s apply pass | 6m 35s for all approved figure, heading, and link writes |
+| Final figure/link coverage | 111 figure values and approved link values | 111 figure values and 102 link values; no placeholders |
+| Content integrity | page-text and structure checks | page text byte-identical on all 30 pages |
+
+The fresh session grouped the 111 `/Figure` nodes into 12 visual units, produced 10 unit-level figure drafts, retagged 38 false headings, and named 102 links. Final veraPDF PDF/UA-1 results were 102 passing rule groups and 4 documented handoff failures; page text remained byte-identical on all 30 pages. This is **33m 28s faster than the baseline wall-clock total** and **37m 22s faster on the active-processing comparison**.
+
+The comparison also exposed a Tier 1 implementation gap: the shipped script had only title, language, and tagged-flag writes, while the documented Tier 1 set also included display-title, tab order, and PDF/UA identification. The fresh run compensated with ad-hoc writes and spent about 5.5 minutes diagnosing a veraPDF/XMP edge case. The defect was fixed immediately after the test: `apply_tier1.py` now performs the full documented Tier 1 set by default and inserts the PDF/UA ID as a separate RDF description before the source's existing XMP descriptions. On the specimen, that removes the PDF/UA-ID failure without triggering the positional parser issue. The comparison timing above therefore measures v0.3 as tested, not the post-test Tier 1 patch. Methodologically, the 60m 19s baseline is active phase time and should be compared with the 22m 57s active processing result; 26m 51s is the new run's wall-clock figure and includes test-harness review-gate idle absent from the baseline metric.
+
+### Evaluation and success criteria
+
+1. Regression specimen: 239302731. The figure review must move from 110 raw fragment decisions to grouped visual-unit/family decisions while recording every affected node.
+2. A reviewer can approve grouped page-4 panels and related visual families and the page-24 graphical summary without reading raw tag trees.
+3. No `/Figure` node is delivered with a generic engine placeholder.
+4. No group description invents labels, treatments, antibodies, trends, or conclusions that are absent from document evidence and visual grounding.
+5. A rerun or revision reuses the persisted inventory instead of repeating the geometry and crop work.
+6. The manifest clearly distinguishes in-place string remediation from needed structural grouping work.
+7. The timed comparison uses the same specimen and approval posture as the baseline and records both total and figure-pass time.

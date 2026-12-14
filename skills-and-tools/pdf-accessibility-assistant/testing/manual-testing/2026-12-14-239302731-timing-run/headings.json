@@ -1,0 +1,583 @@
+[
+ {
+  "page": 1,
+  "S": "/H1",
+  "text": "https://doi.org/10.1038/s42255-026-01556-2",
+  "mcids": [
+   0
+  ]
+ },
+ {
+  "page": 1,
+  "S": "/H1",
+  "text": "Lysine pyruvylation couples glycolytic flux to epigenetic regulation",
+  "mcids": [
+   1,
+   2
+  ]
+ },
+ {
+  "page": 1,
+  "S": "/H2",
+  "text": "Received: 29 April 2025Accepted: 4 June 2026Published online: 3 July 2",
+  "mcids": [
+   96,
+   97,
+   98,
+   99
+  ]
+ },
+ {
+  "page": 2,
+  "S": "/H1",
+  "text": "\u02dd",
+  "mcids": [
+   211
+  ]
+ },
+ {
+  "page": 2,
+  "S": "/H1",
+  "text": "\u02d9",
+  "mcids": [
+   227
+  ]
+ },
+ {
+  "page": 2,
+  "S": "/H1",
+  "text": "\u02d8\u02c7\u0017\u0016",
+  "mcids": [
+   315,
+   316,
+   317,
+   318
+  ]
+ },
+ {
+  "page": 4,
+  "S": "/H1",
+  "text": "\u02d8\u0017",
+  "mcids": [
+   222,
+   223
+  ]
+ },
+ {
+  "page": 4,
+  "S": "/H1",
+  "text": "\u0016",
+  "mcids": [
+   369
+  ]
+ },
+ {
+  "page": 4,
+  "S": "/H1",
+  "text": "\u0015",
+  "mcids": [
+   445
+  ]
+ },
+ {
+  "page": 4,
+  "S": "/H1",
+  "text": "\u0014",
+  "mcids": [
+   508
+  ]
+ },
+ {
+  "page": 6,
+  "S": "/H1",
+  "text": "\u02dd\u02d9",
+  "mcids": [
+   96,
+   97
+  ]
+ },
+ {
+  "page": 6,
+  "S": "/H1",
+  "text": "\u02c6\u02c7",
+  "mcids": [
+   106,
+   107
+  ]
+ },
+ {
+  "page": 6,
+  "S": "/H1",
+  "text": "\u0016",
+  "mcids": [
+   329
+  ]
+ },
+ {
+  "page": 6,
+  "S": "/H1",
+  "text": "\u0015\u0014",
+  "mcids": [
+   354,
+   355
+  ]
+ },
+ {
+  "page": 7,
+  "S": "/H1",
+  "text": "\u02dc\u02da\u02db",
+  "mcids": [
+   34,
+   35,
+   36
+  ]
+ },
+ {
+  "page": 8,
+  "S": "/H2",
+  "text": "Materials",
+  "mcids": [
+   16
+  ]
+ },
+ {
+  "page": 8,
+  "S": "/H2",
+  "text": "Cell culture",
+  "mcids": [
+   39
+  ]
+ },
+ {
+  "page": 8,
+  "S": "/H2",
+  "text": "Cell transfection",
+  "mcids": [
+   67
+  ]
+ },
+ {
+  "page": 8,
+  "S": "/H2",
+  "text": "Construction of knockdown cell lines",
+  "mcids": [
+   110
+  ]
+ },
+ {
+  "page": 8,
+  "S": "/H2",
+  "text": "E. coli and yeast cell culture and protein extraction",
+  "mcids": [
+   124,
+   125
+  ]
+ },
+ {
+  "page": 8,
+  "S": "/H2",
+  "text": "Immunofluorescence staining",
+  "mcids": [
+   171
+  ]
+ },
+ {
+  "page": 8,
+  "S": "/H2",
+  "text": "Western blot analysis",
+  "mcids": [
+   188
+  ]
+ },
+ {
+  "page": 9,
+  "S": "/H2",
+  "text": "Pyruvate quantification assay",
+  "mcids": [
+   19
+  ]
+ },
+ {
+  "page": 9,
+  "S": "/H2",
+  "text": "Hypoxia treatment",
+  "mcids": [
+   43
+  ]
+ },
+ {
+  "page": 9,
+  "S": "/H2",
+  "text": "CoA extraction and detection",
+  "mcids": [
+   62
+  ]
+ },
+ {
+  "page": 9,
+  "S": "/H2",
+  "text": "Synthesis of pyruvyl-CoA",
+  "mcids": [
+   95
+  ]
+ },
+ {
+  "page": 9,
+  "S": "/H2",
+  "text": "Expression and purification of Flag-SIRT1/2/3 and Flag-HAT1 proteins",
+  "mcids": [
+   136,
+   137
+  ]
+ },
+ {
+  "page": 9,
+  "S": "/H2",
+  "text": "HAT activity assay",
+  "mcids": [
+   153
+  ]
+ },
+ {
+  "page": 9,
+  "S": "/H2",
+  "text": "In vitro de-pyruvylation assay",
+  "mcids": [
+   187
+  ]
+ },
+ {
+  "page": 9,
+  "S": "/H2",
+  "text": "SIRT3 activity assay",
+  "mcids": [
+   198
+  ]
+ },
+ {
+  "page": 10,
+  "S": "/H2",
+  "text": "Luciferase reporter assay",
+  "mcids": [
+   48
+  ]
+ },
+ {
+  "page": 10,
+  "S": "/H2",
+  "text": "Histone extraction",
+  "mcids": [
+   70
+  ]
+ },
+ {
+  "page": 10,
+  "S": "/H2",
+  "text": "Protein extraction for proteomics",
+  "mcids": [
+   101
+  ]
+ },
+ {
+  "page": 10,
+  "S": "/H2",
+  "text": "Chemical propionylation",
+  "mcids": [
+   128
+  ]
+ },
+ {
+  "page": 10,
+  "S": "/H2",
+  "text": "HPLC\u0096MS/MS analysis",
+  "mcids": [
+   156
+  ]
+ },
+ {
+  "page": 10,
+  "S": "/H2",
+  "text": "Protein sequence database searching",
+  "mcids": [
+   179
+  ]
+ },
+ {
+  "page": 11,
+  "S": "/H2",
+  "text": "CUT&Tag sequencing analyses",
+  "mcids": [
+   0
+  ]
+ },
+ {
+  "page": 11,
+  "S": "/H2",
+  "text": "RNA-seq analyses",
+  "mcids": [
+   26
+  ]
+ },
+ {
+  "page": 11,
+  "S": "/H2",
+  "text": "CUT&Tag\u0152qPCR analysis",
+  "mcids": [
+   50
+  ]
+ },
+ {
+  "page": 11,
+  "S": "/H2",
+  "text": "RT\u0096qPCR analysis",
+  "mcids": [
+   63
+  ]
+ },
+ {
+  "page": 11,
+  "S": "/H2",
+  "text": "Molecular docking",
+  "mcids": [
+   84
+  ]
+ },
+ {
+  "page": 11,
+  "S": "/H2",
+  "text": "Statistical analysis",
+  "mcids": [
+   129
+  ]
+ },
+ {
+  "page": 11,
+  "S": "/H2",
+  "text": "Reporting summary",
+  "mcids": [
+   154
+  ]
+ },
+ {
+  "page": 12,
+  "S": "/H3",
+  "text": "Supplementary information The online version",
+  "mcids": [
+   214,
+   215
+  ]
+ },
+ {
+  "page": 14,
+  "S": "/H4",
+  "text": "y10y9y8y7y6y4",
+  "mcids": [
+   748,
+   749,
+   750,
+   751,
+   752,
+   753,
+   754,
+   755,
+   756,
+   757,
+   758,
+   759,
+   760
+  ]
+ },
+ {
+  "page": 14,
+  "S": "/H5",
+  "text": "b2b3",
+  "mcids": [
+   761,
+   762,
+   763,
+   764
+  ]
+ },
+ {
+  "page": 16,
+  "S": "/H1",
+  "text": "A",
+  "mcids": [
+   1
+  ]
+ },
+ {
+  "page": 16,
+  "S": "/H1",
+  "text": "E",
+  "mcids": [
+   52
+  ]
+ },
+ {
+  "page": 16,
+  "S": "/H1",
+  "text": "D",
+  "mcids": [
+   53
+  ]
+ },
+ {
+  "page": 16,
+  "S": "/H1",
+  "text": "G",
+  "mcids": [
+   102
+  ]
+ },
+ {
+  "page": 16,
+  "S": "/H1",
+  "text": "F",
+  "mcids": [
+   103
+  ]
+ },
+ {
+  "page": 16,
+  "S": "/H1",
+  "text": "I",
+  "mcids": [
+   222
+  ]
+ },
+ {
+  "page": 16,
+  "S": "/H1",
+  "text": "C",
+  "mcids": [
+   223
+  ]
+ },
+ {
+  "page": 16,
+  "S": "/H1",
+  "text": "B",
+  "mcids": [
+   579
+  ]
+ },
+ {
+  "page": 16,
+  "S": "/H1",
+  "text": "H",
+  "mcids": [
+   580
+  ]
+ },
+ {
+  "page": 16,
+  "S": "/H1",
+  "text": "J",
+  "mcids": [
+   581
+  ]
+ },
+ {
+  "page": 16,
+  "S": "/H1",
+  "text": "K",
+  "mcids": [
+   582
+  ]
+ },
+ {
+  "page": 16,
+  "S": "/H1",
+  "text": "L",
+  "mcids": [
+   583
+  ]
+ },
+ {
+  "page": 18,
+  "S": "/H2",
+  "text": "E",
+  "mcids": [
+   320
+  ]
+ },
+ {
+  "page": 18,
+  "S": "/H2",
+  "text": "MNO",
+  "mcids": [
+   385,
+   386,
+   387
+  ]
+ },
+ {
+  "page": 20,
+  "S": "/H3",
+  "text": "A",
+  "mcids": [
+   58
+  ]
+ },
+ {
+  "page": 21,
+  "S": "/H1",
+  "text": "A",
+  "mcids": [
+   1
+  ]
+ },
+ {
+  "page": 21,
+  "S": "/H1",
+  "text": "BCDE",
+  "mcids": [
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "page": 21,
+  "S": "/H2",
+  "text": "HI",
+  "mcids": [
+   357,
+   358
+  ]
+ },
+ {
+  "page": 22,
+  "S": "/H1",
+  "text": "A",
+  "mcids": [
+   1
+  ]
+ },
+ {
+  "page": 22,
+  "S": "/H1",
+  "text": "B",
+  "mcids": [
+   34
+  ]
+ },
+ {
+  "page": 24,
+  "S": "/H8",
+  "text": "Lactate",
+  "mcids": [
+   10
+  ]
+ },
+ {
+  "page": 24,
+  "S": "/H2",
+  "text": "Glycolysis",
+  "mcids": [
+   40
+  ]
+ }
+]

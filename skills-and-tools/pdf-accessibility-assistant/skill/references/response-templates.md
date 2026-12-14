@@ -87,7 +87,7 @@ Reply "approve all" or list numbers ("approve 2, 4").
 Rules:
 
 - Show the figure image directly above item 1 when an alt-text proposal is present, so visual judgment happens in the chat.
-- Multi-image documents: one image per proposal, each beside its own draft. When a document has many figures, batch the proposals (about five per message) with the decision status line tracking the total; never collapse images into one undifferentiated gallery.
+- Multi-image documents: one image per proposal, each beside its own draft. When the structure tree fragments one composite visual into many nodes, one representative crop or contact sheet may stand for a grouped proposal covering related nodes; the manifest records all covered node IDs. Never collapse unrelated images into one undifferentiated gallery. When a document has many figures, batch the proposals (about five per message) with the decision status line tracking the total.
 - Link descriptions live inside the proposal that covers them, never in a separate table requiring cross-reference. The manifest holds the full list.
 - Every proposal states its grounding in one line.
 - Every alt draft carries "AI draft - needs your review" on its own item.
