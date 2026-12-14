@@ -1,0 +1,636 @@
+[
+ {
+  "page": 1,
+  "text": "https://doi.org/10.1038/s42255-026-01556-2",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 1,
+  "text": "1",
+  "uri": null,
+  "y_tag": 500.9,
+  "x_tag": 264.7,
+  "y_ann": 500.1,
+  "x_ann": 265.9,
+  "dist": 1.2
+ },
+ {
+  "page": 1,
+  "text": "2",
+  "uri": null,
+  "y_tag": 500.9,
+  "x_tag": 264.7,
+  "y_ann": 500.1,
+  "x_ann": 270.4,
+  "dist": 2.7
+ },
+ {
+  "page": 1,
+  "text": "3",
+  "uri": null,
+  "y_tag": 486.9,
+  "x_tag": 526.4,
+  "y_ann": 486.1,
+  "x_ann": 527.9,
+  "dist": 1.3
+ },
+ {
+  "page": 1,
+  "text": "4",
+  "uri": null,
+  "y_tag": 486.9,
+  "x_tag": 526.4,
+  "y_ann": 486.1,
+  "x_ann": 532.7,
+  "dist": 2.9
+ },
+ {
+  "page": 1,
+  "text": "5",
+  "uri": null,
+  "y_tag": 458.9,
+  "x_tag": 549.8,
+  "y_ann": 458.1,
+  "x_ann": 551.3,
+  "dist": 1.3
+ },
+ {
+  "page": 1,
+  "text": "1a",
+  "uri": null,
+  "y_tag": 240.9,
+  "x_tag": 306.1,
+  "y_ann": 243.7,
+  "x_ann": 327.1,
+  "dist": 9.8
+ },
+ {
+  "page": 1,
+  "text": "1b,c",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 1,
+  "text": "1d",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 1,
+  "text": "hhuang@simm.ac.cn",
+  "uri": "mailto:hhuang@simm.ac.cn",
+  "y_tag": 47.4,
+  "x_tag": 97.1,
+  "y_ann": 50.1,
+  "x_ann": 159.2,
+  "dist": 23.4
+ },
+ {
+  "page": 3,
+  "text": "6",
+  "uri": null,
+  "y_tag": 588.4,
+  "x_tag": 271.9,
+  "y_ann": 587.7,
+  "x_ann": 273.4,
+  "dist": 1.2
+ },
+ {
+  "page": 3,
+  "text": "7",
+  "uri": null,
+  "y_tag": 588.4,
+  "x_tag": 271.9,
+  "y_ann": 587.7,
+  "x_ann": 277.4,
+  "dist": 2.5
+ },
+ {
+  "page": 3,
+  "text": "7",
+  "uri": null,
+  "y_tag": 566.9,
+  "x_tag": 172.7,
+  "y_ann": 566.2,
+  "x_ann": 173.9,
+  "dist": 1.1
+ },
+ {
+  "page": 3,
+  "text": "9",
+  "uri": null,
+  "y_tag": 566.9,
+  "x_tag": 172.7,
+  "y_ann": 566.2,
+  "x_ann": 179.3,
+  "dist": 2.9
+ },
+ {
+  "page": 3,
+  "text": "1e",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 3,
+  "text": "1f",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 3,
+  "text": "1g",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 3,
+  "text": "1h",
+  "uri": null,
+  "y_tag": 294.6,
+  "x_tag": 39.7,
+  "y_ann": 297.4,
+  "x_ann": 100.8,
+  "dist": 23.2
+ },
+ {
+  "page": 3,
+  "text": "1i",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 3,
+  "text": "10",
+  "uri": null,
+  "y_tag": 685.1,
+  "x_tag": 378.7,
+  "y_ann": 684.4,
+  "x_ann": 381.4,
+  "dist": 1.6
+ },
+ {
+  "page": 3,
+  "text": "1j",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 3,
+  "text": "11",
+  "uri": null,
+  "y_tag": 609.9,
+  "x_tag": 390.4,
+  "y_ann": 609.2,
+  "x_ann": 392.4,
+  "dist": 1.4
+ },
+ {
+  "page": 3,
+  "text": "2a",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 3,
+  "text": "12",
+  "uri": null,
+  "y_tag": 480.9,
+  "x_tag": 397.4,
+  "y_ann": 480.2,
+  "x_ann": 399.9,
+  "dist": 1.5
+ },
+ {
+  "page": 3,
+  "text": "14",
+  "uri": null,
+  "y_tag": 480.9,
+  "x_tag": 397.4,
+  "y_ann": 480.2,
+  "x_ann": 408.0,
+  "dist": 4.2
+ },
+ {
+  "page": 3,
+  "text": "15",
+  "uri": null,
+  "y_tag": 448.6,
+  "x_tag": 341.8,
+  "y_ann": 447.9,
+  "x_ann": 344.1,
+  "dist": 1.4
+ },
+ {
+  "page": 3,
+  "text": "2b,c",
+  "uri": null,
+  "y_tag": 391.4,
+  "x_tag": 306.1,
+  "y_ann": 394.2,
+  "x_ann": 249.1,
+  "dist": 21.9
+ },
+ {
+  "page": 3,
+  "text": "16",
+  "uri": null,
+  "y_tag": 362.6,
+  "x_tag": 460.3,
+  "y_ann": 361.9,
+  "x_ann": 462.9,
+  "dist": 1.5
+ },
+ {
+  "page": 3,
+  "text": "2d",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 3,
+  "text": "2e\u0152h",
+  "uri": null,
+  "y_tag": 294.6,
+  "x_tag": 306.1,
+  "y_ann": 297.4,
+  "x_ann": 332.4,
+  "dist": 11.6
+ },
+ {
+  "page": 3,
+  "text": "2i\u0152l",
+  "uri": null,
+  "y_tag": 230.1,
+  "x_tag": 306.1,
+  "y_ann": 222.2,
+  "x_ann": 351.5,
+  "dist": 23.0
+ },
+ {
+  "page": 3,
+  "text": "17",
+  "uri": null,
+  "y_tag": 222.9,
+  "x_tag": 349.4,
+  "y_ann": 222.2,
+  "x_ann": 357.5,
+  "dist": 3.3
+ },
+ {
+  "page": 3,
+  "text": "18",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 4,
+  "text": "2m",
+  "uri": null,
+  "y_tag": 724.6,
+  "x_tag": 39.7,
+  "y_ann": 727.4,
+  "x_ann": 63.4,
+  "dist": 10.7
+ },
+ {
+  "page": 4,
+  "text": "2n",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 4,
+  "text": "19",
+  "uri": null,
+  "y_tag": 652.9,
+  "x_tag": 457.4,
+  "y_ann": 652.2,
+  "x_ann": 459.8,
+  "dist": 1.5
+ },
+ {
+  "page": 4,
+  "text": "20",
+  "uri": null,
+  "y_tag": 642.1,
+  "x_tag": 387.3,
+  "y_ann": 641.4,
+  "x_ann": 390.2,
+  "dist": 1.6
+ },
+ {
+  "page": 5,
+  "text": "3",
+  "uri": null,
+  "y_tag": 706.6,
+  "x_tag": 102.8,
+  "y_ann": 705.9,
+  "x_ann": 104.1,
+  "dist": 1.1
+ },
+ {
+  "page": 5,
+  "text": "14",
+  "uri": null,
+  "y_tag": 706.6,
+  "x_tag": 102.8,
+  "y_ann": 705.9,
+  "x_ann": 109.2,
+  "dist": 2.8
+ },
+ {
+  "page": 5,
+  "text": "21",
+  "uri": null,
+  "y_tag": 706.6,
+  "x_tag": 102.8,
+  "y_ann": 705.9,
+  "x_ann": 115.4,
+  "dist": 4.9
+ },
+ {
+  "page": 5,
+  "text": "22",
+  "uri": null,
+  "y_tag": 706.6,
+  "x_tag": 102.8,
+  "y_ann": 705.9,
+  "x_ann": 121.9,
+  "dist": 7.1
+ },
+ {
+  "page": 5,
+  "text": "23",
+  "uri": null,
+  "y_tag": 642.1,
+  "x_tag": 131.3,
+  "y_ann": 641.4,
+  "x_ann": 133.9,
+  "dist": 1.5
+ },
+ {
+  "page": 5,
+  "text": "3a",
+  "uri": null,
+  "y_tag": 627.9,
+  "x_tag": 39.7,
+  "y_ann": 630.7,
+  "x_ann": 62.4,
+  "dist": 10.4
+ },
+ {
+  "page": 5,
+  "text": "3b\u0096e",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 5,
+  "text": "3f\u0152i",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 5,
+  "text": "3j",
+  "uri": null,
+  "y_tag": 520.4,
+  "x_tag": 102.7,
+  "y_ann": 523.2,
+  "x_ann": 128.6,
+  "dist": 11.5
+ },
+ {
+  "page": 5,
+  "text": "3k",
+  "uri": null,
+  "y_tag": 434.4,
+  "x_tag": 39.7,
+  "y_ann": 437.2,
+  "x_ann": 103.7,
+  "dist": 24.2
+ },
+ {
+  "page": 5,
+  "text": "3l",
+  "uri": null,
+  "y_tag": 412.9,
+  "x_tag": 39.7,
+  "y_ann": 415.7,
+  "x_ann": 60.8,
+  "dist": 9.9
+ },
+ {
+  "page": 5,
+  "text": "4a",
+  "uri": null,
+  "y_tag": 305.4,
+  "x_tag": 39.7,
+  "y_ann": 308.2,
+  "x_ann": 108.6,
+  "dist": 25.8
+ },
+ {
+  "page": 5,
+  "text": "1i",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 5,
+  "text": "4b",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 5,
+  "text": "4c",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 5,
+  "text": "4d",
+  "uri": null,
+  "y_tag": 595.6,
+  "x_tag": 306.1,
+  "y_ann": 598.4,
+  "x_ann": 279.8,
+  "dist": 11.6
+ },
+ {
+  "page": 5,
+  "text": "4e",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 5,
+  "text": "4f,g",
+  "uri": null,
+  "y_tag": 391.4,
+  "x_tag": 306.1,
+  "y_ann": 394.2,
+  "x_ann": 332.7,
+  "dist": 11.7
+ },
+ {
+  "page": 5,
+  "text": "4h",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 9,
+  "text": "9",
+  "uri": null,
+  "y_tag": 255.1,
+  "x_tag": 191.4,
+  "y_ann": 254.4,
+  "x_ann": 192.6,
+  "dist": 1.1
+ },
+ {
+  "page": 9,
+  "text": "26",
+  "uri": null,
+  "y_tag": 50.9,
+  "x_tag": 128.7,
+  "y_ann": 50.2,
+  "x_ann": 131.4,
+  "dist": 1.6
+ },
+ {
+  "page": 9,
+  "text": "24",
+  "uri": null,
+  "y_tag": 384.1,
+  "x_tag": 337.4,
+  "y_ann": 383.4,
+  "x_ann": 340.2,
+  "dist": 1.6
+ },
+ {
+  "page": 9,
+  "text": "25",
+  "uri": null,
+  "y_tag": 50.9,
+  "x_tag": 553.5,
+  "y_ann": 50.2,
+  "x_ann": 556.3,
+  "dist": 1.6
+ },
+ {
+  "page": 11,
+  "text": "https://rascar.science.",
+  "uri": "https://rascar.science.uu.nl/haddock2.4/",
+  "y_tag": 660.1,
+  "x_tag": 306.1,
+  "y_ann": 652.2,
+  "x_ann": 341.2,
+  "dist": 19.6
+ },
+ {
+  "page": 11,
+  "text": "uu.nl/haddock2.4/",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 11,
+  "text": "https://www.iprox.cn",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 11,
+  "text": "GSE315215",
+  "uri": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315216",
+  "y_tag": 111.9,
+  "x_tag": 306.1,
+  "y_ann": 103.9,
+  "x_ann": 325.8,
+  "dist": 14.5
+ },
+ {
+  "page": 11,
+  "text": "GSE315216",
+  "uri": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE295067",
+  "y_tag": 101.1,
+  "x_tag": 306.1,
+  "y_ann": 103.9,
+  "x_ann": 369.8,
+  "dist": 24.0
+ },
+ {
+  "page": 11,
+  "text": "GSE295067",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 11,
+  "text": "GSE295252",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 12,
+  "text": "https://doi.org/10.1038/s42255-026-01556-2",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 12,
+  "text": "https://doi.org/10.1038/s42255-026-01556-2",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 12,
+  "text": "www.nature.com/reprints",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 17,
+  "text": "1",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 19,
+  "text": "2",
+  "uri": null,
+  "y_tag": 736.4,
+  "x_tag": 39.7,
+  "y_ann": 728.8,
+  "x_ann": 89.9,
+  "dist": 24.3
+ },
+ {
+  "page": 20,
+  "text": "3",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 21,
+  "text": "3",
+  "uri": null,
+  "unpaired": true
+ },
+ {
+  "page": 23,
+  "text": "4",
+  "uri": null,
+  "y_tag": 736.4,
+  "x_tag": 39.7,
+  "y_ann": 728.8,
+  "x_ann": 63.4,
+  "dist": 15.4
+ }
+]

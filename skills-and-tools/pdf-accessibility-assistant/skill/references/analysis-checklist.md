@@ -23,7 +23,7 @@ Walk `/StructTreeRoot` `/K` recursively. For each marked-content element record:
 - Heading hierarchy: sequence of `/H1`-`/H6` (or RoleMap equivalents). Findings: skipped levels, no `H1`, headings used for visual styling only. (WCAG 1.3.1, 2.4.6)
 - Tables: `/Table` with `/TR` / `/TH` / `/TD`; check for `/THead` `/TBody` grouping and header-cell `/Scope` or `/Headers`. Findings: layout tables marked as data tables, missing header markup. (WCAG 1.3.1)
 - Lists: `/L` `/LI` `/Lbl` `/LBody` structure. (WCAG 1.3.1)
-- Figures: `/Figure` elements; every meaningful figure needs `/Alt` or adjacent grounded text; decorative figures should be artifacts, not empty-alt placeholders. (WCAG 1.1.1; Matterhorn 14-16)
+- Figures: `/Figure` elements; every meaningful figure needs `/Alt` or adjacent grounded text; decorative figures should be artifacts, not empty-alt placeholders. If node count exceeds visually meaningful images, run the figure inventory and group fragments into visual units before proposing alternatives (WCAG 1.1.1; Matterhorn 14-16; see figures.md).
 - Links: `/Link` annotations with meaningful children text. (WCAG 2.4.4)
 - Artifacts: `/Artifact` marked content should not contain meaningful text. (Matterhorn)
 - RoleMap: custom roles must map to standard types; unmapped custom roles are a finding. (PDF/UA)

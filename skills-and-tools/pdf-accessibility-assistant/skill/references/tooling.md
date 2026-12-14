@@ -15,7 +15,8 @@ Python note: pypdf requires `NameObject`/`TextStringObject` wrappers for direct 
 Two deterministic scripts ship with the skill and should be preferred over ad-hoc rewrites (both tested on a reference-quality tagged PDF/UA specimen):
 
 1. `scripts/inspect_structure.py <file.pdf> [out.json]` - read-only JSON profile: metadata, tagged status, `structure_meaningful` (the tagged-claim rule predicate), tag-type counts, per-page text presence.
-2. `scripts/apply_tier1.py <original.pdf> <output.pdf> [--title T] [--lang L] [--marked]` - applies Tier 1 fixes to a working copy with old/new change log and output verification; refuses `--marked` (exit 2) when the tree lacks meaningful structure, with the plain-language reason to relay to the user.
+2. `scripts/apply_tier1.py <original.pdf> <output.pdf> [--title T] [--lang L] [--marked]` - applies Tier 1 fixes to a working copy with old/new change log and output verification. It applies display-title, annotation-page tab order, and PDF/UA-1 XMP identification by default; use the corresponding `--no-*` flags only for a narrowly scoped diagnostic. It refuses `--marked` (exit 2) when the tree lacks meaningful structure, with the plain-language reason to relay to the user.
+3. `scripts/figure_inventory.py <file.pdf> <out.json> [--layout-json layout.json]` - read-only figure inventory: `/Figure` nodes, pages, existing `/Alt`, parent paths, marked-content references, image placement rectangles (pikepdf when present), and optional opendataloader image/caption geometry. Use before drafting alternatives for fragmented figure sets.
 
 Task-specific inspection beyond these two scripts stays ad-hoc per run (keep scripts in the run directory as provenance).
 

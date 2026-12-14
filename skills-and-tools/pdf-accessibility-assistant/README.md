@@ -8,11 +8,11 @@ A TritonAI skill that analyzes a PDF against PDF/UA and WCAG 2.1/2.2 AA, classif
 
 ```text
 pdf-accessibility-assistant/
-|-- PRD.md                       Product requirements (v0.2)
+|-- PRD.md                       Product requirements (v0.3)
 |-- skill/                       The skill itself
 |   |-- SKILL.md                 Entry point (workflow, hard rules, non-claims)
 |   |-- agents/openai.yaml       UI metadata
-|   |-- scripts/                Deterministic helpers (inspect_structure.py, apply_tier1.py)
+|   |-- scripts/                Deterministic helpers (inspect_structure.py, apply_tier1.py, figure_inventory.py)
 |   |-- THIRD-PARTY-NOTICES.md  Attribution for consumed components
 |   `-- references/              Task-specific guidance loaded on demand
 |-- testing/                     Test plans and results: Phases A, B, and C executed; checker comparisons
@@ -22,6 +22,7 @@ pdf-accessibility-assistant/
 ## Skill References
 
 - `skill/references/analysis-checklist.md` - document, structure-tree, text-layer, and conformance checks mapped to WCAG, PDF/UA, and Matterhorn.
+- `skill/references/figures.md` - generalized figure inventory, grouping, caption-first alt-text sufficiency, fragmented-tree fallback, and grouped review.
 - `skill/references/tiering-and-manifest.md` - the three-tier change model and the review-manifest template.
 - `skill/references/tooling.md` - verified pypdf recipes, external tool usage, dependency policy, licensing short-form.
 - `skill/references/sources.md` - live-verification sources for any date- or policy-dependent claim.
@@ -119,6 +120,7 @@ To install or check the command-line dependencies, ask:
 - Phase C executed 2026-12-09/10: before/after remediation simulation on all seven corpus documents with scripted human review (`testing/phase-c-remediation-runs/`). Adobe-measured errors fell from 99 to 27; the entire untagged-structure error family cleared on every remediated born-digital document; the scanned hymnal produced a correct quality-threshold refusal. Stakeholder summary: `testing/phase-c-remediation-runs/stakeholder-one-pager.md`.
 - M8 UX/efficiency build (2026-12-10), driven by the first manual user test (`testing/manual-testing/`): plain-language response templates and in-harness review flow (PRD F7/F8, `skill/references/response-templates.md`); tagging run sequence with reading-order variant comparison before metadata, placeholder pre-brief, and rendered-page verification (PRD F9, `skill/references/tooling.md`); safe-write boundary codified in the tiering rules (Class A/B/C).
 - Manual retest + refinements (2026-12-10, `testing/manual-testing/2026-12-10t15-42-25-08-00-*`): default-to-action opening (full cycle starts on "improve" without a permission gate), recommendations-vs-questions rule, second-person ability-neutral language, figure-image pattern beside alt drafts, once-per-run disclaimer. Dependency-install mode delivered (`skill/references/installing-dependencies.md` + `skill/scripts/install-dependencies.sh`); reading-order variant comparison validated on a second specimen (`research/probe-reading-order-variants-2026-12-10.md`).
+- Figure-handling build (2026-12-14, PRD section 15): persistent figure inventory (`skill/scripts/figure_inventory.py`), generalized visual-unit grouping, caption-first sufficiency, grouped proposal review, and explicit structural-handoff disclosure for fragmented trees. The first timed comparison on `239302731.pdf` reduced active work time from 60m 19s to 22m 57s (26m 51s wall-clock including 3m 54s of review-gate idle); the improved run grouped 111 fragment nodes into 12 visual units and applied/verified all approved writes in 6m 35s. Artifacts and phase detail: `testing/manual-testing/2026-12-14-239302731-timing-run/2026-12-14-239302731-timing-analysis.md`. Post-test, the Tier 1 script was repaired to apply the full documented catalog/metadata set.
 - Next: human participant test per PRD M6/M7 on a fresh document; Siteimprove cross-check comparison.
 
 Research context, standards mapping, licensing/attribution rules, and the pinned repository inventory live in `research/research-library.md` and `research/repos/repos-inventory.md`.
