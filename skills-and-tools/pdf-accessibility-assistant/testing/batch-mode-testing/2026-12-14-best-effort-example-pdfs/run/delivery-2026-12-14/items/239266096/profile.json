@@ -1,0 +1,99 @@
+{
+  "item_id": "239266096",
+  "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/239266096.pdf",
+  "workflow": "document-delivery",
+  "priority": "",
+  "expected_title": "",
+  "expected_language": "",
+  "source_document": "",
+  "publisher_contact": "",
+  "notes": "",
+  "source_sha256": "61cddfbaa1ad3a6ab6cc15a75fd2d24add0824c4ba13ddf4e5b7b4684d001554",
+  "source_bytes": 470738,
+  "profile": {
+    "valid_pdf": true,
+    "encrypted": false,
+    "pages": 12,
+    "title": "FRONT MATTER",
+    "language": null,
+    "producer": null,
+    "creator": null,
+    "extractable_chars": 13047,
+    "pages_with_text": 12,
+    "page_text": [
+      {
+        "page": 1,
+        "extractable_chars": 262,
+        "status": "usable"
+      },
+      {
+        "page": 2,
+        "extractable_chars": 256,
+        "status": "usable"
+      },
+      {
+        "page": 3,
+        "extractable_chars": 409,
+        "status": "usable"
+      },
+      {
+        "page": 4,
+        "extractable_chars": 1267,
+        "status": "usable"
+      },
+      {
+        "page": 5,
+        "extractable_chars": 238,
+        "status": "usable"
+      },
+      {
+        "page": 6,
+        "extractable_chars": 1613,
+        "status": "usable"
+      },
+      {
+        "page": 7,
+        "extractable_chars": 2144,
+        "status": "usable"
+      },
+      {
+        "page": 8,
+        "extractable_chars": 1812,
+        "status": "usable"
+      },
+      {
+        "page": 9,
+        "extractable_chars": 1035,
+        "status": "usable"
+      },
+      {
+        "page": 10,
+        "extractable_chars": 1585,
+        "status": "usable"
+      },
+      {
+        "page": 11,
+        "extractable_chars": 1407,
+        "status": "usable"
+      },
+      {
+        "page": 12,
+        "extractable_chars": 1019,
+        "status": "usable"
+      }
+    ],
+    "has_structtree": true,
+    "structure_meaningful": true,
+    "tag_counts": {
+      "/?": 1,
+      "/Document": 1,
+      "/Part": 14
+    }
+  },
+  "classification": "suitable",
+  "blockers": [],
+  "run_status": "planned",
+  "artifacts": {
+    "profile": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239266096/profile.json"
+  }
+}

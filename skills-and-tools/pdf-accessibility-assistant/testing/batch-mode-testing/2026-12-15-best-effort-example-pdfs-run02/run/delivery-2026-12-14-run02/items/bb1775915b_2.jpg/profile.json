@@ -1,0 +1,42 @@
+{
+  "item_id": "bb1775915b_2.jpg",
+  "source": "/private/tmp/pdfa-batch-test-2026-12-14-run02/input/bb1775915b_2.jpg.pdf",
+  "workflow": "document-delivery",
+  "priority": "",
+  "expected_title": "",
+  "expected_language": "",
+  "source_document": "",
+  "publisher_contact": "",
+  "notes": "",
+  "source_sha256": "8ffc4ff0e700c5f70afd2095f05e0b61190253019d7fe7f10b62c34240eb7996",
+  "source_bytes": 53062,
+  "profile": {
+    "valid_pdf": true,
+    "encrypted": false,
+    "pages": 1,
+    "title": "bb1775915b_2.jpg",
+    "language": null,
+    "producer": "macOS Version 26.5.2 (Build 25F84) Quartz PDFContext",
+    "creator": "Preview",
+    "extractable_chars": 0,
+    "pages_with_text": 0,
+    "page_text": [
+      {
+        "page": 1,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      }
+    ],
+    "has_structtree": false,
+    "structure_meaningful": null,
+    "tag_counts": {}
+  },
+  "classification": "needs_ocr_or_source",
+  "blockers": [
+    "No usable text layer; OCR or source-document review is required"
+  ],
+  "run_status": "planned",
+  "artifacts": {
+    "profile": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/bb1775915b_2.jpg/profile.json"
+  }
+}

@@ -1,0 +1,106 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794258420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794258600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794266340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239266096/improved.pdf",
+  "size" : 543899
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 105,
+    "failedRules" : 1,
+    "passedChecks" : 37664,
+    "failedChecks" : 6,
+    "tags" : [ "font" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.21.4.1",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 6,
+      "tags" : [ "font" ],
+      "description" : "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file, as defined in ISO 32000-1:2008, 9.9",
+      "object" : "PDFont",
+      "test" : "Subtype == \"Type3\" || Subtype == \"Type0\" || renderingMode == 3 || containsFontFile == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](3 0 obj PDPage)/contentStream[0](4 0 obj PDSemanticContentStream)/operators[62]/font[0](Times-Roman)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](23 0 obj PDPage)/contentStream[0](24 0 obj PDSemanticContentStream)/operators[15]/font[0](TimesNewRoman)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](23 0 obj PDPage)/contentStream[0](24 0 obj PDSemanticContentStream)/operators[19]/font[0](TimesNewRoman)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](42 0 obj PDPage)/contentStream[0](43 0 obj PDSemanticContentStream)/operators[14]/font[0](Times-Bold)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](42 0 obj PDPage)/contentStream[0](43 0 obj PDSemanticContentStream)/operators[21]/font[0](Times-Roman)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[3](42 0 obj PDPage)/contentStream[0](43 0 obj PDSemanticContentStream)/operators[27]/font[0](Times-Italic)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1797297930779,
+  "finish" : 1797297931098,
+  "difference" : 319,
+  "duration" : "00:00:00.319"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1797297930749,
+    "finish" : 1797297931110,
+    "difference" : 361,
+    "duration" : "00:00:00.361"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "nonCompliantPdfaCount" : 1,
+    "compliantPdfaCount" : 0,
+    "successfulJobCount" : 1
+  }
+}}}

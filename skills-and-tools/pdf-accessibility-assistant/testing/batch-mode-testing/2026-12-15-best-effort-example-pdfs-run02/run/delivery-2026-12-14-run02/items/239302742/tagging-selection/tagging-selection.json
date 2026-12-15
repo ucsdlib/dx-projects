@@ -1,0 +1,19 @@
+{
+  "status": "selected",
+  "selected_variant": "off",
+  "selected_candidate": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302742/tagging-selection/tagged-candidate.pdf",
+  "selected_layout_json": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302742/tagging-selection/selected-layout.json",
+  "reason": "variants differ only on multi-column pages; off preserves column flow as validated in the 2026-12-10 reading-order probe",
+  "differing_pages": [
+    1,
+    2,
+    3
+  ],
+  "page_layout": {
+    "1": "multi-column",
+    "2": "multi-column",
+    "3": "multi-column"
+  },
+  "engine_errors": [],
+  "source": "/private/tmp/pdfa-batch-test-2026-12-14-run02/input/239302742.pdf"
+}

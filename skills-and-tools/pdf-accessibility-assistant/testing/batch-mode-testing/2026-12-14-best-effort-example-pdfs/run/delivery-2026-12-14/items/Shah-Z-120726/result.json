@@ -1,0 +1,33 @@
+{
+  "item_id": "Shah-Z-120726",
+  "status": "blocked",
+  "source_sha256": "8d27c8639948bdffa6ce2285e9d0a854d2f39bb568f76c8b7e82f2e6c3d5040a",
+  "policy": "best-effort",
+  "timing": {
+    "started_at": "2026-12-14T16:03:55.026374-08:00",
+    "completed_at": "2026-12-14T16:03:57.116762-08:00",
+    "elapsed_seconds": 2.09
+  },
+  "review_reason": "tagged-candidate selection needs review: reading-order variants disagree on one or more single-column or unknown-layout pages",
+  "ocr_required_pages": [],
+  "processed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "artifacts": {
+    "tagging_selection": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/Shah-Z-120726/tagging-selection/tagging-selection.json"
+  }
+}

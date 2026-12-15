@@ -1,0 +1,20 @@
+Accessibility status for this document
+
+Document: Obsessive–compulsive disorder
+
+This PDF received automated accessibility improvements. It has not been
+fully remediated and has not been certified as accessible.
+
+What was improved automatically:
+- figure alternative text: 4
+
+What remains incomplete or uncertain:
+- Automated checks did not identify a specific remaining item, but human review is still recommended.
+
+If you need this content in another format, or if parts of the document
+are still difficult to use, please contact: Library document delivery
+
+This document may have originated from a publisher. If you would like to
+report an accessibility issue to the publisher as well, use the publisher's
+official accessibility or support contact. This note does not decide who is
+legally responsible for remediation.

@@ -1,0 +1,57 @@
+{
+  "file": "batch-runs/delivery-2026-12-14-run02/items/239302742/improved.pdf",
+  "pages": 3,
+  "figure_count": 1,
+  "placement_count": 1,
+  "unresolved_geometry_count": 0,
+  "caption_candidates": [
+    {
+      "page": 1,
+      "type": "caption",
+      "bbox": null,
+      "content": "Fig. 1 | Kpy is a newly identified histone post-translational modification. Pyruvate, the product of cytosolic glycolysis, can be converted into pyruvyl- CoA by cellular short-chain acyl-CoA ligases that are yet to be identified. The acyltransferases HAT1 and p300 utilize pyruvyl-CoA as the acyl donor to install pyruvylation marks at histone lysine residues, whereas the deacylase SIRT3 is responsible for the removal of Kpy. This novel epigenetic modification has been found to participate in the regulation of transcriptional programs.",
+      "source": "pdf_text_layer"
+    }
+  ],
+  "layout_images": [],
+  "layout_text": [],
+  "figures": [
+    {
+      "node_id": "p001-fig-001",
+      "object_id": 221,
+      "generation": 0,
+      "page": 1,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "Fig. 1 | Kpy is a newly identified histone post-translational modification. Pyruvate, the product of cytosolic glycolysis, can be converted into pyruvyl- CoA by cellular short-chain acyl-CoA ligases that are yet to be identified. The acyltransferases HAT1 and p300 utilize pyruvyl-CoA as the acyl donor to install pyruvylation marks at histone lysine residues, whereas the deacylase SIRT3 is responsible for the removal of Kpy. This novel epigenetic modification has been found to participate in the regulation of transcriptional programs.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 72,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        72
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            479.9754333,
+            610.2796384,
+            490.9194642,
+            619.903639903
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    }
+  ]
+}

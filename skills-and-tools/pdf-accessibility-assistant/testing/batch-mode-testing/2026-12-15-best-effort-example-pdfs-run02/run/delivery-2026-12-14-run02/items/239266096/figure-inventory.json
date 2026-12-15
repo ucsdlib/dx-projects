@@ -1,0 +1,145 @@
+{
+  "file": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239266096/working-tier1.pdf",
+  "pages": 12,
+  "figure_count": 3,
+  "placement_count": 3,
+  "unresolved_geometry_count": 0,
+  "caption_candidates": [
+    {
+      "page": 6,
+      "type": "caption",
+      "bbox": null,
+      "content": "Figure 4.7 of this book",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 6,
+      "type": "caption",
+      "bbox": null,
+      "content": "Figure 9.4 of this book",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 6,
+      "type": "caption",
+      "bbox": null,
+      "content": "Figure 11.41 of this book Principles of Bioseparations Engineering Downloaded from www.worldscientific.com by UNIVERSITY OF CALIFORNIA @ SAN DIEGO on 12/08/26. Re-use and distribution is strictly not permitted, except for Open Access articles.",
+      "source": "pdf_text_layer"
+    }
+  ],
+  "layout_images": [],
+  "layout_text": [],
+  "figures": [
+    {
+      "node_id": "p001-fig-001",
+      "object_id": 145,
+      "generation": 0,
+      "page": 1,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "Visual description unavailable.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            408.72,
+            641.52
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/im3"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-001",
+      "object_id": 150,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "Visual description unavailable.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            408.0,
+            641.0399933
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p003-fig-001",
+      "object_id": 154,
+      "generation": 0,
+      "page": 3,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "Visual description unavailable.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            408.0,
+            641.04
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/im5"
+        }
+      ],
+      "geometry_status": "placed"
+    }
+  ]
+}

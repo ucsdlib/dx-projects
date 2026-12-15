@@ -1,0 +1,16 @@
+{
+  "item_id": "bb1775915b_2.jpg",
+  "status": "blocked",
+  "title": "bb1775915b_2.jpg",
+  "source_sha256": "8ffc4ff0e700c5f70afd2095f05e0b61190253019d7fe7f10b62c34240eb7996",
+  "policy": "best-effort",
+  "review_reason": "No usable text layer; OCR or source-document review is required",
+  "ocr_required_pages": [1],
+  "processed_pages": [],
+  "timing": {
+    "started_at": "2026-12-14T16:05:00-08:00",
+    "completed_at": "2026-12-14T16:05:00-08:00",
+    "elapsed_seconds": 0.0
+  },
+  "artifacts": {}
+}

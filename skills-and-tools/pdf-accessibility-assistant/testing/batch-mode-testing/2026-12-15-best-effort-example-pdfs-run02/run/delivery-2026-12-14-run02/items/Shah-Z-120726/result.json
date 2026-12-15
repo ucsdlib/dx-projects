@@ -1,0 +1,92 @@
+{
+  "item_id": "Shah-Z-120726",
+  "status": "completed",
+  "title": "The Integration of Vertical “Compound” Concept and Modern Campus Architectural Design Based on Data Calculation and Analysis--Taking Beijing Jiaotong University Xiongan Campus An Assessment Center as an Example",
+  "source_sha256": "8d27c8639948bdffa6ce2285e9d0a854d2f39bb568f76c8b7e82f2e6c3d5040a",
+  "candidate_sha256": "75478562e9f1e6c59f49d5f65a6f83d0ab00cc3782ed1e79cef3afa78b50b6fd",
+  "policy": "best-effort",
+  "timing": {
+    "started_at": "2026-12-14T17:25:54.302304-08:00",
+    "completed_at": "2026-12-14T17:25:56.069340-08:00",
+    "elapsed_seconds": 1.767
+  },
+  "proposal_source": "none",
+  "tagging_selection_status": "explicit candidate",
+  "tagging_selection_reason": "",
+  "provisional_reading_order": true,
+  "ocr_required_pages": [],
+  "processed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "review_reason": "assistant-improved with inherited provisional reading order; intensive review required",
+  "verification": {
+    "page_text_unchanged": true,
+    "figure_inventory_succeeded": true,
+    "figure_inventory_error": "",
+    "placeholders_on_processed_pages": 0,
+    "placeholders_on_ocr_required_pages": 0,
+    "placeholders_on_unexpected_pages": 0,
+    "remaining_placeholders": 0
+  },
+  "tier1_changes": [
+    {
+      "field": "XMP dc:title",
+      "old_value": null,
+      "new_value": "The Integration of Vertical “Compound” Concept and Modern Campus Architectural Design Based on Data Calculation and Analysis--Taking Beijing Jiaotong University Xiongan Campus An Assessment Center as an Example"
+    }
+  ],
+  "class_b_changes": [
+    {
+      "id": "fallback-p004-fig-001",
+      "kind": "figure_alt",
+      "node_id": "p004-fig-001",
+      "page": 4,
+      "old_value": "image 2",
+      "new_value": "Printed caption for Figure 1: the structural system of the Safety Assessment Center.",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "printed caption on page 4",
+      "fallback_reason": "complete visual description was not confidently generated; printed caption retained",
+      "applied_in": "initial tagging run"
+    },
+    {
+      "id": "fallback-p013-fig-001",
+      "kind": "figure_alt",
+      "node_id": "p013-fig-001",
+      "page": 13,
+      "old_value": "image 3",
+      "new_value": "Figure 3: The dynamic change trend graph of the regression coefficient.",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "printed caption on page 13",
+      "fallback_reason": "complete visual description was not confidently generated; printed caption retained",
+      "applied_in": "initial tagging run"
+    }
+  ],
+  "class_b_rejected": [],
+  "artifacts": {
+    "tagging_selection": "",
+    "tier1_log": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/Shah-Z-120726/tier1-log.json",
+    "figure_inventory": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/Shah-Z-120726/figure-inventory.json",
+    "class_b_log": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/Shah-Z-120726/class-b-log.json",
+    "submitted_proposals": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/Shah-Z-120726/submitted-proposals.json",
+    "improved_pdf": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/Shah-Z-120726/improved.pdf",
+    "figure_inventory_final": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/Shah-Z-120726/figure-inventory-final.json",
+    "metadata_refinements": "batch-runs/delivery-2026-12-14-run02/metadata-refinements.json"
+  },
+  "change_history_reconciled": true
+}

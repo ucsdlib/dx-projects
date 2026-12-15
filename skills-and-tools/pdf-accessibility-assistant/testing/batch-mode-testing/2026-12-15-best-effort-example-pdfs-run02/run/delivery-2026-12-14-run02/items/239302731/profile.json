@@ -1,0 +1,187 @@
+{
+  "item_id": "239302731",
+  "source": "/private/tmp/pdfa-batch-test-2026-12-14-run02/input/239302731.pdf",
+  "workflow": "document-delivery",
+  "priority": "",
+  "expected_title": "",
+  "expected_language": "",
+  "source_document": "",
+  "publisher_contact": "",
+  "notes": "",
+  "source_sha256": "8732953e274c61da49b98b329f2ea9503c4e65da6a010c519785a6d22a5927d5",
+  "source_bytes": 7781950,
+  "profile": {
+    "valid_pdf": true,
+    "encrypted": false,
+    "pages": 30,
+    "title": "Lysine pyruvylation couples glycolytic flux to epigenetic regulation",
+    "language": "en-US",
+    "producer": null,
+    "creator": "Springer",
+    "extractable_chars": 91249,
+    "pages_with_text": 24,
+    "page_text": [
+      {
+        "page": 1,
+        "extractable_chars": 4171,
+        "status": "usable"
+      },
+      {
+        "page": 2,
+        "extractable_chars": 4355,
+        "status": "usable"
+      },
+      {
+        "page": 3,
+        "extractable_chars": 9023,
+        "status": "usable"
+      },
+      {
+        "page": 4,
+        "extractable_chars": 3276,
+        "status": "usable"
+      },
+      {
+        "page": 5,
+        "extractable_chars": 8811,
+        "status": "usable"
+      },
+      {
+        "page": 6,
+        "extractable_chars": 3155,
+        "status": "usable"
+      },
+      {
+        "page": 7,
+        "extractable_chars": 4394,
+        "status": "usable"
+      },
+      {
+        "page": 8,
+        "extractable_chars": 7973,
+        "status": "usable"
+      },
+      {
+        "page": 9,
+        "extractable_chars": 7952,
+        "status": "usable"
+      },
+      {
+        "page": 10,
+        "extractable_chars": 8015,
+        "status": "usable"
+      },
+      {
+        "page": 11,
+        "extractable_chars": 7585,
+        "status": "usable"
+      },
+      {
+        "page": 12,
+        "extractable_chars": 6697,
+        "status": "usable"
+      },
+      {
+        "page": 13,
+        "extractable_chars": 657,
+        "status": "usable"
+      },
+      {
+        "page": 14,
+        "extractable_chars": 3333,
+        "status": "usable"
+      },
+      {
+        "page": 15,
+        "extractable_chars": 539,
+        "status": "usable"
+      },
+      {
+        "page": 16,
+        "extractable_chars": 1347,
+        "status": "usable"
+      },
+      {
+        "page": 17,
+        "extractable_chars": 1505,
+        "status": "usable"
+      },
+      {
+        "page": 18,
+        "extractable_chars": 1639,
+        "status": "usable"
+      },
+      {
+        "page": 19,
+        "extractable_chars": 1771,
+        "status": "usable"
+      },
+      {
+        "page": 20,
+        "extractable_chars": 1877,
+        "status": "usable"
+      },
+      {
+        "page": 21,
+        "extractable_chars": 1460,
+        "status": "usable"
+      },
+      {
+        "page": 22,
+        "extractable_chars": 338,
+        "status": "usable"
+      },
+      {
+        "page": 23,
+        "extractable_chars": 960,
+        "status": "usable"
+      },
+      {
+        "page": 24,
+        "extractable_chars": 410,
+        "status": "usable"
+      },
+      {
+        "page": 25,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 26,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 27,
+        "extractable_chars": 3,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 28,
+        "extractable_chars": 3,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 29,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 30,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      }
+    ],
+    "has_structtree": false,
+    "structure_meaningful": null,
+    "tag_counts": {}
+  },
+  "classification": "partial_text",
+  "blockers": [
+    "Partial text layer: pages 25, 26, 27, 28, 29, 30 need OCR or source-document review"
+  ],
+  "run_status": "planned",
+  "artifacts": {
+    "profile": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302731/profile.json"
+  }
+}

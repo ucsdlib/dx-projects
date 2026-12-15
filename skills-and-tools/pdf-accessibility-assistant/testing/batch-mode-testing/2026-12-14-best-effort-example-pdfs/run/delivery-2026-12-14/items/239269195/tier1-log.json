@@ -1,0 +1,24 @@
+{
+  "changes": [
+    {
+      "field": "/ViewerPreferences /DisplayDocTitle",
+      "old": null,
+      "new": true
+    },
+    {
+      "field": "XMP pdfuaid:part",
+      "old": null,
+      "new": 1
+    }
+  ],
+  "verification": {
+    "title": "Obsessive–compulsive disorder",
+    "lang": null,
+    "marked": true,
+    "structtree_intact": true,
+    "display_doc_title": true,
+    "tab_order_pages": [],
+    "pdf_ua_id": true
+  },
+  "original_untouched": "/private/tmp/pdfa-batch-test-2026-12-14/input/239269195.pdf"
+}

@@ -59,6 +59,8 @@ Do not use descriptions such as "cropped part of Figure 2" as a principal altern
 
 Never assign identities, conditions, controls, findings, or trends from pattern matching alone. Every draft must be grounded in the caption, surrounding text, visible labels, or direct visual inspection.
 
+In best-effort autonomous batch mode, caption fallback is used only when no confident full description can be produced. The fallback must be the actual printed caption or an honest unavailable statement, and the per-document report must disclose the limitation. It is not treated as a sufficient description.
+
 ## Fragmented Trees
 
 The ideal structure has one `Figure` per visual unit and child elements only when they carry distinct semantic value. Moving or removing `/K` children is Class C structural surgery and belongs in the Acrobat handoff or source-document path.

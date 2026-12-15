@@ -17,6 +17,11 @@ Two deterministic scripts ship with the skill and should be preferred over ad-ho
 1. `scripts/inspect_structure.py <file.pdf> [out.json]` - read-only JSON profile: metadata, tagged status, `structure_meaningful` (the tagged-claim rule predicate), tag-type counts, per-page text presence.
 2. `scripts/apply_tier1.py <original.pdf> <output.pdf> [--title T] [--lang L] [--marked]` - applies Tier 1 fixes to a working copy with old/new change log and output verification. It applies display-title, annotation-page tab order, and PDF/UA-1 XMP identification by default; use the corresponding `--no-*` flags only for a narrowly scoped diagnostic. It refuses `--marked` (exit 2) when the tree lacks meaningful structure, with the plain-language reason to relay to the user.
 3. `scripts/figure_inventory.py <file.pdf> <out.json> [--layout-json layout.json]` - read-only figure inventory: `/Figure` nodes, pages, existing `/Alt`, parent paths, marked-content references, image placement rectangles (pikepdf when present), and optional opendataloader image/caption geometry. Use before drafting alternatives for fragmented figure sets.
+4. `scripts/batch_intake.py` - governed batch intake, validation, checksums, tool preflight, and item classification. Read-only for sources.
+5. `scripts/apply_batch_writes.py` - policy-checked Class B string writes for figure alternative text, figure replacement text, and annotation contents. It verifies reachable marked content, page text, page count, and structure-tree presence before replacing its output.
+6. `scripts/batch_process.py` - one-item processor for a batch manifest: applies Tier 1 once, reuses figure inventory, applies policy-checked Class B writes, verifies, and checkpoints.
+7. `scripts/batch_tagging.py` - runs default and off reading-order variants, compares ordered JSON text blocks, selects a tagged candidate for clear evidence, and holds ambiguous layouts.
+8. `scripts/batch_report.py` - aggregates item results into review queues, batch summaries, and best-effort accessibility status notes.
 
 Task-specific inspection beyond these two scripts stays ad-hoc per run (keep scripts in the run directory as provenance).
 

@@ -1,0 +1,35 @@
+{
+  "policy": "best-effort",
+  "source": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239269195/working-tier1.pdf",
+  "output": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239269195/improved.pdf",
+  "applied": [
+    {
+      "id": "figure-p001-001",
+      "kind": "figure_alt",
+      "node_id": "p001-fig-001",
+      "page": 1,
+      "new_alt": "Diagnosis panel explaining that OCD symptoms must cause substantial distress or impairment and not be due to another medical condition or substance, with common obsession and compulsion dimensions including contamination, harm, forbidden thoughts, symmetry, hoarding, washing, checking, mental rituals, ordering, and hoarding behaviours.",
+      "proposal_class": "grounded_supplement",
+      "confidence": 0.96,
+      "grounding": "direct visual inspection of the bottom-right panel and printed symptom labels; structure-tree bounding box maps this figure node to that panel",
+      "old_value": null,
+      "new_value": "Diagnosis panel explaining that OCD symptoms must cause substantial distress or impairment and not be due to another medical condition or substance, with common obsession and compulsion dimensions including contamination, harm, forbidden thoughts, symmetry, hoarding, washing, checking, mental rituals, ordering, and hoarding behaviours.",
+      "target": "p001-fig-001",
+      "source_object_id": null,
+      "writer_object_id": 155,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 128,
+          "stream_id": null
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "verification": {
+    "page_text_unchanged": true,
+    "page_count": 1,
+    "structure_tree_present": true
+  }
+}

@@ -1,0 +1,964 @@
+{
+  "run_id": "20261214-155915",
+  "created": "2026-12-14T15:59:15.626931-08:00",
+  "mode": "improve",
+  "policy": "best-effort",
+  "custom_policy": null,
+  "input": "/private/tmp/pdfa-batch-test-2026-12-14/input",
+  "workflow": "document-delivery",
+  "library_contact": "Library document delivery",
+  "max_documents": null,
+  "time_budget_minutes": null,
+  "continue_on_invalid": false,
+  "tools": {
+    "python_pypdf": true,
+    "pikepdf": true,
+    "verapdf": true,
+    "ocrmypdf": true,
+    "tesseract": true,
+    "qpdf": true,
+    "opendataloader_pdf": true,
+    "java": true,
+    "ghostscript": true,
+    "imagemagick": true
+  },
+  "rejected": [],
+  "items": [
+    {
+      "item_id": "239266096",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/239266096.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "expected_title": "",
+      "expected_language": "",
+      "source_document": "",
+      "publisher_contact": "",
+      "notes": "",
+      "source_sha256": "61cddfbaa1ad3a6ab6cc15a75fd2d24add0824c4ba13ddf4e5b7b4684d001554",
+      "source_bytes": 470738,
+      "profile": {
+        "valid_pdf": true,
+        "encrypted": false,
+        "pages": 12,
+        "title": "FRONT MATTER",
+        "language": null,
+        "producer": null,
+        "creator": null,
+        "extractable_chars": 13047,
+        "pages_with_text": 12,
+        "page_text": [
+          {
+            "page": 1,
+            "extractable_chars": 262,
+            "status": "usable"
+          },
+          {
+            "page": 2,
+            "extractable_chars": 256,
+            "status": "usable"
+          },
+          {
+            "page": 3,
+            "extractable_chars": 409,
+            "status": "usable"
+          },
+          {
+            "page": 4,
+            "extractable_chars": 1267,
+            "status": "usable"
+          },
+          {
+            "page": 5,
+            "extractable_chars": 238,
+            "status": "usable"
+          },
+          {
+            "page": 6,
+            "extractable_chars": 1613,
+            "status": "usable"
+          },
+          {
+            "page": 7,
+            "extractable_chars": 2144,
+            "status": "usable"
+          },
+          {
+            "page": 8,
+            "extractable_chars": 1812,
+            "status": "usable"
+          },
+          {
+            "page": 9,
+            "extractable_chars": 1035,
+            "status": "usable"
+          },
+          {
+            "page": 10,
+            "extractable_chars": 1585,
+            "status": "usable"
+          },
+          {
+            "page": 11,
+            "extractable_chars": 1407,
+            "status": "usable"
+          },
+          {
+            "page": 12,
+            "extractable_chars": 1019,
+            "status": "usable"
+          }
+        ],
+        "has_structtree": true,
+        "structure_meaningful": true,
+        "tag_counts": {
+          "/?": 1,
+          "/Document": 1,
+          "/Part": 14
+        }
+      },
+      "classification": "suitable",
+      "blockers": [],
+      "run_status": "planned",
+      "artifacts": {
+        "profile": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239266096/profile.json"
+      }
+    },
+    {
+      "item_id": "239269195",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/239269195.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "expected_title": "",
+      "expected_language": "",
+      "source_document": "",
+      "publisher_contact": "",
+      "notes": "",
+      "source_sha256": "4fe14c4494320a6f4db88a93f12fd7331a0de668770f98da5bc6aa2a3cc9659b",
+      "source_bytes": 533413,
+      "profile": {
+        "valid_pdf": true,
+        "encrypted": false,
+        "pages": 1,
+        "title": "Obsessive–compulsive disorder",
+        "language": null,
+        "producer": "iText® 5.3.5 ©2000-2012 1T3XT BVBA (AGPL-version)",
+        "creator": "Springer",
+        "extractable_chars": 4073,
+        "pages_with_text": 1,
+        "page_text": [
+          {
+            "page": 1,
+            "extractable_chars": 4073,
+            "status": "usable"
+          }
+        ],
+        "has_structtree": true,
+        "structure_meaningful": true,
+        "tag_counts": {
+          "/?": 6,
+          "/Document": 1,
+          "/Article": 1,
+          "/Figure": 4,
+          "/Story": 23,
+          "/_Body_text": 8,
+          "/Span": 8,
+          "/_Strapline": 1,
+          "/_Poster_title": 1,
+          "/_DOI_AOP_line": 3,
+          "/_Abstract": 1,
+          "/_Body_first": 2,
+          "/_Bubble_text": 4,
+          "/_Body_first_white": 2,
+          "/_Snippet_text": 1
+        }
+      },
+      "classification": "suitable",
+      "blockers": [],
+      "run_status": "planned",
+      "artifacts": {
+        "profile": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239269195/profile.json"
+      }
+    },
+    {
+      "item_id": "239302731",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/239302731.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "expected_title": "",
+      "expected_language": "",
+      "source_document": "",
+      "publisher_contact": "",
+      "notes": "",
+      "source_sha256": "8732953e274c61da49b98b329f2ea9503c4e65da6a010c519785a6d22a5927d5",
+      "source_bytes": 7781950,
+      "profile": {
+        "valid_pdf": true,
+        "encrypted": false,
+        "pages": 30,
+        "title": "Lysine pyruvylation couples glycolytic flux to epigenetic regulation",
+        "language": "en-US",
+        "producer": null,
+        "creator": "Springer",
+        "extractable_chars": 91249,
+        "pages_with_text": 24,
+        "page_text": [
+          {
+            "page": 1,
+            "extractable_chars": 4171,
+            "status": "usable"
+          },
+          {
+            "page": 2,
+            "extractable_chars": 4355,
+            "status": "usable"
+          },
+          {
+            "page": 3,
+            "extractable_chars": 9023,
+            "status": "usable"
+          },
+          {
+            "page": 4,
+            "extractable_chars": 3276,
+            "status": "usable"
+          },
+          {
+            "page": 5,
+            "extractable_chars": 8811,
+            "status": "usable"
+          },
+          {
+            "page": 6,
+            "extractable_chars": 3155,
+            "status": "usable"
+          },
+          {
+            "page": 7,
+            "extractable_chars": 4394,
+            "status": "usable"
+          },
+          {
+            "page": 8,
+            "extractable_chars": 7973,
+            "status": "usable"
+          },
+          {
+            "page": 9,
+            "extractable_chars": 7952,
+            "status": "usable"
+          },
+          {
+            "page": 10,
+            "extractable_chars": 8015,
+            "status": "usable"
+          },
+          {
+            "page": 11,
+            "extractable_chars": 7585,
+            "status": "usable"
+          },
+          {
+            "page": 12,
+            "extractable_chars": 6697,
+            "status": "usable"
+          },
+          {
+            "page": 13,
+            "extractable_chars": 657,
+            "status": "usable"
+          },
+          {
+            "page": 14,
+            "extractable_chars": 3333,
+            "status": "usable"
+          },
+          {
+            "page": 15,
+            "extractable_chars": 539,
+            "status": "usable"
+          },
+          {
+            "page": 16,
+            "extractable_chars": 1347,
+            "status": "usable"
+          },
+          {
+            "page": 17,
+            "extractable_chars": 1505,
+            "status": "usable"
+          },
+          {
+            "page": 18,
+            "extractable_chars": 1639,
+            "status": "usable"
+          },
+          {
+            "page": 19,
+            "extractable_chars": 1771,
+            "status": "usable"
+          },
+          {
+            "page": 20,
+            "extractable_chars": 1877,
+            "status": "usable"
+          },
+          {
+            "page": 21,
+            "extractable_chars": 1460,
+            "status": "usable"
+          },
+          {
+            "page": 22,
+            "extractable_chars": 338,
+            "status": "usable"
+          },
+          {
+            "page": 23,
+            "extractable_chars": 960,
+            "status": "usable"
+          },
+          {
+            "page": 24,
+            "extractable_chars": 410,
+            "status": "usable"
+          },
+          {
+            "page": 25,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 26,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 27,
+            "extractable_chars": 3,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 28,
+            "extractable_chars": 3,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 29,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 30,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          }
+        ],
+        "has_structtree": false,
+        "structure_meaningful": null,
+        "tag_counts": {}
+      },
+      "classification": "partial_text",
+      "blockers": [
+        "Partial text layer: pages 25, 26, 27, 28, 29, 30 need OCR or source-document review"
+      ],
+      "run_status": "planned",
+      "artifacts": {
+        "profile": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239302731/profile.json"
+      }
+    },
+    {
+      "item_id": "239302742",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/239302742.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "expected_title": "",
+      "expected_language": "",
+      "source_document": "",
+      "publisher_contact": "",
+      "notes": "",
+      "source_sha256": "4cd0e5e5b8c8a2ed07bf839b7271222e7578153605a7e6fe40b4e0c43be9e2cb",
+      "source_bytes": 789083,
+      "profile": {
+        "valid_pdf": true,
+        "encrypted": false,
+        "pages": 3,
+        "title": "Pyruvate leaves its mark on chromatin",
+        "language": "en-US",
+        "producer": null,
+        "creator": "Springer",
+        "extractable_chars": 12279,
+        "pages_with_text": 3,
+        "page_text": [
+          {
+            "page": 1,
+            "extractable_chars": 3694,
+            "status": "usable"
+          },
+          {
+            "page": 2,
+            "extractable_chars": 7807,
+            "status": "usable"
+          },
+          {
+            "page": 3,
+            "extractable_chars": 778,
+            "status": "usable"
+          }
+        ],
+        "has_structtree": false,
+        "structure_meaningful": null,
+        "tag_counts": {}
+      },
+      "classification": "suitable",
+      "blockers": [],
+      "run_status": "planned",
+      "artifacts": {
+        "profile": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239302742/profile.json"
+      }
+    },
+    {
+      "item_id": "Shah-Z-120726",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/Shah Z 120726.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "expected_title": "",
+      "expected_language": "",
+      "source_document": "",
+      "publisher_contact": "",
+      "notes": "",
+      "source_sha256": "8d27c8639948bdffa6ce2285e9d0a854d2f39bb568f76c8b7e82f2e6c3d5040a",
+      "source_bytes": 871296,
+      "profile": {
+        "valid_pdf": true,
+        "encrypted": false,
+        "pages": 15,
+        "title": "Microsoft Word - W-226",
+        "language": null,
+        "producer": "Microsoft: Print To PDF",
+        "creator": null,
+        "extractable_chars": 61711,
+        "pages_with_text": 15,
+        "page_text": [
+          {
+            "page": 1,
+            "extractable_chars": 4722,
+            "status": "usable"
+          },
+          {
+            "page": 2,
+            "extractable_chars": 5534,
+            "status": "usable"
+          },
+          {
+            "page": 3,
+            "extractable_chars": 5997,
+            "status": "usable"
+          },
+          {
+            "page": 4,
+            "extractable_chars": 1912,
+            "status": "usable"
+          },
+          {
+            "page": 5,
+            "extractable_chars": 3603,
+            "status": "usable"
+          },
+          {
+            "page": 6,
+            "extractable_chars": 3691,
+            "status": "usable"
+          },
+          {
+            "page": 7,
+            "extractable_chars": 3261,
+            "status": "usable"
+          },
+          {
+            "page": 8,
+            "extractable_chars": 4435,
+            "status": "usable"
+          },
+          {
+            "page": 9,
+            "extractable_chars": 4186,
+            "status": "usable"
+          },
+          {
+            "page": 10,
+            "extractable_chars": 2775,
+            "status": "usable"
+          },
+          {
+            "page": 11,
+            "extractable_chars": 5132,
+            "status": "usable"
+          },
+          {
+            "page": 12,
+            "extractable_chars": 4140,
+            "status": "usable"
+          },
+          {
+            "page": 13,
+            "extractable_chars": 3462,
+            "status": "usable"
+          },
+          {
+            "page": 14,
+            "extractable_chars": 5486,
+            "status": "usable"
+          },
+          {
+            "page": 15,
+            "extractable_chars": 3375,
+            "status": "usable"
+          }
+        ],
+        "has_structtree": false,
+        "structure_meaningful": null,
+        "tag_counts": {}
+      },
+      "classification": "suitable",
+      "blockers": [],
+      "run_status": "planned",
+      "artifacts": {
+        "profile": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/Shah-Z-120726/profile.json"
+      }
+    },
+    {
+      "item_id": "bb1775915b_2.jpg",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/bb1775915b_2.jpg.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "expected_title": "",
+      "expected_language": "",
+      "source_document": "",
+      "publisher_contact": "",
+      "notes": "",
+      "source_sha256": "8ffc4ff0e700c5f70afd2095f05e0b61190253019d7fe7f10b62c34240eb7996",
+      "source_bytes": 53062,
+      "profile": {
+        "valid_pdf": true,
+        "encrypted": false,
+        "pages": 1,
+        "title": "bb1775915b_2.jpg",
+        "language": null,
+        "producer": "macOS Version 26.5.2 (Build 25F84) Quartz PDFContext",
+        "creator": "Preview",
+        "extractable_chars": 0,
+        "pages_with_text": 0,
+        "page_text": [
+          {
+            "page": 1,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          }
+        ],
+        "has_structtree": false,
+        "structure_meaningful": null,
+        "tag_counts": {}
+      },
+      "classification": "needs_ocr_or_source",
+      "blockers": [
+        "No usable text layer; OCR or source-document review is required"
+      ],
+      "run_status": "planned",
+      "artifacts": {
+        "profile": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/bb1775915b_2.jpg/profile.json"
+      }
+    },
+    {
+      "item_id": "bb77264071_1",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/bb77264071_1.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "expected_title": "",
+      "expected_language": "",
+      "source_document": "",
+      "publisher_contact": "",
+      "notes": "",
+      "source_sha256": "e7cae9aae0c8281b9a3c665dd0bd0afbf67ce0c73b2f50f1af0eb6fa018d5374",
+      "source_bytes": 14380893,
+      "profile": {
+        "valid_pdf": true,
+        "encrypted": false,
+        "pages": 71,
+        "title": null,
+        "language": null,
+        "producer": "Adobe Acrobat Pro (64-bit) 24 Paper Capture Plug-in",
+        "creator": null,
+        "extractable_chars": 44493,
+        "pages_with_text": 54,
+        "page_text": [
+          {
+            "page": 1,
+            "extractable_chars": 48,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 2,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 3,
+            "extractable_chars": 112,
+            "status": "usable"
+          },
+          {
+            "page": 4,
+            "extractable_chars": 45,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 5,
+            "extractable_chars": 418,
+            "status": "usable"
+          },
+          {
+            "page": 6,
+            "extractable_chars": 607,
+            "status": "usable"
+          },
+          {
+            "page": 7,
+            "extractable_chars": 20,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 8,
+            "extractable_chars": 1,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 9,
+            "extractable_chars": 1215,
+            "status": "usable"
+          },
+          {
+            "page": 10,
+            "extractable_chars": 428,
+            "status": "usable"
+          },
+          {
+            "page": 11,
+            "extractable_chars": 567,
+            "status": "usable"
+          },
+          {
+            "page": 12,
+            "extractable_chars": 958,
+            "status": "usable"
+          },
+          {
+            "page": 13,
+            "extractable_chars": 66,
+            "status": "usable"
+          },
+          {
+            "page": 14,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 15,
+            "extractable_chars": 659,
+            "status": "usable"
+          },
+          {
+            "page": 16,
+            "extractable_chars": 632,
+            "status": "usable"
+          },
+          {
+            "page": 17,
+            "extractable_chars": 753,
+            "status": "usable"
+          },
+          {
+            "page": 18,
+            "extractable_chars": 636,
+            "status": "usable"
+          },
+          {
+            "page": 19,
+            "extractable_chars": 493,
+            "status": "usable"
+          },
+          {
+            "page": 20,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 21,
+            "extractable_chars": 40,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 22,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 23,
+            "extractable_chars": 1178,
+            "status": "usable"
+          },
+          {
+            "page": 24,
+            "extractable_chars": 1286,
+            "status": "usable"
+          },
+          {
+            "page": 25,
+            "extractable_chars": 1254,
+            "status": "usable"
+          },
+          {
+            "page": 26,
+            "extractable_chars": 950,
+            "status": "usable"
+          },
+          {
+            "page": 27,
+            "extractable_chars": 753,
+            "status": "usable"
+          },
+          {
+            "page": 28,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 29,
+            "extractable_chars": 20,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 30,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 31,
+            "extractable_chars": 996,
+            "status": "usable"
+          },
+          {
+            "page": 32,
+            "extractable_chars": 630,
+            "status": "usable"
+          },
+          {
+            "page": 33,
+            "extractable_chars": 898,
+            "status": "usable"
+          },
+          {
+            "page": 34,
+            "extractable_chars": 875,
+            "status": "usable"
+          },
+          {
+            "page": 35,
+            "extractable_chars": 841,
+            "status": "usable"
+          },
+          {
+            "page": 36,
+            "extractable_chars": 903,
+            "status": "usable"
+          },
+          {
+            "page": 37,
+            "extractable_chars": 685,
+            "status": "usable"
+          },
+          {
+            "page": 38,
+            "extractable_chars": 582,
+            "status": "usable"
+          },
+          {
+            "page": 39,
+            "extractable_chars": 745,
+            "status": "usable"
+          },
+          {
+            "page": 40,
+            "extractable_chars": 1035,
+            "status": "usable"
+          },
+          {
+            "page": 41,
+            "extractable_chars": 1079,
+            "status": "usable"
+          },
+          {
+            "page": 42,
+            "extractable_chars": 944,
+            "status": "usable"
+          },
+          {
+            "page": 43,
+            "extractable_chars": 599,
+            "status": "usable"
+          },
+          {
+            "page": 44,
+            "extractable_chars": 713,
+            "status": "usable"
+          },
+          {
+            "page": 45,
+            "extractable_chars": 27,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 46,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 47,
+            "extractable_chars": 1036,
+            "status": "usable"
+          },
+          {
+            "page": 48,
+            "extractable_chars": 1053,
+            "status": "usable"
+          },
+          {
+            "page": 49,
+            "extractable_chars": 1026,
+            "status": "usable"
+          },
+          {
+            "page": 50,
+            "extractable_chars": 800,
+            "status": "usable"
+          },
+          {
+            "page": 51,
+            "extractable_chars": 843,
+            "status": "usable"
+          },
+          {
+            "page": 52,
+            "extractable_chars": 1145,
+            "status": "usable"
+          },
+          {
+            "page": 53,
+            "extractable_chars": 1405,
+            "status": "usable"
+          },
+          {
+            "page": 54,
+            "extractable_chars": 623,
+            "status": "usable"
+          },
+          {
+            "page": 55,
+            "extractable_chars": 577,
+            "status": "usable"
+          },
+          {
+            "page": 56,
+            "extractable_chars": 875,
+            "status": "usable"
+          },
+          {
+            "page": 57,
+            "extractable_chars": 1352,
+            "status": "usable"
+          },
+          {
+            "page": 58,
+            "extractable_chars": 909,
+            "status": "usable"
+          },
+          {
+            "page": 59,
+            "extractable_chars": 957,
+            "status": "usable"
+          },
+          {
+            "page": 60,
+            "extractable_chars": 848,
+            "status": "usable"
+          },
+          {
+            "page": 61,
+            "extractable_chars": 899,
+            "status": "usable"
+          },
+          {
+            "page": 62,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 63,
+            "extractable_chars": 17,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 64,
+            "extractable_chars": 0,
+            "status": "needs_ocr_or_source"
+          },
+          {
+            "page": 65,
+            "extractable_chars": 1130,
+            "status": "usable"
+          },
+          {
+            "page": 66,
+            "extractable_chars": 995,
+            "status": "usable"
+          },
+          {
+            "page": 67,
+            "extractable_chars": 1134,
+            "status": "usable"
+          },
+          {
+            "page": 68,
+            "extractable_chars": 902,
+            "status": "usable"
+          },
+          {
+            "page": 69,
+            "extractable_chars": 1002,
+            "status": "usable"
+          },
+          {
+            "page": 70,
+            "extractable_chars": 190,
+            "status": "usable"
+          },
+          {
+            "page": 71,
+            "extractable_chars": 84,
+            "status": "usable"
+          }
+        ],
+        "has_structtree": false,
+        "structure_meaningful": null,
+        "tag_counts": {}
+      },
+      "classification": "partial_text",
+      "blockers": [
+        "Partial text layer: pages 1, 2, 4, 7, 8, 14, 20, 21, 22, 28, 29, 30, 45, 46, 62, 63, 64 need OCR or source-document review"
+      ],
+      "run_status": "planned",
+      "artifacts": {
+        "profile": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/bb77264071_1/profile.json"
+      }
+    }
+  ]
+}

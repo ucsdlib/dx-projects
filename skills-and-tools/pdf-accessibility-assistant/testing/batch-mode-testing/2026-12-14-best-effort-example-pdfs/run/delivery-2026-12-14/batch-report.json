@@ -1,0 +1,102 @@
+{
+  "run_id": "20261214-155915",
+  "mode": "improve",
+  "policy": "best-effort",
+  "items": [
+    {
+      "item_id": "239266096",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/239266096.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "status": "blocked",
+      "action": "blocked or needs setup",
+      "process_time_seconds": 1.041,
+      "review_reason": "tagged-candidate selection needs review: reading-order variants disagree on one or more single-column or unknown-layout pages",
+      "held_proposals": 0,
+      "improved_path": "",
+      "status_note_path": ""
+    },
+    {
+      "item_id": "239269195",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/239269195.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "status": "quarantined",
+      "action": "blocked or needs setup",
+      "process_time_seconds": 0.722,
+      "review_reason": "verification failed; do not deliver",
+      "held_proposals": 0,
+      "improved_path": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239269195/improved.pdf",
+      "status_note_path": ""
+    },
+    {
+      "item_id": "239302731",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/239302731.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "status": "blocked",
+      "action": "blocked or needs setup",
+      "process_time_seconds": 13.89,
+      "review_reason": "tagged-candidate selection needs review: reading-order variants disagree on one or more single-column or unknown-layout pages",
+      "held_proposals": 0,
+      "improved_path": "",
+      "status_note_path": ""
+    },
+    {
+      "item_id": "239302742",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/239302742.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "status": "completed",
+      "action": "delivery-eligible with accessibility status note",
+      "process_time_seconds": 0.539,
+      "review_reason": "assistant-improved under policy and pending review",
+      "held_proposals": 0,
+      "improved_path": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239302742/improved.pdf",
+      "status_note_path": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239302742/accessibility-status-note.txt"
+    },
+    {
+      "item_id": "Shah-Z-120726",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/Shah Z 120726.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "status": "blocked",
+      "action": "blocked or needs setup",
+      "process_time_seconds": 2.09,
+      "review_reason": "tagged-candidate selection needs review: reading-order variants disagree on one or more single-column or unknown-layout pages",
+      "held_proposals": 0,
+      "improved_path": "",
+      "status_note_path": ""
+    },
+    {
+      "item_id": "bb1775915b_2.jpg",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/bb1775915b_2.jpg.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "status": "blocked",
+      "action": "blocked or needs setup",
+      "process_time_seconds": 0.0,
+      "review_reason": "No usable text layer; OCR or source-document review is required",
+      "held_proposals": 0,
+      "improved_path": "",
+      "status_note_path": ""
+    },
+    {
+      "item_id": "bb77264071_1",
+      "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/bb77264071_1.pdf",
+      "workflow": "document-delivery",
+      "priority": "",
+      "status": "blocked",
+      "action": "blocked or needs setup",
+      "process_time_seconds": 2.388,
+      "review_reason": "tagged-candidate selection needs review: reading-order variants disagree on one or more single-column or unknown-layout pages",
+      "held_proposals": 0,
+      "improved_path": "",
+      "status_note_path": ""
+    }
+  ],
+  "timing": {
+    "total_process_seconds": 20.67
+  },
+  "generated_note": "Batch outputs are assistant-improved and pending review; not approved or compliant."
+}

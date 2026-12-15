@@ -1,0 +1,23 @@
+Accessibility status for this document
+
+Document: Himnos y canciones
+
+This PDF received automated accessibility improvements. It has not been
+fully remediated and has not been certified as accessible.
+
+What was improved automatically:
+- XMP dc:title: 1
+- figure alternative text: 1
+
+What remains incomplete or uncertain:
+- Pages 1, 2, 4, 7, 8, 14, 20, 21, 22, 28, 29, 30, 45, 46, 62, 63, 64 still need OCR or a source-document review before this document should be treated as fully accessible.
+- Pages 1, 2, 4, 7, 8, 14, 20, 21, 22, 28, 29, 30, 45, 46, 62, 63, 64 have generated figure text that was not reviewed because those pages also need OCR.
+- The document's reading order was provisionally selected by the assistant because reading-order variants disagreed. A person must check whether the content reads in a logical order.
+
+If you need this content in another format, or if parts of the document
+are still difficult to use, please contact: Library document delivery
+
+This document may have originated from a publisher. If you would like to
+report an accessibility issue to the publisher as well, use the publisher's
+official accessibility or support contact. This note does not decide who is
+legally responsible for remediation.

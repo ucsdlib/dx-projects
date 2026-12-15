@@ -1,0 +1,38 @@
+{
+  "policy": "best-effort",
+  "source": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239269195/working-tier1.pdf",
+  "output": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239269195/improved.pdf",
+  "applied": [
+    {
+      "id": "fallback-p001-fig-001",
+      "kind": "figure_alt",
+      "node_id": "p001-fig-001",
+      "object_id": 146,
+      "page": 1,
+      "new_alt": "Visual description unavailable.",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "no grounding available",
+      "fallback": true,
+      "fallback_reason": "no printed caption or reliable grounding on this page",
+      "old_value": null,
+      "new_value": "Visual description unavailable.",
+      "target": "p001-fig-001",
+      "source_object_id": 146,
+      "writer_object_id": 146,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 128,
+          "stream_id": null
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "verification": {
+    "page_text_unchanged": true,
+    "page_count": 1,
+    "structure_tree_present": true
+  }
+}

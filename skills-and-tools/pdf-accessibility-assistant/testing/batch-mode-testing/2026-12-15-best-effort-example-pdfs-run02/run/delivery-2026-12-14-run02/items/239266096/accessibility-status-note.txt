@@ -1,0 +1,21 @@
+Accessibility status for this document
+
+Document: Principles of Bioseparations Engineering
+
+This PDF received automated accessibility improvements. It has not been
+fully remediated and has not been certified as accessible.
+
+What was improved automatically:
+- figure alternative text: 3
+
+What remains incomplete or uncertain:
+- 2 figure descriptions use the printed caption or an honest unavailable statement because a complete description could not be confidently generated.
+- The document's reading order was provisionally selected by the assistant because reading-order variants disagreed. A person must check whether the content reads in a logical order.
+
+If you need this content in another format, or if parts of the document
+are still difficult to use, please contact: Library document delivery
+
+This document may have originated from a publisher. If you would like to
+report an accessibility issue to the publisher as well, use the publisher's
+official accessibility or support contact. This note does not decide who is
+legally responsible for remediation.

@@ -1,0 +1,1805 @@
+{
+  "file name" : "239266096.pdf",
+  "number of pages" : 12,
+  "author" : "Administrator",
+  "title" : "FRONT MATTER",
+  "creation date" : "2012-04-16T20:43:12.000-07",
+  "modification date" : "2012-04-16T20:46:07.000-07",
+  "kids" : [ {
+    "type" : "image",
+    "id" : 18,
+    "page number" : 1,
+    "bounding box" : [ 0.0, 0.0, 408.72, 641.52 ]
+  }, {
+    "type" : "paragraph",
+    "id" : 21,
+    "page number" : 1,
+    "bounding box" : [ 6.112, 81.88, 15.04, 559.64 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "byUNIVERSITYOFCALIFORNIA@SANDIEGOon12/08/26.Re-useanddistributionisstrictlynotpermitted,exceptforOpenAccessarticles."
+  }, {
+    "type" : "heading",
+    "id" : 19,
+    "level" : "Doctitle",
+    "page number" : 1,
+    "bounding box" : [ 148.08, 406.018, 297.594, 463.942 ],
+    "heading level" : 1,
+    "font" : "Times-Roman",
+    "font size" : 19.0,
+    "text color" : "[0.0]",
+    "content" : "PRINCIPLES OF BIOSEPARATIONS ENGINEERING"
+  }, {
+    "type" : "paragraph",
+    "id" : 20,
+    "page number" : 1,
+    "bounding box" : [ -1.888, 183.336, 7.04, 460.184 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "PrinciplesofBioseparationsEngineeringDownloadedfromwww.worldscientific.com"
+  }, {
+    "type" : "image",
+    "id" : 22,
+    "page number" : 2,
+    "bounding box" : [ 0.0, 0.0, 408.0, 641.04 ]
+  }, {
+    "type" : "paragraph",
+    "id" : 25,
+    "page number" : 2,
+    "bounding box" : [ 6.112, 81.64, 15.04, 559.4 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "byUNIVERSITYOFCALIFORNIA@SANDIEGOon12/08/26.Re-useanddistributionisstrictlynotpermitted,exceptforOpenAccessarticles."
+  }, {
+    "type" : "paragraph",
+    "id" : 23,
+    "page number" : 2,
+    "bounding box" : [ 129.498, 475.03, 285.689, 489.489 ],
+    "font" : "TimesNewRoman",
+    "font size" : 11.004,
+    "text color" : "[0.0]",
+    "content" : "This page is intentionally left blank"
+  }, {
+    "type" : "paragraph",
+    "id" : 24,
+    "page number" : 2,
+    "bounding box" : [ -1.888, 183.096, 7.04, 459.944 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "PrinciplesofBioseparationsEngineeringDownloadedfromwww.worldscientific.com"
+  }, {
+    "type" : "image",
+    "id" : 26,
+    "page number" : 3,
+    "bounding box" : [ 0.0, 0.0, 408.0, 641.04 ]
+  }, {
+    "type" : "paragraph",
+    "id" : 33,
+    "page number" : 3,
+    "bounding box" : [ 6.112, 81.64, 15.04, 559.4 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "byUNIVERSITYOFCALIFORNIA@SANDIEGOon12/08/26.Re-useanddistributionisstrictlynotpermitted,exceptforOpenAccessarticles."
+  }, {
+    "type" : "paragraph",
+    "id" : 32,
+    "page number" : 3,
+    "bounding box" : [ -1.888, 183.096, 7.04, 459.944 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "PrinciplesofBioseparationsEngineeringDownloadedfromwww.worldscientific.com"
+  }, {
+    "type" : "paragraph",
+    "id" : 27,
+    "page number" : 3,
+    "bounding box" : [ 56.64, 211.556, 349.138, 325.484 ],
+    "font" : "Times-Roman",
+    "font size" : 38.0,
+    "text color" : "[0.0]",
+    "content" : "PRINCIPLES OF BIOSEPARATIONS ENGINEERING"
+  }, {
+    "type" : "paragraph",
+    "id" : 28,
+    "page number" : 3,
+    "bounding box" : [ 142.56, 146.709, 257.885, 167.243 ],
+    "font" : "Times-Roman",
+    "font size" : 18.4,
+    "text color" : "[0.0]",
+    "content" : "RAJA GHOSH"
+  }, {
+    "type" : "paragraph",
+    "id" : 29,
+    "page number" : 3,
+    "bounding box" : [ 134.88, 135.03, 265.856, 146.59 ],
+    "font" : "Helvetica",
+    "font size" : 10.0,
+    "text color" : "[0.0]",
+    "content" : "McMaster University, Canada"
+  }, {
+    "type" : "heading",
+    "id" : 30,
+    "level" : "Subtitle",
+    "page number" : 3,
+    "bounding box" : [ 126.72, 51.792, 271.356, 70.832 ],
+    "heading level" : 3,
+    "font" : "Helvetica-Bold",
+    "font size" : 16.0,
+    "text color" : "[0.0]",
+    "content" : "Y|* World Scientific"
+  }, {
+    "type" : "paragraph",
+    "id" : 31,
+    "page number" : 3,
+    "bounding box" : [ 28.32, 36.09, 373.19, 43.026 ],
+    "font" : "Helvetica",
+    "font size" : 6.0,
+    "text color" : "[0.0]",
+    "content" : "NEW JERSEY • LONDON • SINGAPORE • BEIJING • SHANGHAI • HONG KONG • TAIPEI • CHENNAI"
+  }, {
+    "type" : "paragraph",
+    "id" : 45,
+    "page number" : 4,
+    "bounding box" : [ -83.888, -15.88, -74.96, 461.88 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "byUNIVERSITYOFCALIFORNIA@SANDIEGOon12/08/26.Re-useanddistributionisstrictlynotpermitted,exceptforOpenAccessarticles."
+  }, {
+    "type" : "paragraph",
+    "id" : 44,
+    "page number" : 4,
+    "bounding box" : [ -91.888, 85.576, -82.96, 362.424 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "PrinciplesofBioseparationsEngineeringDownloadedfromwww.worldscientific.com"
+  }, {
+    "type" : "paragraph",
+    "id" : 40,
+    "page number" : 4,
+    "bounding box" : [ 42.96, 531.176, 266.172, 592.544 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0, 1.0]",
+    "content" : "Published by World Scientific Publishing Co. Pte. Ltd. 5 Toh Tuck Link, Singapore 596224 USA office: 27 Warren Street, Suite 401-402, Hackensack, NJ 07601 UK office: 57 Shelton Street, Covent Garden, London WC2H 9HE"
+  }, {
+    "type" : "paragraph",
+    "id" : 34,
+    "page number" : 4,
+    "bounding box" : [ 42.96, 424.616, 267.136, 443.44 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0, 1.0]",
+    "content" : "British Library Cataloguing-in-Publication Data A catalogue record for this book is available from the British Library."
+  }, {
+    "type" : "paragraph",
+    "id" : 35,
+    "page number" : 4,
+    "bounding box" : [ 42.96, 376.616, 202.329, 385.544 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0, 1.0]",
+    "content" : "Cover: Image courtesy of Millipore Corporation."
+  }, {
+    "type" : "paragraph",
+    "id" : 42,
+    "page number" : 4,
+    "bounding box" : [ 42.96, 299.096, 243.602, 308.32 ],
+    "font" : "Times-Bold",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0, 1.0]",
+    "content" : "PRINCIPLES OF BIOSEPARATIONS ENGINEERING"
+  }, {
+    "type" : "paragraph",
+    "id" : 39,
+    "page number" : 4,
+    "bounding box" : [ 42.96, 283.976, 246.013, 292.904 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0, 1.0]",
+    "content" : "Copyright © 2006 by World Scientific Publishing Co. Pte. Ltd."
+  }, {
+    "type" : "paragraph",
+    "id" : 38,
+    "page number" : 4,
+    "bounding box" : [ 42.96, 251.344, 366.986, 279.344 ],
+    "font" : "Times-Italic",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0, 1.0]",
+    "content" : "All rights reserved. This book, or parts thereof, may not be reproduced in any form or by any means, electronic or mechanical, including photocopying, recording or any information storage and retrieval system now known or to be invented, without written permission from the Publisher."
+  }, {
+    "type" : "paragraph",
+    "id" : 36,
+    "page number" : 4,
+    "bounding box" : [ 42.96, 176.936, 366.982, 205.064 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0, 1.0]",
+    "content" : "For photocopying of material in this volume, please pay a copying fee through the Copyright Clearance Center, Inc., 222 Rosewood Drive, Danvers, MA 01923, USA. In this case permission to photocopy is not required from the publisher."
+  }, {
+    "type" : "paragraph",
+    "id" : 37,
+    "page number" : 4,
+    "bounding box" : [ 42.96, 148.136, 115.442, 157.064 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0, 1.0]",
+    "content" : "ISBN 981-256-892-1"
+  }, {
+    "type" : "paragraph",
+    "id" : 41,
+    "page number" : 4,
+    "bounding box" : [ 42.96, 53.336, 110.884, 62.264 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0, 1.0]",
+    "content" : "Printed in Singapore."
+  }, {
+    "type" : "paragraph",
+    "id" : 48,
+    "page number" : 5,
+    "bounding box" : [ -83.888, -15.88, -74.96, 461.88 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "byUNIVERSITYOFCALIFORNIA@SANDIEGOon12/08/26.Re-useanddistributionisstrictlynotpermitted,exceptforOpenAccessarticles."
+  }, {
+    "type" : "paragraph",
+    "id" : 47,
+    "page number" : 5,
+    "bounding box" : [ -91.888, 85.576, -82.96, 362.424 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "PrinciplesofBioseparationsEngineeringDownloadedfromwww.worldscientific.com"
+  }, {
+    "type" : "heading",
+    "id" : 46,
+    "level" : "Subtitle",
+    "page number" : 5,
+    "bounding box" : [ 153.66, 429.776, 260.994, 445.258 ],
+    "heading level" : 4,
+    "font" : "TimesNewRoman,Italic",
+    "font size" : 13.98,
+    "text color" : "[0.0]",
+    "content" : "To my wife, Sutapa"
+  }, {
+    "type" : "paragraph",
+    "id" : 60,
+    "page number" : 6,
+    "bounding box" : [ -83.888, -15.88, -74.96, 461.88 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "byUNIVERSITYOFCALIFORNIA@SANDIEGOon12/08/26.Re-useanddistributionisstrictlynotpermitted,exceptforOpenAccessarticles."
+  }, {
+    "type" : "paragraph",
+    "id" : 59,
+    "page number" : 6,
+    "bounding box" : [ -91.888, 85.576, -82.96, 362.424 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "PrinciplesofBioseparationsEngineeringDownloadedfromwww.worldscientific.com"
+  }, {
+    "type" : "heading",
+    "id" : 50,
+    "level" : "Subtitle",
+    "page number" : 6,
+    "bounding box" : [ 141.06, 487.475, 273.552, 505.216 ],
+    "heading level" : 2,
+    "font" : "TimesNewRoman,Bold",
+    "font size" : 16.02,
+    "text color" : "[0.0]",
+    "content" : "Acknowledgements"
+  }, {
+    "type" : "paragraph",
+    "id" : 51,
+    "page number" : 6,
+    "bounding box" : [ 45.36, 421.033, 369.254, 443.649 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.02,
+    "text color" : "[0.0]",
+    "content" : "The author acknowledges with thanks the assistance provided by the individuals and organisations named below:"
+  }, {
+    "type" : "paragraph",
+    "id" : 52,
+    "page number" : 6,
+    "bounding box" : [ 45.36, 387.773, 369.197, 409.149 ],
+    "font" : "TimesNewRoman",
+    "font size" : 9.0,
+    "text color" : "[0.0]",
+    "content" : "Christine Zardecki of RCSB Protein Data Bank for kind permission to use images of protein and DNA structures (Figures 2.1, 2.2 and 2.3 of this book)"
+  }, {
+    "type" : "paragraph",
+    "id" : 53,
+    "page number" : 6,
+    "bounding box" : [ 45.36, 342.853, 369.309, 376.929 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.02,
+    "text color" : "[0.0]",
+    "content" : "Stanley Goldberg and Marc Lustig of Glen Mills Inc. and Andre Wrysch W. A. of Bachofen AG for providing me with Figures 4.5, 4.10 and 4.11 of this book and for their enthusiastic support for this project"
+  }, {
+    "type" : "paragraph",
+    "id" : 54,
+    "page number" : 6,
+    "bounding box" : [ 45.36, 308.353, 369.197, 330.969 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.02,
+    "text color" : "[0.0]",
+    "content" : "Dominic Spricigo of IKA® -WERKE GmbH & Co. KG for providing me with Figure 4.7 of this book"
+  }, {
+    "type" : "paragraph",
+    "id" : 55,
+    "page number" : 6,
+    "bounding box" : [ 45.36, 273.853, 369.25, 296.47 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.02,
+    "text color" : "[0.0]",
+    "content" : "Kevin McLaughlin of Shimadzu Scientific Instruments for providing me with Figure 9.4 of this book"
+  }, {
+    "type" : "paragraph",
+    "id" : 56,
+    "page number" : 6,
+    "bounding box" : [ 45.36, 239.353, 369.294, 261.97 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.02,
+    "text color" : "[0.0]",
+    "content" : "Gene Lauffer of Menardi for kind permission to use images of filtration devices from their website (Figures 10.7 and 10.10 of this book)"
+  }, {
+    "type" : "paragraph",
+    "id" : 57,
+    "page number" : 6,
+    "bounding box" : [ 45.36, 193.394, 369.332, 227.47 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.02,
+    "text color" : "[0.0]",
+    "content" : "Dana Hubbard, Susan Cheah and Shannon Meirzon of Millipore Corporation for providing me with Figures 11.4 (A, B and C), 11.12, 11.13 and 11.14 of this book"
+  }, {
+    "type" : "paragraph",
+    "id" : 58,
+    "page number" : 6,
+    "bounding box" : [ 45.36, 78.374, 369.233, 181.45 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.02,
+    "text color" : "[0.0]",
+    "content" : "PCI Membranes for providing me with Figure 11.15 of this book Shuichi Ogawa of Asahi Kasei for kind permission to use image of membrane filtration device from their website (Figure 11.16 of this book) Patricia Stancati of Sartorius for providing me with Figure 11.39 of this book Sandra Covelli and Michael Killeen of Pall Corporation for providing me with Figure 11.41 of this book"
+  }, {
+    "type" : "paragraph",
+    "id" : 49,
+    "page number" : 6,
+    "bounding box" : [ 202.5, 44.634, 212.035, 54.6 ],
+    "font" : "TimesNewRoman",
+    "font size" : 9.0,
+    "text color" : "[0.0]",
+    "content" : "vii"
+  }, {
+    "type" : "paragraph",
+    "id" : 66,
+    "page number" : 7,
+    "bounding box" : [ -83.888, -15.88, -74.96, 461.88 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "byUNIVERSITYOFCALIFORNIA@SANDIEGOon12/08/26.Re-useanddistributionisstrictlynotpermitted,exceptforOpenAccessarticles."
+  }, {
+    "type" : "paragraph",
+    "id" : 65,
+    "page number" : 7,
+    "bounding box" : [ -91.888, 85.576, -82.96, 362.424 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "PrinciplesofBioseparationsEngineeringDownloadedfromwww.worldscientific.com"
+  }, {
+    "type" : "heading",
+    "id" : 62,
+    "level" : "Subtitle",
+    "page number" : 7,
+    "bounding box" : [ 181.56, 487.475, 233.116, 505.216 ],
+    "heading level" : 2,
+    "font" : "TimesNewRoman,Bold",
+    "font size" : 16.02,
+    "text color" : "[0.0]",
+    "content" : "Preface"
+  }, {
+    "type" : "paragraph",
+    "id" : 63,
+    "page number" : 7,
+    "bounding box" : [ 45.36, 292.247, 369.43, 443.545 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.98,
+    "text color" : "[0.0]",
+    "content" : "Bioseparations engineering refers to the systematic study of the scientific and engineering principles utilized for large-scale purification of biological products: biopharmaceuticals, biochemicals, foods, nutraceuticals and diagnostic reagents. Bioseparations engineering, both as an academic topic as well as an industrial practice has undergone significant growth and increase in importance in the past decade. Its entry into academia as a taught course took place as usually happens with any new topic: at the postgraduate level. It is now taught as a regular course in many undergraduate chemical and biomolecular engineering programs. It is also taught either as a separate course or indeed as a component of bioprocess engineering in almost all undergraduate and postgraduate programs in biotechnology."
+  }, {
+    "type" : "paragraph",
+    "id" : 64,
+    "page number" : 7,
+    "bounding box" : [ 45.36, 89.869, 369.473, 291.746 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.98,
+    "text color" : "[0.0]",
+    "content" : "Most projects start with some necessity and this book is no exception. In the year 1999, as a new faculty member at Oxford University I was assigned to teach the relatively new C5A Bioprocess Engineering and C5B Separations courses for undergraduate engineering students. Both these courses were expected to have significant bioseparations engineering content and the main challenge I faced at that time was the lack of a satisfactory undergraduate level text book. I had learnt bioseparations engineering in the early 90s reading the seminal book on this topic by Belter, Cussler and Hu (Bioseparations: Downstream Processing for Biotechnology, John Wiley and Sons). However, this book had been published in 1988 and by end of the millennium was slightly dated. I therefore started developing my own course notes and handouts. These have formed the building blocks of this book and so in a sense, I effectively started writing this book in 1999. This is intended to be an undergraduate level text book, suitable for a one semester course on bioseparations engineering."
+  }, {
+    "type" : "paragraph",
+    "id" : 61,
+    "page number" : 7,
+    "bounding box" : [ 203.82, 44.814, 210.832, 54.78 ],
+    "font" : "TimesNewRoman",
+    "font size" : 9.0,
+    "text color" : "[0.0]",
+    "content" : "ix"
+  }, {
+    "type" : "paragraph",
+    "id" : 72,
+    "page number" : 8,
+    "bounding box" : [ -83.888, -15.88, -74.96, 461.88 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "byUNIVERSITYOFCALIFORNIA@SANDIEGOon12/08/26.Re-useanddistributionisstrictlynotpermitted,exceptforOpenAccessarticles."
+  }, {
+    "type" : "paragraph",
+    "id" : 71,
+    "page number" : 8,
+    "bounding box" : [ -91.888, 85.576, -82.96, 362.424 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "PrinciplesofBioseparationsEngineeringDownloadedfromwww.worldscientific.com"
+  }, {
+    "type" : "header",
+    "id" : 67,
+    "page number" : 8,
+    "bounding box" : [ 45.36, 588.894, 264.273, 598.86 ],
+    "kids" : [ {
+      "type" : "heading",
+      "id" : 4,
+      "page number" : 8,
+      "bounding box" : [ 45.36, 588.894, 264.273, 598.86 ],
+      "heading level" : 5,
+      "font" : "TimesNewRoman,Italic",
+      "font size" : 9.0,
+      "text color" : "[0.0]",
+      "content" : "x Principles of Bioseparations Engineering"
+    } ]
+  }, {
+    "type" : "paragraph",
+    "id" : 68,
+    "page number" : 8,
+    "bounding box" : [ 45.361, 510.706, 369.406, 573.445 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.98,
+    "text color" : "[0.0]",
+    "content" : "Chapters 1 to 3 are intended to provide the reader with the basic biological and engineering prerequisites. Most bioseparation processes are carried out in a multi-step fashion, each step consisting of a discrete separation technique. These techniques have been classified into broad categories in the remaining chapters of the book, i.e. chapters 4 to 12."
+  }, {
+    "type" : "paragraph",
+    "id" : 69,
+    "page number" : 8,
+    "bounding box" : [ 45.361, 295.668, 369.479, 510.205 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.98,
+    "text color" : "[0.0]",
+    "content" : "The last paragraph of a preface is usually reserved for acknowledgements. I would like to thank my family members: my parents, my wife, my sister and parents in-law for their encouragement and unstinting support. My wife has been a constant source of moral and material support throughout this project. I am particularly grateful to her for painstakingly proof-reading the manuscript, making it better in the process. Without her help, it would have been very difficult to complete this book. I would like to acknowledge my McMaster colleagues Professors Carlos Filipe, Ronald Childs, Andrew Hrymak, Robert Pelton, Shiping Zhu and Don Woods for kind words of encouragement and support. Going international, I would like to thank Professor Tony Fane of the University of New South Wales, Australia and Professor Zhanfeng Cui of the University of Oxford, UK for their words of advice at the early stages of this project. Last but certainly not the least: I would like to acknowledge my graduate students Dharmesh Kanani and Lu Wang for their help with crosschecking the solutions to the numerical problems presented in this book."
+  }, {
+    "type" : "paragraph",
+    "id" : 70,
+    "page number" : 8,
+    "bounding box" : [ 307.021, 241.308, 369.358, 281.427 ],
+    "font" : "TimesNewRoman,Italic",
+    "font size" : 10.98,
+    "text color" : "[0.0]",
+    "content" : "Raja Ghosh Hamilton, ON April 2006"
+  }, {
+    "type" : "paragraph",
+    "id" : 79,
+    "page number" : 9,
+    "bounding box" : [ -83.888, -15.88, -74.96, 461.88 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "byUNIVERSITYOFCALIFORNIA@SANDIEGOon12/08/26.Re-useanddistributionisstrictlynotpermitted,exceptforOpenAccessarticles."
+  }, {
+    "type" : "paragraph",
+    "id" : 78,
+    "page number" : 9,
+    "bounding box" : [ -91.888, 85.576, -82.96, 362.424 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "PrinciplesofBioseparationsEngineeringDownloadedfromwww.worldscientific.com"
+  }, {
+    "type" : "heading",
+    "id" : 74,
+    "level" : "Subtitle",
+    "page number" : 9,
+    "bounding box" : [ 176.7, 487.475, 238.026, 505.216 ],
+    "heading level" : 2,
+    "font" : "TimesNewRoman,Bold",
+    "font size" : 16.02,
+    "text color" : "[0.0]",
+    "content" : "Contents"
+  }, {
+    "type" : "paragraph",
+    "id" : 75,
+    "page number" : 9,
+    "bounding box" : [ 45.36, 430.725, 369.359, 442.885 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.98,
+    "text color" : "[0.0]",
+    "content" : "Preface ix"
+  }, {
+    "type" : "list",
+    "id" : 76,
+    "level" : "1",
+    "page number" : 9,
+    "bounding box" : [ 45.36, 241.726, 369.422, 415.885 ],
+    "numbering style" : "arabic numbers",
+    "number of list items" : 2,
+    "list items" : [ {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 45.36, 403.725, 369.422, 415.885 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "1. Overview of bioseparations engineering 1",
+      "kids" : [ {
+        "type" : "list",
+        "id" : 17,
+        "level" : "2",
+        "page number" : 9,
+        "bounding box" : [ 63.36, 268.726, 369.454, 402.385 ],
+        "numbering style" : "arabic numbers",
+        "number of list items" : 10,
+        "list items" : [ {
+          "type" : "list item",
+          "page number" : 9,
+          "bounding box" : [ 63.36, 390.226, 369.349, 402.385 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "1.1. Introduction 1",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 9,
+          "bounding box" : [ 63.36, 376.726, 369.439, 388.885 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "1.2. What is separated in bioseparation? 2",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 9,
+          "bounding box" : [ 63.36, 363.226, 369.434, 375.385 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "1.3. Economic importance of bioseparation 3",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 9,
+          "bounding box" : [ 63.36, 349.726, 369.404, 361.885 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "1.4. Nature of bioseparation 4",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 9,
+          "bounding box" : [ 63.36, 336.226, 369.372, 348.385 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "1.5. Basis of separation in bioseparation processes 5",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 9,
+          "bounding box" : [ 63.361, 322.726, 369.454, 334.885 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "1.6. Physical forms separated in bioseparation 6",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 9,
+          "bounding box" : [ 63.36, 309.226, 369.378, 321.386 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "1.7. Bioseparation techniques 8",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 9,
+          "bounding box" : [ 63.36, 295.726, 369.382, 307.886 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "1.8. The RIPP scheme 9",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 9,
+          "bounding box" : [ 63.36, 282.226, 369.335, 294.386 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "1.9. Example of bioseparation 10",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 9,
+          "bounding box" : [ 63.36, 268.726, 369.39, 280.886 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "1.10. Current trends in the bioseparation 10",
+          "kids" : [ ]
+        } ]
+      } ]
+    }, {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 45.36, 241.726, 369.398, 253.886 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "2. Properties of biological material 13",
+      "kids" : [ ]
+    } ]
+  }, {
+    "type" : "list",
+    "id" : 77,
+    "level" : "3",
+    "page number" : 9,
+    "bounding box" : [ 63.36, 93.227, 369.429, 240.386 ],
+    "numbering style" : "arabic numbers",
+    "number of list items" : 11,
+    "list items" : [ {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 63.36, 228.227, 369.351, 240.386 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "2.1. Introduction 13",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 63.36, 214.727, 369.335, 226.886 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "2.2. Size 13",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 63.36, 201.227, 369.37, 213.386 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "2.3. Molecular weight 17",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 63.36, 187.727, 369.373, 199.886 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "2.4. Diffusivity 19",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 63.36, 174.227, 369.405, 186.386 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "2.5. Sedimentation coefficient 20",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 63.36, 160.727, 369.37, 172.887 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "2.6. Osmotic pressure 21",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 63.36, 147.227, 369.429, 159.387 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "2.7. Electrostatic charge 22",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 63.36, 133.727, 369.348, 145.887 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "2.8. Solubility 23",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 63.36, 120.227, 369.419, 132.387 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "2.9. Partition coefficient 24",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 63.36, 106.727, 369.362, 118.887 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "2.10. Light absorption 24",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 9,
+      "bounding box" : [ 63.36, 93.227, 369.338, 105.387 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "2.11. Fluorescence 25",
+      "kids" : [ ]
+    } ]
+  }, {
+    "type" : "paragraph",
+    "id" : 73,
+    "page number" : 9,
+    "bounding box" : [ 203.82, 44.874, 210.832, 54.84 ],
+    "font" : "TimesNewRoman",
+    "font size" : 9.0,
+    "text color" : "[0.0]",
+    "content" : "xi"
+  }, {
+    "type" : "paragraph",
+    "id" : 84,
+    "page number" : 10,
+    "bounding box" : [ -83.888, -15.88, -74.96, 461.88 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "byUNIVERSITYOFCALIFORNIA@SANDIEGOon12/08/26.Re-useanddistributionisstrictlynotpermitted,exceptforOpenAccessarticles."
+  }, {
+    "type" : "paragraph",
+    "id" : 83,
+    "page number" : 10,
+    "bounding box" : [ -91.888, 85.576, -82.96, 362.424 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "PrinciplesofBioseparationsEngineeringDownloadedfromwww.worldscientific.com"
+  }, {
+    "type" : "header",
+    "id" : 80,
+    "page number" : 10,
+    "bounding box" : [ 45.36, 588.833, 282.273, 598.86 ],
+    "kids" : [ {
+      "type" : "heading",
+      "id" : 5,
+      "page number" : 10,
+      "bounding box" : [ 45.36, 588.833, 282.273, 598.86 ],
+      "heading level" : 5,
+      "font" : "TimesNewRoman,Italic",
+      "font size" : 9.0,
+      "text color" : "[0.0]",
+      "content" : "xii Principles of Bioseparations Engineering"
+    } ]
+  }, {
+    "type" : "list",
+    "id" : 81,
+    "level" : "1",
+    "page number" : 10,
+    "bounding box" : [ 45.36, 209.628, 369.385, 572.785 ],
+    "numbering style" : "arabic numbers",
+    "number of list items" : 3,
+    "list items" : [ {
+      "type" : "list item",
+      "page number" : 10,
+      "bounding box" : [ 45.36, 560.625, 369.358, 572.785 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "3. Mass transfer 29",
+      "kids" : [ {
+        "type" : "list",
+        "id" : 14,
+        "level" : "3",
+        "page number" : 10,
+        "bounding box" : [ 63.36, 398.626, 369.416, 559.285 ],
+        "numbering style" : "arabic numbers",
+        "number of list items" : 12,
+        "list items" : [ {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 547.125, 369.351, 559.285 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "3.1. Introduction 29",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 533.625, 369.373, 545.785 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "3.2. Molecular diffusion in liquid medium 30",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 520.126, 369.409, 532.285 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "3.3. Measurement of diffusivity 32",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 506.626, 369.384, 518.785 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "3.4. Estimation of diffusivity 33",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 493.126, 369.375, 505.285 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "3.5. Diffusion of solutes in dense solid 35",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 479.626, 369.352, 491.785 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "3.6. Diffusion of solutes in porous solid 35",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 466.126, 369.345, 478.285 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "3.7. Convective mass transfer 37",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 452.626, 369.402, 464.785 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "3.8. Experimental determination of mass transfer coefficient 40",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 439.126, 369.416, 451.286 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "3.9. Estimation of mass transfer coefficient 41",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 425.626, 369.364, 437.786 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "3.10. Inter-phase mass transfer 42",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 412.126, 369.334, 424.286 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "3.11. Unsteady state mass transfer 42",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 398.626, 369.378, 410.786 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "3.12. Equilibrium and rate processes 45",
+          "kids" : [ ]
+        } ]
+      } ]
+    }, {
+      "type" : "list item",
+      "page number" : 10,
+      "bounding box" : [ 45.36, 371.626, 369.385, 383.786 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "4. Cell disruption 49",
+      "kids" : [ {
+        "type" : "list",
+        "id" : 15,
+        "level" : "4",
+        "page number" : 10,
+        "bounding box" : [ 63.358, 236.627, 369.446, 370.286 ],
+        "numbering style" : "arabic numbers",
+        "number of list items" : 10,
+        "list items" : [ {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 358.127, 369.351, 370.286 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "4.1. Introduction 49",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 344.627, 369.367, 356.786 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "4.2. Cells 49",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.358, 331.127, 369.305, 343.286 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "4.3. Cell disruption using bead mill 53",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 317.627, 369.316, 329.786 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "4.4. Cell disruption using rotor-stator mill 56",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 304.127, 369.345, 316.286 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "4.5. Cell disruption using French press 56",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 290.627, 369.338, 302.787 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "4.6. Cell disruption using ultrasonic vibrations 58",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 277.127, 369.35, 289.287 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "4.7. Cell disruption using detergents 61",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 263.627, 369.34, 275.787 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "4.8. Cell disruption using enzymes 61",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 250.127, 369.324, 262.287 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "4.9. Cell disruption using organic solvents 62",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 236.627, 369.446, 248.787 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "4.10. Cell disruption by osmotic shock 62",
+          "kids" : [ ]
+        } ]
+      } ]
+    }, {
+      "type" : "list item",
+      "page number" : 10,
+      "bounding box" : [ 45.36, 209.628, 369.355, 221.787 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "5. Precipitation 65",
+      "kids" : [ {
+        "type" : "list",
+        "id" : 16,
+        "level" : "5",
+        "page number" : 10,
+        "bounding box" : [ 63.36, 101.628, 369.45, 208.287 ],
+        "numbering style" : "arabic numbers",
+        "number of list items" : 6,
+        "list items" : [ {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 196.128, 369.351, 208.287 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "5.1. Introduction 65",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 182.628, 369.38, 194.787 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "5.2. Factors utilized for precipitation 66",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 169.128, 369.386, 181.287 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "5.3. Precipitation using organic solvents 69",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 155.628, 369.389, 167.787 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "5.4. Precipitation using anti-chaotropic salts 72",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 142.128, 369.45, 154.288 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "5.5. Mechanism of precipitate formation 74",
+          "kids" : [ {
+            "type" : "paragraph",
+            "id" : 13,
+            "level" : "6",
+            "page number" : 10,
+            "bounding box" : [ 45.36, 115.128, 369.382, 127.288 ],
+            "font" : "TimesNewRoman",
+            "font size" : 10.98,
+            "text color" : "[0.0]",
+            "content" : "6. Centrifugation 79"
+          } ]
+        }, {
+          "type" : "list item",
+          "page number" : 10,
+          "bounding box" : [ 63.36, 101.628, 369.341, 113.788 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "6.1. Introduction 79",
+          "kids" : [ ]
+        } ]
+      } ]
+    } ]
+  }, {
+    "type" : "list",
+    "id" : 82,
+    "level" : "7",
+    "page number" : 10,
+    "bounding box" : [ 63.36, 74.628, 369.374, 100.288 ],
+    "numbering style" : "arabic numbers",
+    "number of list items" : 2,
+    "list items" : [ {
+      "type" : "list item",
+      "page number" : 10,
+      "bounding box" : [ 63.36, 88.128, 369.374, 100.288 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "6.2. Laboratory centrifuge 80",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 10,
+      "bounding box" : [ 63.36, 74.628, 369.362, 86.788 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "6.3. Preparative centrifuge 83",
+      "kids" : [ ]
+    } ]
+  }, {
+    "type" : "paragraph",
+    "id" : 90,
+    "page number" : 11,
+    "bounding box" : [ -83.888, -15.88, -74.96, 461.88 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "byUNIVERSITYOFCALIFORNIA@SANDIEGOon12/08/26.Re-useanddistributionisstrictlynotpermitted,exceptforOpenAccessarticles."
+  }, {
+    "type" : "paragraph",
+    "id" : 89,
+    "page number" : 11,
+    "bounding box" : [ -91.888, 85.576, -82.96, 362.424 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "PrinciplesofBioseparationsEngineeringDownloadedfromwww.worldscientific.com"
+  }, {
+    "type" : "paragraph",
+    "id" : 85,
+    "page number" : 11,
+    "bounding box" : [ 191.34, 588.831, 369.355, 598.86 ],
+    "font" : "TimesNewRoman,Italic",
+    "font size" : 9.0,
+    "text color" : "[0.0]",
+    "content" : "Contents xiii"
+  }, {
+    "type" : "list",
+    "id" : 86,
+    "level" : "1",
+    "page number" : 11,
+    "bounding box" : [ 63.36, 560.625, 369.34, 572.785 ],
+    "numbering style" : "arabic numbers",
+    "number of list items" : 1,
+    "list items" : [ {
+      "type" : "list item",
+      "page number" : 11,
+      "bounding box" : [ 63.36, 560.625, 369.34, 572.785 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "6.4. Ultracentrifugation 87",
+      "kids" : [ {
+        "type" : "list",
+        "id" : 12,
+        "level" : "1",
+        "page number" : 11,
+        "bounding box" : [ 45.36, 101.606, 369.346, 545.796 ],
+        "numbering style" : "arabic numbers",
+        "number of list items" : 3,
+        "list items" : [ {
+          "type" : "list item",
+          "page number" : 11,
+          "bounding box" : [ 45.36, 533.636, 369.346, 545.796 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "7. Extraction 89",
+          "kids" : [ {
+            "type" : "paragraph",
+            "id" : 9,
+            "page number" : 11,
+            "bounding box" : [ 63.36, 520.142, 369.334, 532.301 ],
+            "font" : "TimesNewRoman",
+            "font size" : 10.98,
+            "text color" : "[0.0]",
+            "content" : "7.1. Introduction 89"
+          }, {
+            "type" : "list",
+            "id" : 10,
+            "level" : "5",
+            "page number" : 11,
+            "bounding box" : [ 63.36, 371.703, 369.435, 518.807 ],
+            "numbering style" : "arabic numbers",
+            "number of list items" : 10,
+            "list items" : [ {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 506.648, 369.341, 518.807 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "7.2. Solvent systems 89",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 493.153, 369.375, 505.313 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "7.3. Theory of extraction 90",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 479.659, 369.368, 491.818 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "7.4. Aqueous two-phase extraction 93",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 466.164, 369.402, 478.324 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "7.5. Batch extraction 95",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 452.67, 369.415, 464.829 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "7.6. Single-stage continuous extraction using immiscible solvents 95",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 439.175, 369.389, 451.335 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "7.7. Batch extraction using partially miscible solvents 102",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 412.187, 369.358, 437.841 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "7.8. Cross-current continuous extraction using immiscible solvents 103",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 398.692, 369.395, 410.852 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "7.9. Staged counter-current extraction 104",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.36, 385.198, 369.383, 397.357 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "7.10. Differential extraction 109",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 371.703, 369.435, 383.863 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "7.11. Supercritical fluid extraction 113",
+              "kids" : [ ]
+            } ]
+          } ]
+        }, {
+          "type" : "list item",
+          "page number" : 11,
+          "bounding box" : [ 45.36, 344.704, 369.342, 356.863 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "8. Adsorption 121",
+          "kids" : [ {
+            "type" : "list",
+            "id" : 11,
+            "level" : "6",
+            "page number" : 11,
+            "bounding box" : [ 63.36, 196.144, 369.443, 343.358 ],
+            "numbering style" : "arabic numbers",
+            "number of list items" : 9,
+            "list items" : [ {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.36, 331.198, 369.331, 343.358 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "8.1. Introduction 121",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 317.693, 369.336, 329.852 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "8.2. Adsorbents 122",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 304.187, 369.371, 316.347 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "8.3. Separation mechanisms 123",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 290.682, 369.363, 302.841 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "8.4. Adsorption isotherms 132",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 277.177, 369.443, 289.336 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "8.5. Diffusional limitations in adsorption processes 135",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 263.671, 369.361, 275.831 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "8.6. Batch adsorption 136",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 250.166, 369.368, 262.325 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "8.7. Packed bed adsorption 140",
+              "kids" : [ ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.361, 236.66, 369.361, 248.82 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "8.8. Other types of adsorption devices 147",
+              "kids" : [ {
+                "type" : "paragraph",
+                "id" : 8,
+                "level" : "7",
+                "page number" : 11,
+                "bounding box" : [ 45.36, 209.65, 369.353, 221.809 ],
+                "font" : "TimesNewRoman",
+                "font size" : 10.98,
+                "text color" : "[0.0]",
+                "content" : "9. Chromatography 151"
+              } ]
+            }, {
+              "type" : "list item",
+              "page number" : 11,
+              "bounding box" : [ 63.36, 196.144, 369.331, 208.304 ],
+              "font" : "TimesNewRoman",
+              "font size" : 10.98,
+              "text color" : "[0.0]",
+              "content" : "9.1. Introduction 151",
+              "kids" : [ ]
+            } ]
+          } ]
+        }, {
+          "type" : "list item",
+          "page number" : 11,
+          "bounding box" : [ 45.36, 101.606, 369.338, 113.766 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "10. Filtration 181",
+          "kids" : [ ]
+        } ]
+      } ]
+    } ]
+  }, {
+    "type" : "list",
+    "id" : 87,
+    "level" : "8",
+    "page number" : 11,
+    "bounding box" : [ 63.361, 128.617, 369.364, 194.798 ],
+    "numbering style" : "arabic numbers",
+    "number of list items" : 5,
+    "list items" : [ {
+      "type" : "list item",
+      "page number" : 11,
+      "bounding box" : [ 63.361, 182.639, 369.34, 194.798 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "9.2. Chromatography system 152",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 11,
+      "bounding box" : [ 63.361, 169.133, 369.364, 181.293 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "9.3. Theory of chromatography 158",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 11,
+      "bounding box" : [ 63.361, 155.628, 369.355, 167.787 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "9.4. Shape and yield of a chromatographic peak 167",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 11,
+      "bounding box" : [ 63.361, 142.123, 369.318, 154.282 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "9.5. Binary chromatography 173",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 11,
+      "bounding box" : [ 63.361, 128.617, 369.342, 140.777 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "9.6. Hydrodynamic chromatography 176",
+      "kids" : [ ]
+    } ]
+  }, {
+    "type" : "list",
+    "id" : 88,
+    "level" : "9",
+    "page number" : 11,
+    "bounding box" : [ 63.36, 74.596, 369.37, 100.26 ],
+    "numbering style" : "arabic numbers",
+    "number of list items" : 2,
+    "list items" : [ {
+      "type" : "list item",
+      "page number" : 11,
+      "bounding box" : [ 63.36, 88.101, 369.37, 100.26 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "10.1. Introduction 181",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 11,
+      "bounding box" : [ 63.361, 74.596, 369.357, 86.755 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "10.2. Theory of filtration 181",
+      "kids" : [ ]
+    } ]
+  }, {
+    "type" : "paragraph",
+    "id" : 97,
+    "page number" : 12,
+    "bounding box" : [ -83.888, -15.88, -74.96, 461.88 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "byUNIVERSITYOFCALIFORNIA@SANDIEGOon12/08/26.Re-useanddistributionisstrictlynotpermitted,exceptforOpenAccessarticles."
+  }, {
+    "type" : "paragraph",
+    "id" : 96,
+    "page number" : 12,
+    "bounding box" : [ -91.888, 85.576, -82.96, 362.424 ],
+    "font" : "Times-Roman",
+    "font size" : 8.0,
+    "text color" : "[0.0, 0.0, 0.0]",
+    "content" : "PrinciplesofBioseparationsEngineeringDownloadedfromwww.worldscientific.com"
+  }, {
+    "type" : "header",
+    "id" : 91,
+    "page number" : 12,
+    "bounding box" : [ 45.36, 588.833, 282.273, 598.86 ],
+    "kids" : [ {
+      "type" : "heading",
+      "id" : 6,
+      "page number" : 12,
+      "bounding box" : [ 45.36, 588.833, 282.273, 598.86 ],
+      "heading level" : 5,
+      "font" : "TimesNewRoman,Italic",
+      "font size" : 9.0,
+      "text color" : "[0.0]",
+      "content" : "xiv Principles of Bioseparations Engineering"
+    } ]
+  }, {
+    "type" : "list",
+    "id" : 92,
+    "level" : "9",
+    "page number" : 12,
+    "bounding box" : [ 63.358, 479.626, 369.416, 572.785 ],
+    "numbering style" : "arabic numbers",
+    "number of list items" : 7,
+    "list items" : [ {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 63.36, 560.625, 369.389, 572.785 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "10.3. Filter medium 183",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 63.358, 547.125, 369.323, 559.285 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "10.4. Driving force 183",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 63.36, 533.625, 369.414, 545.785 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "10.5. Constant pressure cake filtration 184",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 63.36, 520.126, 369.411, 532.285 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "10.6. Constant rate cake filtration 190",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 63.36, 506.626, 369.401, 518.785 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "10.7. Improvement of filtration efficiency 191",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 63.36, 493.126, 369.36, 505.285 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "10.8. Mode of operation 192",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 63.36, 479.626, 369.416, 491.785 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "10.9. Filtration equipment 194",
+      "kids" : [ ]
+    } ]
+  }, {
+    "type" : "list",
+    "id" : 93,
+    "level" : "1",
+    "page number" : 12,
+    "bounding box" : [ 45.36, 317.627, 369.423, 464.785 ],
+    "numbering style" : "arabic numbers",
+    "number of list items" : 2,
+    "list items" : [ {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 45.36, 452.626, 369.395, 464.785 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "11. Membrane based bioseparation 199",
+      "kids" : [ {
+        "type" : "list",
+        "id" : 7,
+        "level" : "6",
+        "page number" : 12,
+        "bounding box" : [ 63.36, 344.627, 369.407, 451.286 ],
+        "numbering style" : "arabic numbers",
+        "number of list items" : 8,
+        "list items" : [ {
+          "type" : "list item",
+          "page number" : 12,
+          "bounding box" : [ 63.36, 439.126, 369.363, 451.286 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "11.1. Introduction 199",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 12,
+          "bounding box" : [ 63.36, 425.626, 369.407, 437.786 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "11.2. Classification of membrane processes 205",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 12,
+          "bounding box" : [ 63.36, 412.126, 369.361, 424.286 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "11.3. Membrane equipment 206",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 12,
+          "bounding box" : [ 63.36, 398.626, 369.402, 410.786 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "11.4. Ultrafiltration 211",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 12,
+          "bounding box" : [ 63.36, 385.126, 369.391, 397.286 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "11.5. Microfiltration 232",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 12,
+          "bounding box" : [ 63.36, 371.626, 369.355, 383.786 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "11.6. Dialysis 235",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 12,
+          "bounding box" : [ 63.36, 358.127, 369.405, 370.286 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "11.7. Liquid membrane processes 240",
+          "kids" : [ ]
+        }, {
+          "type" : "list item",
+          "page number" : 12,
+          "bounding box" : [ 63.361, 344.627, 369.395, 356.786 ],
+          "font" : "TimesNewRoman",
+          "font size" : 10.98,
+          "text color" : "[0.0]",
+          "content" : "11.8. Membrane chromatography 242",
+          "kids" : [ ]
+        } ]
+      } ]
+    }, {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 45.36, 317.627, 369.423, 329.786 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "12. Miscellaneous bioseparation processes 251",
+      "kids" : [ ]
+    } ]
+  }, {
+    "type" : "list",
+    "id" : 94,
+    "level" : "7",
+    "page number" : 12,
+    "bounding box" : [ 63.36, 263.627, 369.396, 316.286 ],
+    "numbering style" : "arabic numbers",
+    "number of list items" : 4,
+    "list items" : [ {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 63.36, 304.127, 369.363, 316.286 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "12.1. Introduction 251",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 63.36, 290.627, 369.371, 302.787 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "12.2. Electrophoresis 251",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 63.36, 277.127, 369.384, 289.287 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "12.3. Affinity ultrafiltration 255",
+      "kids" : [ ]
+    }, {
+      "type" : "list item",
+      "page number" : 12,
+      "bounding box" : [ 63.36, 263.627, 369.396, 275.787 ],
+      "font" : "TimesNewRoman",
+      "font size" : 10.98,
+      "text color" : "[0.0]",
+      "content" : "12.4. Field-flow fractionation 255",
+      "kids" : [ ]
+    } ]
+  }, {
+    "type" : "paragraph",
+    "id" : 95,
+    "page number" : 12,
+    "bounding box" : [ 45.36, 236.627, 369.352, 248.787 ],
+    "font" : "TimesNewRoman",
+    "font size" : 10.98,
+    "text color" : "[0.0]",
+    "content" : "Index 257"
+  } ]
+}

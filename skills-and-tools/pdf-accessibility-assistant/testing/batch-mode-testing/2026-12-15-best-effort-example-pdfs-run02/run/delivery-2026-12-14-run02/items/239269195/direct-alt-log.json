@@ -1,0 +1,29 @@
+[
+  {
+    "object_id": 10,
+    "new_alt": "Nature Reviews Disease Primers logo.",
+    "proposal_class": "grounded_supplement",
+    "confidence": 0.98,
+    "grounding": "direct visual inspection of the top-right journal logo",
+    "old_value": null,
+    "target_object_id": 10
+  },
+  {
+    "object_id": 93,
+    "new_alt": "Decorative dotted background pattern.",
+    "proposal_class": "grounded_supplement",
+    "confidence": 0.95,
+    "grounding": "direct visual inspection of the repeating dotted background across the infographic",
+    "old_value": null,
+    "target_object_id": 93
+  },
+  {
+    "object_id": 94,
+    "new_alt": "Stylized head with blue gears labeled psychotherapy, psychoeducation, neuromodulation, and pharmacological therapy.",
+    "proposal_class": "grounded_supplement",
+    "confidence": 0.98,
+    "grounding": "direct visual inspection of the central management illustration and its printed labels",
+    "old_value": null,
+    "target_object_id": 94
+  }
+]

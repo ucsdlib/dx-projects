@@ -1,0 +1,247 @@
+{
+  "file": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/Shah-Z-120726/improved.pdf",
+  "pages": 15,
+  "figure_count": 5,
+  "placement_count": 19,
+  "unresolved_geometry_count": 0,
+  "caption_candidates": [
+    {
+      "page": 4,
+      "type": "caption",
+      "bbox": null,
+      "content": "Figure 1: The structural system of the Safety Assessment center III. Evaluation of the design of the An Assessment Center on the Xiongan Campus of NJTU With the continuous improvement of social and economic level, people's quality of life is also getting higher and higher, and in the process of carrying out campus planning and design of colleges and universities, it is also necessary to promote the construction of a harmonious campus, to create a more comfortable learning environment for teachers and students. In this process, through the implementation of the green building concept, can strengthen environmental protection at the same time, realize the effective allocation of resources, play the effect of energy saving, for the development of teaching work to lay a good foundation.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 5,
+      "type": "caption",
+      "bbox": null,
+      "content": "Figure 2: The construction process of the evaluation index system (1) Problem analysis. Based on the problem-oriented analysis of the current situation of the construction of the Xiongan campus of Beijiao University, in-depth cases of representative colleges and universities in the Beijing- Tianjin-Hebei region, through research, literature, expert opinion collection and other sources of data comparison, to outline and summarize the current situation of the construction of the Beijing-Tianjin-Hebei universities and safety assessment center and the main problems. (2) Goal setting. Based on the goal orientation, analyze the characteristics of typical campus evaluation systems, and compare horizontally their main evaluation purposes and applicable stages, basic settings, weights and contents. In this way, we locate the development stage and main purpose of the evaluation system for the design of the Xiongan Campus Safety Evaluation Center of Beijiao University, and select the elements that can be drawn on to provide a basis for the construction of the evaluation system. (3) Refinement of elements. Based on the principle of unity of problem and goal orientation, analyze the problems and development trends of the design of the Beijing-Tianjin-Hebei campus safety assessment center, and on the basis of existing research and the experience of experts in related fields, analyze and refine the characteristics and elements of the evaluation system to provide guidance for the design of the evaluation system. (4) System construction. Combined with the basic framework of the campus evaluation system, taking the design of the Xiongan Campus An Assessment Center of NJTU as an example, the evaluation framework of the design of the Xiongan Campus An Assessment Center of NJTU is proposed from the core functions, the main contents of the green campus and the rights and responsibilities of stakeholders, and the construction principle of the evaluation system is taken as the constraint to screen the specific evaluation contents, indicators and baselines. (5) Validation and optimization. The evaluation verification combines theoretical research and empirical evidence through the combination of campus case study verification and expert feedback verification to verify the scientific and rationality of the evaluation system; and proposes specific optimization directions to provide complete and clear guidance for the evaluation of the design of the Xiongan Center of NJTU Xiongan Campus. (6) Process setting. After the evaluation system design and validation are completed, based on the optimization suggestions, the two-level evaluation methods and processes of the system are constructed - “primary diagnosis” and “deepening rating”, and the grading of the two-level evaluation methods are systematically set up and described. The systematic setting and elaboration of the two levels of evaluation methods, graded application objects, laddering",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 6,
+      "type": "caption",
+      "bbox": null,
+      "content": "Table 1: The content of the evaluation index system Criterion layer Scheme layer Code Spatial Design Functionality SD1 Flexibility SD2 research and teaching efficiency SD3 Openness and Integration Communication, interaction and public services OI1 Interdisciplinary cooperation promotion OI2 The integration of educational concepts and architectural design OI3 The harmonious integration of architecture and the environment OI4 Economic Benefits and Sustainability Construction scale EB1 Construction Site EB2 Engineering and process equipment EB3 Engineering construction standard EB4 Green technology and energy consumption design EB5 Safety and Health Building Safety Standards and Emergency Preparedness SH1 Indoor environmental quality and comfort SH2 Laboratory and facility safety SH3",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 8,
+      "type": "caption",
+      "bbox": null,
+      "content": "Table 2: Evaluation index weight distribution Criterion layer Scheme layer Absolute weight Relative weight Spatial Design (0.2318) Functionality 0.3521 0.0816 Flexibility 0.2527 0.0586 research and teaching efficiency 0.3952 0.0916 Openness and Integration (0.2741) Communication, interaction and public services 0.2831 0.0776 Interdisciplinary cooperation promotion 0.2158 0.0592 The integration of educational concepts and architectural design 0.2532 0.0694 The harmonious integration of architecture and the environment 0.2479 0.0679 Economic Benefits and Sustainability (0.2837) Construction scale 0.1814 0.0515 Construction Site 0.2051 0.0582 Engineering and process equipment 0.2042 0.0579 Engineering construction standard 0.1876 0.0532 Green technology and energy consumption design 0.2217 0.0629 Safety and Health (0.2104) Building Safety Standards and Emergency Preparedness 0.3074 0.0647 Indoor environmental quality and comfort 0.3328 0.0700 Laboratory and facility safety 0.3598 0.0757",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 10,
+      "type": "caption",
+      "bbox": null,
+      "content": "Table 3: First-level fuzzy comprehensive evaluation result Criterion layer Code Fuzzy comprehensive evaluation result vector Evaluation value Very bad Poor General Better Very good Spatial Design SD1 0.0249 0.0857 0.2563 0.5197 0.1133 3.611 SD2 0.0291 0.1013 0.3251 0.4536 0.1015 3.529 SD3 0.0035 0.2934 0.3881 0.4261 0.0238 3.578 Openness and Integration OI1 0.0048 0.1251 0.7724 0.2743 0.0216 3.777 OI2 0.0231 0.0643 0.2831 0.0815 0.0151 1.403 OI3 0.1024 0.0851 0.2235 0.5134 0.0124 3.059 OI4 0.0513 0.2573 0.4375 0.4284 0.1469 4.327 Economic Benefits and Sustainability EB1 0.0948 0.1694 0.3458 0.1857 0.2568 3.498 EB2 0.0765 0.3124 0.3627 0.4206 0.0264 3.604 EB3 0.0421 0.2151 0.3418 0.0815 0.0216 1.932 EB4 0.0713 0.2582 0.5045 0.1293 0.0128 2.682 EB5 0.0618 0.1733 0.4537 0.2854 0.0134 2.978 Safety and Health SH1 0.0624 0.3127 0.4038 0.2361 0.0079 2.883 SH2 0.0743 0.1735 0.3892 0.3199 0.0361 3.049 SH3 0.1095 0.2411 0.3563 0.2581 0.0457 2.922",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 12,
+      "type": "caption",
+      "bbox": null,
+      "content": "Table 4: Benchmark regression result Model Non-standardized coefficient Standardized coefficient t P B Sd Err (Con_) 5.742 0.451 - 9.874 0.000 RE 1.038 0.128 0.224 3.992 0.002 CP 0.672 0.135 0.057 5.168 0.000 VC 0.394 0.142 0.113 7.342 0.003 TS 0.815 0.139 0.205 6.053 0.001",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 13,
+      "type": "caption",
+      "bbox": null,
+      "content": "Figure 3: The dynamic change trend graph of the regression coefficient",
+      "source": "pdf_text_layer"
+    }
+  ],
+  "layout_images": [],
+  "layout_text": [],
+  "figures": [
+    {
+      "node_id": "p001-fig-001",
+      "object_id": 128,
+      "generation": 0,
+      "page": 1,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "International Journal for Housing Science and Its Applications logo.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            486.96002175,
+            707.28000675,
+            557.52001725,
+            777.84000225
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Image1"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-001",
+      "object_id": 192,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "Figure 1: The structural system of the Safety Assessment center III. Evaluation of the design of the An Assessment Center on the Xiongan Campus of NJTU With the continuous improvement of social and economic level, people's quality of life is also getting higher and higher, and in the process of carrying out campus planning and design of colleges and universities, it is also necessary to promote the construction of a harmonious campus, to create a more comfortable learning environment for teachers and students. In this process, through the implementation of the green building concept, can strengthen environmental protection at the same time, realize the effective allocation of resources, play the effect of energy saving, for the development of teaching work to lay a good foundation.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            268.55999025,
+            412.56001275,
+            343.43998725,
+            591.8400075
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Image2"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p013-fig-001",
+      "object_id": 1167,
+      "generation": 0,
+      "page": 13,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "Figure 3: The dynamic change trend graph of the regression coefficient",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 32,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        32
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            204.83999625,
+            270.59999100000005,
+            304.3199955,
+            373.43998725000006
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Image2"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p013-fig-002",
+      "object_id": 1168,
+      "generation": 0,
+      "page": 13,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 4",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 33,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        33
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            309.120003,
+            269.75999475000003,
+            407.52000075,
+            373.9199985
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Image3"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p013-fig-003",
+      "object_id": 1169,
+      "generation": 0,
+      "page": 13,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 5",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 34,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        34
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            199.2000045,
+            127.19998199999998,
+            412.3200075,
+            240.23998274999997
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Image4"
+        }
+      ],
+      "geometry_status": "placed"
+    }
+  ]
+}

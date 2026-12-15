@@ -1,0 +1,110 @@
+{
+  "item_id": "Shah-Z-120726",
+  "source": "/private/tmp/pdfa-batch-test-2026-12-14/input/Shah Z 120726.pdf",
+  "workflow": "document-delivery",
+  "priority": "",
+  "expected_title": "",
+  "expected_language": "",
+  "source_document": "",
+  "publisher_contact": "",
+  "notes": "",
+  "source_sha256": "8d27c8639948bdffa6ce2285e9d0a854d2f39bb568f76c8b7e82f2e6c3d5040a",
+  "source_bytes": 871296,
+  "profile": {
+    "valid_pdf": true,
+    "encrypted": false,
+    "pages": 15,
+    "title": "Microsoft Word - W-226",
+    "language": null,
+    "producer": "Microsoft: Print To PDF",
+    "creator": null,
+    "extractable_chars": 61711,
+    "pages_with_text": 15,
+    "page_text": [
+      {
+        "page": 1,
+        "extractable_chars": 4722,
+        "status": "usable"
+      },
+      {
+        "page": 2,
+        "extractable_chars": 5534,
+        "status": "usable"
+      },
+      {
+        "page": 3,
+        "extractable_chars": 5997,
+        "status": "usable"
+      },
+      {
+        "page": 4,
+        "extractable_chars": 1912,
+        "status": "usable"
+      },
+      {
+        "page": 5,
+        "extractable_chars": 3603,
+        "status": "usable"
+      },
+      {
+        "page": 6,
+        "extractable_chars": 3691,
+        "status": "usable"
+      },
+      {
+        "page": 7,
+        "extractable_chars": 3261,
+        "status": "usable"
+      },
+      {
+        "page": 8,
+        "extractable_chars": 4435,
+        "status": "usable"
+      },
+      {
+        "page": 9,
+        "extractable_chars": 4186,
+        "status": "usable"
+      },
+      {
+        "page": 10,
+        "extractable_chars": 2775,
+        "status": "usable"
+      },
+      {
+        "page": 11,
+        "extractable_chars": 5132,
+        "status": "usable"
+      },
+      {
+        "page": 12,
+        "extractable_chars": 4140,
+        "status": "usable"
+      },
+      {
+        "page": 13,
+        "extractable_chars": 3462,
+        "status": "usable"
+      },
+      {
+        "page": 14,
+        "extractable_chars": 5486,
+        "status": "usable"
+      },
+      {
+        "page": 15,
+        "extractable_chars": 3375,
+        "status": "usable"
+      }
+    ],
+    "has_structtree": false,
+    "structure_meaningful": null,
+    "tag_counts": {}
+  },
+  "classification": "suitable",
+  "blockers": [],
+  "run_status": "planned",
+  "artifacts": {
+    "profile": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/Shah-Z-120726/profile.json"
+  }
+}

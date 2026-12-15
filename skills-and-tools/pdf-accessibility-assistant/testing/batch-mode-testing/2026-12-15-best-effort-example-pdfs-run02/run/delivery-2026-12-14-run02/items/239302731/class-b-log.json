@@ -1,0 +1,35 @@
+{
+  "policy": "best-effort",
+  "source": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302731/working-tier1.pdf",
+  "output": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302731/improved.pdf",
+  "applied": [
+    {
+      "id": "figure-p001-001",
+      "kind": "figure_alt",
+      "node_id": "p001-fig-001",
+      "page": 1,
+      "new_alt": "Nature Portfolio check-for-updates icon and label.",
+      "proposal_class": "grounded_supplement",
+      "confidence": 0.96,
+      "grounding": "direct visual inspection of the update-control graphic on page 1",
+      "old_value": "Fig. 1b). By comparing the identified histone Kpy sites with previously Received: 29 April 2025 Accepted: 4 June 2026 Published online: 3 July 2026 Check for updates 1Key Laboratory of Glyco-drug Research of Zhejiang Province, School of Pharmaceutical Science and Technology, Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences, Hangzhou, China. 2State Key Laboratory of Chemical Biology, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China. 3Department of Pharmacy, Huashan Hospital, Fudan University, Shanghai, China. 4Shandong Laboratory of Yantai Drug Discovery, Bohai Rim Advanced Research Institute for Drug Discovery, Yantai, China. 5These authors contributed equally: Xiaohan Song, Panpan Peng.  e-mail: hhuang@simm.ac.cn",
+      "new_value": "Nature Portfolio check-for-updates icon and label.",
+      "target": "p001-fig-001",
+      "source_object_id": null,
+      "writer_object_id": 1734,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 100,
+          "stream_id": null
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "verification": {
+    "page_text_unchanged": true,
+    "page_count": 30,
+    "structure_tree_present": true
+  }
+}

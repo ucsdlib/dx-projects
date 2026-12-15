@@ -1,0 +1,4455 @@
+{
+  "file": "batch-runs/delivery-2026-12-14-run02/items/239302731/improved.pdf",
+  "pages": 30,
+  "figure_count": 111,
+  "placement_count": 111,
+  "unresolved_geometry_count": 0,
+  "caption_candidates": [
+    {
+      "page": 1,
+      "type": "caption",
+      "bbox": null,
+      "content": "Fig. 1b). By comparing the identified histone Kpy sites with previously Received: 29 April 2025 Accepted: 4 June 2026 Published online: 3 July 2026 Check for updates 1Key Laboratory of Glyco-drug Research of Zhejiang Province, School of Pharmaceutical Science and Technology, Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences, Hangzhou, China. 2State Key Laboratory of Chemical Biology, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China. 3Department of Pharmacy, Huashan Hospital, Fudan University, Shanghai, China. 4Shandong Laboratory of Yantai Drug Discovery, Bohai Rim Advanced Research Institute for Drug Discovery, Yantai, China. 5These authors contributed equally: Xiaohan Song, Panpan Peng.  e-mail: hhuang@simm.ac.cn",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 2,
+      "type": "caption",
+      "bbox": null,
+      "content": "Fig. 1 | Comprehensive characterization of histone Kpy. a, An illustration of lysine pyruvylation. b, Extracted ion chromatograms from HPLC–MS/MS analysis of a Kpy-containing histone peptide (H3K23py) isolated from MCF-7 cells (in vivo), its synthetic counterpart and co-elution of their equimolar mixture. c, MS/MS spectra of the histone Kpy peptide derived from MCF-7 cells (in vivo), the synthetic counterpart and their mixture. Fragment ions are designated as b-ions (N-terminal fragments) and y-ions (C-terminal fragments) according to standard peptide fragmentation nomenclature. Data represent two independent experiments. d, Identified Kpy sites mapped across core histones isolated from HEK293T and MCF-7 cells. e, Specificity validation of the generated pan-specific anti-Kpy antibody via dot blot immunoassay. Each peptide in the library is a 13-mer with the form XXXXXXKXXXXXX, in which position 7 bears either an unmodified lysine or a lysine carrying the acylation as indicated, while positions 1–6 and 8–13 are each occupied by any 1 of the 20 natural amino acids. K, lysine; Ksucc, lysine succinylation; Kmal, lysine malonylation; Kcr, crotonylation, Kpr, propionylation; Kbu, butyrylation; Khib, 2-hydroxyisobutyrylation; Kla, lactylation. f, An evolutionary conservation analysis of Kpy in Escherichia coli, Saccharomyces cerevisiae, RAW 264.7, HEK293T, MCF-7 and HepG2 cells. g–i, Histone Kpy, Kla and intracellular pyruvate levels were measured in HEK293T cells cultured in media supplemented with varying concentrations of sodium pyruvate (g), glucose (h) and 2-DG (i) for 24 h. n = 3 biological replicates for all panels. j, An immunoblot analysis of histone Kpy and Kla with intracellular pyruvate quantification in HEK293T cells subjected to hypoxia conditions (1% O2, 24 h). HIF-1α accumulation serves as molecular validation of hypoxic response induction, n = 3 biological replicates. For g–j, statistical differences were calculated using a one-way ANOVA with Dunnett’s multiple comparisons test; results represent the mean ± s.d. n.s., not significant. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 3,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 3a–c). It is well established that SIRT1–3 are the main enzymes involved in the removal of short chain acylation16. Therefore, Flag-tagged SIRT1–3 proteins were incubated with histones in vitro and each dem- onstrated the ability to decrease the core histone Kpy signals (Fig. 2d). We proceeded to construct a doxycycline (DOX)-inducible knockdown system in HEK293T cells to deplete SIRT1–3, respectively. The results showed that knockdown of SIRT1 or SIRT3 increased global Kpy signals (Fig. 2e–h). Comparable outcomes were observed in HEK293T cells with stable knockdown of SIRT1 and SIRT3 (Extended Data Fig. 3d–f), which were established using lentiviral delivery of short hairpin RNA (shRNA). To further confirm the depyruvylase activity of SIRT1–3, we intro- duced haemagglutinin (HA)-tagged SIRT1–3 into HEK293T and HepG2 cells. The result showed that SIRT3 overexpression markedly reduced core histone Kpy levels (Fig. 2i–l and Extended Data Fig. 3g–i). Molecu- lar docking17,18 revealed that the H3K23py residue achieved optimal positioning within SIRT3’s catalytic pocket, yielding favourable binding",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 3,
+      "type": "caption",
+      "bbox": null,
+      "content": "Fig. 2 | SIRT3 removes histone Kpy both in vitro and in cells. a, A schematic representation of the enzymatic regulatory paradigm governing histone modifications via ‘writer’ and ‘eraser’ activities. b,c, Global Kpy and histone Kac levels were measured in HEK293T cells following treatment with HDAC inhibitors NAM (b) and NaBu (c) for 24 h. d, An in vitro enzymatic assay demonstrating substrate specificity via immunoblot analysis of histone Kpy and Kac levels after co-incubation with recombinant SIRT1, SIRT2 or SIRT3 proteins for 1 h. e–g, Conditional knockdown of SIRT1 (e), SIRT2 (f) and SIRT3 (g) was achieved via DOX-inducible shRNA expression in HEK293T cells. Levels of Kpy, Kac and Kla were analysed by immunoblotting with the indicated antibodies. Whole-cell extracts were probed for the presence of SIRT1–3 and β-actin by western blot. h, The quantification of western blot signals for histone Kpy levels from biological replicates shown in e (P = 0.0044), f (P = 0.0093) and g (P = 0.0061). n.s., not significant. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001; two-tailed unpaired Student’s t-test. n = 5 biological replicates. Data are presented as mean ± s.d. i–k, HA-tagged SIRT1(i), SIRT2 (j) and SIRT3 (k) were transfected into HEK293T cells for 48 h. Levels of Kpy, Kac and Kla were analysed by immunoblotting with the indicated antibodies. Whole-cell extracts were probed for the presence of HA-SIRT1–3 and β-actin by western blot. l, The quantification of western blot signals for histone Kpy levels from biological replicates shown in i (P = 0.7392), j (P = 0.6110) and k (P = 0.0014). n.s., not significant. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001; two-tailed unpaired Student’s t-test. n = 5 biological replicates for all panels except j (n = 4). Data are presented as mean ± s.d. m, The predicted binding mode of the H3K23py peptide (QLATKpyAA, shown in light yellow) with SIRT3 (PDB: 6ISO, shown in green). n, Representative enzymatic kinetic analysis and parameters of SIRT3 towards Kac (n = 3 independent experiments) and Kpy (n = 6 independent experiments). Data are presented as mean ± s.d.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 5,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 6e), implying that these genes may be co-controlled by Kpy and Kla. To further dissect the individual contribution of Kpy from that of Kla, we performed RNA-seq and CUT&Tag analysis on 293T cells treated with oxamate, which increased global Kpy levels while reducing Kla (Extended Data Fig. 2g and Supplementary Tables 3 and 4). Under this condition, FGFR4 and EGR1 expression did not change significantly, reflecting the combinatorial regulation of these loci. To identify genes predominantly regulated by Kpy, we selected four genes (LGALS8, ARMCX4, RSPH4A and SHISA4) that exhibited substantial Kpy enrich- ment but decreased Kla enrichment towards oxamate treatment at their promoter regions for further validation (Extended Data Fig. 6f). RT– qPCR confirmed their transcriptional upregulation following oxamate treatment, and CUT&Tag–qPCR assays demonstrated Kpy enrichment at their promoter, while Kla and Kac signals were unchanged or reduced (Fig. 4f,g). Luciferase reporter assays further showed that oxamate treatment significantly enhanced luciferase activity driven by each of the four promoters (Fig. 4h), supporting a functional role for Kpy in driving their expression. These findings suggest that Kpy possesses transcription-regulatory functions distinct from those of Kla and Kac under specific conditions, playing a leading role in the transcriptional regulation of these particular genes. Collectively, these analyses establish histone Kpy as a metaboli- cally responsive epigenetic regulator, with its promoter-localized enrichment positively modulating transcriptional activity across multi- ple critical signalling pathways. The coordinated reduction of both Kpy marks and gene expression under glycolytic inhibition underscores the functional interplay between cellular metabolism and chromatin-based gene regulation. We further demonstrate that Kpy abundance is sensitive to glycolytic activity and mitochondrial pyruvate utilization, as shown by its responsiveness to 2-DG, rotenone and DCA treatment. This direct coupling between central carbon metabolism and chromatin",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 5,
+      "type": "caption",
+      "bbox": null,
+      "content": "Fig. 3 | Identification of HAT1 and p300 as Kpy ‘writers’. a, The screening strategy employed for the identification of enzymatic catalysts responsible for Kpy deposition. b,c, The conditional knockdown of p300 (b) and HAT1 (c) was achieved via DOX-inducible shRNA expression in HEK293T cells. Levels of Kpy, Kac and Kla were analysed by immunoblotting with the indicated antibodies. Whole-cell extracts were probed for the presence of HAT1, p300 and β-actin by western blot. d, The validation of HAT1-dependent Kpy deposition in an alternative cell-line model. HAT1 expression was attenuated in HCT116 colorectal carcinoma cells via DOX-inducible shRNA, followed by immunoblot analysis of Kpy, Kac and Kla status. e, The quantification of western blot signals for histone Kpy levels from the biological replicates shown in b (P = 0.0084), c (P = 0.0005) and d (P = 0.0010). *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001; two-tailed unpaired Student’s t-test. n = 5 biological replicates for all panels except b (n = 6). Data are presented as mean ± s.d. f,g, Flag-tagged p300 (f) and HAT1 (g) were transfected into HEK293T cells for 48 h, respectively. Levels of Kpy, Kac and Kla were analysed by immunoblotting with the indicated antibodies. Whole-cell extracts were probed for the presence of Flag-tag and β-actin by western blot. h, Flag-tagged HAT1 was transfected into HepG2 cells for 48 h. Levels of Kpy, Kac and Kla were analysed by immunoblotting. i, The quantification of western blot signals for histone Kpy levels from the biological replicates shown in f (P = 0.0005), g (P = 0.0194) and h (P = 0.0015). *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001; two-tailed unpaired Student’s t-test. n = 5 biological replicates. Data are presented as mean ± s.d. j, The predicted binding mode of pyruvyl-CoA (showed in cyan) with HAT1 (PDB: 2P0W; the protein is shown in white and the key residues are shown in light yellow).k,l, Representative enzymatic kinetic analyses and parameters of HAT1 (i) and p300 (j) towards Kac and Kpy (n = 3 independent experiments). Data are presented as mean ± s.d.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 7,
+      "type": "caption",
+      "bbox": null,
+      "content": "Fig. 4 | Genome-wide profiling and functional characterization of histone Kpy in HEK293T cells. a, The chromosomal distribution of histone Kpy peaks identified by CUT&Tag analysis, demonstrating promoter-proximal enrichment (±3 kb from TSSs). b, A transcriptional correlation analysis. Expressed genes were stratified into tertiles on the basis of RNA-seq expression levels (high/ medium/low), revealing progressive enrichment of Kpy CUT&Tag signal intensity (normalized reads per million, RPM) across TSS-proximal regions proportional to transcriptional activity. c, A reactome pathway analysis of potential Kpy- regulated genes. Candidate genes selected for experimental validation within each identified signalling pathway are annotated. d, RT–PCR validation of target gene expression in 2-DG-treated versus control HEK293T cells. n = 3 biological replicates. e, CUT&Tag–qPCR analysis quantitatively verifying the differential enrichment of Kpy, Kac and Kla at candidate gene promoters in 2-DG-treated versus control HEK293T cells. n = 3 technical replicates. f, RT–qPCR validation of target gene expression in oxamate-treated versus control HEK293T cells. n = 3 biological replicates. g, CUT&Tag–qPCR analysis quantitatively verifying the differential enrichment of Kpy, Kac and Kla at candidate gene promoters in oxamate-treated versus control HEK293T cells. n = 3 technical replicates. h, Luciferase reporter assays of LGALS8, RSPH4A, ARMCX4 and SHISA4 under oxamate treatment. n = 6 biological replicates. For d–h, statistical differences were calculated using two-tailed unpaired Student’s t-tests. Data are presented as mean ± s.d. n.s., not significant. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 12,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended data is available for this paper at https://doi.org/10.1038/s42255-026-01556-2. Supplementary information The online version contains supplementary material available at https://doi.org/10.1038/s42255-026-01556-2. Correspondence and requests for materials should be addressed to He Huang. Peer review information Nature Metabolism thanks Saadi Khochbin, René Zahedi and the other, anonymous, reviewer(s) for their contribution to the peer review of this work. Primary Handling Editor: Yanina-Yasmin Pesch, in collaboration with the Nature Metabolism team. Reprints and permissions information is available at www.nature.com/reprints.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 14,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 1 | See next page for caption.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 15,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 1 | MS/MS spectra of histone Kpy peptides in MCF-7 cells. a, MS/MS spectra of the endogenous ‘heavy’ and the synthetic ‘light’ H3K23py peptide; b, Representative MS/MS spectra of histone Kpy sites, including H3K23py, H3K122py and H4K31py. c, Landscape of Kpy, Kac, and Kla on core histones; d, Direct comparison of Kpy, Kla and Kac abundance based on semi- quantitative analysis. e, MS/MS spectra of Kpy-modified peptides showing CycIm and LinIm.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 16,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 2 | See next page for caption.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 17,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 2 | Kpy is dynamically regulated by metabolic perturbations of pyruvate and glycolysis and is elevated in ESCC tumor tissues. Related to Fig. 1. a, Schematic representation of glycolytic pathway regulation and pyruvate metabolism modulation by specific pharmacological agents, illustrating intervention points that affect pyruvate homeostasis. b-d, Western blotting analysis of histone Kpy and Kla in response to pyruvate (b), glucose (c), 2-DG (d) with the indicated concentration in MCF-7 cells. e-j, Immunoblots depicting histone Kpy and Kla status following treatment of HEK293T and MCF-7 cells with glycolytic and mitochondrial inhibitors: Rotenone (e, f), Oxamate (g, h), DCA (i, j) for 24 h. Intracellular pyruvate levels were measured in HEK293T cells. For e, g and i, statistical differences were calculated using a one-way ANOVA with Dunnett’s multiple comparisons test; data are presented as mean ± SD. ns, not significant, *p < 0.05, **p < 0.01, ***p < 0.001, **** p < 0.0001. k, Immunoblot analysis of global Kpy and Kla levels in HEK293T cells following EGF stimulation at indicated time intervals. Enhanced phosphorylation of extracellular signal-regulated kinase (p-ERK1/2) serves as a molecular verification of downstream MAPK pathway activation in response to EGF receptor engagement. l, Kpy and Kla modifications are elevated in ESCC tumor tissues compared to adjacent tissues.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 18,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 3 | See next page for caption.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 19,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 3 | SIRT3 removes histone Kpy both in vitro and in cells. Related to Fig. 2. a, HepG2 cells were cultured with indicated doses of NAM for 24 h. Global Kpy and Kac were analyzed by immunoblots. Whole-cell extracts were probed for the presence of H3 and β-actin by Western blot. b, Time-course analysis of NaBu (1 mM) treatment on global Kpy, Kla and histone Kac levels in HepG2 cells. c, Levels of globe Kpy, Kla and histone Kac were measured in HEK293T cells after the treating with MS275 for 24 hours. d-f, SIRT1, SIRT2 and SIRT3 were stably knocked down by shRNA in HEK293T cells and Kpy, Kac and Kla were analyzed by immunoblots with indicated antibodies. Whole-cell extracts were probed for the presence of SIRT1-3 by western blot. g-i, Overexpression of HA-tagged sirtuin 1-3 in HepG2 cells and Kpy, Kla and Kac were analyzed by immunoblots with indicated antibodies. Cells were harvested 48 hours post- transfection. Whole-cell extracts were probed for the presence of HA-tag, H3 and β-actin by western blot. j, SIRT3 diminishes Kpy staining in Hela cells k-m, HEK293T cells were transfected with either HA-tagged or Flag-tagged HDAC1, HDAC2, and HDAC3 for 48 hours. The levels of Kpy, Kac, and Kla were analyzed by immunoblots using specific antibodies. Whole-cell extracts were examined for the expression of HA/Flag-tagged, H3, and β-actin by Western blot. n-p. HDAC1 (n), HDAC2 (o) and HDAC3 (p) were knocked down by the induction of exogenous doxycyclinein HEK293T cells and levels of Kpy, Kac and Kla were analyzed by immunoblotting with indicated antibodies. Whole-cell extracts were probed for the presence of HDAC1-3, H3 and β-actin by western blot.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 20,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 4 | The reduction of HAT1 and p300 leads to a decrease in global Kpy levels. Related to Fig. 3. a, MS/MS spectra of the pyruvyl-CoA derived from 293T cells (endogenous), synthetic standard, and their mixture. b-j, HAT1 (b), p300 (c), PCAF (d), GCN5 (e), Tip60 (f), MOF (g), KAT6A (h), KAT6B (i) and HBO1 (j) were stably knocked down by shRNA in HEK293T cells. The levels of Kpy, Kac and Kla were analyzed by immunoblots with indicated antibodies. Western blot analysis showed reduced protein levels of the knocked-down target genes. Total protein levels were visualized with Coomassie blue staining.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 21,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 5 | Systematic screening of candidate acetyltransferases for Kpy modification. Related to Fig. 3. a-g, HEK293T cells were transfected with Flag-tagged PCAF (a), GCN5 (b), Tip60 (c), MOF (d), KAT6A (e), KAT6B (f) and HBO1 (g) for 48 hours. The levels of Kpy and Kac were analyzed by immunoblots with indicated antibodies. Whole-cell extracts were probed for the presence of Flag, H3 and β-actin by western blot. h-i, HAT1 (h) and p300 (i) catalyzes histone Kac and Kpy. j Immunofluorescence shows co-localization of HAT1 with Kpy signals in Hela cells. k p300 co-localizes with Kpy signals in U2OS cells.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 22,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 6 | See next page for caption.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 23,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 6 | RNA-seq analysis of 2-DG-treated HEK293 cells. Related to Fig. 4. a, Principal component analysis (PCA) of RNA-seq data showing distinct segregation between control (n = 4) and 2-DG-treated (n = 4) samples. b, Reactome pathway enrichment analysis of differentially expressed genes upon 2-DG treatment (Gene Set Enrichment Analysis of 2-DG-treated vs. control HEK293T cells, FDR < 0.01). c, Representative CUT&Tag genomic track at FGFR4, EGR1, and CRABP2 loci, illustrating Kpy occupancy at transcriptionally active promoters. d, Western blot validation of FGFR4 and EGR1 protein reduction in 2-DG-treated cells. e, Immunoblotting analysis revealing the decreased levels of Kla, Kpy, and Kac upon 2-DG treatment. f, Representative CUT&Tag tracks at the RSPH4A locus show the effects of oxamate treatment on the enrichment of Kpy, Kac, and Kla at its promoter.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 24,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 7 | Graphical summary of Kpy dynamic regulation and enzymatic control by SIRT3, HAT1, and p300.",
+      "source": "pdf_text_layer"
+    }
+  ],
+  "layout_images": [],
+  "layout_text": [],
+  "figures": [
+    {
+      "node_id": "p001-fig-001",
+      "object_id": 1734,
+      "generation": 0,
+      "page": 1,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "Nature Portfolio check-for-updates icon and label.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 100,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        100
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            39.6730042,
+            512.2675167,
+            50.6170351,
+            521.891518203
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-001",
+      "object_id": 1742,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "Fig. 1 | Comprehensive characterization of histone Kpy. a, An illustration of lysine pyruvylation. b, Extracted ion chromatograms from HPLC–MS/MS analysis of a Kpy-containing histone peptide (H3K23py) isolated from MCF-7 cells (in vivo), its synthetic counterpart and co-elution of their equimolar mixture. c, MS/MS spectra of the histone Kpy peptide derived from MCF-7 cells (in vivo), the synthetic counterpart and their mixture. Fragment ions are designated as b-ions (N-terminal fragments) and y-ions (C-terminal fragments) according to standard peptide fragmentation nomenclature. Data represent two independent experiments. d, Identified Kpy sites mapped across core histones isolated from HEK293T and MCF-7 cells. e, Specificity validation of the generated pan-specific anti-Kpy antibody via dot blot immunoassay. Each peptide in the library is a 13-mer with the form XXXXXXKXXXXXX, in which position 7 bears either an unmodified lysine or a lysine carrying the acylation as indicated, while positions 1–6 and 8–13 are each occupied by any 1 of the 20 natural amino acids. K, lysine; Ksucc, lysine succinylation; Kmal, lysine malonylation; Kcr, crotonylation, Kpr, propionylation; Kbu, butyrylation; Khib, 2-hydroxyisobutyrylation; Kla, lactylation. f, An evolutionary conservation analysis of Kpy in Escherichia coli, Saccharomyces cerevisiae, RAW 264.7, HEK293T, MCF-7 and HepG2 cells. g–i, Histone Kpy, Kla and intracellular pyruvate levels were measured in HEK293T cells cultured in media supplemented with varying concentrations of sodium pyruvate (g), glucose (h) and 2-DG (i) for 24 h. n = 3 biological replicates for all panels. j, An immunoblot analysis of histone Kpy and Kla with intracellular pyruvate quantification in HEK293T cells subjected to hypoxia conditions (1% O2, 24 h). HIF-1α accumulation serves as molecular validation of hypoxic response induction, n = 3 biological replicates. For g–j, statistical differences were calculated using a one-way ANOVA with Dunnett’s multiple comparisons test; results represent the mean ± s.d. n.s., not significant. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            474.2215118,
+            359.2890393,
+            509.42259049999996,
+            376.59375
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im12"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-002",
+      "object_id": 1749,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "Fig. 1 | Comprehensive characterization of histone Kpy. a, An illustration of lysine pyruvylation. b, Extracted ion chromatograms from HPLC–MS/MS analysis of a Kpy-containing histone peptide (H3K23py) isolated from MCF-7 cells (in vivo), its synthetic counterpart and co-elution of their equimolar mixture. c, MS/MS spectra of the histone Kpy peptide derived from MCF-7 cells (in vivo), the synthetic counterpart and their mixture. Fragment ions are designated as b-ions (N-terminal fragments) and y-ions (C-terminal fragments) according to standard peptide fragmentation nomenclature. Data represent two independent experiments. d, Identified Kpy sites mapped across core histones isolated from HEK293T and MCF-7 cells. e, Specificity validation of the generated pan-specific anti-Kpy antibody via dot blot immunoassay. Each peptide in the library is a 13-mer with the form XXXXXXKXXXXXX, in which position 7 bears either an unmodified lysine or a lysine carrying the acylation as indicated, while positions 1–6 and 8–13 are each occupied by any 1 of the 20 natural amino acids. K, lysine; Ksucc, lysine succinylation; Kmal, lysine malonylation; Kcr, crotonylation, Kpr, propionylation; Kbu, butyrylation; Khib, 2-hydroxyisobutyrylation; Kla, lactylation. f, An evolutionary conservation analysis of Kpy in Escherichia coli, Saccharomyces cerevisiae, RAW 264.7, HEK293T, MCF-7 and HepG2 cells. g–i, Histone Kpy, Kla and intracellular pyruvate levels were measured in HEK293T cells cultured in media supplemented with varying concentrations of sodium pyruvate (g), glucose (h) and 2-DG (i) for 24 h. n = 3 biological replicates for all panels. j, An immunoblot analysis of histone Kpy and Kla with intracellular pyruvate quantification in HEK293T cells subjected to hypoxia conditions (1% O2, 24 h). HIF-1α accumulation serves as molecular validation of hypoxic response induction, n = 3 biological replicates. For g–j, statistical differences were calculated using a one-way ANOVA with Dunnett’s multiple comparisons test; results represent the mean ± s.d. n.s., not significant. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            474.0735016,
+            378.2947741,
+            509.7922416,
+            397.67013549999996
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im14"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-003",
+      "object_id": 1756,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 4",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            474.2949982,
+            332.6667314,
+            509.569992096,
+            344.2771607
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im15"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-004",
+      "object_id": 1763,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 5",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            474.0735016,
+            346.0516664,
+            509.7922416,
+            358.105804583
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im13"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-005",
+      "object_id": 1770,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 6",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            474.0735016,
+            319.9466313,
+            509.27458029999997,
+            331.5570679
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im16"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-006",
+      "object_id": 1998,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 7",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 212,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        212
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            246.4811401,
+            535.2634246,
+            305.253955,
+            588.0574340000001
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-007",
+      "object_id": 2018,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 8",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 232,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        232
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            61.5589142,
+            311.963,
+            138.4765707,
+            390.77102620000005
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im1"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-008",
+      "object_id": 2025,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 9",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 238,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        238
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            61.6240997,
+            229.5481434,
+            138.4765698,
+            308.35614019999997
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im2"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-009",
+      "object_id": 2040,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 10",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 247,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        247
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            195.7225952,
+            349.0537044,
+            228.8865641,
+            369.9580078
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im3"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-010",
+      "object_id": 2049,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 11",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 251,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        251
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            195.5658722,
+            329.3283246,
+            229.437104,
+            347.79638669999997
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im4"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-011",
+      "object_id": 2058,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 12",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 255,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        255
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            195.7225952,
+            371.4511967,
+            228.8865641,
+            393.21990960000005
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im5"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-012",
+      "object_id": 2085,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 13",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 284,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        284
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            290.4884186,
+            369.6816091,
+            324.12388612899997,
+            393.2578735
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im6"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-013",
+      "object_id": 2092,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 14",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 286,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        286
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            290.7243805,
+            350.1918253,
+            324.0454732,
+            367.8739929
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im7"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-014",
+      "object_id": 2099,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 15",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 287,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        287
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            290.4884186,
+            329.6019827,
+            324.35965039999996,
+            349.32742310000003
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im8"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-015",
+      "object_id": 2109,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 16",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 294,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        294
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            379.4664459,
+            329.3572513,
+            417.7783732,
+            348.9535828
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im11"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-016",
+      "object_id": 2117,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 17",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 296,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        296
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            379.7889557,
+            372.6795548,
+            417.5505684,
+            393.6844482
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im9"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-017",
+      "object_id": 2124,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 18",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 297,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        297
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            379.7889557,
+            349.708106,
+            417.5505684,
+            371.5783691
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im10"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-001",
+      "object_id": 2290,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 19",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 37,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        37
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            508.7010193,
+            296.0006493,
+            540.6739026,
+            312.5972595
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-002",
+      "object_id": 2310,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 20",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 75,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        75
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            216.7722168,
+            531.9258773,
+            254.480697634,
+            594.0411377
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im1"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-003",
+      "object_id": 2321,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 21",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 76,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        76
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            217.0162811,
+            508.3733276,
+            254.60272199999997,
+            529.9733276
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im2"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-004",
+      "object_id": 2328,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 22",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 77,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        77
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            217.0162811,
+            442.2309922,
+            254.60272199999997,
+            506.786923291
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im3"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-005",
+      "object_id": 2345,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 23",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 98,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        98
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            298.4129028,
+            529.3631683,
+            335.8773116,
+            594.6513060999999
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im4"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-006",
+      "object_id": 2356,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 24",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 99,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        99
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            298.4129028,
+            509.2276018,
+            335.9993437,
+            528.8750611
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im5"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-007",
+      "object_id": 2363,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 25",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 100,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        100
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            298.5349121,
+            440.1563437,
+            335.8772858,
+            508.373291
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im6"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-008",
+      "object_id": 2384,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 26",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 139,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        139
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            67.3950424,
+            355.9263809,
+            97.7775466,
+            405.73376470000005
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im7"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-009",
+      "object_id": 2395,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 27",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 140,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        140
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            67.3950424,
+            336.2801516,
+            97.7775466,
+            352.63357540000004
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im8"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-010",
+      "object_id": 2404,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 28",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 141,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        141
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            67.3950424,
+            302.9922325,
+            97.7775466,
+            317.9344482
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im9"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-011",
+      "object_id": 2411,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 29",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 142,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        142
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            67.3950424,
+            255.2601476,
+            97.7775466,
+            302.328125
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im10"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-012",
+      "object_id": 2422,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 30",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 143,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        143
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            67.3950424,
+            326.8167548,
+            97.7775466,
+            335.6160588
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im11"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-013",
+      "object_id": 2429,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 31",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 144,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        144
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            67.3950424,
+            318.4324953,
+            97.7775466,
+            326.31866473300005
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im12"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-014",
+      "object_id": 2446,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 32",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 185,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        185
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            384.3247681,
+            521.9191041,
+            429.23324319999995,
+            542.298767567
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im13"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-015",
+      "object_id": 2455,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 33",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 204,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        204
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            384.6908569,
+            569.8784084,
+            428.9891635,
+            595.627563444
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im14"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-016",
+      "object_id": 2462,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 34",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 205,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        205
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            384.6908569,
+            544.1292913,
+            428.9891635,
+            567.925903085
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im15"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-017",
+      "object_id": 2469,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 35",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 206,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        206
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            384.8128967,
+            509.3496044,
+            429.2332396,
+            519.9665527999999
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im16"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-018",
+      "object_id": 2476,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 36",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 207,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        207
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            384.6908569,
+            480.3055448,
+            429.1111998,
+            506.9089356
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im17"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-019",
+      "object_id": 2515,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 37",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 267,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        267
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            340.6123047,
+            295.6837885,
+            371.768044,
+            313.0101929
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im18"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-020",
+      "object_id": 2522,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 38",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 268,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        268
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            340.6123047,
+            315.791969,
+            371.768044,
+            334.2310791
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im19"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-021",
+      "object_id": 2529,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 39",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 269,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        269
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            340.6123047,
+            268.5814663,
+            371.768044,
+            279.15216069999997
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im20"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-022",
+      "object_id": 2536,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 40",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 270,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        270
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            340.7712402,
+            282.3313338,
+            371.6090613,
+            292.7430725
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im21"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-023",
+      "object_id": 2543,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 41",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 271,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        271
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            340.6123047,
+            255.1495775,
+            371.768044,
+            265.9587097
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im22"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-024",
+      "object_id": 2558,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 42",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 304,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        304
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            424.2627869,
+            295.0079907,
+            455.72445439999996,
+            312.6065979
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im23"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-025",
+      "object_id": 2565,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 43",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 305,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        305
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            424.2627869,
+            314.0177236,
+            455.72445439999996,
+            334.3557434
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im24"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-026",
+      "object_id": 2572,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 44",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 306,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        306
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            424.5948181,
+            279.7337599,
+            455.4753958,
+            293.3477783
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im25"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-027",
+      "object_id": 2579,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 45",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 307,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        307
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            424.2627869,
+            267.6138482,
+            455.72445439999996,
+            277.990387
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im26"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-028",
+      "object_id": 2586,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 46",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 308,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        308
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            424.2629089,
+            255.5771241,
+            455.4755351,
+            266.2026978
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im27"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-029",
+      "object_id": 2601,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 47",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 346,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        346
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            508.8218689,
+            254.6241355,
+            540.6397928,
+            266.0228272
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im28"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-030",
+      "object_id": 2603,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 48",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 347,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        347
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            509.0671082,
+            283.5531737,
+            540.4298199,
+            293.9260559
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im29"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-031",
+      "object_id": 2605,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 49",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 348,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        348
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            509.0679016,
+            268.0729245,
+            540.3117899,
+            281.3577271
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im30"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-032",
+      "object_id": 2607,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 50",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 349,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        349
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            508.8218689,
+            314.5697492,
+            540.6397928,
+            334.9069824
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im31"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-033",
+      "object_id": 2610,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 51",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 356,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        356
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            182.9688263,
+            91.3497701,
+            314.39933399999995,
+            232.5429993
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im48"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-034",
+      "object_id": 2634,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 52",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 393,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        393
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            143.3234253,
+            303.2465627,
+            175.03413079999999,
+            316.5285339
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im32"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-035",
+      "object_id": 2638,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 53",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 394,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        394
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            143.3234253,
+            335.7873529,
+            175.03413079999999,
+            348.7372742
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im33"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-036",
+      "object_id": 2645,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 54",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 395,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        395
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            143.3234253,
+            316.777552,
+            175.03413079999999,
+            326.489990583
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im34"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-037",
+      "object_id": 2652,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 55",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 396,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        396
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            143.3234253,
+            327.2370119,
+            175.03413079999999,
+            334.874145498
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im35"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-038",
+      "object_id": 2659,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 56",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 397,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        397
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            143.3234253,
+            350.8678851,
+            175.03413079999999,
+            405.4069825
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im36"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-039",
+      "object_id": 2670,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 57",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 398,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        398
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            143.3234253,
+            255.4314732,
+            175.03413079999999,
+            302.4994506
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im37"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-040",
+      "object_id": 2688,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 58",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 427,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        427
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            384.0806885,
+            442.2309806,
+            429.2332318,
+            478.71911620000003
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im38"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-041",
+      "object_id": 2699,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 59",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 428,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        428
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            424.7416992,
+            336.027719,
+            455.7383093,
+            397.6548462
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im39"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-042",
+      "object_id": 2708,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 60",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 433,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        433
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            508.9450989,
+            336.6379195,
+            540.3078106,
+            397.5328369
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im40"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-043",
+      "object_id": 2725,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 61",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 481,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        481
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            487.4433899,
+            544.6174088,
+            517.2196595,
+            595.8716431
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im41"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-044",
+      "object_id": 2736,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 62",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 482,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        482
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            487.4433899,
+            533.2682842,
+            517.2196595,
+            541.566589711
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im42"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-045",
+      "object_id": 2743,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 63",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 483,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        483
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            487.4433899,
+            445.7699713,
+            517.4637276,
+            494.7055664
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im43"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-046",
+      "object_id": 2754,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 64",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 484,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        484
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            487.4433899,
+            514.4750328,
+            517.2196595,
+            523.87164306
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im44"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-047",
+      "object_id": 2761,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 65",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 485,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        485
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            487.4433899,
+            524.3597884,
+            517.2196595,
+            532.902160149
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im45"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-048",
+      "object_id": 2768,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Table",
+        "/TR",
+        "/TH"
+      ],
+      "alt": "image 66",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 486,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        486
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            487.4433899,
+            495.1936813,
+            517.2196595,
+            513.8648681999999
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im46"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-049",
+      "object_id": 2886,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 67",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 645,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        645
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            339.9044189,
+            336.5158782,
+            371.7552673,
+            398.1430054
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im47"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-050",
+      "object_id": 2910,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 68",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 517
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            34.3081627,
+            505.1901228,
+            111.82815719999999,
+            576.2301254
+          ],
+          "source_kind": "form",
+          "source_id": 517,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p004-fig-051",
+      "object_id": 2912,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 69",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 530
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            149.7481689,
+            503.3526608,
+            209.7481717,
+            570.5526581
+          ],
+          "source_kind": "form",
+          "source_id": 530,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p006-fig-001",
+      "object_id": 2956,
+      "generation": 0,
+      "page": 6,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 70",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 23,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        23
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            73.5310516,
+            202.0753959,
+            108.4132698,
+            372.8865356
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p006-fig-002",
+      "object_id": 2957,
+      "generation": 0,
+      "page": 6,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 71",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 24,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        24
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            220.5704193,
+            432.1312979,
+            420.8017945,
+            598.9700927
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im1"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p006-fig-003",
+      "object_id": 2958,
+      "generation": 0,
+      "page": 6,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 72",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 25,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        25
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            154.9352112,
+            209.7105291,
+            271.6230613,
+            372.5769653
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im2"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p006-fig-004",
+      "object_id": 3047,
+      "generation": 0,
+      "page": 6,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 73",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 26,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        26
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            435.6215668,
+            260.9529406,
+            563.1941790999999,
+            374.9293823
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im3"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p006-fig-005",
+      "object_id": 3104,
+      "generation": 0,
+      "page": 6,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 74",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 46,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        46
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            43.9744835,
+            590.8452553,
+            189.6762996,
+            601.1870726999999
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im4"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p014-fig-001",
+      "object_id": 3928,
+      "generation": 0,
+      "page": 14,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 75",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 783,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        783
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            377.9748993,
+            643.600959,
+            497.2549087,
+            730.4809571
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p014-fig-002",
+      "object_id": 3930,
+      "generation": 0,
+      "page": 14,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 76",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 789,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        789
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            372.4549408,
+            543.0409614,
+            498.3349393,
+            629.9209595
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im1"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p016-fig-001",
+      "object_id": 4136,
+      "generation": 0,
+      "page": 16,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 77",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            45.2448463,
+            103.3750454,
+            537.6048504,
+            716.0950316999999
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p016-fig-002",
+      "object_id": 4455,
+      "generation": 0,
+      "page": 16,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 78",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 584,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        584
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            191.1769905,
+            361.1104581,
+            196.579134932,
+            364.522338831
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im1"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p016-fig-003",
+      "object_id": 4459,
+      "generation": 0,
+      "page": 16,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 79",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 588,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        588
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            190.9724159,
+            184.4966495,
+            195.617019629,
+            187.553680416
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im2"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p018-fig-001",
+      "object_id": 4526,
+      "generation": 0,
+      "page": 18,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 80",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            58.6644211,
+            120.9630602,
+            547.18439,
+            718.2030639999999
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p020-fig-001",
+      "object_id": 5258,
+      "generation": 0,
+      "page": 20,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 81",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            72.8418922,
+            267.7309337,
+            537.6142785,
+            726.5447388
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p021-fig-001",
+      "object_id": 5759,
+      "generation": 0,
+      "page": 21,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 82",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            44.5108299,
+            157.6982628,
+            549.6280726,
+            707.3810424000001
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p022-fig-001",
+      "object_id": 6089,
+      "generation": 0,
+      "page": 22,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 83",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            62.1408806,
+            101.0963836,
+            551.3765101,
+            725.3152466
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-001",
+      "object_id": 6160,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 84",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            133.5431213,
+            338.0967825,
+            580.9031058,
+            757.3767700000001
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-002",
+      "object_id": 6161,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 85",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            133.5431213,
+            338.0967825,
+            580.9031058,
+            757.3767700000001
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-003",
+      "object_id": 6162,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 86",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1315
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            464.4615784,
+            388.5383468,
+            526.8615762000001,
+            452.858345
+          ],
+          "source_kind": "form",
+          "source_id": 1315,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-004",
+      "object_id": 6164,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 87",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1377
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            47.1015649,
+            390.2183466,
+            168.06157100000001,
+            480.2183466
+          ],
+          "source_kind": "form",
+          "source_id": 1377,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-005",
+      "object_id": 6165,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 88",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1369
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            83.4561958,
+            422.7437103,
+            131.4561947,
+            454.90370939999997
+          ],
+          "source_kind": "form",
+          "source_id": 1369,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-006",
+      "object_id": 6169,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 89",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1395
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            211.908493,
+            499.2514186,
+            250.7884905,
+            536.6914177
+          ],
+          "source_kind": "form",
+          "source_id": 1395,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-007",
+      "object_id": 6170,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 90",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1407
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            292.0684967,
+            592.3714134,
+            326.8684958,
+            625.7314148
+          ],
+          "source_kind": "form",
+          "source_id": 1407,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-008",
+      "object_id": 6171,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 91",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1485
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            193.6684875,
+            413.3314165,
+            228.2284853,
+            446.451416
+          ],
+          "source_kind": "form",
+          "source_id": 1485,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-009",
+      "object_id": 6172,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 92",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1495
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            521.2684937,
+            632.9313966,
+            557.5084915,
+            663.411396
+          ],
+          "source_kind": "form",
+          "source_id": 1495,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-010",
+      "object_id": 6173,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 93",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1523
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            469.6684875,
+            661.0114149,
+            506.62848660000003,
+            699.1714134
+          ],
+          "source_kind": "form",
+          "source_id": 1523,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-011",
+      "object_id": 6175,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 94",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1423
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            188.8684845,
+            656.2114253,
+            227.748482,
+            693.6514244
+          ],
+          "source_kind": "form",
+          "source_id": 1423,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-012",
+      "object_id": 6176,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 95",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1437
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            211.4284973,
+            655.7314145,
+            248.6284973,
+            694.611412
+          ],
+          "source_kind": "form",
+          "source_id": 1437,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-013",
+      "object_id": 6177,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 96",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1289
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            404.8684998,
+            653.8114328,
+            442.3084989,
+            692.931431731
+          ],
+          "source_kind": "form",
+          "source_id": 1289,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-014",
+      "object_id": 6178,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 97",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1309
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            304.5484924,
+            484.1314086,
+            356.628490416,
+            516.7714081
+          ],
+          "source_kind": "form",
+          "source_id": 1309,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-015",
+      "object_id": 6179,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 98",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1301
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            409.1884766,
+            484.1314086,
+            461.268474616,
+            516.7714081
+          ],
+          "source_kind": "form",
+          "source_id": 1301,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-016",
+      "object_id": 6180,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 99",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1353
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            245.7484894,
+            471.171424,
+            309.34848880000004,
+            544.6114196999999
+          ],
+          "source_kind": "form",
+          "source_id": 1353,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-017",
+      "object_id": 6182,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 100",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1323
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            453.3484802,
+            471.171424,
+            516.9484795999999,
+            544.6114196999999
+          ],
+          "source_kind": "form",
+          "source_id": 1323,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-018",
+      "object_id": 6183,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 101",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1385
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            349.6684875,
+            471.1714098,
+            408.22848180000005,
+            526.8514097999999
+          ],
+          "source_kind": "form",
+          "source_id": 1385,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-019",
+      "object_id": 6184,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 102",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1361
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            373.1884766,
+            504.2914116,
+            407.7484744,
+            544.6114116
+          ],
+          "source_kind": "form",
+          "source_id": 1361,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-020",
+      "object_id": 6195,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 103",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1235
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            347.4354248,
+            566.0444606,
+            532.9554155000001,
+            663.9644699
+          ],
+          "source_kind": "form",
+          "source_id": 1235,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-021",
+      "object_id": 6196,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 104",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1245
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            319.8997498,
+            514.8601687,
+            385.8997498,
+            575.8201676
+          ],
+          "source_kind": "form",
+          "source_id": 1245,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-022",
+      "object_id": 6198,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 105",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1255
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            272.0897369,
+            503.1501629,
+            357.5297326,
+            587.8701629
+          ],
+          "source_kind": "form",
+          "source_id": 1255,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-023",
+      "object_id": 6200,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 106",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1265
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            425.2818909,
+            503.7980158,
+            486.2418898,
+            564.9980158
+          ],
+          "source_kind": "form",
+          "source_id": 1265,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-024",
+      "object_id": 6203,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 107",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1275
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            71.5976524,
+            695.962251,
+            116.2376517,
+            738.9222488
+          ],
+          "source_kind": "form",
+          "source_id": 1275,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-025",
+      "object_id": 6204,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 108",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1453
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            99.1976547,
+            694.7622365,
+            143.837654,
+            737.9622383
+          ],
+          "source_kind": "form",
+          "source_id": 1453,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-026",
+      "object_id": 6206,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 109",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1469
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            100.3084908,
+            570.0514064,
+            139.18848830000002,
+            607.4914055
+          ],
+          "source_kind": "form",
+          "source_id": 1469,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-027",
+      "object_id": 6207,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Art"
+      ],
+      "alt": "image 110",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 1503
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            75.8284912,
+            570.0514216,
+            113.9884897,
+            607.7314216
+          ],
+          "source_kind": "form",
+          "source_id": 1503,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p025-fig-001",
+      "object_id": 6217,
+      "generation": 0,
+      "page": 25,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 111",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            13.91999959875,
+            745.20005075,
+            240.96000034875001,
+            780.7200507499999
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Image1"
+        }
+      ],
+      "geometry_status": "placed"
+    }
+  ]
+}

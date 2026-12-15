@@ -1,6 +1,6 @@
 # pdf-accessibility-assistant
 
-A TritonAI skill that helps you review and improve PDFs for people using screen readers, keyboard navigation, magnification, and other assistive technology. It checks against PDF/UA and WCAG 2.1/2.2 AA, organizes findings into a prioritized human-in-the-loop change plan, produces a review manifest, and applies only approved mechanical fixes. It is built for collection PDFs (scholarly articles first, digital collections next) whose format must remain PDF.
+A TritonAI skill that helps you review and improve PDFs for people using screen readers, keyboard navigation, magnification, and other assistive technology. It checks against PDF/UA and WCAG 2.1/2.2 AA, organizes findings into a prioritized human-in-the-loop change plan, produces a review manifest, and applies only approved mechanical fixes. It also supports an explicitly invoked governed batch mode. It is built for collection PDFs (scholarly articles first, digital collections next) whose format must remain PDF.
 
 **What it is not:** not UCSD-approved automated remediation (no automated remediation tool is currently approved by UC San Diego), not a compliance certification, and not a replacement for human review. The skill states these non-claims in every run.
 
@@ -133,6 +133,10 @@ No. It improves the PDF against the checks it can run and documents remaining wo
 
 No. The assistant works on a copy. Keep the original in a safe place.
 
+**Can it process a folder or overnight list?**
+
+Yes. If you ask the assistant to improve, process, or remediate a folder, it starts a governed batch. If you ask it to analyze, check, or rehearse the folder, it makes no changes. Time-sensitive document-delivery queues default to best-effort mode. Curated collection batches default to balanced mode, and other workflows default to conservative mode unless you name another policy. Batch outputs are a review work package, not a pass/fail verdict: they are grouped as Light-check, Moderate, Intensive review, or Blocked, and documented as assistant-improved and pending review.
+
 **Can I use this with confidential PDFs?**
 
 Follow your unit’s data-handling rules before uploading or sharing any document.
@@ -153,11 +157,11 @@ Not to run an analysis, but yes for many final structural fixes. If you have the
 
 ```text
 pdf-accessibility-assistant/
-|-- PRD.md                       Product requirements (v0.3)
+|-- PRD.md                       Product requirements (v0.4)
 |-- skill/                       The skill itself
 |   |-- SKILL.md                 Entry point (workflow, hard rules, non-claims)
 |   |-- agents/openai.yaml       UI metadata
-|   |-- scripts/                Deterministic helpers (inspect_structure.py, apply_tier1.py, figure_inventory.py)
+|   |-- scripts/                Deterministic helpers (inspection, Tier 1, figures, and governed batch processing)
 |   |-- THIRD-PARTY-NOTICES.md  Attribution for consumed components
 |   `-- references/              Task-specific guidance loaded on demand
 |-- testing/                     Test plans and results: Phases A, B, and C executed; checker comparisons
@@ -169,6 +173,7 @@ pdf-accessibility-assistant/
 - `skill/references/analysis-checklist.md` - document, structure-tree, text-layer, and conformance checks mapped to WCAG, PDF/UA, and Matterhorn.
 - `skill/references/figures.md` - generalized figure inventory, grouping, caption-first alt-text sufficiency, fragmented-tree fallback, and grouped review.
 - `skill/references/tiering-and-manifest.md` - the three-tier change model and the review-manifest template.
+- `skill/references/batch-mode.md` - governed batch intake, auto-approval policies, per-item processing, resume behavior, and accessibility status notes.
 - `skill/references/tooling.md` - verified pypdf recipes, external tool usage, dependency policy, licensing short-form.
 - `skill/references/sources.md` - live-verification sources for any date- or policy-dependent claim.
 
@@ -199,6 +204,22 @@ Use $pdf-accessibility-assistant to check and install dependencies.
 The assistant will show what is installed, explain what each missing tool unlocks, ask for one approval, install only what is needed, and verify the result.
 
 On macOS, this path uses the tested helper script. On Windows, the same prompt can start a guided setup, but the one-click automation is newer and less tested; the assistant may provide short manual steps instead. If you are on a managed computer, use the managed-computer prompt in Getting Started rather than installing directly.
+
+### Batch And Overnight Work
+
+For a recurring document-delivery queue, collection batch, or other list of PDFs, a folder is treated as a batch. Use a rehearsal mainly for the first run with a new list, after a dependency change, or when you want a no-change check:
+
+```text
+Use $pdf-accessibility-assistant to set up a batch rehearsal for this folder of PDFs. Do not change any files yet.
+```
+
+To run the batch itself, ask for an improve run. For example:
+
+```text
+Use $pdf-accessibility-assistant to run a governed batch improve on this folder with the best-effort policy. Prepare accessibility status notes for staff review, but do not email or transmit any files.
+```
+
+The assistant will validate the folder, process suitable PDFs one at a time, retain the best safe candidate, and produce a morning summary plus a prioritized review queue. Results are grouped into Light-check, Moderate, Intensive review, and Blocked. Best-effort mode may use printed captions when a complete figure description cannot be confidently generated; when automatic reading-order variants disagree, it uses a disclosed provisional candidate and flags intensive review. It never invents facts and never labels the output compliant. Rehearsal is optional after the workflow is established.
 
 ### Manual Windows Sources
 

@@ -1,0 +1,54 @@
+{
+  "changes": [
+    {
+      "field": "/MarkInfo /Marked",
+      "old": null,
+      "new": true
+    },
+    {
+      "field": "/ViewerPreferences /DisplayDocTitle",
+      "old": null,
+      "new": true
+    },
+    {
+      "field": "/Pages /Tabs",
+      "old": null,
+      "new": [
+        {
+          "page": 1,
+          "old": null,
+          "new": "S"
+        },
+        {
+          "page": 2,
+          "old": null,
+          "new": "S"
+        },
+        {
+          "page": 3,
+          "old": null,
+          "new": "S"
+        }
+      ]
+    },
+    {
+      "field": "XMP pdfuaid:part",
+      "old": null,
+      "new": 1
+    }
+  ],
+  "verification": {
+    "title": "Pyruvate leaves its mark on chromatin",
+    "lang": "en-US",
+    "marked": true,
+    "structtree_intact": true,
+    "display_doc_title": true,
+    "tab_order_pages": [
+      1,
+      2,
+      3
+    ],
+    "pdf_ua_id": true
+  },
+  "original_untouched": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/tagging/239302742/tagged-candidate.pdf"
+}
