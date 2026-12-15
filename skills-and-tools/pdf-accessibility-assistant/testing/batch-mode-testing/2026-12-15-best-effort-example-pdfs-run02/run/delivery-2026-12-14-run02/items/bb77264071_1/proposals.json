@@ -1,0 +1,14 @@
+{
+  "proposals": [
+    {
+      "id": "figure-p003-001",
+      "kind": "figure_alt",
+      "node_id": "p003-fig-001",
+      "page": 3,
+      "new_alt": "Black-and-white cover emblem with a banner reading La unidad triunfa above an ornamental fortress scene.",
+      "proposal_class": "grounded_supplement",
+      "confidence": 0.96,
+      "grounding": "direct visual inspection of the cover emblem and printed banner text on page 3"
+    }
+  ]
+}

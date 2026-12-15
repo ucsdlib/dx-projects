@@ -1,0 +1,77 @@
+{
+  "item_id": "239269195",
+  "status": "quarantined",
+  "title": "Obsessive–compulsive disorder",
+  "source_sha256": "4fe14c4494320a6f4db88a93f12fd7331a0de668770f98da5bc6aa2a3cc9659b",
+  "candidate_sha256": "4fe14c4494320a6f4db88a93f12fd7331a0de668770f98da5bc6aa2a3cc9659b",
+  "policy": "best-effort",
+  "timing": {
+    "started_at": "2026-12-14T16:02:29.261441-08:00",
+    "completed_at": "2026-12-14T16:02:29.983088-08:00",
+    "elapsed_seconds": 0.722
+  },
+  "proposal_source": "caption fallback from inventory",
+  "ocr_required_pages": [],
+  "processed_pages": [
+    1
+  ],
+  "review_reason": "verification failed; do not deliver",
+  "verification": {
+    "page_text_unchanged": true,
+    "figure_inventory_succeeded": true,
+    "figure_inventory_error": "",
+    "placeholders_on_processed_pages": 0,
+    "placeholders_on_ocr_required_pages": 0,
+    "placeholders_on_unexpected_pages": 3,
+    "remaining_placeholders": 3
+  },
+  "tier1_changes": [
+    {
+      "field": "/ViewerPreferences /DisplayDocTitle",
+      "old": null,
+      "new": true
+    },
+    {
+      "field": "XMP pdfuaid:part",
+      "old": null,
+      "new": 1
+    }
+  ],
+  "class_b_changes": [
+    {
+      "id": "fallback-p001-fig-001",
+      "kind": "figure_alt",
+      "node_id": "p001-fig-001",
+      "object_id": 146,
+      "page": 1,
+      "new_alt": "Visual description unavailable.",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "no grounding available",
+      "fallback": true,
+      "fallback_reason": "no printed caption or reliable grounding on this page",
+      "old_value": null,
+      "new_value": "Visual description unavailable.",
+      "target": "p001-fig-001",
+      "source_object_id": 146,
+      "writer_object_id": 146,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 128,
+          "stream_id": null
+        }
+      ]
+    }
+  ],
+  "class_b_rejected": [],
+  "artifacts": {
+    "tagging_selection": "",
+    "tier1_log": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239269195/tier1-log.json",
+    "figure_inventory": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239269195/figure-inventory.json",
+    "class_b_log": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239269195/class-b-log.json",
+    "submitted_proposals": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239269195/submitted-proposals.json",
+    "improved_pdf": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239269195/improved.pdf",
+    "figure_inventory_final": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239269195/figure-inventory-final.json"
+  }
+}

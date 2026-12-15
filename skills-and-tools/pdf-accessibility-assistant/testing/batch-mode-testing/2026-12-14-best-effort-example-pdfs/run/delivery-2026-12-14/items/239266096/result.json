@@ -1,0 +1,30 @@
+{
+  "item_id": "239266096",
+  "status": "blocked",
+  "source_sha256": "61cddfbaa1ad3a6ab6cc15a75fd2d24add0824c4ba13ddf4e5b7b4684d001554",
+  "policy": "best-effort",
+  "timing": {
+    "started_at": "2026-12-14T16:03:39.896721-08:00",
+    "completed_at": "2026-12-14T16:03:40.937572-08:00",
+    "elapsed_seconds": 1.041
+  },
+  "review_reason": "tagged-candidate selection needs review: reading-order variants disagree on one or more single-column or unknown-layout pages",
+  "ocr_required_pages": [],
+  "processed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "artifacts": {
+    "tagging_selection": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239266096/tagging-selection/tagging-selection.json"
+  }
+}

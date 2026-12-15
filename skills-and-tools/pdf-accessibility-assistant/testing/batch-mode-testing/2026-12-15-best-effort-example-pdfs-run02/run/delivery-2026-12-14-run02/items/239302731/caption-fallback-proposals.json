@@ -1,0 +1,43 @@
+{
+  "proposals": [
+    {
+      "id": "fallback-p001-fig-001",
+      "kind": "figure_alt",
+      "node_id": "p001-fig-001",
+      "object_id": 1739,
+      "page": 1,
+      "new_alt": "Fig. 1b). By comparing the identified histone Kpy sites with previously Received: 29 April 2025 Accepted: 4 June 2026 Published online: 3 July 2026 Check for updates 1Key Laboratory of Glyco-drug Research of Zhejiang Province, School of Pharmaceutical Science and Technology, Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences, Hangzhou, China. 2State Key Laboratory of Chemical Biology, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China. 3Department of Pharmacy, Huashan Hospital, Fudan University, Shanghai, China. 4Shandong Laboratory of Yantai Drug Discovery, Bohai Rim Advanced Research Institute for Drug Discovery, Yantai, China. 5These authors contributed equally: Xiaohan Song, Panpan Peng.  e-mail: hhuang@simm.ac.cn",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "printed caption on page 1",
+      "fallback": true,
+      "fallback_reason": "no confident full description was generated; using the printed caption as an honest fallback"
+    },
+    {
+      "id": "fallback-p002-fig-001",
+      "kind": "figure_alt",
+      "node_id": "p002-fig-001",
+      "object_id": 1747,
+      "page": 2,
+      "new_alt": "Fig. 1 | Comprehensive characterization of histone Kpy. a, An illustration of lysine pyruvylation. b, Extracted ion chromatograms from HPLC–MS/MS analysis of a Kpy-containing histone peptide (H3K23py) isolated from MCF-7 cells (in vivo), its synthetic counterpart and co-elution of their equimolar mixture. c, MS/MS spectra of the histone Kpy peptide derived from MCF-7 cells (in vivo), the synthetic counterpart and their mixture. Fragment ions are designated as b-ions (N-terminal fragments) and y-ions (C-terminal fragments) according to standard peptide fragmentation nomenclature. Data represent two independent experiments. d, Identified Kpy sites mapped across core histones isolated from HEK293T and MCF-7 cells. e, Specificity validation of the generated pan-specific anti-Kpy antibody via dot blot immunoassay. Each peptide in the library is a 13-mer with the form XXXXXXKXXXXXX, in which position 7 bears either an unmodified lysine or a lysine carrying the acylation as indicated, while positions 1–6 and 8–13 are each occupied by any 1 of the 20 natural amino acids. K, lysine; Ksucc, lysine succinylation; Kmal, lysine malonylation; Kcr, crotonylation, Kpr, propionylation; Kbu, butyrylation; Khib, 2-hydroxyisobutyrylation; Kla, lactylation. f, An evolutionary conservation analysis of Kpy in Escherichia coli, Saccharomyces cerevisiae, RAW 264.7, HEK293T, MCF-7 and HepG2 cells. g–i, Histone Kpy, Kla and intracellular pyruvate levels were measured in HEK293T cells cultured in media supplemented with varying concentrations of sodium pyruvate (g), glucose (h) and 2-DG (i) for 24 h. n = 3 biological replicates for all panels. j, An immunoblot analysis of histone Kpy and Kla with intracellular pyruvate quantification in HEK293T cells subjected to hypoxia conditions (1% O2, 24 h). HIF-1α accumulation serves as molecular validation of hypoxic response induction, n = 3 biological replicates. For g–j, statistical differences were calculated using a one-way ANOVA with Dunnett’s multiple comparisons test; results represent the mean ± s.d. n.s., not significant. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001.",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "printed caption on page 2",
+      "fallback": true,
+      "fallback_reason": "no confident full description was generated; using the printed caption as an honest fallback"
+    },
+    {
+      "id": "fallback-p002-fig-002",
+      "kind": "figure_alt",
+      "node_id": "p002-fig-002",
+      "object_id": 1754,
+      "page": 2,
+      "new_alt": "Fig. 1 | Comprehensive characterization of histone Kpy. a, An illustration of lysine pyruvylation. b, Extracted ion chromatograms from HPLC–MS/MS analysis of a Kpy-containing histone peptide (H3K23py) isolated from MCF-7 cells (in vivo), its synthetic counterpart and co-elution of their equimolar mixture. c, MS/MS spectra of the histone Kpy peptide derived from MCF-7 cells (in vivo), the synthetic counterpart and their mixture. Fragment ions are designated as b-ions (N-terminal fragments) and y-ions (C-terminal fragments) according to standard peptide fragmentation nomenclature. Data represent two independent experiments. d, Identified Kpy sites mapped across core histones isolated from HEK293T and MCF-7 cells. e, Specificity validation of the generated pan-specific anti-Kpy antibody via dot blot immunoassay. Each peptide in the library is a 13-mer with the form XXXXXXKXXXXXX, in which position 7 bears either an unmodified lysine or a lysine carrying the acylation as indicated, while positions 1–6 and 8–13 are each occupied by any 1 of the 20 natural amino acids. K, lysine; Ksucc, lysine succinylation; Kmal, lysine malonylation; Kcr, crotonylation, Kpr, propionylation; Kbu, butyrylation; Khib, 2-hydroxyisobutyrylation; Kla, lactylation. f, An evolutionary conservation analysis of Kpy in Escherichia coli, Saccharomyces cerevisiae, RAW 264.7, HEK293T, MCF-7 and HepG2 cells. g–i, Histone Kpy, Kla and intracellular pyruvate levels were measured in HEK293T cells cultured in media supplemented with varying concentrations of sodium pyruvate (g), glucose (h) and 2-DG (i) for 24 h. n = 3 biological replicates for all panels. j, An immunoblot analysis of histone Kpy and Kla with intracellular pyruvate quantification in HEK293T cells subjected to hypoxia conditions (1% O2, 24 h). HIF-1α accumulation serves as molecular validation of hypoxic response induction, n = 3 biological replicates. For g–j, statistical differences were calculated using a one-way ANOVA with Dunnett’s multiple comparisons test; results represent the mean ± s.d. n.s., not significant. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001.",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "printed caption on page 2",
+      "fallback": true,
+      "fallback_reason": "no confident full description was generated; using the printed caption as an honest fallback"
+    }
+  ]
+}

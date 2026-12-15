@@ -1,0 +1,108 @@
+{
+  "item_id": "239302742",
+  "status": "completed",
+  "title": "Pyruvate leaves its mark on chromatin",
+  "source_sha256": "4cd0e5e5b8c8a2ed07bf839b7271222e7578153605a7e6fe40b4e0c43be9e2cb",
+  "candidate_sha256": "26b3181f4bac9a41da29a92f0249ad0c9df152a3d12bb3a6dd33f43496d3b3f0",
+  "policy": "best-effort",
+  "timing": {
+    "started_at": "2026-12-14T17:22:24.260816-08:00",
+    "completed_at": "2026-12-14T17:22:26.484390-08:00",
+    "elapsed_seconds": 2.223
+  },
+  "proposal_source": "caption fallback from inventory",
+  "tagging_selection_status": "selected",
+  "tagging_selection_reason": "variants differ only on multi-column pages; off preserves column flow as validated in the 2026-12-10 reading-order probe",
+  "provisional_reading_order": false,
+  "ocr_required_pages": [],
+  "processed_pages": [
+    1,
+    2,
+    3
+  ],
+  "review_reason": "assistant-improved under policy and pending review",
+  "verification": {
+    "page_text_unchanged": true,
+    "figure_inventory_succeeded": true,
+    "figure_inventory_error": "",
+    "placeholders_on_processed_pages": 0,
+    "placeholders_on_ocr_required_pages": 0,
+    "placeholders_on_unexpected_pages": 0,
+    "remaining_placeholders": 0
+  },
+  "tier1_changes": [
+    {
+      "field": "/MarkInfo /Marked",
+      "old": null,
+      "new": true
+    },
+    {
+      "field": "/ViewerPreferences /DisplayDocTitle",
+      "old": null,
+      "new": true
+    },
+    {
+      "field": "/Pages /Tabs",
+      "old": null,
+      "new": [
+        {
+          "page": 1,
+          "old": null,
+          "new": "S"
+        },
+        {
+          "page": 2,
+          "old": null,
+          "new": "S"
+        },
+        {
+          "page": 3,
+          "old": null,
+          "new": "S"
+        }
+      ]
+    },
+    {
+      "field": "XMP pdfuaid:part",
+      "old": null,
+      "new": 1
+    }
+  ],
+  "class_b_changes": [
+    {
+      "id": "fallback-p001-fig-001",
+      "kind": "figure_alt",
+      "node_id": "p001-fig-001",
+      "object_id": 221,
+      "page": 1,
+      "new_alt": "Fig. 1 | Kpy is a newly identified histone post-translational modification. Pyruvate, the product of cytosolic glycolysis, can be converted into pyruvyl- CoA by cellular short-chain acyl-CoA ligases that are yet to be identified. The acyltransferases HAT1 and p300 utilize pyruvyl-CoA as the acyl donor to install pyruvylation marks at histone lysine residues, whereas the deacylase SIRT3 is responsible for the removal of Kpy. This novel epigenetic modification has been found to participate in the regulation of transcriptional programs.",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "printed caption on page 1",
+      "fallback": true,
+      "fallback_reason": "no confident full description was generated; using the printed caption as an honest fallback",
+      "old_value": "image 1",
+      "new_value": "Fig. 1 | Kpy is a newly identified histone post-translational modification. Pyruvate, the product of cytosolic glycolysis, can be converted into pyruvyl- CoA by cellular short-chain acyl-CoA ligases that are yet to be identified. The acyltransferases HAT1 and p300 utilize pyruvyl-CoA as the acyl donor to install pyruvylation marks at histone lysine residues, whereas the deacylase SIRT3 is responsible for the removal of Kpy. This novel epigenetic modification has been found to participate in the regulation of transcriptional programs.",
+      "target": "p001-fig-001",
+      "source_object_id": 221,
+      "writer_object_id": 221,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 72,
+          "stream_id": null
+        }
+      ]
+    }
+  ],
+  "class_b_rejected": [],
+  "artifacts": {
+    "tagging_selection": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302742/tagging-selection/tagging-selection.json",
+    "tier1_log": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302742/tier1-log.json",
+    "figure_inventory": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302742/figure-inventory.json",
+    "class_b_log": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302742/class-b-log.json",
+    "submitted_proposals": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302742/submitted-proposals.json",
+    "improved_pdf": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302742/improved.pdf",
+    "figure_inventory_final": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302742/figure-inventory-final.json"
+  }
+}

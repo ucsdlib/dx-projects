@@ -1,0 +1,278 @@
+{
+  "file": "batch-runs/delivery-2026-12-14-run02/items/239266096/improved.pdf",
+  "pages": 12,
+  "title": "Principles of Bioseparations Engineering",
+  "producer": null,
+  "creator": null,
+  "lang": "en-US",
+  "marked": true,
+  "has_structtree": true,
+  "structure_meaningful": true,
+  "structure_tag_counts": {
+    "/Document": 1,
+    "/Figure": 3,
+    "/H1": 4,
+    "/P": 59,
+    "/H2": 1,
+    "/H3": 1,
+    "/L": 18,
+    "/LI": 107,
+    "/Lbl": 88,
+    "/LBody": 88
+  },
+  "structure_top_elements": [
+    {
+      "tag": "/Document",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/Figure",
+      "alt": "Visual description unavailable.",
+      "page": "641.52]}"
+    },
+    {
+      "tag": "/H1",
+      "alt": null,
+      "page": "641.52]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "641.52]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "641.52]}"
+    },
+    {
+      "tag": "/Figure",
+      "alt": "Visual description unavailable.",
+      "page": "641.04]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "641.04]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "641.04]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "641.04]}"
+    },
+    {
+      "tag": "/Figure",
+      "alt": "Stippled black-and-white cover illustration of interconnected biomolecular structures.",
+      "page": "641.04]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "641.04]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "641.04]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "641.04]}"
+    },
+    {
+      "tag": "/H2",
+      "alt": null,
+      "page": "641.04]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "641.04]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "641.04]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "641.04]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/H3",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/H1",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "842]}"
+    }
+  ],
+  "has_acroform": true,
+  "encrypted": false,
+  "outline_entries": 0,
+  "pages_text": [
+    {
+      "page": 1,
+      "extractable_chars": 262
+    },
+    {
+      "page": 2,
+      "extractable_chars": 256
+    },
+    {
+      "page": 3,
+      "extractable_chars": 409
+    },
+    {
+      "page": 4,
+      "extractable_chars": 1267
+    },
+    {
+      "page": 5,
+      "extractable_chars": 238
+    },
+    {
+      "page": 6,
+      "extractable_chars": 1613
+    },
+    {
+      "page": 7,
+      "extractable_chars": 2144
+    },
+    {
+      "page": 8,
+      "extractable_chars": 1812
+    },
+    {
+      "page": 9,
+      "extractable_chars": 1035
+    },
+    {
+      "page": 10,
+      "extractable_chars": 1585
+    },
+    {
+      "page": 11,
+      "extractable_chars": 1407
+    },
+    {
+      "page": 12,
+      "extractable_chars": 1019
+    }
+  ]
+}

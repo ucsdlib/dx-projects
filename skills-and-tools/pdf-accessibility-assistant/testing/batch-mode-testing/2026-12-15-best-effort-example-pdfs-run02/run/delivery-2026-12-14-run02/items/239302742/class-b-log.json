@@ -1,0 +1,38 @@
+{
+  "policy": "best-effort",
+  "source": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302742/working-tier1.pdf",
+  "output": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239302742/improved.pdf",
+  "applied": [
+    {
+      "id": "fallback-p001-fig-001",
+      "kind": "figure_alt",
+      "node_id": "p001-fig-001",
+      "object_id": 221,
+      "page": 1,
+      "new_alt": "Fig. 1 | Kpy is a newly identified histone post-translational modification. Pyruvate, the product of cytosolic glycolysis, can be converted into pyruvyl- CoA by cellular short-chain acyl-CoA ligases that are yet to be identified. The acyltransferases HAT1 and p300 utilize pyruvyl-CoA as the acyl donor to install pyruvylation marks at histone lysine residues, whereas the deacylase SIRT3 is responsible for the removal of Kpy. This novel epigenetic modification has been found to participate in the regulation of transcriptional programs.",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "printed caption on page 1",
+      "fallback": true,
+      "fallback_reason": "no confident full description was generated; using the printed caption as an honest fallback",
+      "old_value": "image 1",
+      "new_value": "Fig. 1 | Kpy is a newly identified histone post-translational modification. Pyruvate, the product of cytosolic glycolysis, can be converted into pyruvyl- CoA by cellular short-chain acyl-CoA ligases that are yet to be identified. The acyltransferases HAT1 and p300 utilize pyruvyl-CoA as the acyl donor to install pyruvylation marks at histone lysine residues, whereas the deacylase SIRT3 is responsible for the removal of Kpy. This novel epigenetic modification has been found to participate in the regulation of transcriptional programs.",
+      "target": "p001-fig-001",
+      "source_object_id": 221,
+      "writer_object_id": 221,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 72,
+          "stream_id": null
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "verification": {
+    "page_text_unchanged": true,
+    "page_count": 3,
+    "structure_tree_present": true
+  }
+}

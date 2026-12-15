@@ -1,6 +1,6 @@
 # PRD: pdf-accessibility-assistant
 
-Status: v0.3 (2026-12-14). Grounded in [research/research-library.md](research/research-library.md); section references below point there. Open questions resolved 2026-12-08 (section 13); capability probe recorded in [research/capability-probe-2026-12-08.md](research/capability-probe-2026-12-08.md). Tool choices marked PROVISIONAL pending the full evaluation pass (research-library section 16). Section 15 adds the figure-handling round based on the 2026-12-11 figure run.
+Status: v0.4 development (2026-12-14). Grounded in [research/research-library.md](research/research-library.md); section references below point there. Open questions resolved 2026-12-08 (section 13); capability probe recorded in [research/capability-probe-2026-12-08.md](research/capability-probe-2026-12-08.md). Tool choices marked PROVISIONAL pending the full evaluation pass (research-library section 16). Section 15 records the figure-handling round based on the 2026-12-11 figure run and 2026-12-14 timing comparison. Section 16 defines and records the first implementation of governed batch/bulk remediation.
 
 ## 1. Problem Statement
 
@@ -21,7 +21,7 @@ We are building a TritonAI skill that does the exhaustiveness work (finding ever
 
 ### In scope
 
-1. Analyzing a single PDF or small batch: conformance checks, tag inspection, structure extraction, metadata review.
+1. Analyzing a single PDF or a governed batch: conformance checks, tag inspection, structure extraction, metadata review. Batch requirements are defined in section 16; the interactive single-document flow remains the baseline.
 2. Generating a tiered set of proposals (see section 5) and a review manifest.
 3. Applying approved changes (Tier 1 automatically logged; Tier 2 only after explicit approval).
 4. Re-running checks after changes and producing the final handoff artifact.
@@ -35,6 +35,7 @@ We are building a TritonAI skill that does the exhaustiveness work (finding ever
 3. Exception decisions (archived content, legacy documents). The skill names the possible exception, cites the source, and recommends confirming with the responsible owner.
 4. Generating accessible PDFs from scratch (that is an authoring-tool concern; see research-library section 4 for the regeneration path when source documents exist).
 5. Commercial cloud services (Adobe Auto-Tag API, PDFix cloud). The stack is local and keyless.
+6. Fully unattended delivery as accessible. Batch mode may apply explicitly policy-approved recommendations, but the result is always "assistant-improved and pending review," never "approved" or "compliant."
 
 ## 4. Users and Use Cases
 
@@ -138,7 +139,7 @@ Corpus: five representative article PDFs from open-access sources - one publishe
 ## 11. Success Criteria
 
 1. Given any input PDF, the skill produces a complete review manifest without crashing, and correctly reports checks it could not run.
-2. Zero semantic changes are ever applied without explicit user approval (auditable in the change log).
+2. In interactive mode, zero semantic changes are applied without explicit user approval. In batch mode, zero semantic changes are applied outside the user's explicitly selected auto-approval policy. Every write remains auditable and pending post-run review.
 3. Every applied change is revertible, and re-running analysis after application shows the expected delta.
 4. The skill's live-verification behavior is demonstrated for at least one date-dependent claim.
 5. A Library staff reviewer can work through the manifest without reading raw tag structures.
@@ -154,6 +155,7 @@ Corpus: five representative article PDFs from open-access sources - one publishe
 6. M6: Fresh-session testing complete; human participant test complete; attribution files complete; v1.
 7. M7 (post-B-testing): Synthesize effective-response patterns observed in test transcripts into response templates for the skill - approval requests, question batching format, decline handling, plain-language explanations of rules - so the strongest observed phrasings become reusable skill guidance (decided 2026-12-08; delivered 2026-12-10 as `skill/references/response-templates.md` in the M8 build).
 8. M8: User experience and efficiency round (added 2026-12-10): implement section 14 requirements (F7-F9) and the dependency-install mode, then re-run the manual test on a fresh document and compare exchange count and human review time against test 1.
+9. M9: Batch/bulk remediation round (added 2026-12-14): implement section 16 requirements, beginning with a dry-run/rehearsal mode, conservative and best-effort autonomous policies, and recipient-facing accessibility notes, then pilot with ILL and Digital Collections specimens.
 
 ## 13. Open Questions (resolved 2026-12-08)
 
@@ -324,3 +326,156 @@ The comparison also exposed a Tier 1 implementation gap: the shipped script had 
 5. A rerun or revision reuses the persisted inventory instead of repeating the geometry and crop work.
 6. The manifest clearly distinguishes in-place string remediation from needed structural grouping work.
 7. The timed comparison uses the same specimen and approval posture as the baseline and records both total and figure-pass time.
+
+## 16. Round 4 Requirements: Batch/Bulk Remediation (added 2026-12-14)
+
+Source: the 2026-12-14 timing comparison and staff-workflow rationale. The improved interactive run took 22m 57s of active processing on the complex specimen; a collection of such documents is still a full working day or more. Staff also commonly run the harness in supervised modes, so per-document dependency prompts and review gates compound the cost. Batch mode is intended for overnight or between-session processing, followed by a prioritized review session. For ILL, staff may not have PDF-remediation expertise and may need to deliver an item before expert review, so the workflow must support one clearly bounded best-effort autonomous policy with truthful status reporting. Batch mode is not a new path to unreviewed compliance claims.
+
+### Operating principles
+
+1. **Interactive mode remains the baseline.** A prompt about one PDF continues to use the existing interactive workflow. Batch mode requires a folder, list, run manifest, or explicit statement that the target is a batch.
+2. **Batch action is explicit; policy may come from a named workflow default.** A folder or list is treated as a batch. "Improve/process/remediate" starts a governed improve run; "analyze/check/rehearse" makes no changes. Use documented workflow defaults when one applies: best-effort for ILL, balanced for Digital Collections, and conservative for other workflows. If the action or workflow is ambiguous, ask or rehearse. Never silently invent a policy.
+3. **Unattended safety over throughput.** A batch never pauses for dependency installation, per-item decisions, ambiguous policy choices, or missing grounding. It records the blocker, holds the item, and proceeds.
+4. **No new write class.** Batch reuses the Class A/B boundary. An auto-approval policy may permit certain Class A or Class B writes; it cannot convert Class C surgery, ungrounded semantic text, or unverifiable structural changes into batch-eligible work.
+5. **Policy approval is not person review.** Outputs distinguish "assistant-applied under the selected policy" from "reviewed and accepted by a person." Batch results are always "assistant-improved and pending review."
+6. **Grounding does not relax at scale.** No invented alt text, headings, reading order, table semantics, conditions, identities, findings, or document purposes. Similar documents may reveal reusable presentation patterns, but every value must be grounded in the current PDF.
+7. **Best effort means more disclosure, not less.** A more accessible file can be a meaningful improvement, but only when recipients are not led to believe it is fully accessible. Autonomous processing must be paired with status reporting and a route to request an alternative format.
+
+### F16. Batch intake and run manifest
+
+- Accept one of these inputs: a folder of PDFs, an explicit list of paths, or a structured run manifest (JSON or UTF-8 CSV). A manifest row should support, without requiring: item ID, source path, workflow name, collection or priority label, expected title, expected language, review priority, source-document path if known, and staff notes.
+- Validate intake before work starts: duplicate paths, missing files, unreadable files, non-PDF files, duplicate item IDs, inaccessible output locations, and mutually conflicting manifest fields. Report rejected rows and continue with the valid set only if the user selected that behavior at invocation; otherwise stop before processing.
+- Create one immutable run manifest for the batch. Record mode, policy, source path or folder definition, tool availability, time and document budget, run start/end, original checksum, output location, item status, and all artifact paths. Store source and output paths as unambiguous relative paths or absolute paths.
+- Preserve every original. Each document is processed only through a working copy in a per-item run directory. Never write batch results in place.
+- Do not create sensitive workflow records beyond what the task needs. For ILL, use a request or item identifier; do not copy patron names, addresses, account data, or communication text into the accessibility artifacts.
+
+### F17. Preflight, eligibility screening, and dependency policy
+
+- Run one batch preflight before processing: dependency availability, disk space, output permissions, Python version, checksum tooling, PDF validity, text-layer status, source-document awareness, and per-document analysis prerequisites. Do not install or update dependencies during a batch run.
+- Missing optional tools degrade that check or capability honestly and continue. If a selected policy cannot be safely executed without a missing dependency, hold that document as "needs setup" with the exact dependency and effect, rather than silently running a weaker write path.
+- Classify every document before writes: suitable for full processing; suitable for analysis/rehearsal only; needs OCR or OCR-quality judgment; needs setup; needs source-document regeneration; or quarantined. Record the reason.
+- Screen each document for obvious batch blockers before expensive work: no usable text layer, damaged structure, encrypted or rights-restricted content, impossible output path, or a time cost that exceeds the budget. OCR remains a proposed, reviewed path in the first batch implementation.
+- Screen text at the page level. A fully image-only PDF is held for OCR or source review. A hybrid document is classified as partial text: process usable pages and explicitly grounded OCR-independent proposals, but hold OCR-dependent proposals and report the affected pages.
+- Dependency installation remains consent-based and interactive. Batch mode may print a setup report and a follow-up plan, but never launches an installer from an overnight run.
+
+### F18. Batch modes and auto-approval policy engine
+
+Batch has three explicit modes:
+
+| Mode | Behavior | Output |
+|---|---|---|
+| **Batch analysis** | Read-only inventory, findings, document classification, and proposal plan. No document writes and no delivered improved copy. | Per-document findings and one batch summary. |
+| **Batch rehearsal / dry run** | Full planning, including candidate tagging where appropriate. May create disposable candidate copies for evaluation, but applies no policy-eligible writes. | Per-document rehearsal manifest, expected write list, review queue, and blockers. |
+| **Batch improve** | Sequential processing under the user's selected policy. Applies only policy-eligible Class A/B writes, verifies them, and preserves held items. | Per-document manifest, improved working copies, batch summary, and prioritized review queue. |
+
+Auto-approval policies:
+
+| Policy | Intent |
+|---|---|
+| **Analysis-only / rehearsal** | No applied changes. Suitable before the first production pilot or when dependencies are incomplete. |
+| **Conservative** | Recommended first production policy. Auto-applies unambiguous Tier 1 writes and only the highest-confidence Class B writes: for example, a caption already judged sufficient as a visual unit alternative, or a link description directly grounded in the citation or URL. Holds supplemented alt text, reading order, table headers, unresolved figure groups, heading remapping when evidence conflicts, and all Tier 3 items. |
+| **Balanced** | Extends the conservative allowlist to selected high-confidence, grounded drafts: supplemented visual-unit alternatives, heading placements verified against text and layout, and directly grounded link values. Still holds unresolved groups, ambiguous identities, table semantics, and conflicting reading order. |
+| **Best-effort autonomous (caption fallback)** | Intended for time-sensitive document delivery when PDF-remediation expertise is unavailable before delivery. Produces the best safe candidate available and supports verified Class B string writes. When the two automatic reading-order variants disagree, best-effort may select the disclosed provisional `off` candidate and route the document to intensive review; conservative and balanced continue to hold it. When a visual description cannot be confidently completed, uses the printed caption as the alternative or, if no caption exists, an honest "Visual description unavailable" value with the reason recorded. Holds Class C structural surgery, ambiguous identities, weak OCR, and invented facts. Requires an accessibility status note for a potentially deliverable PDF and is designed for post-delivery audit rather than pre-delivery expert review. |
+| **Custom** | A named, stored allowlist (JSON/YAML) that explicitly permits or holds categories. The skill shows its effect in the preflight summary. A custom policy may narrow or maintain eligibility; it never widens Class B beyond the safe-write boundary. |
+
+- The policy is chosen once per batch. Manifest overrides may downgrade an item to held-for-review, but may not upgrade a document or proposal beyond the selected policy.
+- Best-effort autonomous is one policy, not a family of submodes. Its single operating model is grounded work plus caption fallback plus disclosure. "Grounded-only" and "post-delivery audit" are constraints and reporting practices inside that policy, not separate user choices.
+- A caption-fallback alternative is not an engine placeholder. It must be the actual printed caption when available, or an explicit honest unavailable statement when no caption or reliable grounding exists. In both cases the per-document report records why full description was not possible.
+- Before the first write, batch improve emits a policy confirmation record: mode, policy, allowed change categories, estimated maximum writes, source/output locations, and the user's explicit invocation text. In a live interactive session this is a short preflight summary; in an unattended or scheduled run it is the recorded policy file.
+- An eligible proposal must satisfy all of: target exists and is reachable; value is grounded in the current document; grouping is resolved or a conservative family rule applies; no conflict with rendered or extracted text; Class B preconditions pass; verification plan exists; and the item is not Tier 3. Any failure routes it to held-for-review.
+- For untagged documents, compare the tagging engine's default and off reading-order variants from ordered JSON text blocks. Auto-select the default when they agree; auto-select off when disagreement is confined to multi-column pages. If disagreement touches a single-column or unknown-layout page, hold the item in conservative, balanced, and custom modes. In best-effort mode, use the off variant as a disclosed provisional candidate, record the reason and differing pages, and route the item to intensive review. A staff-supplied candidate may override automatic selection.
+- Batch mode may auto-apply selected Tier 2 drafts, but those outputs remain "assistant-applied under policy" and "needs review." They do not become "approved" merely because the policy allowed them.
+
+### F19. Sequential processing, resume, and time budget
+
+- Process documents one at a time by default. Each item follows the stable sequence: validate, copy, analyze, inventory/group, tag if selected, draft, classify against policy, write, verify, report, checkpoint.
+- Use priority, expected complexity, and workflow labels to set a practical order. Let a user request a document cap, wall-clock budget, or stop-by time. Record the planned order and the reason for any reordering.
+- Stop cleanly at a checkpoint when the time or document budget is reached. Persist enough state to resume: completed item IDs, checksums, last completed phase, artifact paths, pending work, and the next queue position. Do not leave an unverified partial document represented as a deliverable.
+- Resume from checkpoints rather than recomputing expensive work. Reuse figure inventories, grouping decisions, contact sheets, tool caches, and rehearsal results when source checksums and policy inputs are unchanged. A changed source checksum starts that document over.
+- A failed item is quarantined and the batch continues. A crashed item is marked incomplete at the next resume, and its working copy is not treated as verified.
+- If a single document exceeds its soft limit, finish the current safe phase, save a partial manifest and remaining-work list, and move on. The item is never counted as completed.
+
+### F20. Verification, quarantine, and rollback
+
+- After every write batch, verify at the document and change-family level: structure-tree inspection, conformance check where available, page-text comparison against the pre-write working copy, rendered-page or crop check for figure groups, and changelog completeness.
+- Every applied change remains individually revertible through the existing Class A/B change-log model. The original checksum and a pristine copy remain available for the full run-retention period.
+- If verification fails, quarantine the item and do not present it as delivery-eligible. Retain a verified intermediate or improved copy when one exists, label it explicitly as retained for intensive review, and preserve its failure evidence. Roll back the failed change group, or the document's writes when a safe group-level rollback cannot be isolated. If rollback itself fails, quarantine both the working copy and the affected report and say so in the batch summary.
+- Do not deliver a document whose tagging produced placeholders, whose figure map has unresolved groups, whose writes lack grounding, or whose verification result is unknown. Those are held-for-review or quarantined.
+- Preserve enough evidence for later audit: source checksum, policy version, proposal, grounding, applied value, affected node IDs, verification output, rendered references, rollback instructions, and tool versions.
+
+### F21. Per-document reports, batch summary, and prioritized review
+
+- Produce one per-document manifest in the existing review-manifest format, extended with batch fields: item ID, workflow, mode, policy, classification, assistant-applied changes, held proposals, blockers, verification results, review priority, and output paths.
+- Produce one batch summary with: readiness-tier counts, counts by status and workflow, total elapsed processing time, top review priorities, common systemic findings, quarantined items, dependency/setup actions needed, and an ordered review queue. The summary is scannable and plain-language; detailed evidence stays in the per-document artifacts.
+- Use exactly these readiness tiers to express expected review effort without certifying any item: **Light-check** for verified automated writes with no fallback, held proposal, provisional reading order, or OCR-dependent page; **Moderate** for mostly strong work with a caption fallback, held proposal, or OCR-dependent page; **Intensive review** for partial processing, provisional reading order, or a quarantined item with a retained improved copy; and **Blocked** when no usable improved PDF exists. Batch outputs remain a review work package, not a pass/fail gate.
+- Every assistant-applied document is labeled "assistant-improved and pending review." Never label a batch result compliant, approved, or accessible. The batch summary cannot imply that only flagged items need review; it may identify the highest-priority review work within a set that remains pending until accepted by a reviewer.
+- Generate a machine-readable review queue (CSV or JSON) with item ID, path, review reason, number of held proposals, severity, workflow, and suggested review action. A human-readable summary should reference the same item IDs.
+- In best-effort autonomous mode, create one recipient-facing accessibility status note for every potentially deliverable document (completed, partially completed, or quarantined with a retained improved copy) as a plain-language artifact. It should say that the PDF received automated accessibility improvements but is not fully remediated or certified; list the principal improvements; list visual, structural, table, reading-order, or other content that remains incomplete or uncertain; disclose a provisional reading-order choice when present; explain how to request an alternative format; and provide the library contact. It should also provide a publisher accessibility contact when one is known or staff supplied one, and otherwise explain how to find the publisher's accessibility/contact page without inventing an address. This note is an artifact for staff to send; batch mode does not deliver email or files itself.
+- Report systemic patterns once, with examples and affected item IDs. Use recurring patterns to improve future grouping, prompting, or intake configuration, but do not turn one collection's vocabulary into the skill's core categories.
+- Batch mode produces artifacts for staff delivery; it does not send files, email patrons, or publish collection items. Outbound delivery remains a human or separately approved workflow action.
+
+### F22. ILL and Digital Collections workflow support
+
+**ILL day-batch**
+
+- Intake is the day's accessible-format requests or a staff-curated list. The run processes overnight and leaves a morning review queue.
+- Each report names the item/request ID, whether a reviewer must check it before delivery, the improved file to open, held semantic items, and any source-document or OCR path.
+- The morning summary should support four actions: ready for reviewer acceptance, review before delivery, delivery-eligible with accessibility status note, and blocked or needs setup. It should not decide whether an ILL service exception applies or assign legal responsibility.
+- For publisher-created source PDFs, the status note may acknowledge that the item arrived from the publisher and that the library applied automated improvements as an interim measure. It may provide both library and publisher routes for assistance or feedback, but it must not state or imply a legal determination that either party is responsible for full remediation.
+- Retain only workflow fields needed to connect a PDF to its request; avoid patron-identifying data in the accessibility artifacts.
+
+**Digital Collections pattern batch**
+
+- Support prioritized groups of structurally or semantically similar items: one publication series, map set, pamphlet group, scanned book run, or collection of similarly produced articles.
+- Start with rehearsal mode so staff can validate grouping, metadata conventions, figure-family templates, and review priorities before any auto-application.
+- Reuse run artifacts within a collection where safe: page-geometry settings, figure-family templates, recurring caption patterns, and known artifact zones. Never reuse an item-specific description as fact for another item.
+- Produce collection-level observations that help staff refine priorities and source-document strategy, without implying a whole collection has been reviewed.
+
+### F23. Metrics, pilot plan, and success criteria
+
+Track and report:
+
+- active processing time per document and batch, compared with interactive timing;
+- number of proposals auto-applied, held for review, quarantined, and declined by policy;
+- review time to accept a batch summary and each prioritized document;
+- verification pass/fail counts, rollback events, and causes;
+- conformance deltas and checks not run;
+- dependency/setup blockers;
+- reviewer-correction rate for assistant-applied semantic drafts, sampled especially for visual units, links, and headings;
+- false-confidence cases: values applied under policy that a reviewer would have held.
+
+**Pilot.** Begin with rehearsal on 5-10 ILL documents and 5-10 Digital Collections documents chosen to include simple born-digital articles, complex scientific figures, and at least one scanned or archival item. Review the rehearsal first. For ILL, run the first production-style pilot with best-effort autonomous (caption fallback) and its accessibility status notes. For Digital Collections, use conservative or balanced mode and retain expert review. Expand only after rollback, recipient-note usability, and correction rates are understood. The 239302731 specimen remains the complex-figure regression case, but it is not the pilot corpus.
+
+**Success criteria**
+
+1. A folder can be processed from intake through per-document reports and a prioritized review queue without mid-run prompts.
+2. No change is applied outside the selected policy and the existing Class A/B safe-write boundary.
+3. Every applied value is grounded, auditable, revertible, and linked to its affected nodes or elements.
+4. Batch results are consistently labeled "assistant-improved and pending review"; no output claims compliance or approval.
+5. Missing dependencies, ambiguous grounding, failed verification, and time-budget stops produce clear holds rather than degraded silent writes.
+6. Review effort shifts from making every decision to auditing a prioritized queue and accepting corrected documents.
+7. Resume and rollback behaviors are demonstrated on an interrupted item and a failed verification item.
+8. The conservative policy pilot shows lower total active processing time than interactive work without a rise in unverifiable or invented content.
+9. Best-effort autonomous runs produce a recipient-facing status note that plainly states the file is not fully remediated or certified.
+
+### Open questions for M9
+
+1. What exact invocation phrasing or skill command syntax is most discoverable for staff while preventing accidental auto-approval?
+2. Should scheduled overnight runs be supported through a harness scheduled task in the first release, or only a manually started run whose budget can span overnight?
+3. What is the correct default retention period for originals, working copies, verification renders, and manifests in each workflow?
+4. Can per-document time estimates be learned from figure count, page count, text-layer status, and prior runs accurately enough for daily batch planning?
+5. How should the morning report balance one-line per-document review confirmation against a deeper spot-check protocol for high-risk items?
+6. Which policy decisions, if any, may be safely delegated to a custom manifest row versus always requiring a named batch policy?
+
+### Tooling approach and delivered scope (2026-12-14)
+
+First implementation delivered in the skill:
+
+- `skill/scripts/batch_intake.py`: read-only intake from a folder, text list, CSV, or JSON manifest; checksums, tool preflight, item classification, immutable batch manifest, and starter summary/queue.
+- `skill/scripts/apply_batch_writes.py`: policy-checked Class B string writes for `/Alt`, `/ActualText`, and annotation `/Contents` on link annotations; grounding and confidence checks; reachable marked-content checks; temporary-file write; page-text, page-count, and structure-tree verification. Reading-order and table-header writes are not implemented in this first pass and remain held.
+- `skill/scripts/batch_process.py`: one-item sequential processing with policy confirmation, checksum-based resume, Tier 1 application, figure inventory, explicitly supplied tagged candidates, best-effort caption fallback, verification, and per-item checkpointing.
+- `skill/scripts/batch_tagging.py`: automatic generation and evidence-based selection of tagged candidates. It compares default and off reading-order JSON, selects only clear cases, and holds ambiguous layouts.
+- `skill/scripts/batch_report.py`: aggregation into `batch-report.json`, `review-queue.csv`, `batch-summary.md`, and best-effort recipient-facing `accessibility-status-note.txt`.
+- `skill/references/batch-mode.md`: staff-facing skill workflow, policy table, proposal schema, report semantics, and command examples.
+
+Deferred beyond the first implementation: scheduled harness runs, unattended OCR, automatic conformance invocation inside `batch_process.py`, and fully automatic rollback tooling. Page-level partial-OCR handling and automatic reading-order selection for clear layouts are now delivered; ambiguous layouts remain held. These remain safety boundaries, not accidental gaps.

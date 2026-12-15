@@ -1,0 +1,7464 @@
+{
+  "file": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/bb77264071_1/improved.pdf",
+  "pages": 71,
+  "figure_count": 264,
+  "placement_count": 71,
+  "unresolved_geometry_count": 193,
+  "caption_candidates": [],
+  "layout_images": [],
+  "layout_text": [],
+  "figures": [
+    {
+      "node_id": "p001-fig-001",
+      "object_id": 694,
+      "generation": 0,
+      "page": 1,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 1",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            415.2,
+            628.3201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p002-fig-001",
+      "object_id": 698,
+      "generation": 0,
+      "page": 2,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 2",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            558.48,
+            670.3201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p003-fig-001",
+      "object_id": 699,
+      "generation": 0,
+      "page": 3,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "Black-and-white cover emblem with a banner reading La unidad triunfa above an ornamental fortress scene.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            313.92,
+            527.28
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p003-fig-002",
+      "object_id": 700,
+      "generation": 0,
+      "page": 3,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 4",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p004-fig-001",
+      "object_id": 705,
+      "generation": 0,
+      "page": 4,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 5",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            276.9601,
+            366.2401
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p005-fig-001",
+      "object_id": 707,
+      "generation": 0,
+      "page": 5,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 6",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            372.7201,
+            505.2
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p006-fig-001",
+      "object_id": 743,
+      "generation": 0,
+      "page": 6,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 7",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            387.1201,
+            569.7601
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p007-fig-001",
+      "object_id": 777,
+      "generation": 0,
+      "page": 7,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 8",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            256.3201,
+            354.7201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p008-fig-001",
+      "object_id": 780,
+      "generation": 0,
+      "page": 8,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 9",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            402.7201,
+            535.2001
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p009-fig-001",
+      "object_id": 782,
+      "generation": 0,
+      "page": 9,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 10",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            392.8801,
+            607.2001
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p009-fig-002",
+      "object_id": 783,
+      "generation": 0,
+      "page": 9,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 11",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p010-fig-001",
+      "object_id": 808,
+      "generation": 0,
+      "page": 10,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 12",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            391.2,
+            612.0
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p010-fig-002",
+      "object_id": 809,
+      "generation": 0,
+      "page": 10,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 13",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p010-fig-003",
+      "object_id": 810,
+      "generation": 0,
+      "page": 10,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 14",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p010-fig-004",
+      "object_id": 811,
+      "generation": 0,
+      "page": 10,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 15",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p010-fig-005",
+      "object_id": 812,
+      "generation": 0,
+      "page": 10,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 16",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p010-fig-006",
+      "object_id": 813,
+      "generation": 0,
+      "page": 10,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 17",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p010-fig-007",
+      "object_id": 814,
+      "generation": 0,
+      "page": 10,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 18",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 6,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        6
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p010-fig-008",
+      "object_id": 815,
+      "generation": 0,
+      "page": 10,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 19",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 7,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        7
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p010-fig-009",
+      "object_id": 816,
+      "generation": 0,
+      "page": 10,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 20",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 8,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        8
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p010-fig-010",
+      "object_id": 817,
+      "generation": 0,
+      "page": 10,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 21",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 9,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        9
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p010-fig-011",
+      "object_id": 818,
+      "generation": 0,
+      "page": 10,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 22",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 10,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        10
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p011-fig-001",
+      "object_id": 837,
+      "generation": 0,
+      "page": 11,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 23",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            384.2401,
+            597.1201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p011-fig-002",
+      "object_id": 838,
+      "generation": 0,
+      "page": 11,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 24",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p011-fig-003",
+      "object_id": 839,
+      "generation": 0,
+      "page": 11,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 25",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p011-fig-004",
+      "object_id": 840,
+      "generation": 0,
+      "page": 11,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 26",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p011-fig-005",
+      "object_id": 841,
+      "generation": 0,
+      "page": 11,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 27",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p011-fig-006",
+      "object_id": 842,
+      "generation": 0,
+      "page": 11,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 28",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p011-fig-007",
+      "object_id": 843,
+      "generation": 0,
+      "page": 11,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 29",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 6,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        6
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p011-fig-008",
+      "object_id": 844,
+      "generation": 0,
+      "page": 11,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 30",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 7,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        7
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p011-fig-009",
+      "object_id": 845,
+      "generation": 0,
+      "page": 11,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 31",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 8,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        8
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p011-fig-010",
+      "object_id": 846,
+      "generation": 0,
+      "page": 11,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 32",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 9,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        9
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p011-fig-011",
+      "object_id": 847,
+      "generation": 0,
+      "page": 11,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 33",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 10,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        10
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p011-fig-012",
+      "object_id": 848,
+      "generation": 0,
+      "page": 11,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 34",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 11,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        11
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p012-fig-001",
+      "object_id": 865,
+      "generation": 0,
+      "page": 12,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 35",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            389.76,
+            611.04
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p012-fig-002",
+      "object_id": 866,
+      "generation": 0,
+      "page": 12,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 36",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p013-fig-001",
+      "object_id": 893,
+      "generation": 0,
+      "page": 13,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 37",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            356.64,
+            452.8801
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p014-fig-001",
+      "object_id": 897,
+      "generation": 0,
+      "page": 14,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 38",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            580.5601,
+            694.08
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p015-fig-001",
+      "object_id": 898,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 39",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            397.92,
+            616.3201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p015-fig-002",
+      "object_id": 899,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 40",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p015-fig-003",
+      "object_id": 900,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 41",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p015-fig-004",
+      "object_id": 901,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 42",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p015-fig-005",
+      "object_id": 902,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 43",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p015-fig-006",
+      "object_id": 903,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 44",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p015-fig-007",
+      "object_id": 904,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 45",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 6,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        6
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p015-fig-008",
+      "object_id": 905,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 46",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 7,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        7
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p015-fig-009",
+      "object_id": 906,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 47",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 8,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        8
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p015-fig-010",
+      "object_id": 907,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 48",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 9,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        9
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p015-fig-011",
+      "object_id": 908,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 49",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 10,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        10
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p015-fig-012",
+      "object_id": 909,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 50",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 11,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        11
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p015-fig-013",
+      "object_id": 910,
+      "generation": 0,
+      "page": 15,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 51",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 12,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        12
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p016-fig-001",
+      "object_id": 943,
+      "generation": 0,
+      "page": 16,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 52",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            395.04,
+            610.3201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p016-fig-002",
+      "object_id": 944,
+      "generation": 0,
+      "page": 16,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 53",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p016-fig-003",
+      "object_id": 945,
+      "generation": 0,
+      "page": 16,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 54",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p016-fig-004",
+      "object_id": 946,
+      "generation": 0,
+      "page": 16,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 55",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p016-fig-005",
+      "object_id": 947,
+      "generation": 0,
+      "page": 16,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 56",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p016-fig-006",
+      "object_id": 948,
+      "generation": 0,
+      "page": 16,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 57",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p017-fig-001",
+      "object_id": 1002,
+      "generation": 0,
+      "page": 17,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 58",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            391.4401,
+            613.4401
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p017-fig-002",
+      "object_id": 1003,
+      "generation": 0,
+      "page": 17,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 59",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p017-fig-003",
+      "object_id": 1004,
+      "generation": 0,
+      "page": 17,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 60",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p017-fig-004",
+      "object_id": 1005,
+      "generation": 0,
+      "page": 17,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 61",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p017-fig-005",
+      "object_id": 1006,
+      "generation": 0,
+      "page": 17,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 62",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p018-fig-001",
+      "object_id": 1034,
+      "generation": 0,
+      "page": 18,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 63",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            384.7201,
+            609.6
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p018-fig-002",
+      "object_id": 1035,
+      "generation": 0,
+      "page": 18,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 64",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p018-fig-003",
+      "object_id": 1036,
+      "generation": 0,
+      "page": 18,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 65",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p018-fig-004",
+      "object_id": 1037,
+      "generation": 0,
+      "page": 18,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 66",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p018-fig-005",
+      "object_id": 1038,
+      "generation": 0,
+      "page": 18,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 67",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p018-fig-006",
+      "object_id": 1039,
+      "generation": 0,
+      "page": 18,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 68",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p018-fig-007",
+      "object_id": 1040,
+      "generation": 0,
+      "page": 18,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 69",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 6,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        6
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p019-fig-001",
+      "object_id": 1075,
+      "generation": 0,
+      "page": 19,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 70",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            390.9601,
+            609.84
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p019-fig-002",
+      "object_id": 1076,
+      "generation": 0,
+      "page": 19,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 71",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p019-fig-003",
+      "object_id": 1077,
+      "generation": 0,
+      "page": 19,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 72",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p019-fig-004",
+      "object_id": 1078,
+      "generation": 0,
+      "page": 19,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 73",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p019-fig-005",
+      "object_id": 1079,
+      "generation": 0,
+      "page": 19,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 74",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p019-fig-006",
+      "object_id": 1080,
+      "generation": 0,
+      "page": 19,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 75",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p019-fig-007",
+      "object_id": 1081,
+      "generation": 0,
+      "page": 19,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 76",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 6,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        6
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p019-fig-008",
+      "object_id": 1082,
+      "generation": 0,
+      "page": 19,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 77",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 7,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        7
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p019-fig-009",
+      "object_id": 1083,
+      "generation": 0,
+      "page": 19,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 78",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 8,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        8
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p019-fig-010",
+      "object_id": 1084,
+      "generation": 0,
+      "page": 19,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 79",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 9,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        9
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p020-fig-001",
+      "object_id": 1109,
+      "generation": 0,
+      "page": 20,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 80",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            664.5601,
+            699.84
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p021-fig-001",
+      "object_id": 1110,
+      "generation": 0,
+      "page": 21,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 81",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            333.36,
+            431.76
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p022-fig-001",
+      "object_id": 1114,
+      "generation": 0,
+      "page": 22,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 82",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            500.64,
+            618.72
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p023-fig-001",
+      "object_id": 1115,
+      "generation": 0,
+      "page": 23,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 83",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            383.04,
+            614.4
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p024-fig-001",
+      "object_id": 1142,
+      "generation": 0,
+      "page": 24,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 84",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            404.4001,
+            601.6801
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p025-fig-001",
+      "object_id": 1167,
+      "generation": 0,
+      "page": 25,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 85",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            399.6001,
+            610.3201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p025-fig-002",
+      "object_id": 1168,
+      "generation": 0,
+      "page": 25,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 86",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p025-fig-003",
+      "object_id": 1169,
+      "generation": 0,
+      "page": 25,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 87",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p026-fig-001",
+      "object_id": 1198,
+      "generation": 0,
+      "page": 26,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 88",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            393.6001,
+            607.2001
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p026-fig-002",
+      "object_id": 1199,
+      "generation": 0,
+      "page": 26,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 89",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p026-fig-003",
+      "object_id": 1200,
+      "generation": 0,
+      "page": 26,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 90",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p026-fig-004",
+      "object_id": 1201,
+      "generation": 0,
+      "page": 26,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 91",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p026-fig-005",
+      "object_id": 1202,
+      "generation": 0,
+      "page": 26,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 92",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p026-fig-006",
+      "object_id": 1203,
+      "generation": 0,
+      "page": 26,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 93",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p026-fig-007",
+      "object_id": 1204,
+      "generation": 0,
+      "page": 26,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 94",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 6,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        6
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p026-fig-008",
+      "object_id": 1205,
+      "generation": 0,
+      "page": 26,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 95",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 7,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        7
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p026-fig-009",
+      "object_id": 1206,
+      "generation": 0,
+      "page": 26,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 96",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 8,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        8
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p026-fig-010",
+      "object_id": 1207,
+      "generation": 0,
+      "page": 26,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 97",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 9,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        9
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p026-fig-011",
+      "object_id": 1208,
+      "generation": 0,
+      "page": 26,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 98",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 10,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        10
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p027-fig-001",
+      "object_id": 1241,
+      "generation": 0,
+      "page": 27,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 99",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            393.36,
+            615.36
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p027-fig-002",
+      "object_id": 1242,
+      "generation": 0,
+      "page": 27,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 100",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p027-fig-003",
+      "object_id": 1243,
+      "generation": 0,
+      "page": 27,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 101",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p027-fig-004",
+      "object_id": 1244,
+      "generation": 0,
+      "page": 27,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 102",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p027-fig-005",
+      "object_id": 1245,
+      "generation": 0,
+      "page": 27,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 103",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p027-fig-006",
+      "object_id": 1246,
+      "generation": 0,
+      "page": 27,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 104",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p027-fig-007",
+      "object_id": 1247,
+      "generation": 0,
+      "page": 27,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 105",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 6,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        6
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p027-fig-008",
+      "object_id": 1248,
+      "generation": 0,
+      "page": 27,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 106",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 7,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        7
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p027-fig-009",
+      "object_id": 1249,
+      "generation": 0,
+      "page": 27,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 107",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 8,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        8
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p028-fig-001",
+      "object_id": 1273,
+      "generation": 0,
+      "page": 28,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 108",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            781.92,
+            819.1201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p029-fig-001",
+      "object_id": 1274,
+      "generation": 0,
+      "page": 29,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 109",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            205.2,
+            287.2801
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p030-fig-001",
+      "object_id": 1277,
+      "generation": 0,
+      "page": 30,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 110",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            494.88,
+            625.92
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p031-fig-001",
+      "object_id": 1278,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 111",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            389.04,
+            603.6
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p031-fig-002",
+      "object_id": 1279,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 112",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-003",
+      "object_id": 1280,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 113",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-004",
+      "object_id": 1281,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 114",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-005",
+      "object_id": 1282,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 115",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-006",
+      "object_id": 1283,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 116",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-007",
+      "object_id": 1284,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 117",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 6,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        6
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-008",
+      "object_id": 1285,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 118",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 7,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        7
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-009",
+      "object_id": 1286,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 119",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 8,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        8
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-010",
+      "object_id": 1287,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 120",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 9,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        9
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-011",
+      "object_id": 1288,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 121",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 10,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        10
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-012",
+      "object_id": 1289,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 122",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 11,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        11
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-013",
+      "object_id": 1290,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 123",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 12,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        12
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-014",
+      "object_id": 1291,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 124",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 13,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        13
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-015",
+      "object_id": 1292,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 125",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 14,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        14
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p031-fig-016",
+      "object_id": 1293,
+      "generation": 0,
+      "page": 31,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 126",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 15,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        15
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p032-fig-001",
+      "object_id": 1322,
+      "generation": 0,
+      "page": 32,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 127",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            401.2801,
+            613.92
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p032-fig-002",
+      "object_id": 1323,
+      "generation": 0,
+      "page": 32,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 128",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p032-fig-003",
+      "object_id": 1324,
+      "generation": 0,
+      "page": 32,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 129",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p032-fig-004",
+      "object_id": 1325,
+      "generation": 0,
+      "page": 32,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 130",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p032-fig-005",
+      "object_id": 1326,
+      "generation": 0,
+      "page": 32,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 131",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p032-fig-006",
+      "object_id": 1327,
+      "generation": 0,
+      "page": 32,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 132",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p033-fig-001",
+      "object_id": 1350,
+      "generation": 0,
+      "page": 33,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 133",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            383.5201,
+            618.72
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p033-fig-002",
+      "object_id": 1351,
+      "generation": 0,
+      "page": 33,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 134",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p033-fig-003",
+      "object_id": 1352,
+      "generation": 0,
+      "page": 33,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 135",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p034-fig-001",
+      "object_id": 1372,
+      "generation": 0,
+      "page": 34,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 136",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            401.5201,
+            615.1201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p034-fig-002",
+      "object_id": 1373,
+      "generation": 0,
+      "page": 34,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 137",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p034-fig-003",
+      "object_id": 1374,
+      "generation": 0,
+      "page": 34,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 138",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p035-fig-001",
+      "object_id": 1396,
+      "generation": 0,
+      "page": 35,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 139",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            395.04,
+            616.08
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p035-fig-002",
+      "object_id": 1397,
+      "generation": 0,
+      "page": 35,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 140",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p035-fig-003",
+      "object_id": 1398,
+      "generation": 0,
+      "page": 35,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 141",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p035-fig-004",
+      "object_id": 1399,
+      "generation": 0,
+      "page": 35,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 142",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p035-fig-005",
+      "object_id": 1400,
+      "generation": 0,
+      "page": 35,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 143",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p035-fig-006",
+      "object_id": 1401,
+      "generation": 0,
+      "page": 35,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 144",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p035-fig-007",
+      "object_id": 1402,
+      "generation": 0,
+      "page": 35,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 145",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 6,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        6
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p035-fig-008",
+      "object_id": 1403,
+      "generation": 0,
+      "page": 35,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 146",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 7,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        7
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p036-fig-001",
+      "object_id": 1425,
+      "generation": 0,
+      "page": 36,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 147",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            382.5601,
+            608.4
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p037-fig-001",
+      "object_id": 1447,
+      "generation": 0,
+      "page": 37,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 148",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            387.8401,
+            613.92
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p037-fig-002",
+      "object_id": 1448,
+      "generation": 0,
+      "page": 37,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 149",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p037-fig-003",
+      "object_id": 1449,
+      "generation": 0,
+      "page": 37,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 150",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p037-fig-004",
+      "object_id": 1450,
+      "generation": 0,
+      "page": 37,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 151",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p038-fig-001",
+      "object_id": 1482,
+      "generation": 0,
+      "page": 38,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 152",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            390.48,
+            617.52
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p038-fig-002",
+      "object_id": 1483,
+      "generation": 0,
+      "page": 38,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 153",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p038-fig-003",
+      "object_id": 1484,
+      "generation": 0,
+      "page": 38,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 154",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p038-fig-004",
+      "object_id": 1485,
+      "generation": 0,
+      "page": 38,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 155",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p038-fig-005",
+      "object_id": 1486,
+      "generation": 0,
+      "page": 38,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 156",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p038-fig-006",
+      "object_id": 1487,
+      "generation": 0,
+      "page": 38,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 157",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p038-fig-007",
+      "object_id": 1488,
+      "generation": 0,
+      "page": 38,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 158",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 6,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        6
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p038-fig-008",
+      "object_id": 1489,
+      "generation": 0,
+      "page": 38,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 159",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 7,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        7
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p038-fig-009",
+      "object_id": 1490,
+      "generation": 0,
+      "page": 38,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 160",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 8,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        8
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p039-fig-001",
+      "object_id": 1510,
+      "generation": 0,
+      "page": 39,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 161",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            386.8801,
+            609.1201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p039-fig-002",
+      "object_id": 1511,
+      "generation": 0,
+      "page": 39,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 162",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p039-fig-003",
+      "object_id": 1512,
+      "generation": 0,
+      "page": 39,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 163",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p039-fig-004",
+      "object_id": 1513,
+      "generation": 0,
+      "page": 39,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 164",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p039-fig-005",
+      "object_id": 1514,
+      "generation": 0,
+      "page": 39,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 165",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p039-fig-006",
+      "object_id": 1515,
+      "generation": 0,
+      "page": 39,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 166",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p040-fig-001",
+      "object_id": 1552,
+      "generation": 0,
+      "page": 40,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 167",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            380.1601,
+            615.84
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p040-fig-002",
+      "object_id": 1553,
+      "generation": 0,
+      "page": 40,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 168",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p041-fig-001",
+      "object_id": 1575,
+      "generation": 0,
+      "page": 41,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 169",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            392.4001,
+            621.84
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p041-fig-002",
+      "object_id": 1576,
+      "generation": 0,
+      "page": 41,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 170",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p042-fig-001",
+      "object_id": 1601,
+      "generation": 0,
+      "page": 42,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 171",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            383.04,
+            611.28
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p042-fig-002",
+      "object_id": 1602,
+      "generation": 0,
+      "page": 42,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 172",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p043-fig-001",
+      "object_id": 1623,
+      "generation": 0,
+      "page": 43,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 173",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            384.0,
+            615.1201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p043-fig-002",
+      "object_id": 1624,
+      "generation": 0,
+      "page": 43,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 174",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p044-fig-001",
+      "object_id": 1639,
+      "generation": 0,
+      "page": 44,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 175",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            402.0,
+            628.08
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p044-fig-002",
+      "object_id": 1640,
+      "generation": 0,
+      "page": 44,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 176",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p045-fig-001",
+      "object_id": 1658,
+      "generation": 0,
+      "page": 45,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 177",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            279.8401,
+            378.0
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p046-fig-001",
+      "object_id": 1661,
+      "generation": 0,
+      "page": 46,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 178",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            502.32,
+            652.3201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p047-fig-001",
+      "object_id": 1662,
+      "generation": 0,
+      "page": 47,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 179",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            396.48,
+            613.4401
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p047-fig-002",
+      "object_id": 1663,
+      "generation": 0,
+      "page": 47,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 180",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p047-fig-003",
+      "object_id": 1664,
+      "generation": 0,
+      "page": 47,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 181",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p047-fig-004",
+      "object_id": 1665,
+      "generation": 0,
+      "page": 47,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 182",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p047-fig-005",
+      "object_id": 1666,
+      "generation": 0,
+      "page": 47,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 183",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p047-fig-006",
+      "object_id": 1667,
+      "generation": 0,
+      "page": 47,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 184",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p047-fig-007",
+      "object_id": 1668,
+      "generation": 0,
+      "page": 47,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 185",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 6,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        6
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p048-fig-001",
+      "object_id": 1698,
+      "generation": 0,
+      "page": 48,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 186",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            422.1601,
+            617.04
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p048-fig-002",
+      "object_id": 1699,
+      "generation": 0,
+      "page": 48,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 187",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p049-fig-001",
+      "object_id": 1729,
+      "generation": 0,
+      "page": 49,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 188",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            390.9601,
+            612.72
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p050-fig-001",
+      "object_id": 1755,
+      "generation": 0,
+      "page": 50,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 189",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            391.6801,
+            613.6801
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p050-fig-002",
+      "object_id": 1756,
+      "generation": 0,
+      "page": 50,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 190",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p051-fig-001",
+      "object_id": 1775,
+      "generation": 0,
+      "page": 51,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 191",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            390.48,
+            611.7601
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p051-fig-002",
+      "object_id": 1776,
+      "generation": 0,
+      "page": 51,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 192",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p051-fig-003",
+      "object_id": 1777,
+      "generation": 0,
+      "page": 51,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 193",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p051-fig-004",
+      "object_id": 1778,
+      "generation": 0,
+      "page": 51,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 194",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p051-fig-005",
+      "object_id": 1779,
+      "generation": 0,
+      "page": 51,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 195",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p051-fig-006",
+      "object_id": 1780,
+      "generation": 0,
+      "page": 51,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 196",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p052-fig-001",
+      "object_id": 1837,
+      "generation": 0,
+      "page": 52,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 197",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            396.0,
+            619.2001
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p053-fig-001",
+      "object_id": 1862,
+      "generation": 0,
+      "page": 53,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 198",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            406.08,
+            632.4
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p054-fig-001",
+      "object_id": 1883,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 199",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            404.1601,
+            625.6801
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p054-fig-002",
+      "object_id": 1884,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 200",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-003",
+      "object_id": 1885,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 201",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-004",
+      "object_id": 1886,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 202",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-005",
+      "object_id": 1887,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 203",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-006",
+      "object_id": 1888,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 204",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-007",
+      "object_id": 1889,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 205",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 6,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        6
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-008",
+      "object_id": 1890,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 206",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 7,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        7
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-009",
+      "object_id": 1891,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 207",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 8,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        8
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-010",
+      "object_id": 1892,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 208",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 9,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        9
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-011",
+      "object_id": 1893,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 209",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 10,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        10
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-012",
+      "object_id": 1894,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 210",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 11,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        11
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-013",
+      "object_id": 1895,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 211",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 12,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        12
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-014",
+      "object_id": 1896,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 212",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 13,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        13
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p054-fig-015",
+      "object_id": 1897,
+      "generation": 0,
+      "page": 54,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 213",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 14,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        14
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p055-fig-001",
+      "object_id": 1915,
+      "generation": 0,
+      "page": 55,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 214",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            401.2801,
+            614.16
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p055-fig-002",
+      "object_id": 1916,
+      "generation": 0,
+      "page": 55,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 215",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p055-fig-003",
+      "object_id": 1917,
+      "generation": 0,
+      "page": 55,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 216",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p055-fig-004",
+      "object_id": 1918,
+      "generation": 0,
+      "page": 55,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 217",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p055-fig-005",
+      "object_id": 1919,
+      "generation": 0,
+      "page": 55,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 218",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p056-fig-001",
+      "object_id": 1936,
+      "generation": 0,
+      "page": 56,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 219",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            408.2401,
+            624.48
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p056-fig-002",
+      "object_id": 1937,
+      "generation": 0,
+      "page": 56,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 220",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p056-fig-003",
+      "object_id": 1938,
+      "generation": 0,
+      "page": 56,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 221",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p057-fig-001",
+      "object_id": 1963,
+      "generation": 0,
+      "page": 57,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 222",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            384.0,
+            617.52
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p058-fig-001",
+      "object_id": 1992,
+      "generation": 0,
+      "page": 58,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 223",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            397.2,
+            619.4401
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p058-fig-002",
+      "object_id": 1993,
+      "generation": 0,
+      "page": 58,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 224",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p058-fig-003",
+      "object_id": 1994,
+      "generation": 0,
+      "page": 58,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 225",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p059-fig-001",
+      "object_id": 2021,
+      "generation": 0,
+      "page": 59,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 226",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            389.04,
+            615.6
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p059-fig-002",
+      "object_id": 2022,
+      "generation": 0,
+      "page": 59,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 227",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p059-fig-003",
+      "object_id": 2023,
+      "generation": 0,
+      "page": 59,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 228",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p060-fig-001",
+      "object_id": 2058,
+      "generation": 0,
+      "page": 60,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 229",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            417.36,
+            627.1201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p060-fig-002",
+      "object_id": 2059,
+      "generation": 0,
+      "page": 60,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 230",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p060-fig-003",
+      "object_id": 2060,
+      "generation": 0,
+      "page": 60,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 231",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p060-fig-004",
+      "object_id": 2061,
+      "generation": 0,
+      "page": 60,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 232",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p060-fig-005",
+      "object_id": 2062,
+      "generation": 0,
+      "page": 60,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 233",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p061-fig-001",
+      "object_id": 2085,
+      "generation": 0,
+      "page": 61,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 234",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            387.6001,
+            616.3201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p061-fig-002",
+      "object_id": 2086,
+      "generation": 0,
+      "page": 61,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 235",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p061-fig-003",
+      "object_id": 2087,
+      "generation": 0,
+      "page": 61,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 236",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p061-fig-004",
+      "object_id": 2088,
+      "generation": 0,
+      "page": 61,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 237",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p061-fig-005",
+      "object_id": 2089,
+      "generation": 0,
+      "page": 61,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 238",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p062-fig-001",
+      "object_id": 2117,
+      "generation": 0,
+      "page": 62,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 239",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            468.48,
+            602.8801
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p063-fig-001",
+      "object_id": 2118,
+      "generation": 0,
+      "page": 63,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 240",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            222.48,
+            292.5601
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p064-fig-001",
+      "object_id": 2121,
+      "generation": 0,
+      "page": 64,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 241",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            602.6401,
+            672.2401
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p065-fig-001",
+      "object_id": 2122,
+      "generation": 0,
+      "page": 65,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 242",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            398.64,
+            621.36
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p065-fig-002",
+      "object_id": 2123,
+      "generation": 0,
+      "page": 65,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 243",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p066-fig-001",
+      "object_id": 2148,
+      "generation": 0,
+      "page": 66,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 244",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            395.5201,
+            612.96
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p066-fig-002",
+      "object_id": 2149,
+      "generation": 0,
+      "page": 66,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 245",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p067-fig-001",
+      "object_id": 2175,
+      "generation": 0,
+      "page": 67,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 246",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            393.1201,
+            615.6
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p067-fig-002",
+      "object_id": 2176,
+      "generation": 0,
+      "page": 67,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 247",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p067-fig-003",
+      "object_id": 2177,
+      "generation": 0,
+      "page": 67,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 248",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p067-fig-004",
+      "object_id": 2178,
+      "generation": 0,
+      "page": 67,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 249",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p067-fig-005",
+      "object_id": 2179,
+      "generation": 0,
+      "page": 67,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 250",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p067-fig-006",
+      "object_id": 2180,
+      "generation": 0,
+      "page": 67,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 251",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p068-fig-001",
+      "object_id": 2216,
+      "generation": 0,
+      "page": 68,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 252",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            399.6001,
+            610.3201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p068-fig-002",
+      "object_id": 2217,
+      "generation": 0,
+      "page": 68,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 253",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p068-fig-003",
+      "object_id": 2218,
+      "generation": 0,
+      "page": 68,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 254",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p068-fig-004",
+      "object_id": 2219,
+      "generation": 0,
+      "page": 68,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 255",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p068-fig-005",
+      "object_id": 2220,
+      "generation": 0,
+      "page": 68,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 256",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p069-fig-001",
+      "object_id": 2248,
+      "generation": 0,
+      "page": 69,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 257",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            396.48,
+            615.1201
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p069-fig-002",
+      "object_id": 2249,
+      "generation": 0,
+      "page": 69,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 258",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 1,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p069-fig-003",
+      "object_id": 2250,
+      "generation": 0,
+      "page": 69,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 259",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 2,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p069-fig-004",
+      "object_id": 2251,
+      "generation": 0,
+      "page": 69,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 260",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 3,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        3
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p069-fig-005",
+      "object_id": 2252,
+      "generation": 0,
+      "page": 69,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 261",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 4,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        4
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p069-fig-006",
+      "object_id": 2253,
+      "generation": 0,
+      "page": 69,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 262",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 5,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        5
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p070-fig-001",
+      "object_id": 2306,
+      "generation": 0,
+      "page": 70,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 263",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            338.64,
+            445.6801
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    },
+    {
+      "node_id": "p071-fig-001",
+      "object_id": 2308,
+      "generation": 0,
+      "page": 71,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document"
+      ],
+      "alt": "image 264",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            316.8,
+            416.64
+          ],
+          "source_kind": "page",
+          "source_id": null,
+          "xobject": "/Im0"
+        }
+      ],
+      "geometry_status": "placed"
+    }
+  ]
+}

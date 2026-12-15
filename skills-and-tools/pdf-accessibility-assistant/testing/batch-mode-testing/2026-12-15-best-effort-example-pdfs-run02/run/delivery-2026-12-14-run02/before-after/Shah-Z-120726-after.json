@@ -1,0 +1,296 @@
+{
+  "file": "batch-runs/delivery-2026-12-14-run02/items/Shah-Z-120726/improved.pdf",
+  "pages": 15,
+  "title": "The Integration of Vertical \u201cCompound\u201d Concept and Modern Campus Architectural Design Based on Data Calculation and Analysis--Taking Beijing Jiaotong University Xiongan Campus An Assessment Center as an Example",
+  "producer": null,
+  "creator": null,
+  "lang": "en-US",
+  "marked": true,
+  "has_structtree": true,
+  "structure_meaningful": true,
+  "structure_tag_counts": {
+    "/Document": 1,
+    "/Figure": 5,
+    "/P": 499,
+    "/H1": 2,
+    "/L": 40,
+    "/LI": 80,
+    "/Lbl": 80,
+    "/LBody": 80,
+    "/Art": 8,
+    "/Table": 6,
+    "/TR": 60,
+    "/TH": 22,
+    "/TD": 235,
+    "/Caption": 3,
+    "/H2": 2,
+    "/H3": 1
+  },
+  "structure_top_elements": [
+    {
+      "tag": "/Document",
+      "alt": null,
+      "page": null
+    },
+    {
+      "tag": "/Figure",
+      "alt": "International Journal for Housing Science and Its Applications logo.",
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/H1",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/L",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/L",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/L",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/L",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/L",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/L",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Art",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Figure",
+      "alt": "Figure 1: The structural system of the Safety Assessment center III. Evaluation of the design of the An Assessment Center on the Xiongan Campus of NJTU With the continuous improvement of social and economic level, people's quality of life is also getting higher and higher, and in the process of carrying out campus planning and design of colleges and universities, it is also necessary to promote the construction of a harmonious campus, to create a more comfortable learning environment for teachers and students. In this process, through the implementation of the green building concept, can strengthen environmental protection at the same time, realize the effective allocation of resources, play the effect of energy saving, for the development of teaching work to lay a good foundation.",
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Table",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Table",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/L",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/L",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/L",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/Art",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    },
+    {
+      "tag": "/P",
+      "alt": null,
+      "page": "'/Page'}"
+    }
+  ],
+  "has_acroform": false,
+  "encrypted": false,
+  "outline_entries": 0,
+  "pages_text": [
+    {
+      "page": 1,
+      "extractable_chars": 4722
+    },
+    {
+      "page": 2,
+      "extractable_chars": 5534
+    },
+    {
+      "page": 3,
+      "extractable_chars": 5997
+    },
+    {
+      "page": 4,
+      "extractable_chars": 1912
+    },
+    {
+      "page": 5,
+      "extractable_chars": 3603
+    },
+    {
+      "page": 6,
+      "extractable_chars": 3691
+    },
+    {
+      "page": 7,
+      "extractable_chars": 3261
+    },
+    {
+      "page": 8,
+      "extractable_chars": 4435
+    },
+    {
+      "page": 9,
+      "extractable_chars": 4186
+    },
+    {
+      "page": 10,
+      "extractable_chars": 2775
+    },
+    {
+      "page": 11,
+      "extractable_chars": 5132
+    },
+    {
+      "page": 12,
+      "extractable_chars": 4140
+    },
+    {
+      "page": 13,
+      "extractable_chars": 3462
+    },
+    {
+      "page": 14,
+      "extractable_chars": 5486
+    },
+    {
+      "page": 15,
+      "extractable_chars": 3375
+    }
+  ]
+}

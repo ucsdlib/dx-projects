@@ -1,0 +1,35 @@
+{
+  "policy": "best-effort",
+  "source": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239266096/working-tier1.pdf",
+  "output": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239266096/improved.pdf",
+  "applied": [
+    {
+      "id": "figure-p003-001",
+      "kind": "figure_alt",
+      "node_id": "p003-fig-001",
+      "page": 3,
+      "new_alt": "Stippled black-and-white cover illustration of interconnected biomolecular structures.",
+      "proposal_class": "grounded_supplement",
+      "confidence": 0.96,
+      "grounding": "direct visual inspection of the cover illustration on page 3",
+      "old_value": "Visual description unavailable.",
+      "new_value": "Stippled black-and-white cover illustration of interconnected biomolecular structures.",
+      "target": "p003-fig-001",
+      "source_object_id": null,
+      "writer_object_id": 154,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 0,
+          "stream_id": null
+        }
+      ]
+    }
+  ],
+  "rejected": [],
+  "verification": {
+    "page_text_unchanged": true,
+    "page_count": 12,
+    "structure_tree_present": true
+  }
+}

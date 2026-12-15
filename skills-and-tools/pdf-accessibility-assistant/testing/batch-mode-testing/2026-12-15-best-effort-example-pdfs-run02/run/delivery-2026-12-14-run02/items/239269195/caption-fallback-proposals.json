@@ -1,0 +1,17 @@
+{
+  "proposals": [
+    {
+      "id": "fallback-p001-fig-001",
+      "kind": "figure_alt",
+      "node_id": "p001-fig-001",
+      "object_id": 75,
+      "page": 1,
+      "new_alt": "Visual description unavailable.",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "no grounding available",
+      "fallback": true,
+      "fallback_reason": "no printed caption or reliable grounding on this page"
+    }
+  ]
+}

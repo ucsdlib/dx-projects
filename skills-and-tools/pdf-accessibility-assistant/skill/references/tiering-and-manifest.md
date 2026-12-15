@@ -49,6 +49,8 @@ Three write classes, codified from the Phase C remediation runs (C1, C4, C5) to 
 
 If a proposed write does not meet every Class B precondition, it is Class C. Do not widen Class B mid-run to accommodate a convenient write; surface it as a handoff item instead.
 
+In governed batch mode, the same Class A/B boundary applies. A named policy may allow selected Tier 1 or Tier 2 writes, but every batch-applied Tier 2 value remains "assistant-applied under policy" and "needs review." The policy cannot convert Class C work into a batch write. See [batch-mode.md](batch-mode.md).
+
 ## Review Manifest Template
 
 ```markdown

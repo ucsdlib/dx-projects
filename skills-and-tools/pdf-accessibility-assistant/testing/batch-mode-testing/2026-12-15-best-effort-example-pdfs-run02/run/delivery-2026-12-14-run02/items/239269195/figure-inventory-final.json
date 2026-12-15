@@ -1,0 +1,116 @@
+{
+  "file": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239269195/improved.pdf",
+  "pages": 1,
+  "figure_count": 4,
+  "placement_count": 0,
+  "unresolved_geometry_count": 4,
+  "caption_candidates": [],
+  "layout_images": [],
+  "layout_text": [],
+  "figures": [
+    {
+      "node_id": null,
+      "object_id": 82,
+      "generation": 0,
+      "page": null,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Article"
+      ],
+      "alt": "Nature Reviews Disease Primers logo.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 0,
+          "stream_id": 83
+        }
+      ],
+      "mcids": [
+        0
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": null,
+      "object_id": 102,
+      "generation": 0,
+      "page": null,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Article"
+      ],
+      "alt": "Decorative dotted background pattern.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 1,
+          "stream_id": 83
+        }
+      ],
+      "mcids": [
+        1
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": null,
+      "object_id": 103,
+      "generation": 0,
+      "page": null,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Article"
+      ],
+      "alt": "Stylized head with blue gears labeled psychotherapy, psychoeducation, neuromodulation, and pharmacological therapy.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "form",
+          "mcid": 2,
+          "stream_id": 83
+        }
+      ],
+      "mcids": [
+        2
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    },
+    {
+      "node_id": "p001-fig-001",
+      "object_id": 155,
+      "generation": 0,
+      "page": 1,
+      "role": "/Figure",
+      "parent_path": [
+        "/Document",
+        "/Article"
+      ],
+      "alt": "Diagnosis panel explaining that OCD symptoms must cause substantial distress or impairment and not be due to another medical condition or substance, with common obsession and compulsion dimensions including contamination, harm, forbidden thoughts, symmetry, hoarding, washing, checking, mental rituals, ordering, and hoarding behaviours.",
+      "actual_text": null,
+      "bbox": null,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 128,
+          "stream_id": null
+        }
+      ],
+      "mcids": [
+        128
+      ],
+      "image_placements": [],
+      "geometry_status": "unresolved"
+    }
+  ]
+}

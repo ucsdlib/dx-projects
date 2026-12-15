@@ -1,0 +1,145 @@
+{
+  "file": "/tmp/pdfa-batch-test-2026-12-14-run02/input/239302731.pdf",
+  "pages": 30,
+  "figure_count": 0,
+  "placement_count": 111,
+  "unresolved_geometry_count": 0,
+  "caption_candidates": [
+    {
+      "page": 1,
+      "type": "caption",
+      "bbox": null,
+      "content": "Fig. 1b). By comparing the identified histone Kpy sites with previously Received: 29 April 2025 Accepted: 4 June 2026 Published online: 3 July 2026 Check for updates 1Key Laboratory of Glyco-drug Research of Zhejiang Province, School of Pharmaceutical Science and Technology, Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences, Hangzhou, China. 2State Key Laboratory of Chemical Biology, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China. 3Department of Pharmacy, Huashan Hospital, Fudan University, Shanghai, China. 4Shandong Laboratory of Yantai Drug Discovery, Bohai Rim Advanced Research Institute for Drug Discovery, Yantai, China. 5These authors contributed equally: Xiaohan Song, Panpan Peng.  e-mail: hhuang@simm.ac.cn",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 2,
+      "type": "caption",
+      "bbox": null,
+      "content": "Fig. 1 | Comprehensive characterization of histone Kpy. a, An illustration of lysine pyruvylation. b, Extracted ion chromatograms from HPLC–MS/MS analysis of a Kpy-containing histone peptide (H3K23py) isolated from MCF-7 cells (in vivo), its synthetic counterpart and co-elution of their equimolar mixture. c, MS/MS spectra of the histone Kpy peptide derived from MCF-7 cells (in vivo), the synthetic counterpart and their mixture. Fragment ions are designated as b-ions (N-terminal fragments) and y-ions (C-terminal fragments) according to standard peptide fragmentation nomenclature. Data represent two independent experiments. d, Identified Kpy sites mapped across core histones isolated from HEK293T and MCF-7 cells. e, Specificity validation of the generated pan-specific anti-Kpy antibody via dot blot immunoassay. Each peptide in the library is a 13-mer with the form XXXXXXKXXXXXX, in which position 7 bears either an unmodified lysine or a lysine carrying the acylation as indicated, while positions 1–6 and 8–13 are each occupied by any 1 of the 20 natural amino acids. K, lysine; Ksucc, lysine succinylation; Kmal, lysine malonylation; Kcr, crotonylation, Kpr, propionylation; Kbu, butyrylation; Khib, 2-hydroxyisobutyrylation; Kla, lactylation. f, An evolutionary conservation analysis of Kpy in Escherichia coli, Saccharomyces cerevisiae, RAW 264.7, HEK293T, MCF-7 and HepG2 cells. g–i, Histone Kpy, Kla and intracellular pyruvate levels were measured in HEK293T cells cultured in media supplemented with varying concentrations of sodium pyruvate (g), glucose (h) and 2-DG (i) for 24 h. n = 3 biological replicates for all panels. j, An immunoblot analysis of histone Kpy and Kla with intracellular pyruvate quantification in HEK293T cells subjected to hypoxia conditions (1% O2, 24 h). HIF-1α accumulation serves as molecular validation of hypoxic response induction, n = 3 biological replicates. For g–j, statistical differences were calculated using a one-way ANOVA with Dunnett’s multiple comparisons test; results represent the mean ± s.d. n.s., not significant. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 3,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 3a–c). It is well established that SIRT1–3 are the main enzymes involved in the removal of short chain acylation16. Therefore, Flag-tagged SIRT1–3 proteins were incubated with histones in vitro and each dem- onstrated the ability to decrease the core histone Kpy signals (Fig. 2d). We proceeded to construct a doxycycline (DOX)-inducible knockdown system in HEK293T cells to deplete SIRT1–3, respectively. The results showed that knockdown of SIRT1 or SIRT3 increased global Kpy signals (Fig. 2e–h). Comparable outcomes were observed in HEK293T cells with stable knockdown of SIRT1 and SIRT3 (Extended Data Fig. 3d–f), which were established using lentiviral delivery of short hairpin RNA (shRNA). To further confirm the depyruvylase activity of SIRT1–3, we intro- duced haemagglutinin (HA)-tagged SIRT1–3 into HEK293T and HepG2 cells. The result showed that SIRT3 overexpression markedly reduced core histone Kpy levels (Fig. 2i–l and Extended Data Fig. 3g–i). Molecu- lar docking17,18 revealed that the H3K23py residue achieved optimal positioning within SIRT3’s catalytic pocket, yielding favourable binding",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 3,
+      "type": "caption",
+      "bbox": null,
+      "content": "Fig. 2 | SIRT3 removes histone Kpy both in vitro and in cells. a, A schematic representation of the enzymatic regulatory paradigm governing histone modifications via ‘writer’ and ‘eraser’ activities. b,c, Global Kpy and histone Kac levels were measured in HEK293T cells following treatment with HDAC inhibitors NAM (b) and NaBu (c) for 24 h. d, An in vitro enzymatic assay demonstrating substrate specificity via immunoblot analysis of histone Kpy and Kac levels after co-incubation with recombinant SIRT1, SIRT2 or SIRT3 proteins for 1 h. e–g, Conditional knockdown of SIRT1 (e), SIRT2 (f) and SIRT3 (g) was achieved via DOX-inducible shRNA expression in HEK293T cells. Levels of Kpy, Kac and Kla were analysed by immunoblotting with the indicated antibodies. Whole-cell extracts were probed for the presence of SIRT1–3 and β-actin by western blot. h, The quantification of western blot signals for histone Kpy levels from biological replicates shown in e (P = 0.0044), f (P = 0.0093) and g (P = 0.0061). n.s., not significant. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001; two-tailed unpaired Student’s t-test. n = 5 biological replicates. Data are presented as mean ± s.d. i–k, HA-tagged SIRT1(i), SIRT2 (j) and SIRT3 (k) were transfected into HEK293T cells for 48 h. Levels of Kpy, Kac and Kla were analysed by immunoblotting with the indicated antibodies. Whole-cell extracts were probed for the presence of HA-SIRT1–3 and β-actin by western blot. l, The quantification of western blot signals for histone Kpy levels from biological replicates shown in i (P = 0.7392), j (P = 0.6110) and k (P = 0.0014). n.s., not significant. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001; two-tailed unpaired Student’s t-test. n = 5 biological replicates for all panels except j (n = 4). Data are presented as mean ± s.d. m, The predicted binding mode of the H3K23py peptide (QLATKpyAA, shown in light yellow) with SIRT3 (PDB: 6ISO, shown in green). n, Representative enzymatic kinetic analysis and parameters of SIRT3 towards Kac (n = 3 independent experiments) and Kpy (n = 6 independent experiments). Data are presented as mean ± s.d.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 5,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 6e), implying that these genes may be co-controlled by Kpy and Kla. To further dissect the individual contribution of Kpy from that of Kla, we performed RNA-seq and CUT&Tag analysis on 293T cells treated with oxamate, which increased global Kpy levels while reducing Kla (Extended Data Fig. 2g and Supplementary Tables 3 and 4). Under this condition, FGFR4 and EGR1 expression did not change significantly, reflecting the combinatorial regulation of these loci. To identify genes predominantly regulated by Kpy, we selected four genes (LGALS8, ARMCX4, RSPH4A and SHISA4) that exhibited substantial Kpy enrich- ment but decreased Kla enrichment towards oxamate treatment at their promoter regions for further validation (Extended Data Fig. 6f). RT– qPCR confirmed their transcriptional upregulation following oxamate treatment, and CUT&Tag–qPCR assays demonstrated Kpy enrichment at their promoter, while Kla and Kac signals were unchanged or reduced (Fig. 4f,g). Luciferase reporter assays further showed that oxamate treatment significantly enhanced luciferase activity driven by each of the four promoters (Fig. 4h), supporting a functional role for Kpy in driving their expression. These findings suggest that Kpy possesses transcription-regulatory functions distinct from those of Kla and Kac under specific conditions, playing a leading role in the transcriptional regulation of these particular genes. Collectively, these analyses establish histone Kpy as a metaboli- cally responsive epigenetic regulator, with its promoter-localized enrichment positively modulating transcriptional activity across multi- ple critical signalling pathways. The coordinated reduction of both Kpy marks and gene expression under glycolytic inhibition underscores the functional interplay between cellular metabolism and chromatin-based gene regulation. We further demonstrate that Kpy abundance is sensitive to glycolytic activity and mitochondrial pyruvate utilization, as shown by its responsiveness to 2-DG, rotenone and DCA treatment. This direct coupling between central carbon metabolism and chromatin",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 5,
+      "type": "caption",
+      "bbox": null,
+      "content": "Fig. 3 | Identification of HAT1 and p300 as Kpy ‘writers’. a, The screening strategy employed for the identification of enzymatic catalysts responsible for Kpy deposition. b,c, The conditional knockdown of p300 (b) and HAT1 (c) was achieved via DOX-inducible shRNA expression in HEK293T cells. Levels of Kpy, Kac and Kla were analysed by immunoblotting with the indicated antibodies. Whole-cell extracts were probed for the presence of HAT1, p300 and β-actin by western blot. d, The validation of HAT1-dependent Kpy deposition in an alternative cell-line model. HAT1 expression was attenuated in HCT116 colorectal carcinoma cells via DOX-inducible shRNA, followed by immunoblot analysis of Kpy, Kac and Kla status. e, The quantification of western blot signals for histone Kpy levels from the biological replicates shown in b (P = 0.0084), c (P = 0.0005) and d (P = 0.0010). *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001; two-tailed unpaired Student’s t-test. n = 5 biological replicates for all panels except b (n = 6). Data are presented as mean ± s.d. f,g, Flag-tagged p300 (f) and HAT1 (g) were transfected into HEK293T cells for 48 h, respectively. Levels of Kpy, Kac and Kla were analysed by immunoblotting with the indicated antibodies. Whole-cell extracts were probed for the presence of Flag-tag and β-actin by western blot. h, Flag-tagged HAT1 was transfected into HepG2 cells for 48 h. Levels of Kpy, Kac and Kla were analysed by immunoblotting. i, The quantification of western blot signals for histone Kpy levels from the biological replicates shown in f (P = 0.0005), g (P = 0.0194) and h (P = 0.0015). *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001; two-tailed unpaired Student’s t-test. n = 5 biological replicates. Data are presented as mean ± s.d. j, The predicted binding mode of pyruvyl-CoA (showed in cyan) with HAT1 (PDB: 2P0W; the protein is shown in white and the key residues are shown in light yellow).k,l, Representative enzymatic kinetic analyses and parameters of HAT1 (i) and p300 (j) towards Kac and Kpy (n = 3 independent experiments). Data are presented as mean ± s.d.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 7,
+      "type": "caption",
+      "bbox": null,
+      "content": "Fig. 4 | Genome-wide profiling and functional characterization of histone Kpy in HEK293T cells. a, The chromosomal distribution of histone Kpy peaks identified by CUT&Tag analysis, demonstrating promoter-proximal enrichment (±3 kb from TSSs). b, A transcriptional correlation analysis. Expressed genes were stratified into tertiles on the basis of RNA-seq expression levels (high/ medium/low), revealing progressive enrichment of Kpy CUT&Tag signal intensity (normalized reads per million, RPM) across TSS-proximal regions proportional to transcriptional activity. c, A reactome pathway analysis of potential Kpy- regulated genes. Candidate genes selected for experimental validation within each identified signalling pathway are annotated. d, RT–PCR validation of target gene expression in 2-DG-treated versus control HEK293T cells. n = 3 biological replicates. e, CUT&Tag–qPCR analysis quantitatively verifying the differential enrichment of Kpy, Kac and Kla at candidate gene promoters in 2-DG-treated versus control HEK293T cells. n = 3 technical replicates. f, RT–qPCR validation of target gene expression in oxamate-treated versus control HEK293T cells. n = 3 biological replicates. g, CUT&Tag–qPCR analysis quantitatively verifying the differential enrichment of Kpy, Kac and Kla at candidate gene promoters in oxamate-treated versus control HEK293T cells. n = 3 technical replicates. h, Luciferase reporter assays of LGALS8, RSPH4A, ARMCX4 and SHISA4 under oxamate treatment. n = 6 biological replicates. For d–h, statistical differences were calculated using two-tailed unpaired Student’s t-tests. Data are presented as mean ± s.d. n.s., not significant. *P < 0.05, **P < 0.01, ***P < 0.001, ****P < 0.0001.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 12,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended data is available for this paper at https://doi.org/10.1038/s42255-026-01556-2. Supplementary information The online version contains supplementary material available at https://doi.org/10.1038/s42255-026-01556-2. Correspondence and requests for materials should be addressed to He Huang. Peer review information Nature Metabolism thanks Saadi Khochbin, René Zahedi and the other, anonymous, reviewer(s) for their contribution to the peer review of this work. Primary Handling Editor: Yanina-Yasmin Pesch, in collaboration with the Nature Metabolism team. Reprints and permissions information is available at www.nature.com/reprints.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 14,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 1 | See next page for caption.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 15,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 1 | MS/MS spectra of histone Kpy peptides in MCF-7 cells. a, MS/MS spectra of the endogenous ‘heavy’ and the synthetic ‘light’ H3K23py peptide; b, Representative MS/MS spectra of histone Kpy sites, including H3K23py, H3K122py and H4K31py. c, Landscape of Kpy, Kac, and Kla on core histones; d, Direct comparison of Kpy, Kla and Kac abundance based on semi- quantitative analysis. e, MS/MS spectra of Kpy-modified peptides showing CycIm and LinIm.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 16,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 2 | See next page for caption.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 17,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 2 | Kpy is dynamically regulated by metabolic perturbations of pyruvate and glycolysis and is elevated in ESCC tumor tissues. Related to Fig. 1. a, Schematic representation of glycolytic pathway regulation and pyruvate metabolism modulation by specific pharmacological agents, illustrating intervention points that affect pyruvate homeostasis. b-d, Western blotting analysis of histone Kpy and Kla in response to pyruvate (b), glucose (c), 2-DG (d) with the indicated concentration in MCF-7 cells. e-j, Immunoblots depicting histone Kpy and Kla status following treatment of HEK293T and MCF-7 cells with glycolytic and mitochondrial inhibitors: Rotenone (e, f), Oxamate (g, h), DCA (i, j) for 24 h. Intracellular pyruvate levels were measured in HEK293T cells. For e, g and i, statistical differences were calculated using a one-way ANOVA with Dunnett’s multiple comparisons test; data are presented as mean ± SD. ns, not significant, *p < 0.05, **p < 0.01, ***p < 0.001, **** p < 0.0001. k, Immunoblot analysis of global Kpy and Kla levels in HEK293T cells following EGF stimulation at indicated time intervals. Enhanced phosphorylation of extracellular signal-regulated kinase (p-ERK1/2) serves as a molecular verification of downstream MAPK pathway activation in response to EGF receptor engagement. l, Kpy and Kla modifications are elevated in ESCC tumor tissues compared to adjacent tissues.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 18,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 3 | See next page for caption.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 19,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 3 | SIRT3 removes histone Kpy both in vitro and in cells. Related to Fig. 2. a, HepG2 cells were cultured with indicated doses of NAM for 24 h. Global Kpy and Kac were analyzed by immunoblots. Whole-cell extracts were probed for the presence of H3 and β-actin by Western blot. b, Time-course analysis of NaBu (1 mM) treatment on global Kpy, Kla and histone Kac levels in HepG2 cells. c, Levels of globe Kpy, Kla and histone Kac were measured in HEK293T cells after the treating with MS275 for 24 hours. d-f, SIRT1, SIRT2 and SIRT3 were stably knocked down by shRNA in HEK293T cells and Kpy, Kac and Kla were analyzed by immunoblots with indicated antibodies. Whole-cell extracts were probed for the presence of SIRT1-3 by western blot. g-i, Overexpression of HA-tagged sirtuin 1-3 in HepG2 cells and Kpy, Kla and Kac were analyzed by immunoblots with indicated antibodies. Cells were harvested 48 hours post- transfection. Whole-cell extracts were probed for the presence of HA-tag, H3 and β-actin by western blot. j, SIRT3 diminishes Kpy staining in Hela cells k-m, HEK293T cells were transfected with either HA-tagged or Flag-tagged HDAC1, HDAC2, and HDAC3 for 48 hours. The levels of Kpy, Kac, and Kla were analyzed by immunoblots using specific antibodies. Whole-cell extracts were examined for the expression of HA/Flag-tagged, H3, and β-actin by Western blot. n-p. HDAC1 (n), HDAC2 (o) and HDAC3 (p) were knocked down by the induction of exogenous doxycyclinein HEK293T cells and levels of Kpy, Kac and Kla were analyzed by immunoblotting with indicated antibodies. Whole-cell extracts were probed for the presence of HDAC1-3, H3 and β-actin by western blot.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 20,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 4 | The reduction of HAT1 and p300 leads to a decrease in global Kpy levels. Related to Fig. 3. a, MS/MS spectra of the pyruvyl-CoA derived from 293T cells (endogenous), synthetic standard, and their mixture. b-j, HAT1 (b), p300 (c), PCAF (d), GCN5 (e), Tip60 (f), MOF (g), KAT6A (h), KAT6B (i) and HBO1 (j) were stably knocked down by shRNA in HEK293T cells. The levels of Kpy, Kac and Kla were analyzed by immunoblots with indicated antibodies. Western blot analysis showed reduced protein levels of the knocked-down target genes. Total protein levels were visualized with Coomassie blue staining.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 21,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 5 | Systematic screening of candidate acetyltransferases for Kpy modification. Related to Fig. 3. a-g, HEK293T cells were transfected with Flag-tagged PCAF (a), GCN5 (b), Tip60 (c), MOF (d), KAT6A (e), KAT6B (f) and HBO1 (g) for 48 hours. The levels of Kpy and Kac were analyzed by immunoblots with indicated antibodies. Whole-cell extracts were probed for the presence of Flag, H3 and β-actin by western blot. h-i, HAT1 (h) and p300 (i) catalyzes histone Kac and Kpy. j Immunofluorescence shows co-localization of HAT1 with Kpy signals in Hela cells. k p300 co-localizes with Kpy signals in U2OS cells.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 22,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 6 | See next page for caption.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 23,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 6 | RNA-seq analysis of 2-DG-treated HEK293 cells. Related to Fig. 4. a, Principal component analysis (PCA) of RNA-seq data showing distinct segregation between control (n = 4) and 2-DG-treated (n = 4) samples. b, Reactome pathway enrichment analysis of differentially expressed genes upon 2-DG treatment (Gene Set Enrichment Analysis of 2-DG-treated vs. control HEK293T cells, FDR < 0.01). c, Representative CUT&Tag genomic track at FGFR4, EGR1, and CRABP2 loci, illustrating Kpy occupancy at transcriptionally active promoters. d, Western blot validation of FGFR4 and EGR1 protein reduction in 2-DG-treated cells. e, Immunoblotting analysis revealing the decreased levels of Kla, Kpy, and Kac upon 2-DG treatment. f, Representative CUT&Tag tracks at the RSPH4A locus show the effects of oxamate treatment on the enrichment of Kpy, Kac, and Kla at its promoter.",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 24,
+      "type": "caption",
+      "bbox": null,
+      "content": "Extended Data Fig. 7 | Graphical summary of Kpy dynamic regulation and enzymatic control by SIRT3, HAT1, and p300.",
+      "source": "pdf_text_layer"
+    }
+  ],
+  "layout_images": [],
+  "layout_text": [],
+  "figures": []
+}

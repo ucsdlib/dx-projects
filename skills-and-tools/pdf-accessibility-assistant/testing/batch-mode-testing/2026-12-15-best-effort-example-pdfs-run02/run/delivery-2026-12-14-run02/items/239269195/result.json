@@ -1,0 +1,101 @@
+{
+  "item_id": "239269195",
+  "status": "completed",
+  "title": "Obsessive–compulsive disorder",
+  "source_sha256": "4fe14c4494320a6f4db88a93f12fd7331a0de668770f98da5bc6aa2a3cc9659b",
+  "candidate_sha256": "33ef84744d8bfb7ca310f7d2313dc68bf67dd6e83774a0e58a09158ff06d0343",
+  "policy": "best-effort",
+  "timing": {
+    "started_at": "2026-12-14T17:22:01.546425-08:00",
+    "completed_at": "2026-12-14T17:22:02.393071-08:00",
+    "elapsed_seconds": 0.847
+  },
+  "proposal_source": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239269195/proposals.json",
+  "tagging_selection_status": "explicit candidate",
+  "tagging_selection_reason": "",
+  "provisional_reading_order": false,
+  "ocr_required_pages": [],
+  "processed_pages": [
+    1
+  ],
+  "review_reason": "assistant-improved under policy and pending review",
+  "verification": {
+    "page_text_unchanged": true,
+    "figure_inventory_succeeded": true,
+    "figure_inventory_error": "",
+    "placeholders_on_processed_pages": 0,
+    "placeholders_on_ocr_required_pages": 0,
+    "placeholders_on_unexpected_pages": 0,
+    "remaining_placeholders": 0
+  },
+  "tier1_changes": [],
+  "class_b_changes": [
+    {
+      "id": "figure-p001-001",
+      "kind": "figure_alt",
+      "node_id": "p001-fig-001",
+      "page": 1,
+      "new_alt": "Diagnosis panel explaining that OCD symptoms must cause substantial distress or impairment and not be due to another medical condition or substance, with common obsession and compulsion dimensions including contamination, harm, forbidden thoughts, symmetry, hoarding, washing, checking, mental rituals, ordering, and hoarding behaviours.",
+      "proposal_class": "grounded_supplement",
+      "confidence": 0.96,
+      "grounding": "direct visual inspection of the bottom-right panel and printed symptom labels; structure-tree bounding box maps this figure node to that panel",
+      "old_value": null,
+      "new_value": "Diagnosis panel explaining that OCD symptoms must cause substantial distress or impairment and not be due to another medical condition or substance, with common obsession and compulsion dimensions including contamination, harm, forbidden thoughts, symmetry, hoarding, washing, checking, mental rituals, ordering, and hoarding behaviours.",
+      "target": "p001-fig-001",
+      "source_object_id": null,
+      "writer_object_id": 155,
+      "marked_content": [
+        {
+          "kind": "page",
+          "mcid": 128,
+          "stream_id": null
+        }
+      ]
+    },
+    {
+      "id": "direct-figure-p001-logo",
+      "kind": "figure_alt",
+      "page": 1,
+      "old_value": null,
+      "new_value": "Nature Reviews Disease Primers logo.",
+      "proposal_class": "grounded_supplement",
+      "confidence": 0.98,
+      "grounding": "direct visual inspection of the top-right journal logo",
+      "applied_with": "verified pikepdf string write to existing /Figure node"
+    },
+    {
+      "id": "direct-figure-p001-background",
+      "kind": "figure_alt",
+      "page": 1,
+      "old_value": null,
+      "new_value": "Decorative dotted background pattern.",
+      "proposal_class": "grounded_supplement",
+      "confidence": 0.95,
+      "grounding": "direct visual inspection of the repeating dotted background",
+      "applied_with": "verified pikepdf string write to existing /Figure node"
+    },
+    {
+      "id": "direct-figure-p001-gears",
+      "kind": "figure_alt",
+      "page": 1,
+      "old_value": null,
+      "new_value": "Stylized head with blue gears labeled psychotherapy, psychoeducation, neuromodulation, and pharmacological therapy.",
+      "proposal_class": "grounded_supplement",
+      "confidence": 0.98,
+      "grounding": "direct visual inspection of the central management illustration and printed labels",
+      "applied_with": "verified pikepdf string write to existing /Figure node"
+    }
+  ],
+  "class_b_rejected": [],
+  "artifacts": {
+    "tagging_selection": "",
+    "tier1_log": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239269195/tier1-log.json",
+    "figure_inventory": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239269195/figure-inventory.json",
+    "class_b_log": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239269195/class-b-log.json",
+    "submitted_proposals": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239269195/submitted-proposals.json",
+    "improved_pdf": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239269195/improved.pdf",
+    "figure_inventory_final": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/239269195/figure-inventory-final.json",
+    "direct_alt_log": "batch-runs/delivery-2026-12-14-run02/items/239269195/direct-alt-log.json"
+  },
+  "change_history_reconciled": true
+}

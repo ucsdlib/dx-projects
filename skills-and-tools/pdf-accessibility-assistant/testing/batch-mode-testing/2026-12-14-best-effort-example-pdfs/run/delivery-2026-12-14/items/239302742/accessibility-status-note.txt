@@ -1,0 +1,24 @@
+Accessibility status for this document
+
+Document: Pyruvate leaves its mark on chromatin
+
+This PDF received automated accessibility improvements. It has not been
+fully remediated and has not been certified as accessible.
+
+What was improved automatically:
+- tagged-structure claim: 1
+- annotation tab order: 1
+- document title in the window title bar: 1
+- PDF/UA identification metadata: 1
+- figure alternative text: 1
+
+What remains incomplete or uncertain:
+- Automated checks did not identify a specific remaining item, but human review is still recommended.
+
+If you need this content in another format, or if parts of the document
+are still difficult to use, please contact: Library document delivery
+
+This document may have originated from a publisher. If you would like to
+report an accessibility issue to the publisher as well, use the publisher's
+official accessibility or support contact. This note does not decide who is
+legally responsible for remediation.

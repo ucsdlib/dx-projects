@@ -1,0 +1,14 @@
+{
+  "proposals": [
+    {
+      "id": "figure-p001-001",
+      "kind": "figure_alt",
+      "node_id": "p001-fig-001",
+      "page": 1,
+      "new_alt": "International Journal for Housing Science and Its Applications logo.",
+      "proposal_class": "grounded_supplement",
+      "confidence": 0.96,
+      "grounding": "direct visual inspection of the top-right journal logo on page 1"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "item_id": "239302731",
+  "status": "blocked",
+  "source_sha256": "8732953e274c61da49b98b329f2ea9503c4e65da6a010c519785a6d22a5927d5",
+  "policy": "best-effort",
+  "timing": {
+    "started_at": "2026-12-14T16:03:41.023676-08:00",
+    "completed_at": "2026-12-14T16:03:54.914099-08:00",
+    "elapsed_seconds": 13.89
+  },
+  "review_reason": "tagged-candidate selection needs review: reading-order variants disagree on one or more single-column or unknown-layout pages",
+  "ocr_required_pages": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "processed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "artifacts": {
+    "tagging_selection": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-14-use-pdf-accessibility-assistant-to-fa22e33b/batch-runs/delivery-2026-12-14/items/239302731/tagging-selection/tagging-selection.json"
+  }
+}

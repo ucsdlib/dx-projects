@@ -1,0 +1,43 @@
+{
+  "proposals": [
+    {
+      "id": "fallback-p001-fig-001",
+      "kind": "figure_alt",
+      "node_id": "p001-fig-001",
+      "object_id": 128,
+      "page": 1,
+      "new_alt": "Visual description unavailable.",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "no grounding available",
+      "fallback": true,
+      "fallback_reason": "no printed caption or reliable grounding on this page"
+    },
+    {
+      "id": "fallback-p004-fig-001",
+      "kind": "figure_alt",
+      "node_id": "p004-fig-001",
+      "object_id": 192,
+      "page": 4,
+      "new_alt": "Figure 1: The structural system of the Safety Assessment center III. Evaluation of the design of the An Assessment Center on the Xiongan Campus of NJTU With the continuous improvement of social and economic level, people's quality of life is also getting higher and higher, and in the process of carrying out campus planning and design of colleges and universities, it is also necessary to promote the construction of a harmonious campus, to create a more comfortable learning environment for teachers and students. In this process, through the implementation of the green building concept, can strengthen environmental protection at the same time, realize the effective allocation of resources, play the effect of energy saving, for the development of teaching work to lay a good foundation.",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "printed caption on page 4",
+      "fallback": true,
+      "fallback_reason": "no confident full description was generated; using the printed caption as an honest fallback"
+    },
+    {
+      "id": "fallback-p013-fig-001",
+      "kind": "figure_alt",
+      "node_id": "p013-fig-001",
+      "object_id": 1167,
+      "page": 13,
+      "new_alt": "Figure 3: The dynamic change trend graph of the regression coefficient",
+      "proposal_class": "caption_fallback",
+      "confidence": 0.8,
+      "grounding": "printed caption on page 13",
+      "fallback": true,
+      "fallback_reason": "no confident full description was generated; using the printed caption as an honest fallback"
+    }
+  ]
+}

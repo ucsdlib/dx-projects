@@ -377,6 +377,36 @@ def _caption_candidates(text_nodes: list[dict[str, Any]]) -> list[dict[str, Any]
     return candidates
 
 
+def _caption_candidates_from_pdf(reader: PdfReader) -> list[dict[str, Any]]:
+    prefixes = ("figure ", "fig. ", "fig ", "plate ", "map ", "chart ", "image ", "table ", "exhibit ", "extended data ", "panel ")
+    candidates: list[dict[str, Any]] = []
+    for page_number, page in enumerate(reader.pages, start=1):
+        try:
+            lines = [line.strip() for line in (page.extract_text() or "").splitlines()]
+        except Exception:
+            continue
+        for index, line in enumerate(lines):
+            if not line.casefold().startswith(prefixes):
+                continue
+            content_lines = [line]
+            for following in lines[index + 1 :]:
+                if not following or following.casefold().startswith(prefixes):
+                    break
+                content_lines.append(following)
+            content = " ".join(content_lines)
+            if content:
+                candidates.append(
+                    {
+                        "page": page_number,
+                        "type": "caption",
+                        "bbox": None,
+                        "content": content,
+                        "source": "pdf_text_layer",
+                    }
+                )
+    return candidates
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pdf")
@@ -446,7 +476,7 @@ def main() -> None:
         "unresolved_geometry_count": sum(
             f["geometry_status"] == "unresolved" for f in figures
         ),
-        "caption_candidates": _caption_candidates(layout_text),
+        "caption_candidates": _caption_candidates(layout_text) + _caption_candidates_from_pdf(reader),
         "layout_images": layout_images,
         "layout_text": layout_text,
         "figures": figures,

@@ -1,0 +1,33 @@
+{
+  "file": "/tmp/pdfa-batch-test-2026-12-14-run02/input/239266096.pdf",
+  "pages": 12,
+  "figure_count": 0,
+  "placement_count": 3,
+  "unresolved_geometry_count": 0,
+  "caption_candidates": [
+    {
+      "page": 6,
+      "type": "caption",
+      "bbox": null,
+      "content": "Figure 4.7 of this book",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 6,
+      "type": "caption",
+      "bbox": null,
+      "content": "Figure 9.4 of this book",
+      "source": "pdf_text_layer"
+    },
+    {
+      "page": 6,
+      "type": "caption",
+      "bbox": null,
+      "content": "Figure 11.41 of this book Principles of Bioseparations Engineering Downloaded from www.worldscientific.com by UNIVERSITY OF CALIFORNIA @ SAN DIEGO on 12/08/26. Re-use and distribution is strictly not permitted, except for Open Access articles.",
+      "source": "pdf_text_layer"
+    }
+  ],
+  "layout_images": [],
+  "layout_text": [],
+  "figures": []
+}

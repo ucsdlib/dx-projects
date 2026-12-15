@@ -1,0 +1,392 @@
+{
+  "item_id": "bb77264071_1",
+  "source": "/private/tmp/pdfa-batch-test-2026-12-14-run02/input/bb77264071_1.pdf",
+  "workflow": "document-delivery",
+  "priority": "",
+  "expected_title": "",
+  "expected_language": "",
+  "source_document": "",
+  "publisher_contact": "",
+  "notes": "",
+  "source_sha256": "e7cae9aae0c8281b9a3c665dd0bd0afbf67ce0c73b2f50f1af0eb6fa018d5374",
+  "source_bytes": 14380893,
+  "profile": {
+    "valid_pdf": true,
+    "encrypted": false,
+    "pages": 71,
+    "title": null,
+    "language": null,
+    "producer": "Adobe Acrobat Pro (64-bit) 24 Paper Capture Plug-in",
+    "creator": null,
+    "extractable_chars": 44493,
+    "pages_with_text": 54,
+    "page_text": [
+      {
+        "page": 1,
+        "extractable_chars": 48,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 2,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 3,
+        "extractable_chars": 112,
+        "status": "usable"
+      },
+      {
+        "page": 4,
+        "extractable_chars": 45,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 5,
+        "extractable_chars": 418,
+        "status": "usable"
+      },
+      {
+        "page": 6,
+        "extractable_chars": 607,
+        "status": "usable"
+      },
+      {
+        "page": 7,
+        "extractable_chars": 20,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 8,
+        "extractable_chars": 1,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 9,
+        "extractable_chars": 1215,
+        "status": "usable"
+      },
+      {
+        "page": 10,
+        "extractable_chars": 428,
+        "status": "usable"
+      },
+      {
+        "page": 11,
+        "extractable_chars": 567,
+        "status": "usable"
+      },
+      {
+        "page": 12,
+        "extractable_chars": 958,
+        "status": "usable"
+      },
+      {
+        "page": 13,
+        "extractable_chars": 66,
+        "status": "usable"
+      },
+      {
+        "page": 14,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 15,
+        "extractable_chars": 659,
+        "status": "usable"
+      },
+      {
+        "page": 16,
+        "extractable_chars": 632,
+        "status": "usable"
+      },
+      {
+        "page": 17,
+        "extractable_chars": 753,
+        "status": "usable"
+      },
+      {
+        "page": 18,
+        "extractable_chars": 636,
+        "status": "usable"
+      },
+      {
+        "page": 19,
+        "extractable_chars": 493,
+        "status": "usable"
+      },
+      {
+        "page": 20,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 21,
+        "extractable_chars": 40,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 22,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 23,
+        "extractable_chars": 1178,
+        "status": "usable"
+      },
+      {
+        "page": 24,
+        "extractable_chars": 1286,
+        "status": "usable"
+      },
+      {
+        "page": 25,
+        "extractable_chars": 1254,
+        "status": "usable"
+      },
+      {
+        "page": 26,
+        "extractable_chars": 950,
+        "status": "usable"
+      },
+      {
+        "page": 27,
+        "extractable_chars": 753,
+        "status": "usable"
+      },
+      {
+        "page": 28,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 29,
+        "extractable_chars": 20,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 30,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 31,
+        "extractable_chars": 996,
+        "status": "usable"
+      },
+      {
+        "page": 32,
+        "extractable_chars": 630,
+        "status": "usable"
+      },
+      {
+        "page": 33,
+        "extractable_chars": 898,
+        "status": "usable"
+      },
+      {
+        "page": 34,
+        "extractable_chars": 875,
+        "status": "usable"
+      },
+      {
+        "page": 35,
+        "extractable_chars": 841,
+        "status": "usable"
+      },
+      {
+        "page": 36,
+        "extractable_chars": 903,
+        "status": "usable"
+      },
+      {
+        "page": 37,
+        "extractable_chars": 685,
+        "status": "usable"
+      },
+      {
+        "page": 38,
+        "extractable_chars": 582,
+        "status": "usable"
+      },
+      {
+        "page": 39,
+        "extractable_chars": 745,
+        "status": "usable"
+      },
+      {
+        "page": 40,
+        "extractable_chars": 1035,
+        "status": "usable"
+      },
+      {
+        "page": 41,
+        "extractable_chars": 1079,
+        "status": "usable"
+      },
+      {
+        "page": 42,
+        "extractable_chars": 944,
+        "status": "usable"
+      },
+      {
+        "page": 43,
+        "extractable_chars": 599,
+        "status": "usable"
+      },
+      {
+        "page": 44,
+        "extractable_chars": 713,
+        "status": "usable"
+      },
+      {
+        "page": 45,
+        "extractable_chars": 27,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 46,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 47,
+        "extractable_chars": 1036,
+        "status": "usable"
+      },
+      {
+        "page": 48,
+        "extractable_chars": 1053,
+        "status": "usable"
+      },
+      {
+        "page": 49,
+        "extractable_chars": 1026,
+        "status": "usable"
+      },
+      {
+        "page": 50,
+        "extractable_chars": 800,
+        "status": "usable"
+      },
+      {
+        "page": 51,
+        "extractable_chars": 843,
+        "status": "usable"
+      },
+      {
+        "page": 52,
+        "extractable_chars": 1145,
+        "status": "usable"
+      },
+      {
+        "page": 53,
+        "extractable_chars": 1405,
+        "status": "usable"
+      },
+      {
+        "page": 54,
+        "extractable_chars": 623,
+        "status": "usable"
+      },
+      {
+        "page": 55,
+        "extractable_chars": 577,
+        "status": "usable"
+      },
+      {
+        "page": 56,
+        "extractable_chars": 875,
+        "status": "usable"
+      },
+      {
+        "page": 57,
+        "extractable_chars": 1352,
+        "status": "usable"
+      },
+      {
+        "page": 58,
+        "extractable_chars": 909,
+        "status": "usable"
+      },
+      {
+        "page": 59,
+        "extractable_chars": 957,
+        "status": "usable"
+      },
+      {
+        "page": 60,
+        "extractable_chars": 848,
+        "status": "usable"
+      },
+      {
+        "page": 61,
+        "extractable_chars": 899,
+        "status": "usable"
+      },
+      {
+        "page": 62,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 63,
+        "extractable_chars": 17,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 64,
+        "extractable_chars": 0,
+        "status": "needs_ocr_or_source"
+      },
+      {
+        "page": 65,
+        "extractable_chars": 1130,
+        "status": "usable"
+      },
+      {
+        "page": 66,
+        "extractable_chars": 995,
+        "status": "usable"
+      },
+      {
+        "page": 67,
+        "extractable_chars": 1134,
+        "status": "usable"
+      },
+      {
+        "page": 68,
+        "extractable_chars": 902,
+        "status": "usable"
+      },
+      {
+        "page": 69,
+        "extractable_chars": 1002,
+        "status": "usable"
+      },
+      {
+        "page": 70,
+        "extractable_chars": 190,
+        "status": "usable"
+      },
+      {
+        "page": 71,
+        "extractable_chars": 84,
+        "status": "usable"
+      }
+    ],
+    "has_structtree": false,
+    "structure_meaningful": null,
+    "tag_counts": {}
+  },
+  "classification": "partial_text",
+  "blockers": [
+    "Partial text layer: pages 1, 2, 4, 7, 8, 14, 20, 21, 22, 28, 29, 30, 45, 46, 62, 63, 64 need OCR or source-document review"
+  ],
+  "run_status": "planned",
+  "artifacts": {
+    "profile": "/Users/d2worsham/.tritonai-harness/scratch/2026-12-15-use-pdf-accessibility-assistant-to-57894025/batch-runs/delivery-2026-12-14-run02/items/bb77264071_1/profile.json"
+  }
+}
