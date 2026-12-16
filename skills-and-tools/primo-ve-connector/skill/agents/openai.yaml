@@ -1,0 +1,3 @@
+interface:
+  display_name: "Primo VE Connector"
+  short_description: "Query UC Library Search for catalog data reports"
