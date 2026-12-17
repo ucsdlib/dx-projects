@@ -41,7 +41,9 @@ In test mode, create and maintain a manifest with `scripts/update_run_log.py`, l
 - Read [references/search-and-selection.md](references/search-and-selection.md) for UC Library Search execution, adaptive screening, tool order, breadth tiers, curation, themes, questions, source-link resolution, and search-log detail.
 - Read [references/annotation-rules.md](references/annotation-rules.md) before full-bibliography work, confidence assignment, weak-evidence reporting, or closing human next steps.
 - Read [references/primo-search-api.md](references/primo-search-api.md) when the keyed Primo Search API is available.
-- Read [references/primo-pnx-api.md](references/primo-pnx-api.md) when using the PNX REST fallback or troubleshooting Primo extraction.
+- The keyless PNX REST path is deprecated (archived at the repository level as
+  `primo-pnx-api.md`). Use only the keyed Primo Search API; if it cannot
+  activate, record a documented skip and continue with other tools.
 
 ## Quality Check
 

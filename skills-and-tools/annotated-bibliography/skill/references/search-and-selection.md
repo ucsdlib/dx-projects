@@ -4,12 +4,11 @@ Use this reference when building or executing search strategies, screening resul
 
 ## UC Library Search First
 
-If the `uc-library-search` skill is available, use it to build the focused query plus a zoom-out ladder and component queries. Execute through Primo’s documented REST pathways in this order:
+If the `uc-library-search` skill is available, use it to build the focused query plus a zoom-out ladder and component queries. Execute through the keyed Primo Search API only (the keyless PNX REST path is deprecated):
 
 1. Use the keyed Primo Search API only if the skill directory contains `.env` with a non-empty `PRIMO_KEY`. Read [primo-search-api.md](primo-search-api.md) for activation, query, filter, pagination, and troubleshooting rules.
-2. If that pathway cannot activate or authenticate, use the PNX REST API fallback. Read [primo-pnx-api.md](primo-pnx-api.md), run its keyless campus preflight probe, and use its verified parameter recipe.
-3. Use a 120-second timeout in either pathway.
-4. If the `uc-library-search` skill is unavailable or both Primo pathways fail, proceed to other tools and record a **documented skip — never silent.** State why UC Library Search was skipped and that books, library-science venues, and UC holdings may be underweighted.
+2. Use a 120-second client timeout.
+3. If that pathway cannot activate or authenticate, do **not** fall back to the keyless PNX endpoint (deprecated 2026-12-17; behavior differs from the keyed API and is no longer verified). Proceed to other tools and record a **documented skip — never silent.** State why UC Library Search was skipped and that books, library-science venues, and UC holdings may be underweighted.
 
 Result counts are unreliable. Paginate by fidelity, never by count.
 
@@ -144,7 +143,7 @@ Research directions may help the user narrow a broad theme, test a named limitat
 Record the full pipeline:
 
 - Tool order and number of searches per tool.
-- Whether Stage 0 ran, and in which mode: Primo Search API, PNX REST fallback, or documented skip.
+- Whether Stage 0 ran, and in which mode: Primo Search API or documented skip.
 - Per-query fidelity and adaptive screening or refinement decisions.
 - Component decomposition and facet slices.
 - Verification outcomes and metadata conflicts.

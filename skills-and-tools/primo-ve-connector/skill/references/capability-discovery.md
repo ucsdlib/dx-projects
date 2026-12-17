@@ -32,7 +32,9 @@ works three ways:
    propose the queries and output, wait for your approval, then run it with a
    query log and method notes. Examples: "What UCSD books do we hold in the PT
    call-number range?" or "Pull UCSD's water-policy e-books from 2015-2025
-   into a CSV."
+   into a CSV." The catalog can also sort newest-first, so requests like
+   "give me the 10 most recently published items on a subject" work as
+   exploratory pulls.
 
 3. **Report request packages.** If an exploratory run proves useful, I can
    package its method, sample output, and query log for the skill developers
@@ -73,14 +75,22 @@ Here is the deeper map of what the connector can do today.
 
 Catalog-sourced fields can include:
 
-- Title, creator or contributor, publication year, publisher, edition, language,
-  ISBN/ISSN, and material type.
-- Subjects and genre/form terms.
-- UC San Diego holdings: library, location, call number, material type, and
-  availability marker.
-- Other UC campuses that hold a title.
+- Title, creator or contributor, publication year, publisher, place of
+  publication, edition, series, language, physical description, ISBN, OCLC and
+  LCCN numbers, DOI, and material type.
+- Subjects, genre/form terms, abstracts, publisher descriptions, and tables of
+  contents - enough to assess a title's content before ordering or reviewing it.
+- UC San Diego holdings: library, location, call number, and an availability
+  marker. In plain terms the marker means one of: a copy is attached and
+  available, an electronic version is present with no access restriction,
+  a copy is attached but unavailable (for example, checked out), or no copies
+  are attached to the record.
+- Other UC campuses that hold a title, with each campus named and its
+  availability status shown.
 - Records beyond UC. These may show that the title exists in a wider shared
   catalog, but they are often metadata-only and do not prove a lending holding.
+- Peer-institution records (for example, CSU campuses) when the catalog
+  surfaces them, reported separately from UC holdings.
 - Record IDs and catalog permalinks for local Alma records.
 
 **What kinds of reports can be built**

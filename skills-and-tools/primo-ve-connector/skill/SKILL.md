@@ -169,9 +169,12 @@ exploratory workflow - or after a successful exploratory run, offer it:
 - Read
   [references/reports/report-request-package.md](references/reports/report-request-package.md)
   when assembling a Mode C report request package.
-- [references/primo-pnx-api.md](references/primo-pnx-api.md) is **dormant**:
-  verified keyless PNX documentation preserved for future use. Do not execute
-  it in this phase.
+- The keyless PNX REST path is **deprecated**: the keyed Search API in
+  [references/primo-search-api.md](references/primo-search-api.md) is the only
+  supported Primo connection. The old PNX documentation is archived at the
+  repository level (`primo-pnx-api.md`, outside `skill/`) for reference only.
+  Do not execute against it; if the key is missing or rejected, coach per Key
+  Activation and stop.
 
 ## Quality Check
 

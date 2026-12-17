@@ -138,6 +138,47 @@ delivery data with the parameter unset and with `skipDelivery=false`
 `skipDelivery=false`), and `conVoc` true/false returned identical totals on a
 subject probe, so leave its default unless exact-term behavior is required.
 
+## Primo Record Fields (verified 2026-12-17)
+
+The keyed Search API returns PNX-shaped records. Field inventory for screening,
+link construction, and annotation (absorbed from the deprecated PNX reference):
+
+| Field | Content | Use |
+|---|---|---|
+| `pnx.display.title` | Title | Screening |
+| `pnx.display.creator`, `contributor` | Authors/editors | Screening, citations |
+| `pnx.display.creationdate` | Publication year | Scope checks, date screening |
+| `pnx.display.type` | Format (book, article, video, ...) | Format-coverage analysis |
+| `pnx.display.subject`, `mesh` | Subject headings | Relevance classification, vocabulary discovery |
+| `pnx.display.publisher`, `place`, `edition`, `series` | Publisher, place of publication, edition, series | Citation construction |
+| `pnx.display.description` | Publisher description (books, some articles) | Content verification; description-level annotations |
+| `pnx.display.contents` | Table of contents (books) | Chapter-level relevance and coverage claims |
+| `pnx.addata.abstract` | Full abstract - present for articles AND many books | Primary first-pass verification source |
+| `pnx.addata.doi`, `isbn`, `oclcid`, `lccn` | Identifiers | Cross-verification keys |
+| `pnx.addata.source`, `volume`, `issue`, `pages`, `pub` | Venue data | Citation construction |
+| `pnx.addata.ristype`, `format` | Machine-readable resource type | Format screening |
+| `pnx.control.recordid` | `alma...` or `cdi_...` | UC Library Search permalink construction (Alma records); community-zone marker (`cdi_`) |
+| `pnx.sort.creationdate` | Sortable publication year | Scope checks |
+| `delivery.bestlocation`, `delivery.holding` | Local holdings: organization, call number, availability status | Retrieval guidance; human retrieval lists |
+| `delivery.almaInstitutionsList` | UC-wide holdings: `instCode`, `instName`, `instId`, `availabilityStatus` per campus | Retrieval guidance |
+
+**Availability vocabulary (verified 2026-12-17):** `delivery.availability`
+contains one of `available_in_library` (physical copy attached), `not_restricted`
+(electronic record present, no restriction), `unavailable` (attached but not
+currently available, for example checked out), or `no_inventory` (no copies
+attached - common for brand-new and network-zone records).
+
+**Electronic-evidence rule (verified 2026-12-17):** search responses do not
+carry working online URLs. "Digitally available" rests on
+`delivery.deliveryCategory` containing `Alma-E` plus `availability`
+`not_restricted`; actual links require full display or GetIt, which may be
+restricted to signed-in or on-campus users. Never present a link the search
+response did not return.
+
+UC/CSU owner-code to institution-name mappings are maintained in the
+primo-ve-connector skill's `primo-search-api.md` Institution Code Table; harvest
+new codes from API-returned `instName` values, never by guessing.
+
 ## Pagination
 
 1. Begin with `offset=0` and `limit=20`.
