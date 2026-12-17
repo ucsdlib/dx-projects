@@ -1,0 +1,279 @@
+{
+  "info" : {
+    "totalResultsLocal" : 14319,
+    "totalResultsPC" : -1,
+    "total" : 14319,
+    "first" : 1,
+    "last" : 1
+  },
+  "highlights" : {
+    "termsUnion" : [ ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991004973199706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "ger" ],
+        "title" : [ "Als das Leben umsonst war : Gedichte  / Günter Kunert." ],
+        "identifier" : [ "$$CLC$$V  2009390594;$$CISBN$$V9783446232853;$$CISBN$$V3446232850;$$COCLC$$V(OCoLC)302315562;$$COCLC$$V(OCoLC)ocn302315562" ],
+        "creationdate" : [ "©2009" ],
+        "lds01" : [ ".b62096278" ],
+        "creator" : [ "Kunert, Günter, 1929-2019, author.$$QKunert, Günter" ],
+        "publisher" : [ "München : Carl Hanser Verlag" ],
+        "mms" : [ "991004973199706535" ],
+        "genre" : [ "poetry", "Ausgabe", "Poetry", "German poetry", "Poésie" ],
+        "place" : [ "München :" ],
+        "version" : [ "1" ],
+        "lds04" : [ "Purchased with the 25th Anniversary Humanities Endowment Fund." ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "153 pages ; 22 cm" ],
+        "subject" : [ "Lyrik", "Deutsch" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991004973199706535" ],
+        "recordid" : [ "alma991004973199706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b62096278-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.0" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n50045781" ],
+        "aulast" : [ "Kunert" ],
+        "aufirst" : [ "Günter" ],
+        "auinit" : [ "G" ],
+        "au" : [ "Kunert, Günter" ],
+        "creatorfull" : [ "$$NKunert, Günter$$LKunert$$FGünter$$Rauthor" ],
+        "date" : [ "2009", "©2009" ],
+        "isbn" : [ "9783446232853", "3446232850" ],
+        "cop" : [ "München" ],
+        "pub" : [ "Carl Hanser Verlag" ],
+        "oclcid" : [ "(ocolc)302315562" ],
+        "lccn" : [ "2009390594" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Als das Leben umsonst war : Gedichte" ],
+        "url" : [ "https://toc.library.ethz.ch/objects/pdf/z01_978-3-446-23285-3_01.pdf" ]
+      },
+      "sort" : {
+        "title" : [ "Als das Leben umsonst war : Gedichte /" ],
+        "author" : [ "Kunert, Günter, 1929-2019, author." ],
+        "creationdate" : [ "2009" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9011101382432756782" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor7, Books",
+        "subLocationCode" : "bks_fl7",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "PT2621.U665 A77 2009",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004973199706535",
+        "holdId" : "22142737350006535",
+        "holKey" : "HoldingResultKey [mid=22142737350006535, libraryId=124157410006535, locationCode=bks_fl7, callNumber=PT2621.U665 A77 2009]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor7, Books",
+        "subLocationCode" : "bks_fl7",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "PT2621.U665 A77 2009",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004973199706535",
+        "holdId" : "22142737350006535",
+        "holKey" : "HoldingResultKey [mid=22142737350006535, libraryId=124157410006535, locationCode=bks_fl7, callNumber=PT2621.U665 A77 2009]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912405760806531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912405760806531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912405760806531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912405760806531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912405760806531"
+        } ],
+        "instCode" : "01CDL_SCR_INST",
+        "instName" : "University of California Santa Cruz",
+        "instId" : "4876",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912405760806531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991004973199706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:3446232850,OCLC:,LCCN:2009390594&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://toc.library.ethz.ch/objects/pdf/z01_978-3-446-23285-3_01.pdf",
+        "displayLabel" : "Titelblatt und Inhaltsverzeichnis"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "PT2621.U665 A77 2009",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "pt#2621 u665ǂa77 2009",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  } ],
+  "timelog" : {
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "15",
+    "CALL_SOLR_GET_IDS_LIST" : "68",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "70",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "1",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "1",
+    "RETRIVE_FROM_DB_RECORDS" : "4",
+    "RETRIVE_FROM_DB_RELATIONS" : "8",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "67",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "3",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "29",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "185",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 203,
+    "COMBINED_SEARCH_TIME" : 208,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ ],
+  "facetsCacheKey" : 49301254
+}

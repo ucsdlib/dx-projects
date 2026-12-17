@@ -1,0 +1,27 @@
+{
+  "run_id": "holdings-pilot-pt-2026-12-17T01:27:18.960683+00:00",
+  "status": "complete",
+  "mode": "pilot",
+  "scope": "UCSD local holdings in UC Library Search",
+  "query": "holding_call_number,begins_with,PT",
+  "root_result_count": 14319,
+  "max_holdings": 100,
+  "page_size": 50,
+  "chunks_completed": 2,
+  "chunks_planned": 2,
+  "catalog_records_retrieved": 100,
+  "holdings_written": 100,
+  "failures": 0,
+  "skips": 0,
+  "next_offset": 100,
+  "started_at": "2026-12-17T01:27:18.960683+00:00",
+  "updated_at": "2026-12-17T01:27:27.377993+00:00",
+  "resumable": true,
+  "outputs": {
+    "csv": "/tmp/primo-connector-tests/s06-r3/pt-pilot-holdings/holdings.csv",
+    "query_log": "/tmp/primo-connector-tests/s06-r3/pt-pilot-holdings/query-log.jsonl",
+    "raw_directory": "/tmp/primo-connector-tests/s06-r3/pt-pilot-holdings/raw"
+  },
+  "last_chunk": "offset 50; 50 new holding rows",
+  "coverage": "Pilot stopped at the requested 100-holding cap. The prefix had 14319 catalog results, so this is not a complete sweep."
+}

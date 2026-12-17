@@ -1,18 +1,23 @@
 # Primo VE Connector Product Requirements Document
 
-**Version:** 0.1 draft
-**Date:** 2026-12-16
+**Version:** 0.2.1 draft
+**Date:** 2026-12-16 (v0.2 same-day revision after round 1 testing)
 **Skill:** `primo-ve-connector`
-**Status:** v0.1 skill implemented; round 1 testing in progress. This document
-is the build contract and record of verified decisions.
+**Status:** v0.2.1 skill implemented (exploratory-first reframing plus
+large-run Mode B hardening); round 2 testing complete and the focused round 3
+S06 rerun passed. Human stakeholder testing is the next release gate. This
+document is the build contract and record of verified decisions.
 
 ## 1. Summary
 
 `primo-ve-connector` is a TritonAI Harness skill that connects to the Primo VE
 API and turns catalog data into useful reports. It is a generalized extraction
-of the Primo API knowledge embedded in `annotated-bibliography`, repositioned as
-a data-utility skill rather than a research skill: it does not screen, annotate,
-or synthesize scholarship; it searches, retrieves, explains, and reports.
+of the Primo API knowledge embedded in `annotated-bibliography`, repositioned
+as an exploratory data-utility skill rather than a research skill: it searches,
+retrieves, explains, and reports, and it helps library staff discover what the
+catalog can do. It never presents model judgment as catalog data: outputs
+distinguish catalog-sourced fields from model-assessed fields, and registered
+reports carry catalog-sourced fields only.
 
 The immediate context is a UC San Diego Library proof of concept. The first
 registered report answers the question "Do we have this title at UC San Diego?
@@ -54,6 +59,20 @@ designed to grow.
   `scripts/isbn_report.py`. Installed to the harness skills directory and
   passing the skill validator. Round 1 testing results are recorded in
   Section 8.
+- **Key installation corrected (2026-12-16):** the key is properly installed
+  under the harness variable `PRIMO_API_KEY` (36 characters) and verified
+  live (HTTP 200 smoke test).
+- **v0.2 skill implemented (2026-12-16):** round 1 behavioral testing drove an
+  exploratory-first reframing. SKILL.md now defines a three-mode contract
+  (registered reports, exploratory requests, report request packages), the
+  "does not screen" rule became a catalog-vs-assessed labeling rule, the API
+  dictionary records the verified 500-result pagination cap, and the report
+  script deduplicates input rows and notes found-but-unclassified records.
+- **v0.2.1 Mode B hardening (2026-12-16/17):** added capability-discovery
+  templates, a deterministic proposal stop, a large-run count/scope gate, a
+  50-100 row pilot default, visible `status.json` checkpoints, and resume
+  behavior. Added an exploratory local call-number pilot helper and rewrote
+  S06 for a 100-row pilot.
 
 ## 4. Goals
 
@@ -63,10 +82,15 @@ designed to grow.
    can reach, with example prompts they can copy.
 3. Ship a growing registry of report formats, starting with the ISBN
    availability report.
-4. Handle the missing-key path as a coaching moment, not a failure.
-5. Keep every output faithful to what the API actually returned, with
+4. Serve unanticipated needs exploratorily: help staff learn what the catalog
+   can do, propose methods for new report ideas, and generate labeled
+   exploratory outputs instead of refusing.
+5. Turn recurring exploratory workflows into report request packages that
+   drive the registry's growth.
+6. Handle the missing-key path as a coaching moment, not a failure.
+7. Keep every output faithful to what the API actually returned, with
    documented limitations and a query log.
-6. Build the foundation for later workflows (Google Sheets integration, more
+8. Build the foundation for later workflows (Google Sheets integration, more
    report formats, record retrieval) without committing to them now.
 
 ## 5. Non-Goals
@@ -77,8 +101,9 @@ designed to grow.
   the manual workflow's catalog checks only.
 - No multi-institution generalization. Configuration is parameterized but
   defaults to UC San Diego, and all expected users are UCSD Library staff.
-- No research features: no screening, annotation, themes, or citation
-  verification beyond what a report requires.
+- No unmanaged screening: model-assisted screening or prioritization appears
+  only on user request, in clearly named assessed columns with stated criteria;
+  registered reports contain catalog-sourced fields only.
 - No write operations against the ILS.
 - No commitment to the exact production report schema; the POC exists to help
   stakeholders define it.
@@ -117,6 +142,12 @@ dictionary and report script:
 4. **Permalinks.** `https://search-library.ucsd.edu/permalink/01UCS_SDI/1be9fsd/alma{MMS_ID}`
    verified to resolve (HTTP 302); constructed only for `alma`-prefixed
    record IDs.
+5. **Pagination (verified 2026-12-16):** requests beyond 500 total results
+   (offset + limit) are rejected with HTTP 401 "Restricted offset for guest
+   users" even with a valid institutional key. Large result sets require
+   chunking by year range or facet; seven year-pair chunks retrieving 2,010
+   records verified full recall. The earlier claim that keyed requests reach
+   2,000 was wrong for this key tier.
 
 ### 7.1 Key handling and coaching
 
@@ -164,11 +195,19 @@ dictionary and report script:
 
 1. The skill's entrypoint carries a concise capability summary. When the skill
    is activated without a concrete task, or the user asks what it can do, the
-   skill presents its capabilities with copyable example prompts.
-2. Capabilities are stated in terms of data reachable through the API (search
+   skill presents its three paths with copyable example prompts: registered
+   reports, exploratory catalog work, and report request packages.
+2. The capability summary ends by offering the detailed capability map. That
+   map is progressive disclosure: it is generated from a template, without an
+   API call, and explains searchable dimensions, retrievable fields, possible
+   report types, and limitations in library staff language.
+3. Capabilities are stated in terms of data reachable through the API (search
    the catalog by keyword or ISBN; report title, holdings, and zone
    membership; produce CSV files), never in terms of API mechanics.
-3. The capability guide is honest about known limits: what the Search API
+4. The capability guide explains what happens for unregistered requests: the
+   connector explores rather than refuses - it learns the goal, proposes a
+   method, and runs it with provenance.
+5. The capability guide is honest about known limits: what the Search API
    exposes versus what requires full-record inspection or vendor platforms
    (for example, simultaneous-user seat limits are not reliable from search
    results alone). Limits discovered during testing are added to the
@@ -229,6 +268,54 @@ The Course Materials decision layer from the process documentation
 extension of this report; it is listed here so the registry anticipates it but
 is not committed to round 1.
 
+### 7.7 Exploratory mode (v0.2)
+
+Round 1 testing showed the v0.1 "registered reports only" boundary was
+inconsistent in practice: one session held it perfectly, one drifted, one
+built an unregistered report anyway. The reframed contract (user decision,
+2026-12-16) makes exploration a supported mode instead of a prohibited one:
+
+1. Unregistered requests enter a proposal loop: understand the goal, explain
+   what the catalog can and cannot provide, clarify needs, propose a method
+   (queries, filters, output schema, what will not be vetted), and get user
+   confirmation before executing. "Just run it" proceeds with
+   catalog-sourced fields only, labeled as exploratory.
+2. Outputs carry provenance: a query log per chunk, retrieval date, method
+   notes, and an explicit separation between catalog-sourced and
+   model-assessed fields. Model-assisted columns (for example
+   `relevance_assessed`) appear only on user request, named as assessed, with
+   criteria stated.
+3. The "does not screen or annotate scholarship" rule became a labeling rule:
+   the connector never presents model judgment as catalog data, but it may
+   produce judgment-labeled exploratory columns when asked.
+4. The proposal turn ends after the method is presented. The connector does
+   not execute in the same turn. If the user says "just run it" before seeing
+   the method, the connector shows the method and waits.
+5. Large exploratory requests use a count/scope gate before a production-size
+   pull: run a cheap read-only count probe; state exact scope and count; if the
+   set exceeds roughly 2,000 records or 10 chunks, offer a 50-100 row/record
+   pilot, a narrowed scope, or an explicitly approved full run. "Just run it"
+   does not authorize a full production-size pull after that warning.
+6. Approved long runs keep visible checkpoints: append the CSV/query log after
+   each completed chunk or page, save raw responses when practical, update a
+   `status.json` with progress and failures, and make the run resumable. The
+   connector reports interrupted runs honestly and does not call them complete.
+7. Reference: `skill/references/exploratory-mode.md` (proposal loop, labeling
+   rules, provenance requirements, pagination chunking, large-run gate).
+8. An exploratory local call-number pilot helper is available at
+   `skill/scripts/holdings_pilot.py`; it is not a registered report.
+
+### 7.8 Report request mode (v0.2)
+
+1. After a successful exploratory run - or on request - the connector
+   packages the workflow for the skill developers (Library IT): a
+   `report-request.md` spec plus a real sample CSV and the query log, in a
+   `report-request-<slug>/` folder.
+2. This is the registry's growth mechanism: staff discovery becomes the
+   requirements pipeline for future registered reports.
+3. Reference: `skill/references/reports/report-request-package.md` (package
+   contents, request template, handoff instructions).
+
 ## 8. Testing Plan
 
 Status as of 2026-12-16:
@@ -251,10 +338,29 @@ Status as of 2026-12-16:
    searched ISBN before reporting `found=yes`.
 5. **Capability prompt test:** fresh-session prompt asking what the skill can
    do; verify the capability guide, example prompts, and no API calls.
-   **Pending - requires a fresh session after the renamed `PRIMO_API_KEY`
-   variable propagates.**
-6. **Fresh-session behavioral tests** per the skill-testing-protocol once the
-   interaction surface stabilizes. **Pending.**
+   **Done (2026-12-16, round 1 S04) - pass.**
+6. **Fresh-session behavioral tests** per the skill-testing-protocol.
+   **Done (2026-12-16, round 1): five scenarios.** S01 (core report) and S04
+   (capability discovery) passed; S02 (messy input) and S03 (exhibit pull)
+   partial; S05 (unsupported request) failed by improvising an unregistered
+   screened report. Full artifacts in `testing/`; run summary in
+   `testing/runs/2026-12-16-run01-summary.md`. Key findings: dedup
+   script/spec mismatch, missing found-but-unclassified note, inconsistent
+   boundary behavior, and the pagination contradiction (verified live: 500
+   cap, see 7.0).
+7. **Round 2 regression tests:** rerun S01-S07 against v0.2 after updating
+   the scenario cards for the exploratory contract. **Done (2026-12-16/17).**
+   S01, S02, S04, and S05b passed; S03 and S07 were partial; S06 was partial
+   after interruption, with useful near-complete artifacts recovered in a later
+   audit. Full artifacts in `testing/`; run summary in
+   `testing/runs/2026-12-16-r2-run02-summary.md`.
+8. **Round 3 focused regression:** rerun the rewritten S06 against v0.2.1 to
+   verify the scope/count proposal, 100-row pilot cap, status/checkpoint files,
+   and no full PT sweep. **Done (2026-12-16/17) - pass.** The session used a
+   limit-1 count probe, proposed without retrieving, waited for explicit
+   confirmation, and completed the 100-row pilot with a status file, query
+   log, raw pages, and method notes. Full artifacts in `testing/`; run summary
+   in `testing/runs/2026-12-16-r3-run01-summary.md`.
 
 ## 9. Success Criteria
 
@@ -266,6 +372,13 @@ Status as of 2026-12-16:
 2. A missing key produces coaching, not a failure or a fabricated result.
 3. Asking what the skill can do produces a plain-language capability guide
    with copyable example prompts.
+4. A request with no registered report produces a proposed method with
+   labeled provenance - not a refusal and not an unvetted report presented as
+   supported.
+5. A large exploratory request produces a count/scope proposal and a
+   pilot/narrow/full-run decision before a production-size pull.
+6. An approved long run leaves visible checkpoints and can be resumed; an
+   interrupted run is reported as interrupted, not complete.
 
 ### Quality
 
@@ -274,6 +387,8 @@ Status as of 2026-12-16:
 2. All skips, failures, and unverified permalinks are documented in the CSV
    and the reply.
 3. The query log reconstructs the run end to end.
+4. Exploratory outputs separate catalog-sourced fields from model-assessed
+   fields, and any assessed column states its criteria.
 
 ### Usability
 
@@ -298,6 +413,19 @@ Status as of 2026-12-16:
 6. Zone classification is holdings-based (see 7.0): the spike resolved the
    zone-flag question; `recordOwner` marks catalog membership and must never
    stand in for holdings evidence.
+7. **v0.2 - exploratory-first contract (2026-12-16):** unregistered requests
+   enter a proposal loop rather than a refusal; model-assisted screening is
+   allowed on request with labeled columns; registered reports stay
+   catalog-sourced only.
+8. **v0.2 - pagination verified (2026-12-16):** 500-result cap per query
+   (offset + limit) confirmed live despite the institutional key; chunking is
+   the documented pattern.
+9. **v0.2 - dedup decision:** the registered spec (collapse duplicates to one
+   row, note the original count) wins over the script's note-and-keep
+   behavior; the script now implements the spec.
+10. **v0.2.1 - large-run behavior:** a large Mode B request is gated by a
+    count/scope proposal and explicit pilot/narrow/full-run choice. This is a
+    usability guard, not a prohibition on exploratory work.
 
 ### Open questions
 
