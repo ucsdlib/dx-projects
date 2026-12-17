@@ -208,6 +208,7 @@ def main():
     log_handle = open(args.log, "a", encoding="utf-8") if args.log else None
     rows = []
     seen = {}
+    duplicate_counts = {}
     counts = {"found": 0, "not_found": 0, "failed": 0}
 
     for raw in tokens:
@@ -224,8 +225,7 @@ def main():
             counts["not_found"] += 1
             continue
         if normalized in seen:
-            rows.append(dict(seen[normalized]))
-            rows[-1]["notes"] = (rows[-1]["notes"] + "; " if rows[-1]["notes"] else "") + "duplicate ISBN"
+            duplicate_counts[normalized] = duplicate_counts.get(normalized, 0) + 1
             continue
         if not isbn_check_digit_ok(normalized):
             notes.append("invalid check digit")
@@ -256,6 +256,11 @@ def main():
         verified = any(equivalents & record_isbns(doc) for doc in docs)
         zones, candidates, holdings, alma_count, cdi_count = classify(docs)
         found = bool(candidates) and verified
+        if found and not any(zones.values()) and not holdings:
+            notes.append(
+                "found in catalog but no zone signals; likely electronic-only "
+                "or otherwise unclassified record"
+            )
         entry.update({
             "total": data.get("info", {}).get("total"), "docs": len(docs),
             "zones": zones, "verified_isbn": verified,
@@ -285,7 +290,7 @@ def main():
             "permalink": permalink if found else "",
             "notes": "; ".join(notes),
         })
-        seen[normalized] = dict(rows[-1])
+        seen[normalized] = len(rows) - 1
         counts["found" if found else "not_found"] += 1
         if log_handle:
             entry["notes"] = notes
@@ -295,13 +300,21 @@ def main():
 
     if log_handle:
         log_handle.close()
+    for normalized, count in duplicate_counts.items():
+        row = rows[seen[normalized]]
+        row["notes"] = (row["notes"] + "; " if row["notes"] else "") + (
+            f"duplicate input rows collapsed: {count}"
+        )
+    collapsed = sum(duplicate_counts.values())
     with open(args.output, "w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=CSV_FIELDS)
         writer.writeheader()
         writer.writerows(rows)
     print(
         f"Report written to {args.output}: {counts['found']} found, "
-        f"{counts['not_found']} not found, {counts['failed']} failed.",
+        f"{counts['not_found']} not found, {counts['failed']} failed"
+        + (f", {collapsed} duplicate input rows collapsed" if collapsed else "")
+        + ".",
         file=sys.stderr,
     )
 

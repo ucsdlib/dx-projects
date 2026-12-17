@@ -61,6 +61,10 @@ GET https://api-na.hosted.exlibrisgroup.com/primo/v1/search?
 - Use `offset=0`, `limit=20`, `sort=rank` as a reproducible initial page.
   The ISBN report uses `limit=50` to capture all records for one ISBN in a
   single page.
+The holdings pilot uses `sort=title` because page order should be stable when a
+run resumes. Both `rank` and `title` were accepted in a live probe on
+2026-12-17; do not assume any sort is immutable if results are added or updated
+between runs.
 
 ## Query Syntax
 
@@ -73,6 +77,7 @@ Multiple field clauses are separated by semicolons. Useful components:
 | Component | Values | Example |
 |---|---|---|
 | Field | `any`, `title`, `creator`, `sub`, `isbn` | `isbn,contains,9780135188743` |
+| Local holdings | `holding_call_number` | `holding_call_number,begins_with,PT1021` |
 | Precision | `exact`, `begins_with`, `contains` | `title,exact,"AI ethics"` |
 | Boolean operator within a value | `AND`, `OR`, `NOT`; group with parentheses | `any,contains,("AI ethics" OR "machine learning")` |
 | Field-clause operator | `AND`, `OR`, `NOT`; defaults to `AND` | `title,contains,pop music,AND;sub,contains,korean` |
@@ -81,6 +86,15 @@ Multiple field clauses are separated by semicolons. Useful components:
 - A semicolon separates field clauses, so it must not occur inside a clause
   value.
 - ISBN values are matched after dash normalization; send the digits only.
+
+**Verified local call-number field (2026-12-17):** the Search API accepts
+`holding_call_number,begins_with,<prefix>` and returns records whose UCSD
+holdings begin with that call-number prefix. A `PT` probe returned the same
+result count on the Library Catalog and Everything tabs and identified local
+Alma results, so it is suitable for local holdings pilots. It is not a general
+title/keyword search and does not expose circulation history. It has been used
+successfully for PT holdings retrieval, but other prefixes should be tested
+before becoming a registered report.
 
 ## Filter Translation
 
@@ -102,9 +116,13 @@ translated confidently must be applied during screening and logged.
 
 1. Begin with `offset=0`.
 2. Read `info.total`, but do not assume it measures relevance.
-3. Stop when `offset + limit >= min(2000, info.total)` or relevance drops.
-4. Guest requests are reported limited to 500 results; keyed requests can
-   reach 2000 via `offset + limit`.
+3. **Verified 2026-12-16:** requests beyond 500 total results
+   (`offset + limit`) are rejected with HTTP 401 "Restricted offset for guest
+   users" even with a valid institutional key. The earlier claim that keyed
+   requests can reach 2000 was wrong for this key tier.
+4. For large result sets, chunk the query - by year range or facet - so each
+   request stays within 500, and log each chunk separately. Seven year-pair
+   chunks retrieving 2,010 records verified full recall in round 1 testing.
 
 ## Verified Zone and Holdings Findings (2026-12-16)
 
@@ -154,6 +172,7 @@ must be left blank rather than guessed.
 | Symptom | Likely cause | Action |
 |---|---|---|
 | HTTP 401 | Missing or rejected key | Follow the Key Activation coaching; confirm with ILS Manager |
+| HTTP 401 "Restricted offset for guest users" on a keyed request | Pagination past 500 results | Chunk the query; see Pagination |
 | HTTP 400, empty body | Malformed `q` | Check field/precision prefix, phrase quotes, OR groups, no semicolons in values |
 | HTTP 404 | Wrong resource path | Use exactly `/primo/v1/search` |
 | HTTP 500 | Mismatched `tab`/`scope` pairing, or transient server error | Fix the pairing; retry once after a short delay |
