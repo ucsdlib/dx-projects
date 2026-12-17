@@ -46,7 +46,7 @@ Naming rules: **Reading List** for the product, **reading list** for the curated
 - Manifest hygiene is inconsistent under behavioral variance: the round 3 S03 quick pass created no manifest and its escalation logged only intake, failing validation. A validation gate before final responses is needed.
 - An explicit user source count was not treated as binding (round 3 S02 delivered 16 sources against a requested 8-10); the curation rule needs a user-cap override with documented rationale.
 - Effort curves are inverted for urgent requests: the round 3 S03 "quick" pass took 11 min 13 s while the same session's comprehensive escalation took 4 min 46 s. See Section 7.4.
-- The keyed Primo Search API path has not been compared against the PNX fallback on the same topic.
+- Resolved (2026-12-17): the PNX fallback was deprecated rather than compared; the keyed Primo Search API is the only Primo pathway, with a documented skip when it cannot activate.
 
 ## 4. Goals
 
@@ -152,7 +152,7 @@ Requirements:
 
 ## 8. Testing Plan
 
-Phase 2 tests (from the prior PRD, still pending where noted): live narrowing turn after a landscape; full bibliography continuation; scope refinement; search-log audit; failure paths; narrow-scope bypass. The keyed Primo Search API versus PNX comparison also remains open.
+Phase 2 tests (from the prior PRD, still pending where noted): live narrowing turn after a landscape; full bibliography continuation; scope refinement; search-log audit; failure paths; narrow-scope bypass. The keyed-versus-PNX comparison question is closed: the PNX path was deprecated on 2026-12-17 and the keyed Search API is the only Primo pathway.
 
 Phase 3 adds:
 

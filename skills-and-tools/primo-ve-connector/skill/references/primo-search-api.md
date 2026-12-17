@@ -6,9 +6,11 @@ live against UC San Diego's Primo VE instance on 2026-12-16 using the keyed
 Search API. The remaining parameter, query, filter, and pagination rules are
 drawn from the documented Ex Libris Primo Search API contract.
 
-This file covers only the keyed Search API. The keyless PNX REST path is
-dormant in this phase and documented separately in
-[primo-pnx-api.md](primo-pnx-api.md).
+This file is the connector's single authoritative reference for the keyed
+Search API: request syntax, record fields, availability classification, and
+institution codes. The keyless PNX REST path is deprecated (archived at the
+repository level as `primo-pnx-api.md`, outside `skill/`) and must not be
+called.
 
 ## Documented API
 
@@ -299,6 +301,58 @@ harvesting new codes the same way (from `delivery.almaInstitutionsList` or
 | `01CALS_UMB` | California State University, Monterey Bay |
 | `01CALS_USL` | Sacramento State |
 | `01CALS_UST` | California State University, Stanislaus |
+
+## PNX Record Fields (verified 2026-12-17)
+
+Every doc carries: `context` (see the availability dictionary's `v2v` caveat),
+`adaptor` ("Local Search Engine" for Alma records), `@id`, `delivery`,
+`pnx`, and usually `enrichment`. Docs surfaced from other views' scopes carry
+`otherInstDelivery` at doc level. Verified correlation: `pnx.control.v2vScope`
+was set ("ArticlesBooksEtc") on exactly the 43/50 sorted-page docs that also
+carried `otherInstDelivery`, and those were the docs with `context: v2v` -
+so v2v marks records pulled in from another view's scope. Treat this as a
+verified correlation, not officially documented semantics.
+
+| Section | Fields observed | Notes |
+|---|---|---|
+| `pnx.display` | `title`, `creator`, `contributor`, `subject`, `type`, `language`, `creationdate`, `publisher`, `place`, `edition`, `genre`, `series`, `contents`, `description`, `identifier`, `mms`, `source`, `version`, `unititle`, `addtitle`, `includes`, `relation`, `relatedwork`, `dedupmemberids`, `lds01`-`lds39` | Core metadata. `lds*` are institution-mapped local display fields (observed: `lds09` notes, `lds29` resource type "text", `lds30` "volume", `lds39` physical description "276 pages ; 25 cm"); semantics are locally configured - verify before relying on a given lds key |
+| `pnx.addata` | `abstract`, `au`, `aulast`, `aufirst`, `auinit`, `addau`, `creatorfull`, `contributorfull`, `btitle`, `addtitle`, `date`, `doi`, `isbn`, `oclcid`, `lccn`, `pub`, `cop`, `ristype`, `format`, `genre`, `edition`, `seriestitle`, `notes`, `url`; article records also carry `volume`, `issue`, `pages` | Enriched metadata; the abstract is the primary first-pass verification source. `ristype`/`format` give machine-readable resource types |
+| `pnx.control` | `recordid`, `sourcerecordid`, `sourceid`, `sourcesystem`, `originalsourceid`, `sourceformat`, `isDedup`, `score`, `v2vScope` | `recordid` drives permalinks; `score` is relevance; see `v2vScope` note above |
+| `pnx.sort` | `title`, `author`, `creationdate` | The sortable versions of those fields |
+| `pnx.facets` | `frbrgroupid`, `frbrtype` | `frbrtype` zone marker: observed `6` on network-zone records; recorded mapping 5=local-zone, 6=network-zone, 7=community-zone (2026-12-11 observation) |
+| `pnx.search` | present on some records (not on the Alma-only batches) | Search-form variants of metadata fields |
+| `enrichment` | `virtualBrowseObject` | Doc-level, powers virtual browse |
+
+## Delivery Long-Tail (observed 2026-12-17)
+
+Remaining delivery fields seen in every batch. None has confirmed report
+semantics yet; treat as UI plumbing until mapped. Do not classify on them.
+
+`additionalLocations`, `feDisplayOtherLocations`, `titleRequestableAtItemLevel`,
+`physicalItemTextCodes`, `quickAccessService`, `consolidatedCoverage`,
+`sharedDigitalCandidates`, `hasD`, `hasFilteredServices`,
+`filteredByGroupServices`, `serviceMode` (observed value `howovp`),
+`availabilityLinks`/`availabilityLinksUrl` (observed value `detailsgetit1`),
+`almaOpenurl`, `electronicContextObjectId`, `digitalAuxiliaryMode`,
+`digitalAuxiliaryThumbnail`, `hideResourceSharing`, `displayLocation`,
+`link` (thumbnail links), and the GetIt link objects (`isLinktoOnline`,
+`getItTabText`, `link`, `adaptorid`).
+
+## Collections Strategist Field Map
+
+Which fields answer which collection questions:
+
+| Question | Fields |
+|---|---|
+| Do we have it, and where? | `delivery.availability`, `delivery.bestlocation` (`organization`, `callNumber`, `libraryCode`, `mainLocation`), `delivery.holding` |
+| Is it digital? | `delivery.deliveryCategory` contains `Alma-E` plus `availability` `not_restricted`; actual links require full display |
+| Which UC campuses have it? | `delivery.almaInstitutionsList` (`instName`, `availabilityStatus`); other-campus doc-level records via `delivery.recordOwner` + Institution Code Table |
+| Is it available beyond UC? | `pnx.control.recordid` starting `cdi_` (community zone); `otherInstDelivery` (observed CSU peers) |
+| What format/edition is it? | `pnx.display.type`, `pnx.addata.ristype`/`format`/`genre`, `pnx.display.edition`, `pnx.display.lds39` (physical description) |
+| What subjects does it cover? | `pnx.display.subject`, `pnx.display.genre`, `pnx.search.subject` when present |
+| What identifiers do I need for ordering/vendor work? | `pnx.addata.isbn`, `pnx.addata.oclcid`, `pnx.addata.lccn`, `pnx.addata.doi`, `pnx.display.identifier`, `pnx.display.mms` |
+| When was it published? | `pnx.display.creationdate`, `pnx.addata.date`, `pnx.sort.creationdate` |
+| Can I assess content without the item? | `pnx.addata.abstract`, `pnx.display.description`, `pnx.display.contents` (with the promotional-copy caveat for publisher descriptions) |
 
 ## Permalinks
 

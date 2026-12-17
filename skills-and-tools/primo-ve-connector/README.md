@@ -30,9 +30,13 @@ confirm the key works before running anything.
 ## Layout
 
 - [PRD.md](PRD.md) - product requirements and decisions.
-- `skill/` - the skill itself: `SKILL.md`, `references/` (API dictionary,
-  dormant PNX documentation, report specs, capability discovery, exploratory
-  mode), and `scripts/` (report implementation).
+- `skill/` - the skill itself: `SKILL.md`, `references/` (the keyed Search API
+  dictionary including the verified record-field and institution-code
+  dictionaries, report specs, capability discovery, exploratory mode), and
+  `scripts/` (report implementation).
+- `primo-pnx-api.md` - deprecated keyless PNX REST documentation, archived at
+  this level for reference only. The keyed Search API is the only supported
+  connection (2026-12-17).
 
 ## Usage
 

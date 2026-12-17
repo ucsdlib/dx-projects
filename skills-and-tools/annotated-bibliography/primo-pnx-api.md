@@ -1,12 +1,10 @@
-# Primo PNX REST API Reference (DORMANT - Not Exercised in This Phase)
+# Primo PNX REST API Reference (DEPRECATED - ARCHIVED)
 
-**Status: dormant.** The keyed Primo Search API is this connector's only
-execution path for the POC (see [primo-search-api.md](primo-search-api.md)).
-This file preserves verified keyless-PNX knowledge for a future fallback path.
-Do not execute these endpoints as part of current report workflows. The
-original verification predates this connector: all endpoints and filter
-syntaxes below were verified live against `search-library.ucsd.edu` in
-September 2026 for the `annotated-bibliography` skill.
+> **Deprecated 2026-12-17.** The skill uses only the keyed Primo Search API;
+> this keyless PNX fallback path is retired. Archived outside `skill/` for
+> reference only. The field inventory it contained has been absorbed into
+> `skill/references/primo-search-api.md`. Do not execute against the PNX
+> endpoint.
 
 All endpoints, parameters, and filter syntaxes below were verified live against
 `search-library.ucsd.edu` (September 2026). Read this file before first Stage 0
