@@ -2,6 +2,40 @@
 
 Research skill for the TritonAI harness (Codex-based) that prepares human reading through focused landscapes, curated reading lists, and comprehensive annotated bibliographies. The working product name is **Reading List**; the technical and compatibility name remains `annotated-bibliography`. The skill represents what sources actually claim and classifies connections as direct evidence, reasonable inference, or interpretive connection.
 
+## Start Here: What It's For
+
+Ask this skill for a reading list, an annotated bibliography, a literature review, comprehensive research on a topic, or sources for or against a claim, and it will build one for you — from UC Library Search and scholarly databases, with every source verified before it is annotated.
+
+Three principles shape how it behaves with you:
+
+- **Faithful over helpful.** The skill represents what retrieved sources actually say. It labels inference as inference, never manufactures consensus or controversy, and drops its confidence rating whenever access is limited or a connection requires interpretation. If a source is abstract-only or a coverage gap exists, you hear about it as a limitation with a next action — not as an apology or an overclaim.
+- **You stay in control.** The agent screens results, verifies citations, and organizes evidence so you can decide what to read next with confidence. You choose the scope, the depth, and the interpretation. The skill prepares and supports human reading; it does not replace source engagement.
+- **Nothing appears without provenance.** Every theme, question, and selected source traces back to an actual search and retrieved record, or to something you provided. The skill tells you what it searched and what it skipped, at the level of detail you ask for.
+
+## How a Conversation Works
+
+The skill routes your request into one of three intake modes based on how clear it is:
+
+1. **Clarify** (vague scope) — it asks you two to four material questions with concrete options and stated defaults, and searches nothing until you answer. Example: "I need sources for a project" → it narrows the topic with you first.
+2. **Plan + confirm** (clear scope, ambiguous depth) — it runs one broad search probe, presents a probe-informed plan with a stated default, and proceeds unless you redirect. Example: "Find sources on generative AI in higher ed" → it probes, proposes a breadth level, and goes.
+3. **Plan + proceed** (clear scope, ordinary depth) — it states its plan in a line or two and starts. Example: "Pull a reading list on co-design methods for library makerspaces" → it goes.
+
+From there, the typical flow is:
+
+1. **Landscape.** A focused UC Library Search pass maps the terrain: descriptive themes and source-backed questions, so you can see what the research area actually looks like before committing to deep work.
+2. **Selection.** You get a scannable overview and one clear offer: a curated reading list, a full annotated bibliography, a refinement, or your own path. Deep bibliography work does not start until you have seen the landscape or explicitly bypassed it.
+3. **Deep work.** The skill reuses landscape sources before searching again, curates candidates against your chosen breadth level, and verifies each one. Reading lists are curated, not exhaustive unless you ask for (and support) exhaustive.
+4. **Refinement.** When your scope changes, valid prior work is preserved and unchanged queries are not rerun; new and existing candidates are curated together under the same rules.
+5. **Audit.** The search log stays out of ordinary output. If you want to see what was queried, what was skipped, and why, just ask — the audit trail is available on request.
+
+## What to Expect in Responses
+
+- Every substantive response opens by restating the working question and how the skill will proceed, so you always know what is being answered before the answer arrives.
+- The skill speaks plain language: "overview of the research" instead of internal pipeline vocabulary. Technical and bookkeeping detail lives in the search log, not in your face.
+- Limitations are stated as consequences for you with a next action — for example, "this source is abstract-only, so here is the retrieval path to get the full text" — rather than as API mechanics.
+- Themes and questions in the landscape carry their source provenance; generated research directions are labeled separately from what the evidence directly supports.
+- Full bibliographies close with a **Human Next Steps** section: a priority reading list, verification targets, open questions, and targeted follow-up searches. The deliverable is a springboard for your own reading and verification, grounded in information-literacy practice — the bibliography orients; you investigate.
+
 ## What It Is and How It Works
 
 The skill uses a landscape-first interaction model for most ordinary requests. Intake builds a working question and scope brief; a focused UC Library Search landscape maps descriptive themes and source-backed questions; and the user chooses a follow-up path such as a curated reading list, full annotated bibliography, refinement, or search log. Clarification is limited to material scope questions. Run state tracks the working question, sources, themes, questions, selected paths, and limitations. In test mode, a JSON manifest records query, source, stage, and reference provenance.
