@@ -1,0 +1,1920 @@
+{
+  "info" : {
+    "totalResultsLocal" : 14319,
+    "totalResultsPC" : -1,
+    "total" : 14319,
+    "first" : 1,
+    "last" : 10
+  },
+  "highlights" : {
+    "termsUnion" : [ ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024129106106535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Beautiful nights : a novel  / Nina George ; translated by Sharon Howe." ],
+        "identifier" : [ "$$CLC$$V  2025023751;$$CISBN$$V9780593157855 :;$$CISBN$$V0593157850 :;$$CISBN$$V9780593157862" ],
+        "creationdate" : [ "2025" ],
+        "lds09" : [ "\"Originally published in Germany as Die Schönheit der Nacht\"--Title page verso." ],
+        "creator" : [ "George, Nina, 1973- author$$QGeorge, Nina" ],
+        "publisher" : [ "New York : Ballantine Books" ],
+        "description" : [ "\"A respected professor begins a secret affair with her son's girlfriend one summer on the Brittany coast in this intense, poetic novel from the New York Times bestselling author of The Little Paris Bookshop\"-- Provided by publisher." ],
+        "mms" : [ "991024129106106535" ],
+        "contributor" : [ "Howe, Sharon, translator$$QHowe, Sharon" ],
+        "edition" : [ "First edition." ],
+        "genre" : [ "Fiction", "Psychological fiction", "Novels" ],
+        "relation" : [ "$$Cform$$VOnline version George, Nina, 1973- Beautiful nights First edition. New York : Ballantine Books, 2025$$QBeautiful nights" ],
+        "unititle" : [ "Schönheit der Nacht. English" ],
+        "includes" : [ "George, Nina, 1973- Schönheit der Nacht. English$$QGeorge, Nina, 1973- Schönheit der Nacht. English" ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "276 pages ; 25 cm" ],
+        "subject" : [ "Women -- Fiction", "Families -- Fiction", "Single parents -- Fiction", "Secrecy -- Fiction", "Paramours -- Fiction", "Brittany (France) -- Fiction" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024129106106535" ],
+        "recordid" : [ "alma991024129106106535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "991024129106106535" ],
+        "sourcesystem" : [ "BAKER_TAYLOR" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.0" ],
+        "colldiscovery" : [ "$$Titem$$D81296387720006535$$I01UCS_SDI" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2014068101" ],
+        "originatingSystemIDSubject" : [ "n81011160" ],
+        "originatingSystemIDContributor" : [ "no2017073339" ],
+        "aulast" : [ "George" ],
+        "aufirst" : [ "Nina" ],
+        "auinit" : [ "N" ],
+        "au" : [ "George, Nina" ],
+        "addau" : [ "Howe, Sharon" ],
+        "creatorfull" : [ "$$NGeorge, Nina$$LGeorge$$FNina$$Rauthor" ],
+        "contributorfull" : [ "$$NHowe, Sharon$$LHowe$$FSharon$$Rtranslator" ],
+        "date" : [ "2025" ],
+        "isbn" : [ "9780593157855", "0593157850", "9780593157862" ],
+        "abstract" : [ "\"A respected professor begins a secret affair with her son's girlfriend one summer on the Brittany coast in this intense, poetic novel from the New York Times bestselling author of The Little Paris Bookshop\"-- Provided by publisher." ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Ballantine Books" ],
+        "lccn" : [ "2025023751" ],
+        "edition" : [ "First edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Beautiful nights : a novel" ]
+      },
+      "sort" : {
+        "title" : [ "Beautiful nights : a novel /" ],
+        "author" : [ "George, Nina, 1973- author" ],
+        "creationdate" : [ "2025" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9058500116861013351" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor2 East, Leisure Reading",
+        "subLocationCode" : "bks_pop",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "PT2707.E59 S3613 2025",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991024129106106535",
+        "holdId" : "22368704890006535",
+        "holKey" : "HoldingResultKey [mid=22368704890006535, libraryId=124157410006535, locationCode=bks_pop, callNumber=PT2707.E59 S3613 2025]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor2 East, Leisure Reading",
+        "subLocationCode" : "bks_pop",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "PT2707.E59 S3613 2025",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991024129106106535",
+        "holdId" : "22368704890006535",
+        "holKey" : "HoldingResultKey [mid=22368704890006535, libraryId=124157410006535, locationCode=bks_pop, callNumber=PT2707.E59 S3613 2025]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_SDI",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991024129106106535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0593157850,OCLC:,LCCN:2025023751&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "PT2707.E59 S3613 2025",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "pt#2707 e59ǂs3613 2025",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024129105506535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Girl, 1983  / Linn Ullmann ; translated from the Norwegian by Martin Aitken." ],
+        "identifier" : [ "$$CISBN$$V9781324066354 :;$$CISBN$$V1324066350 :" ],
+        "creationdate" : [ "2025" ],
+        "creator" : [ "Ullmann, Linn, 1966- author.$$QUllmann, Linn" ],
+        "publisher" : [ "New York, NY : W. W. Norton & Company" ],
+        "description" : [ "\"Paris, a winter's night in 1983. She is sixteen years old, lost in unfamiliar streets. On a scrap of paper in her pocket is the address of a photographer, K, thirty years her senior. Almost four decades later, as her life and the world around her begin to unravel, the grown woman seeks to comprehend the young girl of before. Set in Oslo, New York, and Paris, Girl, 1983 is a genre-defying and bravura quest through layers of memory and oblivion. As in her landmark previous work, Unquiet, Linn Ullmann's narrator continues to probe the elegiac sway of memory as she looks for ways to disclose a long-guarded secret. A delineation of time and place over the course of a life, this remarkable novel insistently crisscrosses the path of a wayward sixteen-year-old girl lost in Paris. Girl, 1983 is a raw and haunting exposure of beauty and forgetting, desire and shame, power and powerlessness\"-- Provided by publisher." ],
+        "mms" : [ "991024129105506535" ],
+        "edition" : [ "First American edition." ],
+        "genre" : [ "Novels" ],
+        "unititle" : [ "Jente, 1983. English" ],
+        "includes" : [ "Ullmann, Linn, 1966- Jente, 1983. English$$QUllmann, Linn, 1966- Jente, 1983. English" ],
+        "place" : [ "New York, NY :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "267 pages ; 22 cm" ],
+        "subject" : [ "Identity (Psychology) -- Fiction", "Memory -- Fiction", "Power (Social sciences) -- Fiction" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024129105506535" ],
+        "recordid" : [ "alma991024129105506535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "991024129105506535" ],
+        "sourcesystem" : [ "BAKER_TAYLOR" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.0" ],
+        "colldiscovery" : [ "$$Titem$$D81296387720006535$$I01UCS_SDI" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n97099952" ],
+        "aulast" : [ "Ullmann" ],
+        "aufirst" : [ "Linn" ],
+        "auinit" : [ "L" ],
+        "au" : [ "Ullmann, Linn" ],
+        "creatorfull" : [ "$$NUllmann, Linn$$LUllmann$$FLinn$$Rauthor" ],
+        "date" : [ "2025" ],
+        "isbn" : [ "9781324066354", "1324066350" ],
+        "abstract" : [ "\"Paris, a winter's night in 1983. She is sixteen years old, lost in unfamiliar streets. On a scrap of paper in her pocket is the address of a photographer, K, thirty years her senior. Almost four decades later, as her life and the world around her begin to unravel, the grown woman seeks to comprehend the young girl of before. Set in Oslo, New York, and Paris, Girl, 1983 is a genre-defying and bravura quest through layers of memory and oblivion. As in her landmark previous work, Unquiet, Linn Ullmann's narrator continues to probe the elegiac sway of memory as she looks for ways to disclose a long-guarded secret. A delineation of time and place over the course of a life, this remarkable novel insistently crisscrosses the path of a wayward sixteen-year-old girl lost in Paris. Girl, 1983 is a raw and haunting exposure of beauty and forgetting, desire and shame, power and powerlessness\"-- Provided by publisher." ],
+        "cop" : [ "New York, NY" ],
+        "pub" : [ "W. W. Norton & Company" ],
+        "edition" : [ "First American edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Girl, 1983" ]
+      },
+      "sort" : {
+        "title" : [ "Girl, 1983 /" ],
+        "author" : [ "Ullmann, Linn, 1966- author." ],
+        "creationdate" : [ "2025" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9053390680968644309" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_SDI",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1324066350,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "pt#8951.31 l56ǂj4613 2025",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024129102806535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Misophonia : a novel  / Dana Vowinckel ; translated from the German by Adrian Nathan West." ],
+        "identifier" : [ "$$CISBN$$V9780063374553 :;$$CISBN$$V0063374552 :" ],
+        "creationdate" : [ "2025" ],
+        "lds11" : [ "Text in English, translated from the German." ],
+        "creator" : [ "Vowinckel, Dana, 1996- author.$$QVowinckel, Dana" ],
+        "publisher" : [ "New York, NY : HarperVia, an imprint of HarperCollinsPublisher" ],
+        "description" : [ "\"It's another scorching summer in Chicago, and fifteen-year-old Margarita is spending her vacation as usual, under the not-so-watchful eyes of her aging maternal grandparents. All told, the plucky teen would much rather be at home in Germany, exploring Berlin with her best friend, Anna, or with Avi, her doting Israeli father, a cantor at their local synagogue with whom she has shared a special bond ever since her mother, Marsha, abandoned the family. Instead, she's stuck halfway around the world, homesick and tortured by the sound of her grandparents' chewing. But when arrangements are made behind her back for her to meet Marsha in Israel before returning to Germany, Margarita is blindsided. She wants no part of this overdue reconciliation with a mother she hardly knows. When her mother fails to show, however, things go awry. Meanwhile, in Germany, Avi tries to fill the hole left by Margarita's absence with a trip of his own, embarking on a personal journey, both hope-inducing and despairing. Expertly straddling the two narratives of daughter and father, Misophonia is a graceful exploration of imperfect family relationships and larger cultural displacement\"-- Provided by publisher." ],
+        "mms" : [ "991024129102806535" ],
+        "contributor" : [ "West, Adrian Nathan, translator.$$QWest, Adrian Nathan" ],
+        "edition" : [ "First Harpervia edition." ],
+        "genre" : [ "Novels" ],
+        "unititle" : [ "Gewässer im ziplock. English." ],
+        "includes" : [ "Vowinckel, Dana, 1996- Gewässer im ziplock. English.$$QVowinckel, Dana, 1996- Gewässer im ziplock. English." ],
+        "place" : [ "New York, NY :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "325 pages : illustration ; 24 cm" ],
+        "subject" : [ "Girls -- Fiction", "Fathers and daughters -- Fiction", "Jews -- Fiction", "Israel -- Fiction" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024129102806535" ],
+        "recordid" : [ "alma991024129102806535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "991024129102806535" ],
+        "sourcesystem" : [ "BAKER_TAYLOR" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.0" ],
+        "colldiscovery" : [ "$$Titem$$D81296387720006535$$I01UCS_SDI" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "no2023137692" ],
+        "originatingSystemIDSubject" : [ "sh2008104769" ],
+        "originatingSystemIDContributor" : [ "no2016120679" ],
+        "aulast" : [ "Vowinckel" ],
+        "aufirst" : [ "Dana" ],
+        "auinit" : [ "D" ],
+        "au" : [ "Vowinckel, Dana" ],
+        "addau" : [ "West, Adrian Nathan" ],
+        "creatorfull" : [ "$$NVowinckel, Dana$$LVowinckel$$FDana$$Rauthor" ],
+        "contributorfull" : [ "$$NWest, Adrian Nathan$$LWest$$FAdrian Nathan$$Rtranslator" ],
+        "date" : [ "2025" ],
+        "isbn" : [ "9780063374553", "0063374552" ],
+        "abstract" : [ "\"It's another scorching summer in Chicago, and fifteen-year-old Margarita is spending her vacation as usual, under the not-so-watchful eyes of her aging maternal grandparents. All told, the plucky teen would much rather be at home in Germany, exploring Berlin with her best friend, Anna, or with Avi, her doting Israeli father, a cantor at their local synagogue with whom she has shared a special bond ever since her mother, Marsha, abandoned the family. Instead, she's stuck halfway around the world, homesick and tortured by the sound of her grandparents' chewing. But when arrangements are made behind her back for her to meet Marsha in Israel before returning to Germany, Margarita is blindsided. She wants no part of this overdue reconciliation with a mother she hardly knows. When her mother fails to show, however, things go awry. Meanwhile, in Germany, Avi tries to fill the hole left by Margarita's absence with a trip of his own, embarking on a personal journey, both hope-inducing and despairing. Expertly straddling the two narratives of daughter and father, Misophonia is a graceful exploration of imperfect family relationships and larger cultural displacement\"-- Provided by publisher." ],
+        "cop" : [ "New York, NY" ],
+        "pub" : [ "HarperVia, an imprint of HarperCollinsPublisher" ],
+        "edition" : [ "First Harpervia edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Misophonia : a novel" ]
+      },
+      "sort" : {
+        "title" : [ "Misophonia : a novel /" ],
+        "author" : [ "Vowinckel, Dana, 1996- author." ],
+        "creationdate" : [ "2025" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9046726625949098405" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor2 East, Leisure Reading",
+        "subLocationCode" : "bks_pop",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "PT2724.O95 G4913 2025",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991024129102806535",
+        "holdId" : "22368740260006535",
+        "holKey" : "HoldingResultKey [mid=22368740260006535, libraryId=124157410006535, locationCode=bks_pop, callNumber=PT2724.O95 G4913 2025]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor2 East, Leisure Reading",
+        "subLocationCode" : "bks_pop",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "PT2724.O95 G4913 2025",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991024129102806535",
+        "holdId" : "22368740260006535",
+        "holKey" : "HoldingResultKey [mid=22368740260006535, libraryId=124157410006535, locationCode=bks_pop, callNumber=PT2724.O95 G4913 2025]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_SDI",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991024129102806535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0063374552,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "PT2724.O95 G4913 2025",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "pt#2724 o95ǂg4913 2025",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991018231179706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "30 Poems" ],
+        "lds01" : [ ".b96796145" ],
+        "creator" : [ "Vesaas, Tarjei$$QVesaas, Tarjei" ],
+        "mms" : [ "991018231179706535" ],
+        "addtitle" : [ "Thirty poems" ],
+        "version" : [ "1" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991018231179706535" ],
+        "recordid" : [ "alma991018231179706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b96796145-01ucs_sdi" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.0" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "aulast" : [ "Vesaas" ],
+        "aufirst" : [ "Tarjei" ],
+        "auinit" : [ "T" ],
+        "au" : [ "Vesaas, Tarjei" ],
+        "creatorfull" : [ "$$NVesaas, Tarjei$$LVesaas$$FTarjei$$Rauthor" ],
+        "oclcid" : [ "(cu-s)b96796145-01ucs_sdi" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "30 Poems" ]
+      },
+      "sort" : {
+        "title" : [ "30 Poems" ],
+        "author" : [ "Vesaas, Tarjei" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9048130036823300298" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "unavailable",
+        "subLocation" : "Geisel Floor7, Books",
+        "subLocationCode" : "bks_fl7",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "PT9088 .V6 A17 1971",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991018231179706535",
+        "holdId" : "22172760590006535",
+        "holKey" : "HoldingResultKey [mid=22172760590006535, libraryId=124157410006535, locationCode=bks_fl7, callNumber=PT9088 .V6 A17 1971]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "unavailable",
+        "subLocation" : "Geisel Floor7, Books",
+        "subLocationCode" : "bks_fl7",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "PT9088 .V6 A17 1971",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991018231179706535",
+        "holdId" : "22172760590006535",
+        "holKey" : "HoldingResultKey [mid=22172760590006535, libraryId=124157410006535, locationCode=bks_fl7, callNumber=PT9088 .V6 A17 1971]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "unavailable" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_SDI",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991018231179706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "PT9088 .V6 A17 1971",
+        "callNumberBrowseField" : "0"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991004625379706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Oedipus  / Friedrich Dürrenmatt ; photogravures by Marie Cosindas ; translated by Leila Vennewitz ; foreword by the author" ],
+        "identifier" : [ "$$CLC$$V2010479520" ],
+        "creationdate" : [ "1989" ],
+        "lds06" : [ "Special Collections has copy no. 177", "Special Collections copy gift of Michael and Tami Lang" ],
+        "lds07" : [ "Lang, Michael, former owner", "Lang, Tami, former owner" ],
+        "lds09" : [ "\"Printed at Heritage Printers ... The photogravure plates were made by Jon Goodman and the plates have been editioned at Renaissance Press and Wingate Studio ... Designed by Benjamin Shiff\"--Colophon", "Limited ed. of 650 copies, signed by the author and the translator", "Issued in slipcase" ],
+        "lds01" : [ ".b111630113" ],
+        "creator" : [ "Dürrenmatt, Friedrich, author.$$QDürrenmatt, Friedrich" ],
+        "publisher" : [ "[New York] : Limited Editions Club" ],
+        "description" : [ "This book is the first English-language edition of Friedrich Dürrenmatt's version of the Oedipus myth" ],
+        "mms" : [ "991004625379706535" ],
+        "contributor" : [ "Vennewitz, Leila, translator.$$QVennewitz, Leila", "Cosindas, Marie, illustrator.$$QCosindas, Marie", "Goodman, Jon.$$QGoodman, Jon.", "Shiff, Ben, book designer.$$QShiff, Ben", "Limited Editions Club, publisher.$$QLimited Editions Club", "Heritage Printers, printer.$$QHeritage Printers", "Renaissance Press, printer.$$QRenaissance Press", "Wingate Studio, printer.$$QWingate Studio" ],
+        "genre" : [ "Photogravures -- 1980-1989", "Fiction" ],
+        "unititle" : [ "Sterben der Pythia. English" ],
+        "includes" : [ "Dürrenmatt, Friedrich, Sterben der Pythia. English$$QDürrenmatt, Friedrich, Sterben der Pythia. English" ],
+        "place" : [ "New York] :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©1989" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "xv, 41 pages, 2 unnumbered leaves of plates : 2 illustrations ; 37 cm" ],
+        "subject" : [ "Oedipus (Greek mythological figure) -- Fiction", "Oedipus (Greek mythological figure)" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991004625379706535" ],
+        "recordid" : [ "alma991004625379706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b111630113-01ucs_sdi" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.0" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n79006753" ],
+        "originatingSystemIDSubject" : [ "fst01043940", "no2014018217" ],
+        "originatingSystemIDContributor" : [ "n80036752", "n85247679", "no99024145", "no97054851", "nr95038335", "nr95038334", "n77012361", "nr95035242" ],
+        "aulast" : [ "Dürrenmatt" ],
+        "aufirst" : [ "Friedrich" ],
+        "auinit" : [ "F" ],
+        "au" : [ "Dürrenmatt, Friedrich" ],
+        "addau" : [ "Vennewitz, Leila", "Cosindas, Marie", "Goodman, Jon.", "Shiff, Ben", "Limited Editions Club, publisher.", "Heritage Printers, printer.", "Renaissance Press, printer.", "Wingate Studio, printer." ],
+        "creatorfull" : [ "$$NDürrenmatt, Friedrich$$LDürrenmatt$$FFriedrich$$Rauthor" ],
+        "contributorfull" : [ "$$NVennewitz, Leila$$LVennewitz$$FLeila$$Rtranslator", "$$NCosindas, Marie$$Rillustrator", "$$NGoodman, Jon.$$Rcontributor", "$$NShiff, Ben$$Rcontributor" ],
+        "date" : [ "1989" ],
+        "abstract" : [ "This book is the first English-language edition of Friedrich Dürrenmatt's version of the Oedipus myth" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Limited Editions Club" ],
+        "oclcid" : [ "(cu-s)b111630113-01ucs_sdi" ],
+        "lccn" : [ "2010479520" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Oedipus" ]
+      },
+      "sort" : {
+        "title" : [ "Oedipus /" ],
+        "author" : [ "Dürrenmatt, Friedrich, author." ],
+        "creationdate" : [ "1989" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9034165943460681128" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "SCA",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Special Collections, Rare Folio",
+        "subLocationCode" : "rare_f",
+        "mainLocation" : "Special Collections & Archives",
+        "callNumber" : "PT2607.U493 S7213 1989",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004625379706535",
+        "holdId" : "22129380430006535",
+        "holKey" : "HoldingResultKey [mid=22129380430006535, libraryId=124157730006535, locationCode=rare_f, callNumber=PT2607.U493 S7213 1989]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "SCA",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Special Collections, Rare Folio",
+        "subLocationCode" : "rare_f",
+        "mainLocation" : "Special Collections & Archives",
+        "callNumber" : "PT2607.U493 S7213 1989",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004625379706535",
+        "holdId" : "22129380430006535",
+        "holKey" : "HoldingResultKey [mid=22129380430006535, libraryId=124157730006535, locationCode=rare_f, callNumber=PT2607.U493 S7213 1989]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_SDI",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991004625379706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:,LCCN:2010479520&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "PT2607.U493 S7213 1989",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "pt#2607 u493ǂs7213 1989",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991004553689706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The flounder  / written and illustrated by Günter Grass ; translated by Ralph Manheim" ],
+        "identifier" : [ "$$CLC$$V2010414995" ],
+        "creationdate" : [ "1985" ],
+        "lds06" : [ "Special Collections copy is numbered 46 of 1000 and signed by the author/artist" ],
+        "lds09" : [ "Limited ed. of 1,000 copies, printed at Wild Carrot Letterpress, and signed by the author. Illustrated by the author", "Issued in slipcase" ],
+        "lds01" : [ ".b96789062" ],
+        "creator" : [ "Grass, Günter, 1927-2015, author, artist$$QGrass, Günter" ],
+        "publisher" : [ "New York : Limited Editions Club" ],
+        "mms" : [ "991004553689706535" ],
+        "contributor" : [ "Manheim, Ralph, 1907-1992, translator$$QManheim, Ralph", "Wild Carrot Letterpress, printer$$QWild Carrot Letterpress" ],
+        "contents" : [ "V. 1. The first month -- v. 2. The third month -- v. 3. The sixth month" ],
+        "genre" : [ "Translations" ],
+        "unititle" : [ "Butt. English" ],
+        "includes" : [ "Grass, Günter, 1927-2015, Butt. English$$QGrass, Günter, 1927-2015, Butt. English" ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds04" : [ "Purchased with the 25th Anniversary Library Special Collections Endowment Fund" ],
+        "lds13" : [ "©1985" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "3 volumes (xiii, 530 pages) : illustrations ; 27 x 28 cm" ],
+        "subject" : [ "Grass, Günter, 1927-2015 -- Translations into English", "Grass, GuÌnter, 1927-2015.", "German fiction -- 20th century -- Translations into English", "German fiction." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991004553689706535" ],
+        "recordid" : [ "alma991004553689706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b96789062-01ucs_sdi" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.0" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n80085270" ],
+        "originatingSystemIDSubject" : [ "fst00057296", "n80085270" ],
+        "originatingSystemIDContributor" : [ "n79060708", "n85349171" ],
+        "aulast" : [ "Grass" ],
+        "aufirst" : [ "Günter" ],
+        "auinit" : [ "G" ],
+        "au" : [ "Grass, Günter" ],
+        "addau" : [ "Manheim, Ralph", "Wild Carrot Letterpress, printer" ],
+        "creatorfull" : [ "$$NGrass, Günter$$LGrass$$FGünter$$Rauthor" ],
+        "contributorfull" : [ "$$NManheim, Ralph$$LManheim$$FRalph$$Rtranslator" ],
+        "date" : [ "1985" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Limited Editions Club" ],
+        "oclcid" : [ "(cu-s)b96789062-01ucs_sdi" ],
+        "lccn" : [ "2010414995" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The flounder" ]
+      },
+      "sort" : {
+        "title" : [ "flounder /" ],
+        "author" : [ "Grass, Günter, 1927-2015, author, artist" ],
+        "creationdate" : [ "1985" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9038054848179609006" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "SCA",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Special Collections, Rare",
+        "subLocationCode" : "rare",
+        "mainLocation" : "Special Collections & Archives",
+        "callNumber" : "PT2613.R338 B813 1985",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004553689706535",
+        "holdId" : "22158478790006535",
+        "holKey" : "HoldingResultKey [mid=22158478790006535, libraryId=124157730006535, locationCode=rare, callNumber=PT2613.R338 B813 1985]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "SCA",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Special Collections, Rare",
+        "subLocationCode" : "rare",
+        "mainLocation" : "Special Collections & Archives",
+        "callNumber" : "PT2613.R338 B813 1985",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004553689706535",
+        "holdId" : "22158478790006535",
+        "holKey" : "HoldingResultKey [mid=22158478790006535, libraryId=124157730006535, locationCode=rare, callNumber=PT2613.R338 B813 1985]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_SDI",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991004553689706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:,LCCN:2010414995&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "PT2613.R338 B813 1985",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "pt#2613 r338ǂb813 1985",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991004402669706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "ger" ],
+        "title" : [ "Mutter Courage und ihre Kinder  / Brecht" ],
+        "creationdate" : [ "1958" ],
+        "lds06" : [ "Special Collections copy formerly owned by Alan Schneider" ],
+        "lds07" : [ "Schneider, Alan, 1917-1984, former owner" ],
+        "lds01" : [ ".b90221916" ],
+        "creator" : [ "Brecht, Bertolt, 1898-1956$$QBrecht, Bertolt" ],
+        "publisher" : [ "Berlin : Henschelverlag Kunst und Gesellschaft" ],
+        "mms" : [ "991004402669706535" ],
+        "contents" : [ "Text -- Aufführung -- Anmerkungen" ],
+        "relation" : [ "$$Cform$$VOnline version: Brecht, Bertolt, 1898-1956. Mutter Courage und ihre Kinder. Berlin : Henschelverlag Kunst und Gesellschaft, 1958$$QMutter Courage und ihre Kinder." ],
+        "place" : [ "Berlin :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "1 portfolio (3 volumes) : illustrations ; 24 cm" ],
+        "subject" : [ "Thirty Years' War, 1618-1648 -- Drama" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991004402669706535" ],
+        "recordid" : [ "alma991004402669706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b90221916-01ucs_sdi" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.0" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n79018801" ],
+        "aulast" : [ "Brecht" ],
+        "aufirst" : [ "Bertolt" ],
+        "auinit" : [ "B" ],
+        "au" : [ "Brecht, Bertolt" ],
+        "creatorfull" : [ "$$NBrecht, Bertolt$$LBrecht$$FBertolt$$Rauthor" ],
+        "date" : [ "1958" ],
+        "cop" : [ "Berlin" ],
+        "pub" : [ "Henschelverlag Kunst und Gesellschaft" ],
+        "oclcid" : [ "(cu-s)b90221916-01ucs_sdi" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Mutter Courage und ihre Kinder" ]
+      },
+      "sort" : {
+        "title" : [ "Mutter Courage und ihre Kinder /" ],
+        "author" : [ "Brecht, Bertolt, 1898-1956" ],
+        "creationdate" : [ "1958" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9043497072969415279" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "SCA",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Special Collections, Rare",
+        "subLocationCode" : "rare",
+        "mainLocation" : "Special Collections & Archives",
+        "callNumber" : "PT2603.R397 M8 1958",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004402669706535",
+        "holdId" : "22171800540006535",
+        "holKey" : "HoldingResultKey [mid=22171800540006535, libraryId=124157730006535, locationCode=rare, callNumber=PT2603.R397 M8 1958]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "SCA",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Special Collections, Rare",
+        "subLocationCode" : "rare",
+        "mainLocation" : "Special Collections & Archives",
+        "callNumber" : "PT2603.R397 M8 1958",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004402669706535",
+        "holdId" : "22171800540006535",
+        "holKey" : "HoldingResultKey [mid=22171800540006535, libraryId=124157730006535, locationCode=rare, callNumber=PT2603.R397 M8 1958]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_SDI",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991004402669706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "PT2603.R397 M8 1958",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "pt#2603 r397ǂm8 1958",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991004342639706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Mother Courage and her children : a chonicle of the Thirty Years' War  / by Bertolt Brecht ; translator: Ralph Manheim" ],
+        "creationdate" : [ "1977" ],
+        "lds09" : [ "Mimeograph typescript with manuscript emendations", "Brad bound in red flexible Studio Duplicating Service wrappers", "Translation of: Mutter Courage und ihre Kinder" ],
+        "lds01" : [ ".b81017042" ],
+        "creator" : [ "Brecht, Bertolt, 1898-1956, author$$QBrecht, Bertolt" ],
+        "publisher" : [ "New York : The Acting Company" ],
+        "description" : [ "Script utilized in the course of the 1977-78 Acting Company production directed by Alan Schneider.  This copy belonged to Ron Jacobson, who played the young solider" ],
+        "mms" : [ "991004342639706535" ],
+        "contributor" : [ "Brecht, Bertolt, 1898-1956.$$QBrecht, Bertolt", "Hare, David, 1947-$$QHare, David", "Manheim, Ralph, 1907-1992, translator$$QManheim, Ralph", "Schneider, Alan, 1917-1984, director$$QSchneider, Alan", "Acting Company (Theatrical group)$$QActing Company (Theatrical group)" ],
+        "genre" : [ "Plays -- New York -- 1970-1979" ],
+        "relatedwork" : [ "Brecht, Bertolt, 1898-1956. Mutter Courage und ihre Kinder. English$$QBrecht, Bertolt, 1898-1956. Mutter Courage und ihre Kinder. English" ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "[2], 93 leaves ; 29 cm" ],
+        "subject" : [ "Thirty Years' War, 1618-1648 -- Drama" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991004342639706535" ],
+        "recordid" : [ "alma991004342639706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b81017042-01ucs_sdi" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.0" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n79018801" ],
+        "originatingSystemIDContributor" : [ "no2007025588", "n79060708", "n87880402", "n85054413", "n50022346" ],
+        "aulast" : [ "Brecht" ],
+        "aufirst" : [ "Bertolt" ],
+        "auinit" : [ "B" ],
+        "au" : [ "Brecht, Bertolt" ],
+        "addau" : [ "Brecht, Bertolt", "Hare, David", "Manheim, Ralph", "Schneider, Alan", "Acting Company (Theatrical group)" ],
+        "creatorfull" : [ "$$NBrecht, Bertolt$$LBrecht$$FBertolt$$Rauthor" ],
+        "contributorfull" : [ "$$NBrecht, Bertolt$$LBrecht$$FBertolt$$Rcontributor", "$$NHare, David$$Rcontributor", "$$NManheim, Ralph$$Rtranslator", "$$NSchneider, Alan$$Rdirector" ],
+        "date" : [ "1977" ],
+        "abstract" : [ "Script utilized in the course of the 1977-78 Acting Company production directed by Alan Schneider.  This copy belonged to Ron Jacobson, who played the young solider" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "The Acting Company" ],
+        "oclcid" : [ "(cu-s)b81017042-01ucs_sdi" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Mother Courage and her children : a chonicle of the Thirty Years' War" ]
+      },
+      "sort" : {
+        "title" : [ "Mother Courage and her children : a chonicle of the Thirty Years' War /" ],
+        "author" : [ "Brecht, Bertolt, 1898-1956, author" ],
+        "creationdate" : [ "1977" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9082778913870113093" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "SCA",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Special Collections, Rare",
+        "subLocationCode" : "rare",
+        "mainLocation" : "Special Collections & Archives",
+        "callNumber" : "PT2603.R397 M8213 1977",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004342639706535",
+        "holdId" : "22119719730006535",
+        "holKey" : "HoldingResultKey [mid=22119719730006535, libraryId=124157730006535, locationCode=rare, callNumber=PT2603.R397 M8213 1977]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "SCA",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Special Collections, Rare",
+        "subLocationCode" : "rare",
+        "mainLocation" : "Special Collections & Archives",
+        "callNumber" : "PT2603.R397 M8213 1977",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004342639706535",
+        "holdId" : "22119719730006535",
+        "holKey" : "HoldingResultKey [mid=22119719730006535, libraryId=124157730006535, locationCode=rare, callNumber=PT2603.R397 M8213 1977]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_SDI",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991004342639706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "PT2603.R397 M8213 1977",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "pt#2603 r397ǂm8213 1977",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991004254359706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Herbarium  / poem by Marie Luise Kaschnitz ; etchings by Michele Burgess" ],
+        "creationdate" : [ "2010" ],
+        "lds06" : [ "Special Collections has copy no. 19" ],
+        "lds09" : [ "\"Herbarium was produced and published by Brighton Press in San Diego, California.  The etchings by Michele Burgess were wiped by hand and printed on Rives and Gampi papers.  Jinane Abbadi, Miya Hannan, and Garrett Takiguchi assisted the artist with production.  The poem, \"Without Death\" by Marie Luise Kaschnitz, was translated from the original German by Lisel Mueller and has been reprinted by the permission of Juniper Press.  The text was hand set in Perpetua, with displays in Castellar, and printed letterpress by Nelle Martin.  The book was covered in English Buckram and the tray case was covered in cloth from Maharam.  Sonja Jones assisted with binding...\"--Colophon", "\"This edition limited to 30 numbered and signed copies with three additional artist's proofs\" -- Colophon" ],
+        "lds01" : [ ".b69755449" ],
+        "creator" : [ "Kaschnitz, Marie Luise, 1901-1974$$QKaschnitz, Marie Luise" ],
+        "publisher" : [ "San Diego, Calif. : Brighton Press" ],
+        "mms" : [ "991004254359706535" ],
+        "contributor" : [ "Burgess, Michele, artist$$QBurgess, Michele", "Mueller, Lisel, translator$$QMueller, Lisel", "Martin, Nelle, printer$$QMartin, Nelle", "Hannan, Miya$$QHannan, Miya", "Takiguchi, Garrett$$QTakiguchi, Garrett", "Abbadi, Jinane$$QAbbadi, Jinane", "Jones, Sonja, binder$$QJones, Sonja", "Brighton Press, publisher$$QBrighton Press" ],
+        "series" : [ "Burgess, Michele. Stratigraphic archives ; v. 2$$QStratigraphic archives ", "Stratigraphic archives ; v. 2$$QStratigraphic archives " ],
+        "genre" : [ "Etchings -- 2010-2019 -- Color" ],
+        "place" : [ "San Diego, Calif.] :" ],
+        "version" : [ "1" ],
+        "lds04" : [ "Purchased with the 25th Anniversary Library Special Collections Endowment Fund" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "1 volume (unpaginated) : color illustrations ; 28 cm" ],
+        "subject" : [ "German poetry -- 20th century -- Translations into English" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991004254359706535" ],
+        "recordid" : [ "alma991004254359706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b69755449-01ucs_sdi" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.0" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n80046036" ],
+        "originatingSystemIDContributor" : [ "no2013080361", "no2005013021", "n96027317", "n87922957", "no2005013025", "no2014102731", "n79103777" ],
+        "aulast" : [ "Kaschnitz" ],
+        "aufirst" : [ "Marie Luise" ],
+        "auinit" : [ "M" ],
+        "au" : [ "Kaschnitz, Marie Luise" ],
+        "addau" : [ "Burgess, Michele", "Mueller, Lisel", "Martin, Nelle", "Hannan, Miya", "Takiguchi, Garrett", "Abbadi, Jinane", "Jones, Sonja", "Brighton Press, publisher" ],
+        "seriesau" : [ "Burgess, Michele" ],
+        "creatorfull" : [ "$$NKaschnitz, Marie Luise$$LKaschnitz$$FMarie Luise$$Rauthor" ],
+        "contributorfull" : [ "$$NBurgess, Michele$$LBurgess$$FMichele$$Rcontributor", "$$NMueller, Lisel$$Rtranslator", "$$NMartin, Nelle$$Rcontributor", "$$NHannan, Miya$$Rcontributor", "$$NTakiguchi, Garrett$$Rcontributor", "$$NAbbadi, Jinane$$Rcontributor", "$$NJones, Sonja$$Rcontributor" ],
+        "date" : [ "2010" ],
+        "cop" : [ "San Diego, Calif" ],
+        "pub" : [ "Brighton Press" ],
+        "oclcid" : [ "(cu-s)b69755449-01ucs_sdi" ],
+        "seriestitle" : [ "Stratigraphic archives ; v. 2" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Herbarium" ]
+      },
+      "sort" : {
+        "title" : [ "Herbarium /" ],
+        "author" : [ "Kaschnitz, Marie Luise, 1901-1974" ],
+        "creationdate" : [ "2010" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9083487804200471949" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "SCA",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Special Collections, Rare",
+        "subLocationCode" : "rare",
+        "mainLocation" : "Special Collections & Archives",
+        "callNumber" : "PT2621.A73 H47 2010",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004254359706535",
+        "holdId" : "22150817130006535",
+        "holKey" : "HoldingResultKey [mid=22150817130006535, libraryId=124157730006535, locationCode=rare, callNumber=PT2621.A73 H47 2010]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "SCA",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Special Collections, Rare",
+        "subLocationCode" : "rare",
+        "mainLocation" : "Special Collections & Archives",
+        "callNumber" : "PT2621.A73 H47 2010",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004254359706535",
+        "holdId" : "22150817130006535",
+        "holKey" : "HoldingResultKey [mid=22150817130006535, libraryId=124157730006535, locationCode=rare, callNumber=PT2621.A73 H47 2010]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_SDI",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991004254359706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "PT2621.A73 H47 2010",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "pt#2621 a73ǂh47 2010",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991004233779706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The life and destiny of Isak Dinesen  / collected and edited by Frans Lasson ; text by Clara Svendsen" ],
+        "identifier" : [ "$$CLC$$V75040669;$$CISBN$$V0226469166;$$CISBN$$V9780226469164" ],
+        "creationdate" : [ "1976" ],
+        "lds06" : [ "Special Collections copy formerly owned by Barbara Luce" ],
+        "lds07" : [ "Luce, Barbara, former owner" ],
+        "lds09" : [ "Translation of Karen Blixen : en digterskæbne i billeder", "\"Phoenix edition 1976\"--T.p. verso" ],
+        "lds01" : [ ".b68696395" ],
+        "creator" : [ "Lasson, Frans$$QLasson, Frans" ],
+        "publisher" : [ "Chicago : University of Chicago Press" ],
+        "mms" : [ "991004233779706535" ],
+        "dedupmemberids" : [ "991005625319706535" ],
+        "contributor" : [ "Svendsen, Clara$$QSvendsen, Clara" ],
+        "place" : [ "Chicago :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "227, [3] pages : illustrations ; 27 cm" ],
+        "subject" : [ "Dinesen, Isak, 1885-1962 -- Portraits" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991004233779706535" ],
+        "recordid" : [ "alma991004233779706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b68696395-01ucs_sdi" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.0" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n79043825" ],
+        "originatingSystemIDSubject" : [ "n79007719" ],
+        "aulast" : [ "Lasson" ],
+        "aufirst" : [ "Frans" ],
+        "auinit" : [ "F" ],
+        "au" : [ "Lasson, Frans" ],
+        "addau" : [ "Svendsen, Clara" ],
+        "creatorfull" : [ "$$NLasson, Frans$$LLasson$$FFrans$$Rauthor" ],
+        "contributorfull" : [ "$$NSvendsen, Clara$$LSvendsen$$FClara$$Rcontributor" ],
+        "date" : [ "1970", "1976" ],
+        "isbn" : [ "0226469166", "9780226469164" ],
+        "cop" : [ "Chicago" ],
+        "pub" : [ "University of Chicago Press" ],
+        "oclcid" : [ "(cu-s)b68696395-01ucs_sdi" ],
+        "lccn" : [ "75040669" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The life and destiny of Isak Dinesen" ]
+      },
+      "sort" : {
+        "title" : [ "life and destiny of Isak Dinesen /" ],
+        "author" : [ "Lasson, Frans" ],
+        "creationdate" : [ "1970" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9007847038030135112" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor7, Books",
+        "subLocationCode" : "bks_fl7",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "PR6003.L545 Z75513 1970",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991005625319706535",
+        "holdId" : "22119468620006535",
+        "holKey" : "HoldingResultKey [mid=22119468620006535, libraryId=124157410006535, locationCode=bks_fl7, callNumber=PR6003.L545 Z75513 1970]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor7, Books",
+        "subLocationCode" : "bks_fl7",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "PR6003.L545 Z75513 1970",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991005625319706535",
+        "holdId" : "22119468620006535",
+        "holKey" : "HoldingResultKey [mid=22119468620006535, libraryId=124157410006535, locationCode=bks_fl7, callNumber=PR6003.L545 Z75513 1970]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      }, {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "SCA",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Special Collections, Rare",
+        "subLocationCode" : "rare",
+        "mainLocation" : "Special Collections & Archives",
+        "callNumber" : "PT8175.B545 Z75513 1970",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991005625319706535",
+        "holdId" : "22124817840006535",
+        "holKey" : "HoldingResultKey [mid=22124817840006535, libraryId=124157730006535, locationCode=rare, callNumber=PT8175.B545 Z75513 1970]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:1"
+      }, {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "SCA",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Special Collections, Rare",
+        "subLocationCode" : "rare",
+        "mainLocation" : "Special Collections & Archives",
+        "callNumber" : "PT8175.B545 Z75513 1976",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991004233779706535",
+        "holdId" : "22124784330006535",
+        "holKey" : "HoldingResultKey [mid=22124784330006535, libraryId=124157730006535, locationCode=rare, callNumber=PT8175.B545 Z75513 1976]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:2"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : true,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : true,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912368865806531"
+        } ],
+        "instCode" : "01CDL_RIV_INST",
+        "instName" : "University of California Riverside",
+        "instId" : "4706",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912368865806531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912368865806531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912368865806531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912368865806531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_SDI",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991005625319706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        }, {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991005625319706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:1"
+        }, {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991004233779706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:2"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780226469164,OCLC:,LCCN:75040669&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "PR6003.L545 Z75513 1970",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "pt#8175 b545ǂz75513 1976",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  } ],
+  "timelog" : {
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "66",
+    "CALL_SOLR_GET_IDS_LIST" : "547",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "266",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "66",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "1",
+    "RETRIVE_FROM_DB_RECORDS" : "28",
+    "RETRIVE_FROM_DB_RELATIONS" : "13",
+    "RETRIVE_SUPPRESS_COLLECTION_DISCOVERY_INFO" : "0",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "241",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "25",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "271",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "1154",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 1180,
+    "COMBINED_SEARCH_TIME" : 1188,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ ],
+  "facetsCacheKey" : -1668698662
+}

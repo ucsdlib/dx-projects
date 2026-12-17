@@ -206,10 +206,13 @@ Search result set can mix record types; classify per record, then aggregate:
 | Signal | Meaning | Use |
 |---|---|---|
 | `pnx.control.recordid` starts with `cdi_` | Community-zone record (metadata aggregated from beyond UC) | Community-zone column; metadata-only |
+| `delivery.availability` contains `available_in_library` | Physical copy present (see `bestlocation` for where) | Local-zone column, "yes" signal |
+| `delivery.availability` contains `not_restricted` | Electronic record present with no access restriction | Digital column; pair with `deliveryCategory` Alma-E |
 | `delivery.recordOwner == "01UCS_NETWORK"` | Bib record lives in the shared UC network-zone catalog | Catalog membership, not holdings |
 | `delivery.bestlocation.organization == "01UCS_SDI"` | A UCSD holding is attached (physical or electronic) | Local-zone column |
 | `delivery.holding[].organization == "01UCS_SDI"` | Additional UCSD locations beyond the "best" one | Local-zone column and location detail |
 | `delivery.almaInstitutionsList[].instName` | Other UC campuses holding the title (UCSD itself is the searching institution and is generally absent) | UC-system column |
+| `docs[].otherInstDelivery.recordOwner` starts with `01CALS_` | CSU peer institution carries the record (see the field dictionary for placement) | Beyond-UC column |
 
 Verified behavioral notes:
 
@@ -226,6 +229,76 @@ Verified behavioral notes:
 4. **`almaInstitutionsList` entries carry `availabilityStatus` per campus**
    (for example, `available_in_institution`); keep entry existence as the
    UC-system signal for round 1.
+
+## Availability Field Dictionary (verified 2026-12-17)
+
+Ex Libris publishes no field-level schema for the delivery block (the
+OpenAPI 200 response is typed as a bare object), so this dictionary is built
+from live inspection of 140 held/subject-query records plus 50 sorted
+newest-first records. Raw batches: repository
+`testing/artifacts/2026-12-17-availability-field-study/`.
+
+**Primary availability signal: `delivery.availability`** (array of strings).
+Observed vocabulary:
+
+| Value | Meaning |
+|---|---|
+| `available_in_library` | Physical copy attached; see `bestlocation` for where |
+| `not_restricted` | Electronic record present, no access restriction |
+| `unavailable` | Holding attached but not currently available (for example, checked out) |
+| `no_inventory` | No inventory attached (common for network-zone metadata and brand-new records) |
+
+`delivery.displayedAvailability` mirrors one of these values for UI display.
+
+| Field | Location | Observed semantics |
+|---|---|---|
+| `availability`, `displayedAvailability` | `delivery` | Primary availability signal; see vocabulary above |
+| `deliveryCategory` | `delivery` | `Alma-P` (physical service), `Alma-E` (electronic service); a record may carry both |
+| `bestlocation` | `delivery` | Object with `organization`, `availabilityStatus`, `callNumber`, `libraryCode`, `mainLocation`, `holdingURL`, `stackMapUrl`; null when no holding |
+| `holding` | `delivery` | Array of additional locations beyond the "best" one |
+| `recordOwner` | `delivery` | Bib-record owner (`01UCS_SDI`, `01UCS_NETWORK`, campus codes); bib owner, not material owner |
+| `recordInstitutionCode` | `delivery` | Populated on some network-zone records; equals `recordOwner` when present; redundant signal |
+| `almaInstitutionsList` | `delivery` | Array of UC campuses holding the title: `instCode`, `instName`, `instId`, `availabilityStatus`, `getitLink`; UCSD absent as the searching institution |
+| `GetIt1` | `delivery` | Array of GetIt services with `category` and `links[].linkRecordId` |
+| `otherInstDelivery` | **doc level, NOT under `delivery`** | One peer-institution delivery-shaped block per doc; observed carrying CSU codes (`01CALS_*`) with its own `recordOwner`, `availability`, and nested `almaInstitutionsList`; absent on local-tab batches in the same study |
+| `context` | doc level | Observed `L` and `v2v` values in Everything-tab results; layer distinction is real but semantics are **unverified** - do not classify on it yet |
+| `electronicServices`, `additionalElectronicServices` | `delivery` | Null in every sampled record; search responses do **not** carry working online URLs |
+
+**Electronic evidence rule (verified):** a "digitally available" claim rests on
+`deliveryCategory` containing `Alma-E` plus `availability` `not_restricted`.
+Actual online links do not appear in search responses; they require full display
+or GetIt, which may be restricted to signed-in or on-campus users. Never claim a
+working link the search response did not return.
+
+## Institution Code Table
+
+Harvested from API-returned `instName` values - never guessed. Extend by
+harvesting new codes the same way (from `delivery.almaInstitutionsList` or
+`otherInstDelivery.almaInstitutionsList` entries), then add the row.
+
+| Code | Institution |
+|---|---|
+| `01UCS_SDI` | UC San Diego (searching institution) |
+| `01UCS_NETWORK` | UC network-zone bib owner (not a campus) |
+| `01CALS_NETWORK` | CSU network-zone bib owner (not a campus) |
+| `01CDL_IRV_INST` | University of California Irvine |
+| `01CDL_RIV_INST` | University of California Riverside |
+| `01CDL_SCR_INST` | University of California Santa Cruz |
+| `01UCD_INST` | University of California Davis |
+| `01UCSB_INST` | University of California Santa Barbara |
+| `01UCS_BER` | University of California Berkeley |
+| `01UCS_LAL` | University of California Los Angeles |
+| `01UCS_UCM` | University of California Merced |
+| `01CALS_HUL` | Cal Poly Humboldt |
+| `01CALS_MLM` | California State University Moss Landing Marine Laboratories |
+| `01CALS_PUP` | California State Polytechnic University Pomona |
+| `01CALS_SDL` | San Diego State University Library |
+| `01CALS_SFR` | San Francisco State University |
+| `01CALS_UHL` | California State University, East Bay |
+| `01CALS_ULB` | California State University, Long Beach |
+| `01CALS_UMB` | California State University, Monterey Bay |
+| `01CALS_USL` | Sacramento State |
+| `01CALS_UST` | California State University, Stanislaus |
 
 ## Permalinks
 
@@ -274,3 +347,6 @@ automatically when `--log` is supplied.
 - Full syntax verification suite, 2026-12-17: repository
   `testing/2026-12-17-api-syntax-verification.md` with the probe matrix and
   query log under `testing/artifacts/2026-12-17-api-syntax-verification/`.
+- Availability field study, 2026-12-17: 190 records across held/subject/sorted
+  batches; raw responses in `testing/artifacts/2026-12-17-availability-field-study/`.
+  Source of the Availability Field Dictionary and Institution Code Table.

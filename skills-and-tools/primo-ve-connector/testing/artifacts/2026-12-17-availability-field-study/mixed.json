@@ -1,0 +1,3934 @@
+{
+  "info" : {
+    "totalResultsLocal" : 7048,
+    "totalResultsPC" : 215,
+    "total" : 11960,
+    "first" : 1,
+    "last" : 20
+  },
+  "highlights" : {
+    "termsUnion" : [ "Creativity", "creativity" ],
+    "subject" : [ "Creativity" ],
+    "series" : [ "creativity" ],
+    "description" : [ "Creativity", "creativity" ],
+    "toc" : [ "Creativity", "creativity" ],
+    "title" : [ "creativity", "Creativity" ],
+    "addtitle" : [ "creativity" ],
+    "lds61" : [ "Creativity" ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024257379006535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Cognitive Grammar in Stylistics : A Practical Guide." ],
+        "identifier" : [ "$$CISBN$$V9781350355491;$$CISBN$$V9781350355477;$$CISBN$$V135035547X;$$CISBN$$V1350355496;$$COCLC$$V(OCoLC)1446134061;$$CISBN$$V9781350355453;$$CISBN$$V1350355453;$$CISBN$$V9781350355460;$$CISBN$$V1350355461" ],
+        "creationdate" : [ "2024" ],
+        "creator" : [ "Giovanelli, Marcello, author.$$QGiovanelli, Marcello" ],
+        "publisher" : [ "London : Bloomsbury Academic" ],
+        "description" : [ "Providing an engaging, accessible and practically-focused introduction to cognitive grammar, this book demonstrates how central cognitive grammar principles can be used in stylistic analyses. Assuming no prior knowledge, it leads students through the basics of cognitive grammar, outlining its place within the field of cognitive linguistics as a whole, providing clear explanations of key principles and concepts, and explaining how these can be used to support the study of a range of literary and non-literary texts.  Thoroughly updated throughout to encompass emerging trends in the field, this second edition features:  -          Increased exploration of a range of topics, including specificity and definiteness, scanning, perfective and imperfective verbs, action chains, and subjective and objective construal -          A brand new chapter on extended projects in cognitive grammar -          Additional activities, including on a wider range of literary texts -          Further solutions to modelled answers -          Updated examples, references, and further reading recommendations  Presenting cognitive grammar as a powerful alternative to more traditional grammatical models to enable the analysis of texts, the book's primary focus is on the practical application of cognitive grammar to examples of language in context and on its potential for specifically literary and non-literary material. It offers a clear and facilitating approach to allow students to describe language features carefully and to explore how these descriptions can be developed into full and rich analyses." ],
+        "mms" : [ "991024257379006535" ],
+        "contributor" : [ "Harrison, Chloe, author.$$QHarrison, Chloe" ],
+        "edition" : [ "2nd ed." ],
+        "contents" : [ "List of Figures  List of Tables Preface to the 2nd edition 1. Introduction 2. Conceptual semantics 3. Construal 4. Nouns and verbs 5. Clauses 6. Grounding 7. Discourse 8. Projects in cognitive grammar  9. Sample responses and additional activities Glossary References Index" ],
+        "place" : [ "London :" ],
+        "version" : [ "1" ],
+        "lds14" : [ "London : Bloomsbury Publishing UK, 2024." ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds35" : [ "text file HTML" ],
+        "lds39" : [ "1 online resource (257 pages)" ],
+        "subject" : [ "Cognitive grammar.", "Creativity (Linguistics)", "linguistics", "Psycholinguistics" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024257379006535" ],
+        "recordid" : [ "alma991024257379006535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "EBC31518095" ],
+        "sourcesystem" : [ "EBC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "118.13796" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2013015252" ],
+        "originatingSystemIDContributor" : [ "n2013075071" ],
+        "aulast" : [ "Giovanelli" ],
+        "aufirst" : [ "Marcello" ],
+        "auinit" : [ "M" ],
+        "au" : [ "Giovanelli, Marcello" ],
+        "addau" : [ "Harrison, Chloe" ],
+        "creatorfull" : [ "$$NGiovanelli, Marcello$$LGiovanelli$$FMarcello$$Rauthor" ],
+        "contributorfull" : [ "$$NHarrison, Chloe$$LHarrison$$FChloe$$Rcontributor" ],
+        "date" : [ "2024 - 2024", "2024" ],
+        "isbn" : [ "9781350355491", "9781350355477", "135035547X", "1350355496", "9781350355453", "1350355453", "9781350355460", "1350355461" ],
+        "abstract" : [ "Providing an engaging, accessible and practically-focused introduction to cognitive grammar, this book demonstrates how central cognitive grammar principles can be used in stylistic analyses. Assuming no prior knowledge, it leads students through the basics of cognitive grammar, outlining its place within the field of cognitive linguistics as a whole, providing clear explanations of key principles and concepts, and explaining how these can be used to support the study of a range of literary and non-literary texts.  Thoroughly updated throughout to encompass emerging trends in the field, this second edition features:  -          Increased exploration of a range of topics, including specificity and definiteness, scanning, perfective and imperfective verbs, action chains, and subjective and objective construal -          A brand new chapter on extended projects in cognitive grammar -          Additional activities, including on a wider range of literary texts -          Further solutions to modelled answers -          Updated examples, references, and further reading recommendations  Presenting cognitive grammar as a powerful alternative to more traditional grammatical models to enable the analysis of texts, the book's primary focus is on the practical application of cognitive grammar to examples of language in context and on its potential for specifically literary and non-literary material. It offers a clear and facilitating approach to allow students to describe language features carefully and to explore how these descriptions can be developed into full and rich analyses." ],
+        "cop" : [ "London" ],
+        "pub" : [ "Bloomsbury Academic" ],
+        "oclcid" : [ "(ocolc)1446134061" ],
+        "doi" : [ "10.5040/9781350355491" ],
+        "edition" : [ "2nd ed." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Cognitive Grammar in Stylistics : A Practical Guide." ]
+      },
+      "sort" : {
+        "title" : [ "Cognitive Grammar in Stylistics : A Practical Guide." ],
+        "author" : [ "Giovanelli, Marcello, author." ],
+        "creationdate" : [ "2024" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9054864391305461930" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:135035547X,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "428",
+        "callNumberBrowseField" : "DEWEY_DECIMAL_CLASSIFICATION"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9919182150106531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The many faces of creativity : exploring synaesthesia through a metaphorical lens  / Sarah Turner and Jeanette Littlemore." ],
+        "identifier" : [ "$$CISBN$$V9781108974813;$$CISBN$$V1108974813;$$COCLC$$V(OCoLC)1372579911" ],
+        "creationdate" : [ "2023" ],
+        "lds05" : [ "Cambridge online monographs" ],
+        "lds09" : [ "Includes bibliographical references.", "Electronic reproduction. Cambridge Available via World Wide Web." ],
+        "creator" : [ "Turner, Sarah, author.$$QTurner, Sarah" ],
+        "publisher" : [ "Cambridge ; New York : Cambridge University Press" ],
+        "mms" : [ "9919182150106531" ],
+        "contributor" : [ "Littlemore, Jeannette, author.$$QLittlemore, Jeannette" ],
+        "series" : [ "Cambridge elements in cognitive linguistics$$QCambridge elements in cognitive linguistics" ],
+        "relation" : [ "$$Cform$$VThe many faces of creativity : exploring synaesthesia through a metaphorical lens$$Z9919804279806531" ],
+        "place" : [ "Cambridge ; New York :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource." ],
+        "subject" : [ "Synesthesia.", "Creativity (Linguistics)", "Metaphor -- Psychological aspects" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9919182150106531" ],
+        "recordid" : [ "alma9919182150106531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9919182150106531" ],
+        "sourcesystem" : [ "GOBI" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "118.13796" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "nb2001075481" ],
+        "originatingSystemIDContributor" : [ "n2005026778" ],
+        "aulast" : [ "Turner" ],
+        "aufirst" : [ "Sarah" ],
+        "auinit" : [ "S" ],
+        "au" : [ "Turner, Sarah" ],
+        "addau" : [ "Littlemore, Jeannette" ],
+        "creatorfull" : [ "$$NTurner, Sarah$$LTurner$$FSarah$$Rauthor" ],
+        "contributorfull" : [ "$$NLittlemore, Jeannette$$LLittlemore$$FJeannette$$Rcontributor" ],
+        "date" : [ "2023" ],
+        "isbn" : [ "9781108974813", "1108974813" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "cop" : [ "Cambridge" ],
+        "pub" : [ "Cambridge University Press" ],
+        "oclcid" : [ "(ocolc)1372579911" ],
+        "seriestitle" : [ "Cambridge elements in cognitive linguistics" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The many faces of creativity : exploring synaesthesia through a metaphorical lens" ]
+      },
+      "sort" : {
+        "title" : [ "many faces of creativity : exploring synaesthesia through a metaphorical lens /" ],
+        "author" : [ "Turner, Sarah, author." ],
+        "creationdate" : [ "2023" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9061413650871790974" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781108983525,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9924414223306531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Out of Our Minds 25th Anniversary Edition : The Power of Being Creative." ],
+        "identifier" : [ "$$CISBN$$V9781907326622;$$CISBN$$V1907326626;$$COCLC$$V(OCoLC)1587889681;$$COCLC$$V(OCoLC-P)1587889681;$$CISBN$$V9781907326615;$$CISBN$$V1907326618" ],
+        "creationdate" : [ "2026" ],
+        "lds09" : [ "Description based upon print version of record.", "Distinct Differences" ],
+        "creator" : [ "Robinson, Ken.$$QRobinson, Ken." ],
+        "publisher" : [ "Wiley" ],
+        "description" : [ "'Sir Ken Robinson shared with us that children are not problems to be fixed, but wonders to be cultivated.He was a beloved friend and a fearless advocate for human potential envisioning a world where children can grow and thrive.  This book continues to be an inspiration.' Goldie Hawn 'Words that I know to be true, still ringing in my ears for." ],
+        "mms" : [ "9924414223306531" ],
+        "contributor" : [ "Robinson, Kate author$$QRobinson, Kate" ],
+        "edition" : [ "4th ed." ],
+        "contents" : [ "Cover Page -- Title Page -- Copyright Page -- Contents -- Acknowledgments -- About the Authors -- Preface to the 25th Anniversary Edition -- Preface to the Third Edition -- Preface to the Second Edition -- Introduction -- Chapter 1 Out of Our Minds -- Creating the Future -- Rethinking Creativity -- Special people? -- Special activities? -- Letting go? -- Learning to be creative -- Three Themes -- Only Connect: Education, Business and Culture -- Beyond Imagining -- Chapter 2 Facing the Revolution -- Out and About -- Getting the Message -- It's only Just Begun -- Using Your Brain -- Uncanny Valley -- Fact or Fiction -- Capabilities -- Functionalities -- The Race to Superintelligence -- What Belongs to You? -- It's Getting Crowded -- The Perils of Prediction -- Turning the page -- Getting around -- New work for old -- Getting the idea -- Old workers for new -- The Leisured Society? -- Anticipating The Future -- Looking Forward -- Chapter 3 The Trouble with Education -- Academic Inflation -- The Uncanny Valley of Growing up -- Twin Pillars -- The Culture of Education -- What's the use? -- The septic focus -- The ivory tower -- Economic Challenges -- The over-qualified -- The war for talent - and engagement -- The under-qualified -- Cultural challenges -- Personal Challenges -- Social Challenges -- Taking Stock -- Chapter 4 The Academic Illusion -- Join The Club -- As A Matter of Fact -- Measuring Your Mind -- Brave old world -- The Triumph of Science -- Born Again -- Spreading the word -- Getting our bearings -- The rise of the individual -- Being reasonable -- The shaping of the modern world -- The Rise of Education -- The Irresistible Rise of IQ -- The Narrowing of Intelligence -- Changing Our Minds -- Chapter 5 Knowing Your Mind -- Living in Two Worlds -- Consciousness and the brain -- Mapping The Mind -- Diversity -- Dynamism -- Distinctiveness.", "Rethinking disability -- More than we know -- The Diversity of Neurodiversity -- Plasticity and Potential -- Darryl's dance -- Realizing Who We are -- Chapter 6 Being Creative -- The Veil of Conceptions -- Speaking Your Mind -- What do You Mean? -- Systematic symbols -- Schematic symbols -- Your Creative Mind -- Imagination, Creativity and Innovation -- The Creative Process -- Generating ideas -- Making judgments -- Judging value -- Being original -- Making connections -- Freedom and Control -- This Time It's Personal -- General creativity -- Personal creativity -- Conclusion -- Chapter 7 Feeling Better -- The Exile of Feeling -- The Personal Growth Movement -- Emotional Disturbance -- Soft Skills -- Two Traditions -- The rational individual -- The natural individual -- Educating The Emotions -- Knowing and Feeling -- Artists and Scientists -- The work of the sciences -- The work of the arts -- Conclusion -- Chapter 8 You Are Not Alone -- The Lone Genius? -- A Matter of Time -- Dynamic Cultures -- The arts and technology -- What do you mean? -- Theory and ideology -- Distinct Differences -- Life is not Linear -- The Web of Knowledge -- \"Thick description\" -- Arts and sciences -- The Power of Ideas -- A Culture of Creativity? -- Chapter 9 Being a Creative Leader -- Leading A Culture of Innovation -- Mechanisms and organisms -- Two cultural challenges -- The Roles and Principles of Creative Leadership -- Personal -- Group -- Culture -- Born Again -- Chapter 10 Learning to Be Creative -- Transforming Education -- A culture of creativity -- Back to basics -- Principles of Transformation -- Talent is diverse -- Learning is personal -- Life is not an academic exercise -- Success creates success -- Creativity is for everyone -- Creative schedules -- All schools are unique -- We're in this together -- Creative teaching -- Encouraging -- Identifying.", "Developing -- Curriculum -- Assessment -- Looking to the future -- Afterword -- Notes -- References -- Index -- EULA." ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (339 pages)" ],
+        "subject" : [ "Creative ability." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9924414223306531" ],
+        "recordid" : [ "alma9924414223306531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)46400746800041" ],
+        "sourcesystem" : [ "EBC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "116.926254" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2001024245" ],
+        "originatingSystemIDContributor" : [ "n92065219" ],
+        "aulast" : [ "Robinson" ],
+        "aufirst" : [ "Ken." ],
+        "auinit" : [ "K" ],
+        "au" : [ "Robinson, Ken." ],
+        "addau" : [ "Robinson, Kate" ],
+        "creatorfull" : [ "$$NRobinson, Ken.$$LRobinson$$FKen.$$Rauthor" ],
+        "contributorfull" : [ "$$NRobinson, Kate$$LRobinson$$FKate$$Rcontributor" ],
+        "date" : [ "2026" ],
+        "isbn" : [ "9781907326622", "1907326626", "9781907326615", "1907326618" ],
+        "abstract" : [ "'Sir Ken Robinson shared with us that children are not problems to be fixed, but wonders to be cultivated.He was a beloved friend and a fearless advocate for human potential envisioning a world where children can grow and thrive.  This book continues to be an inspiration.' Goldie Hawn 'Words that I know to be true, still ringing in my ears for." ],
+        "pub" : [ "Wiley" ],
+        "oclcid" : [ "(ocolc)1587889681", "(ocolc-p)1587889681" ],
+        "edition" : [ "4th ed." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Out of Our Minds 25th Anniversary Edition : The Power of Being Creative." ]
+      },
+      "sort" : {
+        "title" : [ "Out of Our Minds 25th Anniversary Edition : The Power of Being Creative." ],
+        "author" : [ "Robinson, Ken." ],
+        "creationdate" : [ "2026" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9010734490774005366" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1907326626,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9924045088606531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "video" ],
+        "language" : [ "eng" ],
+        "title" : [ "Complete creativity course : unleash your innovation now!" ],
+        "identifier" : [ "$$CISBN$$V1-80670-107-3;$$COCLC$$V(OCoLC)1557389044;$$COCLC$$V(OCoLC-P)1557389044" ],
+        "creationdate" : [ "2025" ],
+        "publisher" : [ "[Birmingham, United Kingdom] : Packt Publishing" ],
+        "description" : [ "In this 9-hour course, you will embark on a transformative journey designed to awaken your inner creator. The course dives into the foundational aspects of creativity, focusing on how to shift your mindset and identify the unique creative force within you. With each lesson, you will move closer to building a solid creative identity, making time for creativity, and overcoming self-doubt. What I will be able to do after this course Cultivate a creative mindset that fosters continuous innovation Implement effective habits that drive creative growth Develop a personal system for creativity that works for your lifestyle Overcome mental blocks and distractions with practical techniques Utilize feedback and critique to refine your creative process Course Instructor(s) TJ Walker is a globally acclaimed expert in online education and training, with over 12 million student enrollments in more than 250 courses. He pioneered online education in 1998 and offers live weekly support and 24/7 AI-powered assistance to students worldwide. Who is it for? This course is perfect for anyone looking to boost their creative potential, from aspiring artists to business professionals and entrepreneurs. No prior experience is necessary, though an openness to self-improvement and creative exploration will be helpful." ],
+        "mms" : [ "9924045088606531" ],
+        "contributor" : [ "Walker, Timothy John, instructor.$$QWalker, Timothy John", "Media Training Worldwide, instructor.$$QMedia Training Worldwide", "Packt Publishing, publisher.$$QPackt Publishing" ],
+        "edition" : [ "[First edition]." ],
+        "place" : [ "Birmingham, United Kingdom] :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "two-dimensional moving image" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (1 video file (09 hr., 13 min.)) : sound, color." ],
+        "subject" : [ "Creative ability." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9924045088606531" ],
+        "recordid" : [ "alma9924045088606531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)43744722300041" ],
+        "sourcesystem" : [ "CKB" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "116.926254" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "no2012057420" ],
+        "aulast" : [ "Walker" ],
+        "aufirst" : [ "Timothy John" ],
+        "auinit" : [ "T" ],
+        "addau" : [ "Walker, Timothy John", "Media Training Worldwide, instructor.", "Packt Publishing, publisher." ],
+        "contributorfull" : [ "$$NWalker, Timothy John$$LWalker$$FTimothy John$$Rcontributor" ],
+        "date" : [ "2025" ],
+        "isbn" : [ "1-80670-107-3" ],
+        "abstract" : [ "In this 9-hour course, you will embark on a transformative journey designed to awaken your inner creator. The course dives into the foundational aspects of creativity, focusing on how to shift your mindset and identify the unique creative force within you. With each lesson, you will move closer to building a solid creative identity, making time for creativity, and overcoming self-doubt. What I will be able to do after this course Cultivate a creative mindset that fosters continuous innovation Implement effective habits that drive creative growth Develop a personal system for creativity that works for your lifestyle Overcome mental blocks and distractions with practical techniques Utilize feedback and critique to refine your creative process Course Instructor(s) TJ Walker is a globally acclaimed expert in online education and training, with over 12 million student enrollments in more than 250 courses. He pioneered online education in 1998 and offers live weekly support and 24/7 AI-powered assistance to students worldwide. Who is it for? This course is perfect for anyone looking to boost their creative potential, from aspiring artists to business professionals and entrepreneurs. No prior experience is necessary, though an openness to self-improvement and creative exploration will be helpful." ],
+        "cop" : [ "Birmingham, United Kingdom" ],
+        "pub" : [ "Packt Publishing" ],
+        "oclcid" : [ "(ocolc)1557389044", "(ocolc-p)1557389044" ],
+        "edition" : [ "[First edition]." ],
+        "format" : [ "book" ],
+        "genre" : [ "video" ],
+        "ristype" : [ "VIDEO" ],
+        "btitle" : [ "Complete creativity course : unleash your innovation now!" ]
+      },
+      "sort" : {
+        "title" : [ "Complete creativity course : unleash your innovation now!" ],
+        "author" : [ "Walker, Timothy John, instructor." ],
+        "creationdate" : [ "2025" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9067414478793549656" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1806701073,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9921998853906531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Narrative creativity : an introduction to how and why  / Angus Fletcher, Mike Benveniste." ],
+        "identifier" : [ "$$CISBN$$V9781009614825;$$CISBN$$V1009614827;$$CISBN$$V9781009614795;$$CISBN$$V1009614797;$$CISBN$$V9781009614801;$$CISBN$$V1009614800;$$CISBN$$V9781009614788;$$CISBN$$V1009614789" ],
+        "creationdate" : [ "2025" ],
+        "lds09" : [ "Title from publisher's bibliographic system (viewed on 22 Jan 2025)." ],
+        "lds11" : [ "English" ],
+        "lds02" : [ "Open Access. Unrestricted online access" ],
+        "creator" : [ "Fletcher, Angus, 1976- author.$$QFletcher, Angus" ],
+        "publisher" : [ "Cambridge : Cambridge University Press", "Cambridge University Press" ],
+        "description" : [ "This Element offers a concise introduction to the theory and practice of narrative creativity. It distinguishes narrative creativity from ideation, divergent thinking, design thinking, brainstorming, and other current approaches to explaining and/or cultivating creativity. It explains the biological and neuroscientific origins of narrative creativity. It provides practical exercises, developed and tested in hundreds of classrooms and businesses, and validated independently by the US Army. It details how narrative creativity contributes to technological innovation, scientific progress, cultural growth, and psychological wellbeing. It describes how narrative creativity can be assessed. This title is also available as Open Access on Cambridge Core." ],
+        "mms" : [ "9921998853906531" ],
+        "contributor" : [ "Benveniste, Mike, author.$$QBenveniste, Mike" ],
+        "edition" : [ "1st ed." ],
+        "series" : [ "Cambridge elements. Elements in creativity and imagination 2752-3950$$QCambridge elements. Elements in creativity and imagination" ],
+        "place" : [ "Cambridge :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (83 pages) : digital, PDF file(s)." ],
+        "subject" : [ "Creative ability." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9921998853906531" ],
+        "recordid" : [ "alma9921998853906531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)37251534800041" ],
+        "sourcesystem" : [ "CKB" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "116.926254" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "no2007058155" ],
+        "originatingSystemIDContributor" : [ "no2025034980" ],
+        "aulast" : [ "Fletcher" ],
+        "aufirst" : [ "Angus" ],
+        "auinit" : [ "A" ],
+        "au" : [ "Fletcher, Angus" ],
+        "addau" : [ "Benveniste, Mike" ],
+        "creatorfull" : [ "$$NFletcher, Angus$$LFletcher$$FAngus$$Rauthor" ],
+        "contributorfull" : [ "$$NBenveniste, Mike$$LBenveniste$$FMike$$Rcontributor" ],
+        "date" : [ "2025" ],
+        "isbn" : [ "9781009614825", "1009614827", "9781009614795", "1009614797", "9781009614801", "1009614800", "9781009614788", "1009614789" ],
+        "abstract" : [ "This Element offers a concise introduction to the theory and practice of narrative creativity. It distinguishes narrative creativity from ideation, divergent thinking, design thinking, brainstorming, and other current approaches to explaining and/or cultivating creativity. It explains the biological and neuroscientific origins of narrative creativity. It provides practical exercises, developed and tested in hundreds of classrooms and businesses, and validated independently by the US Army. It details how narrative creativity contributes to technological innovation, scientific progress, cultural growth, and psychological wellbeing. It describes how narrative creativity can be assessed. This title is also available as Open Access on Cambridge Core." ],
+        "cop" : [ "Cambridge" ],
+        "pub" : [ "Cambridge University Press" ],
+        "oclcid" : [ "(ckb)37251534800041", "(ukcbup)cr9781009614801", "(oapen)156889" ],
+        "edition" : [ "1st ed." ],
+        "seriestitle" : [ "Cambridge elements. Elements in creativity and imagination" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Narrative creativity : an introduction to how and why" ],
+        "openaccess" : [ "true" ]
+      },
+      "sort" : {
+        "title" : [ "Narrative creativity : an introduction to how and why /" ],
+        "author" : [ "Fletcher, Angus, 1976- author." ],
+        "creationdate" : [ "2025" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9044587122368288866" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1009614827,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023668560606535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creative Intuition in Art and Poetry  / Jacques Maritain." ],
+        "identifier" : [ "$$CISBN$$V9780691251769;$$CISBN$$V0691251762;$$COCLC$$V(OCoLC)1397574169;$$COCLC$$V(OCoLC)1408682279;$$CISBN$$V9780691018171;$$CISBN$$V9780691251837" ],
+        "creationdate" : [ "1977" ],
+        "lds09" : [ "Description based upon print version of record." ],
+        "creator" : [ "Maritain, Jacques, 1882-1973, author.$$QMaritain, Jacques" ],
+        "publisher" : [ "Princeton, New Jersey : Princeton University Press" ],
+        "description" : [ "The classic work on the sublime interplay between the arts and poeticsThis book explores the rich and complex relationship between art and poetry, shedding invaluable light on what makes each art form unique yet wholly interdependent. Jacques Maritain insists on the part played by the intellect as well as the imagination, showing how poetry has its source in the preconceptual activity of the rational mind. As Maritain argues, intellect is not merely logical and conceptual reason. Rather, it carries on an exceedingly more profound and obscure life, one that is revealed to us as we seek to penetrate the hidden recesses of poetic and artistic activity. Incisive and authoritative, this illuminating book is the product of a lifelong reflection on the meaning of artistic expression in all its varied forms." ],
+        "mms" : [ "991023668560606535" ],
+        "edition" : [ "First edition." ],
+        "series" : [ "Church universal ; Volume 1.$$QChurch universal ", "The A. W. Mellon Lectures in the Fine Arts Series ; Volume 1$$QThe A. W. Mellon Lectures in the Fine Arts Series " ],
+        "contents" : [ "Cover -- Title -- Copyright -- Contents -- List of Texts without Comment -- List of Plates -- Publisher's Note -- Acknowledgments -- Preliminary Note -- I. Poetry, Man, and Things -- Preliminary remarks, -- Nature and Man, -- Things and the creative Self, -- The advent of the Self, -- II. Art as a Virtue of the Practical Intellect -- The Practical Intellect, -- The virtue of Art, -- Useful Arts and Fine Arts, -- Transcendence of the Fine Arts, -- III. The Preconscious Life of the Intellect -- Art bitten by Poetry longs to be freed from Reason,", "Mania from below and mania from above. The Platonic Muse, -- The Spiritual Unconscious or Preconscious, -- The Illuminating Intellect and the preconscious activity of the spirit, -- IV. Creative Intuition and Poetic Knowledge -- At the single root of the soul's powers, -- Poetic intuition, -- Nature of poetic knowledge, -- Poetic intuition as cognitive, -- Poetic intuition as creative, -- V. Poetry and Beauty -- The philosophical concept of Beauty, -- Beauty is not the object, but the \"\"end beyond the end' of Poetry, -- The spiritual experience of modern poetry,", "The craving for Magical Knowledge and the dismissal of Beauty, -- VI. Beauty and Modern Painting -- New thresholds, new anatomies, -- Non-representative Beauty, -- Natural appearances and Creative Intuition, -- VII. Poetic Experience and Poetic Sense -- Magic and poetic knowledge, -- Poetry, Mysticism, Metaphysics, -- Poetry transcends Art, -- Poetic Experience. Exit the Platonic Muse, enter real Inspiration, -- The experience of the composer and the painter, -- Self-awareness and the search for self-purification in modern poetry, -- The Poetic Sense, -- VIII. The Internalization of Music", "Poetic Intuition and the beginning of a wordless musical stir, -- The music of intuitive pulsions, -- The transmission of poetic intuition through the poem, -- Classical poetry and the music of words, -- Modern poetry and the internalization of music, -- A parenthesis about the critic, -- Purposive Comparison and Immediately Illuminating Image, -- IX. The Three Epiphanies of Creative Intuition -- Poetic Sense or Inner Melody, Action and Theme, Number or Harmonic Expansion, -- Dante's innocence, -- And luck, -- The three specific types of poetry, -- Magic as a free \"\"In plus, -- Index" ],
+        "place" : [ "Princeton, New Jersey :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©1953" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (526 pages)" ],
+        "subject" : [ "Creative ability." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023668560606535" ],
+        "recordid" : [ "alma991023668560606535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)28208709300041" ],
+        "sourcesystem" : [ "EBC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "116.926254" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n80067092" ],
+        "aulast" : [ "Maritain" ],
+        "aufirst" : [ "Jacques" ],
+        "auinit" : [ "J" ],
+        "au" : [ "Maritain, Jacques" ],
+        "creatorfull" : [ "$$NMaritain, Jacques$$LMaritain$$FJacques$$Rauthor" ],
+        "date" : [ "1977 - 1953", "1977" ],
+        "isbn" : [ "9780691251769", "0691251762", "9780691018171", "9780691251837" ],
+        "abstract" : [ "The classic work on the sublime interplay between the arts and poeticsThis book explores the rich and complex relationship between art and poetry, shedding invaluable light on what makes each art form unique yet wholly interdependent. Jacques Maritain insists on the part played by the intellect as well as the imagination, showing how poetry has its source in the preconceptual activity of the rational mind. As Maritain argues, intellect is not merely logical and conceptual reason. Rather, it carries on an exceedingly more profound and obscure life, one that is revealed to us as we seek to penetrate the hidden recesses of poetic and artistic activity. Incisive and authoritative, this illuminating book is the product of a lifelong reflection on the meaning of artistic expression in all its varied forms." ],
+        "cop" : [ "Princeton, New Jersey" ],
+        "pub" : [ "Princeton University Press" ],
+        "oclcid" : [ "(ocolc)1397574169", "(ocolc)1408682279" ],
+        "doi" : [ "10.1515/9780691251769" ],
+        "edition" : [ "First edition." ],
+        "seriestitle" : [ "The A. W. Mellon Lectures in the Fine Arts Series ; Volume 1" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creative Intuition in Art and Poetry" ]
+      },
+      "sort" : {
+        "title" : [ "Creative Intuition in Art and Poetry /" ],
+        "author" : [ "Maritain, Jacques, 1882-1973, author." ],
+        "creationdate" : [ "1977" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9059546218918091589" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor5, Books",
+        "subLocationCode" : "bks_fl5",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF408 .M25",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991000556149706535",
+        "holdId" : "22156476560006535",
+        "holKey" : "HoldingResultKey [mid=22156476560006535, libraryId=124157410006535, locationCode=bks_fl5, callNumber=BF408 .M25]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor5, Books",
+        "subLocationCode" : "bks_fl5",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF408 .M25",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991000556149706535",
+        "holdId" : "22156476560006535",
+        "holKey" : "HoldingResultKey [mid=22156476560006535, libraryId=124157410006535, locationCode=bks_fl5, callNumber=BF408 .M25]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "ovp", "Viewit" ],
+      "availability" : [ "available_in_library", "not_restricted" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912419863006531"
+        } ],
+        "instCode" : "01CDL_RIV_INST",
+        "instName" : "University of California Riverside",
+        "instId" : "4706",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912419863006531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912419863006531"
+        } ],
+        "instCode" : "01CDL_SCR_INST",
+        "instName" : "University of California Santa Cruz",
+        "instId" : "4876",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912419863006531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912419863006531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912419863006531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991000556149706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0691251762,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "BF408 .M25",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "bf\"408ǂ m375 1977",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9919443244606531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The creativity advantage  / James C. Kaufman, University of Connecticut." ],
+        "identifier" : [ "$$CLC$$V  2022057066;$$CISBN$$V9781009244541;$$CISBN$$V100924454X;$$COCLC$$V(OCoLC)1373844284;$$CISBN$$V9781009244565" ],
+        "creationdate" : [ "2023" ],
+        "lds05" : [ "Cambridge online monographs" ],
+        "lds09" : [ "Includes bibliographical references and index.", "Electronic reproduction. Cambridge Available via World Wide Web." ],
+        "creator" : [ "Kaufman, James C., author.$$QKaufman, James C." ],
+        "publisher" : [ "Cambridge, United Kingdom ; New York, NY : Cambridge University Press" ],
+        "mms" : [ "9919443244606531" ],
+        "relation" : [ "$$Cform$$VPrint version: Kaufman, James C. Creativity advantage New York, NY : Cambridge University Press, [2023]$$QCreativity advantage" ],
+        "place" : [ "Cambridge, United Kingdom ; New York, NY :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©2023" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource ( xiii, 200 pages) :" ],
+        "subject" : [ "Creative ability." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9919443244606531" ],
+        "recordid" : [ "alma9919443244606531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9919443244606531" ],
+        "sourcesystem" : [ "GOBI" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "116.926254" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n92111677" ],
+        "aulast" : [ "Kaufman" ],
+        "aufirst" : [ "James C." ],
+        "auinit" : [ "J" ],
+        "au" : [ "Kaufman, James C." ],
+        "creatorfull" : [ "$$NKaufman, James C.$$LKaufman$$FJames C.$$Rauthor" ],
+        "date" : [ "2023 - 2023", "2023" ],
+        "isbn" : [ "9781009244541", "100924454X", "9781009244565" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "cop" : [ "Cambridge, United Kingdom" ],
+        "pub" : [ "Cambridge University Press" ],
+        "oclcid" : [ "(ocolc)1373844284" ],
+        "lccn" : [ "2022057066" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The creativity advantage" ]
+      },
+      "sort" : {
+        "title" : [ "creativity advantage /" ],
+        "author" : [ "Kaufman, James C., author." ],
+        "creationdate" : [ "2023" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9063476405961222112" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:100924454X,OCLC:,LCCN:2022057066&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9917241245006531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The Creative Contrarian : 20 \"Wise Fool\" Strategies to Boost Creativity and Curb Groupthink  / vonOechR著." ],
+        "identifier" : [ "$$CISBN$$V1-119-84470-3;$$CISBN$$V1-119-84471-1;$$CISBN$$V9781119844716;$$COCLC$$V(OCoLC)1276857239;$$COCLC$$V(OCoLC)1264735174;$$COCLC$$V(OCoLC-P)1264735174;$$CISBN$$V1-119-84326-X;$$CISBN$$V9781119843269" ],
+        "creationdate" : [ "2021" ],
+        "lds09" : [ "Includes bibliographical references and index." ],
+        "creator" : [ "Von Oech, Roger, author$$QVon Oech, Roger" ],
+        "publisher" : [ "Wiley", "Wairīpaburisshingujapan" ],
+        "description" : [ "\"The Creative Contrarian presents 20 strategies to provoke your thinking, enhance your creativity, break out of groupthink, or convey prudent warnings in a changing and unpredictable world. The Wise Fool is the archetypal contrarian known for creativity, candor, irreverence, and humor. The book helps you \"Stay Foolish\" by taking a whack at the assumptions that keep you mired in conventional and stale solutions. By employing Wise Fools, kings, pharaohs, and emperors stimulated their creativity and considered alternatives. This book will help you see the world from the Wise Fool's point of view. The tone of the book is friendly and fun. It is full of stories (both contemporary and historical), useful examples, and practical tips. It also includes a hands-on Wise Fool oracle to help readers generate their own creative insights.\"-- Provided by publisher." ],
+        "mms" : [ "9917241245006531" ],
+        "vertitle" : [ "The Creative Contrarian" ],
+        "edition" : [ "1" ],
+        "contents" : [ "Cover -- Title Page -- Copyright Page -- Contents -- Introduction -- Part I: Meet the Wise Fool -- Part II: The Wise Fool Strategies -- 1 Buck the Crowd -- 2 Flex Your Risk Muscle -- 3 Laugh at It -- 4 Seek Other Right Answers -- 5 Keep Playing with It -- 6 Reverse Your Perspective -- 7 Fool Around with the Constraints -- 8 Build on an Odd Idea -- 9 Look for Ambiguity -- 10 See the Obvious -- 11 Use Your Forgettery -- 12 Drop What's Obsolete -- 13 Kiss a Favorite Idea Goodbye -- 14 Revisit a Discarded Idea -- 15 Find What's out of Whack -- 16 Stop Fooling Yourself -- 17 Exercise Humility -- 18 Imagine the Unintended -- 19 Develop a Thick Skin -- 20 Shed an Illusion -- Part III: Use Your Wise Fool Know-How -- Selected Bibliography -- Index of Proper Names -- Acknowledgments -- About the Author." ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (211 pages)" ],
+        "subject" : [ "Creative ability." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9917241245006531" ],
+        "recordid" : [ "alma9917241245006531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)4950000000281313" ],
+        "sourcesystem" : [ "EBC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "116.926254" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n83029991" ],
+        "aulast" : [ "Von Oech" ],
+        "aufirst" : [ "Roger" ],
+        "auinit" : [ "R" ],
+        "au" : [ "Von Oech, Roger" ],
+        "creatorfull" : [ "$$NVon Oech, Roger$$LVon Oech$$FRoger$$Rauthor" ],
+        "date" : [ "2021" ],
+        "isbn" : [ "1-119-84470-3", "1-119-84471-1", "9781119844716", "1-119-84326-X", "9781119843269" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "\"The Creative Contrarian presents 20 strategies to provoke your thinking, enhance your creativity, break out of groupthink, or convey prudent warnings in a changing and unpredictable world. The Wise Fool is the archetypal contrarian known for creativity, candor, irreverence, and humor. The book helps you \"Stay Foolish\" by taking a whack at the assumptions that keep you mired in conventional and stale solutions. By employing Wise Fools, kings, pharaohs, and emperors stimulated their creativity and considered alternatives. This book will help you see the world from the Wise Fool's point of view. The tone of the book is friendly and fun. It is full of stories (both contemporary and historical), useful examples, and practical tips. It also includes a hands-on Wise Fool oracle to help readers generate their own creative insights.\"-- Provided by publisher." ],
+        "pub" : [ "Wiley" ],
+        "oclcid" : [ "(ocolc)1276857239", "(ocolc)1264735174", "(ocolc-p)1264735174" ],
+        "edition" : [ "1" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The Creative Contrarian : 20 \"Wise Fool\" Strategies to Boost Creativity and Curb Groupthink" ]
+      },
+      "sort" : {
+        "title" : [ "The Creative Contrarian : 20 \"Wise Fool\" Strategies to Boost Creativity and Curb Groupthink /" ],
+        "author" : [ "Von Oech, Roger, author" ],
+        "creationdate" : [ "2021" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9077601741624742191" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1119844703,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023843103506535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creative inquiry : from ideation to implementation  / Mary Stewart." ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)1268984805;$$CISBN$$V9781438486116;$$CISBN$$V1438486111;$$CISBN$$V9781438486123;$$CISBN$$V143848612X" ],
+        "creationdate" : [ "2021" ],
+        "lds09" : [ "Includes index." ],
+        "creator" : [ "Stewart, Mary, 1952- author.$$QStewart, Mary" ],
+        "publisher" : [ "Albany, New York : State University of New York Press" ],
+        "description" : [ "Introduces both undergraduate students and general readers to the exploratory mindset and hands-on skills essential to the cultivation of creativity." ],
+        "mms" : [ "991023843103506535" ],
+        "dedupmemberids" : [ "991025673226404876" ],
+        "contents" : [ "Intro -- Contents -- Preface -- Module #1. Introduction -- Rationale -- Why Read This Book? -- What Are the Main Characteristics of Creativity? -- Why Is Creativity Important? -- How Does the Creative Process Work? -- What Is Creative Inquiry? -- Why Complete the Exercises in This Book? -- Organization -- What Are the Eight Modules? -- Whose Stories Will Be Told? -- What Strategies Will You Learn? -- How Can You Apply These Skills? -- Terminology -- What Terminology Will We Use? -- Defining Ideation -- Understanding Process -- Why Is This Important? -- Describing Concept -- Developing Form -- Defining Implementation -- What Is the Role of Design Thinking? -- Module #2. Warm-Up Exercises -- Warm-Up 1: Using Curiosity To Spark New Ideas -- Why Is the Current Design Used? Would Another Design Better Serve Likely Users? -- Warm-Up 2: Identifying the Variables -- What Range of Variables Need We Consider When Seeking A Problem Solution? What Characteristic Must the Service Or Product Retain, And What Characteristics Can Vary? -- Warm-Up 3: Establishing the Criteria For Success -- On What Basis Should an Innovation Be Judged? -- Self-Reflection 1: Warm-Up Exercises -- Module #3. Creative Challenges -- Challenge 1: Understanding User Needs -- Which Users are Likely to Use My Invention? What Do They Need? How Can I Provide It? -- Challenge 2: Incremental And Transformative -- Both Improvement And From-The-Ground-Up Invention Can Result in Innovation -- Option 1 Example -- Option 2 Example -- Challenge 3: Problem Definition -- Identifying And Clearly Defining A Problem That You Really Want To Solve Strengthens Results -- Challenge 4: Targeted Research -- Understanding More About Your Subject Can Further Strengthen Your Problem Definition -- Self-Reflection 2: Creative Challenges -- Module #4. Six Ideation Strategies -- Strategy 1: Convergent Thinking.", "Strategy 2: Divergent Thinking -- Strategy 3: Analogical Thinking -- Strategy 4: Technological Or Material Transfer -- Strategy 5: Associative Thinking -- Strategy 6: Pattern Recognition -- Module #5. Three Selection Strategies -- Strategy 1: Expanding the Bandwidth -- How Can An Image, Object, Or Idea Be Radically Transformed Yet Retain Its Essence? Will Such A Transformation Result in An Improved Problem Solution? -- Strategy 2: Connecting Critical And Creative Thinking -- Inspired By Text Developed By Dr. T. Lynn Hogan, Assistant Provost, Florida State University. -- Strategy 3: the Parts And the Puzzle -- The More Fully We Understand A Problem, the More Effectively We Can Make Decisions. -- Self-Reflection 3: Idea Generation And Selection Strategies -- Module #6: Developing A Capstone Project -- Writing A Proposal -- What Problem Do You Want To Solve? Why? -- Capstone Project Plan Format -- Four Proposal Examples -- History -- Description -- Rationale -- Audience -- Leading Research Questions -- Projected Sources -- Projected Results -- Creative Thinking Strategies -- Projected Time Management -- Engineering -- Investigators -- Description -- Rationale -- Audience -- Strategy -- Creative Thinking Strategies -- Timetable -- Existing Solutions To Similar Problems -- Research Questions -- Potential Obstacles -- Format -- Criteria For Excellence -- Art -- Description -- Rationale -- Audience -- Creative Thinking Strategies -- Background Research -- Plan of Action -- Potential Obstacles -- Criteria For Excellence -- Computer Science -- Description -- Rationale -- Audience -- Creative Thinking Strategies -- Background Research -- Plan of Action -- Collaboration Timetable -- Urgency And Excellence -- Maintaining the Site -- Commentary -- Iteration And Reiteration -- How Can An Initial Idea Evolve Into A Successful Solution?.", "Identifying And Overcoming Obstacles -- If Your Project is Truly Inventive, Problems Will Certainly Arise. What Can You Do? -- Self-Reflection 4: Capstone Project -- Module #7: Innovator Insights -- Building A Better Business -- Mark Breen's Down-To-Earth Advice -- Problem Solving For Science Students -- Ian Fogarty's Down-To-Earth Advice -- An Interdisciplinary Approach in Medicine -- Emily Pritchard's Down-To-Earth Advice -- Hard Facts And Slippery Fictions -- Jeremy Thomas Gilmer's Down-To-Earth Advice -- From Building Housing To Rebuilding Lives -- Jill Pable's Down-To-Earth Advice -- Storytelling And Social Change -- Liz Canner's Down-To-Earth Advice -- From Colony To Collaborative Community -- Christine Nieves's Down-To-Earth Advice -- Self-Reflection 5: A Personal Board of Advisors -- Module #8: From Coursework To Career -- Tried And True Internship Strategies -- By Stephanie Vivirito With Editing By Mary Stewart -- Why Seek An Internship? -- Where Can Internship Information Be Found? -- Internship Office Or Career Center -- Using Your Network -- Inventing An Internship -- Which Internship is Right For Me? -- Once I Start An Internship, How Can I Make It Most Valuable? -- What Actions Should I Take When the Internship Ends? -- Appendix: Ten Easy Ways To Strengthen Your Writing -- Overall Structure -- 1. Start With A Thesis Statement -- 2. Use Paragraphs To Increase Impact -- 3. Support Your Ideas With Examples -- 4. Reach A Conclusion -- Writing Style -- 5. Be Concise -- 6. Be Correct -- 7. Use An Active Rather Than A Passive Voice -- 8. Short Sentences are Easier To Follow Than Long Ones -- 9. Build Your Vocabulary -- 10. Proofread Thoroughly -- Finally -- Glossary -- Notes -- Further Resources -- Books -- Podcasts -- Sample Academic Programs, Centers, And Institutes -- United States of America -- Canada -- Index -- About the Author." ],
+        "place" : [ "Albany, New York :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©2021" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (146 pages)" ],
+        "subject" : [ "Creative ability." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023843103506535" ],
+        "recordid" : [ "alma991023843103506535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)4940000000612532" ],
+        "sourcesystem" : [ "DE_GRUYTER" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "116.926254" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2001010798" ],
+        "aulast" : [ "Stewart" ],
+        "aufirst" : [ "Mary" ],
+        "auinit" : [ "M" ],
+        "au" : [ "Stewart, Mary" ],
+        "creatorfull" : [ "$$NStewart, Mary$$LStewart$$FMary$$Rauthor" ],
+        "date" : [ "2021" ],
+        "isbn" : [ "9781438486116", "1438486111", "9781438486123", "143848612X" ],
+        "abstract" : [ "Introduces both undergraduate students and general readers to the exploratory mindset and hands-on skills essential to the cultivation of creativity." ],
+        "cop" : [ "Albany, New York" ],
+        "pub" : [ "State University of New York Press" ],
+        "oclcid" : [ "(ocolc)1268984805" ],
+        "doi" : [ "10.1515/9781438486116" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creative inquiry : from ideation to implementation" ]
+      },
+      "sort" : {
+        "title" : [ "Creative inquiry : from ideation to implementation /" ],
+        "author" : [ "Stewart, Mary, 1952- author." ],
+        "creationdate" : [ "2021" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9064366638945628135" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9917246564206531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1438486111,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "bf\"408ǂ s749 2021",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9916923628106531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Zig zag : the surprising path to greater creativity  / Keith Sawyer." ],
+        "identifier" : [ "$$CISBN$$V9781118539118;$$CISBN$$V1118539117;$$CISBN$$V9781299242371;$$CISBN$$V1299242375;$$CISBN$$V9781118539224;$$CISBN$$V1118539222;$$COCLC$$V(OCoLC)829460544;$$CISBN$$V1-118-29770-9" ],
+        "creationdate" : [ "2013" ],
+        "lds09" : [ "Description based upon print version of record.", "Includes bibliographical references and index." ],
+        "lds11" : [ "English" ],
+        "creator" : [ "Sawyer, Keith.$$QSawyer, Keith." ],
+        "publisher" : [ "Wiley" ],
+        "description" : [ "<b>A science-backed method to maximize creative potential in any sphere of life</b>  With the prevalence of computer technology and outsourcing, new jobs and fulfilling lives will rely heavily on creativity and innovation. Keith Sawyer draws from his expansive research of the creative journey, exceptional creators, creative abilities, and world-changing innovations to create an accessible, eight-step program to increasing anyone's creative potential. Sawyer reveals the surprising secrets of highly creative people (such as learning to ask better questions when faced with a problem), demonstrate" ],
+        "mms" : [ "9916923628106531" ],
+        "edition" : [ "1st ed." ],
+        "contents" : [ "Ask: how the right questions lead to the most novel answers -- Learn: how to prepare your mind for constant creativity -- Look: how to be aware of the answers all around you -- Play: how to free your mind to imagine possible worlds -- Think: how to have way more ideas than you'll ever need -- Fuse: how to combine ideas in surprising new ways -- Choose: how to pick the best ideas and then make them even better -- Make: how getting your ideas out into the world drives creativity forward." ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (288 p.)" ],
+        "subject" : [ "Creative ability." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9916923628106531" ],
+        "recordid" : [ "alma9916923628106531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "992670000000336832" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "116.926254" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "aulast" : [ "Sawyer" ],
+        "aufirst" : [ "Keith." ],
+        "auinit" : [ "K" ],
+        "au" : [ "Sawyer, Keith." ],
+        "creatorfull" : [ "$$NSawyer, Keith.$$LSawyer$$FKeith.$$Rauthor" ],
+        "date" : [ "2013" ],
+        "isbn" : [ "9781118539118", "1118539117", "9781299242371", "1299242375", "9781118539224", "1118539222", "1-118-29770-9" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "<b>A science-backed method to maximize creative potential in any sphere of life</b>  With the prevalence of computer technology and outsourcing, new jobs and fulfilling lives will rely heavily on creativity and innovation. Keith Sawyer draws from his expansive research of the creative journey, exceptional creators, creative abilities, and world-changing innovations to create an accessible, eight-step program to increasing anyone's creative potential. Sawyer reveals the surprising secrets of highly creative people (such as learning to ask better questions when faced with a problem), demonstrate" ],
+        "pub" : [ "Wiley" ],
+        "oclcid" : [ "(ocolc)829460544" ],
+        "lccn" : [ "2012042028" ],
+        "edition" : [ "1st ed." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Zig zag : the surprising path to greater creativity" ]
+      },
+      "sort" : {
+        "title" : [ "Zig zag : the surprising path to greater creativity /" ],
+        "author" : [ "Sawyer, Keith." ],
+        "creationdate" : [ "2013" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9054148303341380393" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1118539117,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9914825369806531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Out of our minds : the power of being creative  / Ken Robinson." ],
+        "identifier" : [ "$$CISBN$$V9780857087553;$$CISBN$$V085708755X;$$COCLC$$V(OCoLC)1014123445;$$COCLC$$V(OCoLC)on1014123445;$$CISBN$$V9780857087416;$$CISBN$$V085708741X" ],
+        "creationdate" : [ "2017" ],
+        "lds09" : [ "Includes bibliographical references and index." ],
+        "creator" : [ "Robinson, Ken, author.$$QRobinson, Ken" ],
+        "publisher" : [ "Wiley" ],
+        "description" : [ "Creativity is critical. Out of Our Minds explores creativity: its value in business, its ubiquity in children, its perceived absence in many adults and the phenomenon through which it disappears — and offers a groundbreaking approach for getting it back.  Author Sir Ken Robinson is an internationally recognised authority on creativity, and his TED talk on the subject is the most watched video in TED’s history. In this book, Sir Ken argues that organisations everywhere are struggling to fix a problem that originates in schools and universities. Organisations everywhere are competing in a world that changes in the blink of an eye – they need people who are flexible enough to adapt, and creative enough to find novel solutions to problems old and new. Out of Our Minds describes how schools, businesses and communities can work together to bring creativity out of the closet and realise its inherent value at every stage of life. This new third edition has been updated to reflect changing technologies and demographics, with updated case studies and coverage of recent changes to education. While education and training are the keys to the future, the key can also be turned the other way; locking people away from their own creativity. Only by actively fostering creativity can businesses unlock those doors and achieve their true potential. This book will help you to: Understand the importance of actively promoting creativity and innovation. Discover why creativity stagnates somewhere between childhood and adulthood. Learn how to re-awaken dormant creativity to help your business achieve more. Explore ways in which we can work together to keep creativity alive for everyone. Modern business absolutely demands creativity of thought and action. We're all creative as children — so where does it go? When do we lose it? Out of Our Minds has the answers, and clear solutions for getting it back." ],
+        "mms" : [ "9914825369806531" ],
+        "edition" : [ "Third edition." ],
+        "contents" : [ "1 Out of Our Minds 2 Facing the Revolution 3 The Trouble with Education 4 The Academic Illusion 5 Knowing Your Mind 6 Being Creative 7 Feeling Better 8 You Are Not Alone 9 Being a Creative Leader 10 Learning to be Creative Afterword EULA" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds35" : [ "text file" ],
+        "lds39" : [ "1 online resource (276 pages) : illustrations" ],
+        "subject" : [ "Creative ability." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9914825369806531" ],
+        "recordid" : [ "alma9914825369806531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "994340000000204646" ],
+        "sourcesystem" : [ "NON_SFX" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "116.926254" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2001024245" ],
+        "aulast" : [ "Robinson" ],
+        "aufirst" : [ "Ken" ],
+        "auinit" : [ "K" ],
+        "au" : [ "Robinson, Ken" ],
+        "creatorfull" : [ "$$NRobinson, Ken$$LRobinson$$FKen$$Rauthor" ],
+        "date" : [ "2017 - 2017", "2017" ],
+        "isbn" : [ "9780857087553", "085708755X", "9780857087416", "085708741X" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "Creativity is critical. Out of Our Minds explores creativity: its value in business, its ubiquity in children, its perceived absence in many adults and the phenomenon through which it disappears — and offers a groundbreaking approach for getting it back.  Author Sir Ken Robinson is an internationally recognised authority on creativity, and his TED talk on the subject is the most watched video in TED’s history. In this book, Sir Ken argues that organisations everywhere are struggling to fix a problem that originates in schools and universities. Organisations everywhere are competing in a world that changes in the blink of an eye – they need people who are flexible enough to adapt, and creative enough to find novel solutions to problems old and new. Out of Our Minds describes how schools, businesses and communities can work together to bring creativity out of the closet and realise its inherent value at every stage of life. This new third edition has been updated to reflect changing technologies and demographics, with updated case studies and coverage of recent changes to education. While education and training are the keys to the future, the key can also be turned the other way; locking people away from their own creativity. Only by actively fostering creativity can businesses unlock those doors and achieve their true potential. This book will help you to: Understand the importance of actively promoting creativity and innovation. Discover why creativity stagnates somewhere between childhood and adulthood. Learn how to re-awaken dormant creativity to help your business achieve more. Explore ways in which we can work together to keep creativity alive for everyone. Modern business absolutely demands creativity of thought and action. We're all creative as children — so where does it go? When do we lose it? Out of Our Minds has the answers, and clear solutions for getting it back." ],
+        "pub" : [ "Wiley" ],
+        "oclcid" : [ "(ocolc)1014123445", "(ocolc)on1014123445" ],
+        "edition" : [ "Third edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Out of our minds : the power of being creative" ]
+      },
+      "sort" : {
+        "title" : [ "Out of our minds : the power of being creative /" ],
+        "author" : [ "Robinson, Ken, author." ],
+        "creationdate" : [ "2017" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9016023484832690960" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:085708755X,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9914824856406531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Out of our minds learning to be creative  / Sir Ken Robinson." ],
+        "identifier" : [ "$$CISBN$$V9786613175557;$$CISBN$$V9780857081049;$$CISBN$$V0857081047;$$CISBN$$V9780857086549;$$CISBN$$V0857086545;$$CISBN$$V9781283175555;$$CISBN$$V128317555X;$$CISBN$$V9780857081490;$$CISBN$$V0857081497;$$COCLC$$V(OCoLC)747412924;$$COCLC$$V(OCoLC)745061733;$$COCLC$$V(OCoLC)ocn745061733;$$CISBN$$V9781907312472;$$CISBN$$V1907312471" ],
+        "creationdate" : [ "2011" ],
+        "lds09" : [ "Description based upon print version of record.", "Includes bibliographical references and index." ],
+        "lds11" : [ "English" ],
+        "creator" : [ "Robinson, Ken, 1950-2020.$$QRobinson, Ken" ],
+        "publisher" : [ "Hoboken N.J. : Capstone" ],
+        "description" : [ "\"\"It is often said that education and training are the keys to the future. They are, but a key can be turned in two directions. Turn it one way andyou lock resources away, even from those they belong to. Turn it the otherway and you release resources and give people back to themselves. To realizeour true creative potential-in our organizations, in our schools and in our communities-we need to think differently about ourselves and to actdifferently towards each other. We must learn to be creative.\"\"-Ken Robinson PRAISE FOR OUT OF OUR MINDS \"\"Ken Robinson writes bril" ],
+        "mms" : [ "9914824856406531" ],
+        "edition" : [ "2nd ed." ],
+        "contents" : [ "Out of Our Minds Learning to be Creative; CONTENTS; About the Author; Preface; 1 Out of Our Minds; 2 Facing the Revolution; 3 The Trouble with Education; 4 The Academic Illusion; 5 Knowing Your Mind; 6 Being Creative; 7 Feeling Better; 8 You Are Not Alone; 9 Being a Creative Leader; 10 Learning to be Creative; Afterword; Endnotes; References; Index" ],
+        "genre" : [ "Electronic books" ],
+        "relation" : [ "$$Cform$$VLink to related record$$Z9913935192106531" ],
+        "unititle" : [ "Out of our minds" ],
+        "place" : [ "Hoboken N.J. :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds35" : [ "text file" ],
+        "lds39" : [ "1 online resource (344 p.)" ],
+        "subject" : [ "Creative ability." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9914824856406531" ],
+        "recordid" : [ "alma9914824856406531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "992550000000041577" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "116.926254" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n77012607" ],
+        "aulast" : [ "Robinson" ],
+        "aufirst" : [ "Ken" ],
+        "auinit" : [ "K" ],
+        "au" : [ "Robinson, Ken" ],
+        "creatorfull" : [ "$$NRobinson, Ken$$LRobinson$$FKen$$Rauthor" ],
+        "date" : [ "2011" ],
+        "isbn" : [ "9786613175557", "9780857081049", "0857081047", "9780857086549", "0857086545", "9781283175555", "128317555X", "9780857081490", "0857081497", "9781907312472", "1907312471" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "\"\"It is often said that education and training are the keys to the future. They are, but a key can be turned in two directions. Turn it one way andyou lock resources away, even from those they belong to. Turn it the otherway and you release resources and give people back to themselves. To realizeour true creative potential-in our organizations, in our schools and in our communities-we need to think differently about ourselves and to actdifferently towards each other. We must learn to be creative.\"\"-Ken Robinson PRAISE FOR OUT OF OUR MINDS \"\"Ken Robinson writes bril" ],
+        "cop" : [ "Hoboken N.J" ],
+        "pub" : [ "Capstone" ],
+        "oclcid" : [ "(ocolc)747412924", "(ocolc)745061733" ],
+        "edition" : [ "2nd ed." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Out of our minds learning to be creative" ]
+      },
+      "sort" : {
+        "title" : [ "Out of our minds learning to be creative /" ],
+        "author" : [ "Robinson, Ken, 1950-2020." ],
+        "creationdate" : [ "2011" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9078049708747919038" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913935192106531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9786613175557,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9918661558906531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "How to do better creative work  / Steve Harrison." ],
+        "identifier" : [ "$$CISBN$$V9780273742197;$$CISBN$$V0273742191;$$COCLC$$V(OCoLC)1348646767;$$COCLC$$V(OCoLC-P)1348646767;$$COCLC$$V(OCoLC)1467879906" ],
+        "creationdate" : [ "2010" ],
+        "lds09" : [ "Formerly CIP." ],
+        "creator" : [ "Harrison, Steve.$$QHarrison, Steve." ],
+        "publisher" : [ "Pearson" ],
+        "description" : [ "This is a complete guide to creating effective and award winning creative work. Harrison reveals the dynamic that lies at the heart of all great work and provides a step-by-step process to ensure you too produce award winning creative work that sells.", "Effective creative work is not a nice-to-have, it's a necessity - it s the only way you ll stand out in a fiercely competitive marketplace. Whether you're in digital, direct or advertising, the CEO of an agency or just starting out, How to do better creative work has been written for you. In fact, you'll see that everyone plays a crucial role in producing creative work that works: What it means to be creative, How to build a creative culture, How virtually all great work is underpinned by a simple problem/solution dynamic, How to use that dynamic to create your big marketing ideas, How to brief a creative team, How to use 'relevant abruption' to produce big creative ideas, How to simultaneously build a brand and get response, How to sell your work, How to run a creative department. All this is illustrated by some of the best advertising, direct and digital work ever produced, plus 12 case studies featuring ideas that have not only sold millions of pounds worth of products, but also won dozens of the world's most coveted awards. \"Steve writes like he talks, with great intelligence, wisdom and common sense. He's one of the few people capable of looking at a notoriously self-obsessed industry and saying, \"The Emperor has no clothes.\" And he's one of an even smaller number who can look at its problems and say, \"here's how you fix it.\" Creative Work is as challenging as it is engaging. When I reached the end I felt like I wanted to continue the conversation, which is probably the highest compliment you can offer a book.\" - Jon Steel, author of Truth, Lies & Advertising and Perfect Pitch. \"This is genuinely essential reading for anyone who wants to demystify the advertising creative process and vastly more entertaining than your average business book. Harrison s simple, commonsense approach makes you wonder why so many ad campaigns fail so spectacularly. Buy it, read it and learn from it! - Larissa Vince, Campaign magazine. \"This is a smart, straightforward and very special book. It affirmed so much I knew already, but my eyes were opened afresh to what is genuinely important about the work that we do. I came away with ten or twelve things I wanted to share with the rest of the team at glue and it also fortunately gave me some confidence that we re getting a lot of this right already.\" - Mark Cridge, CEO, glue London. \"Steve is one of the dying breed of creative directors that clients crave. He tells it like it is and delivers. How to do better creative work is a refreshingly honest must-read for any client, suit or creative who want to cut through the bullshit and produce great creative work that does the job. Harrison has the right to say what he likes about the ad industry - and he does!\" - Charlie Smith, Head of Brand Marketing, Vodafone UK. \"This book isn't just about how clients can help get the best work from their agency. I loved the insight into the thinking that goes on before the creative idea is had and realise it applies to every business that takes a creative approach to problem solving.\" - Paul Ferraiolo, President, Rolls-Royce Motor Cars, North America. If, one day, my son tells me that he wants to be part of this business, I will make sure that he reads Steve s book and, if possible, find a way for him to spend a couple of hours with Steve himself - Pablo Alzugary, President, Shackleton Madrid." ],
+        "mms" : [ "9918661558906531" ],
+        "edition" : [ "[First edition]." ],
+        "contents" : [ "Introduction: Does the world need another book about creative work? 1) How to be more creative 2) How to create an environment in which better work will flourish 3) Problem/solution. Or how to have a big marketing idea 4) Getting your big idea down on paper 5) Relevant abruption. Or what a big creative idea looks like 6) How to build a brand and get response - the old way and the new 7) How to sell creative work 8) How to get the best from a creative department Conclusion: I hope I haven't wasted your time Index Acknowledgements" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (xvi, 151 p. )  ill." ],
+        "subject" : [ "Creative ability in business.", "Creative ability." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9918661558906531" ],
+        "recordid" : [ "alma9918661558906531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)3230000000204995" ],
+        "sourcesystem" : [ "CKB" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "110.239136" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2009002786" ],
+        "aulast" : [ "Harrison" ],
+        "aufirst" : [ "Steve." ],
+        "auinit" : [ "S" ],
+        "au" : [ "Harrison, Steve." ],
+        "creatorfull" : [ "$$NHarrison, Steve.$$LHarrison$$FSteve.$$Rauthor" ],
+        "date" : [ "2009", "2010" ],
+        "isbn" : [ "9780273742197", "0273742191" ],
+        "abstract" : [ "This is a complete guide to creating effective and award winning creative work. Harrison reveals the dynamic that lies at the heart of all great work and provides a step-by-step process to ensure you too produce award winning creative work that sells.", "Effective creative work is not a nice-to-have, it's a necessity - it s the only way you ll stand out in a fiercely competitive marketplace. Whether you're in digital, direct or advertising, the CEO of an agency or just starting out, How to do better creative work has been written for you. In fact, you'll see that everyone plays a crucial role in producing creative work that works: What it means to be creative, How to build a creative culture, How virtually all great work is underpinned by a simple problem/solution dynamic, How to use that dynamic to create your big marketing ideas, How to brief a creative team, How to use 'relevant abruption' to produce big creative ideas, How to simultaneously build a brand and get response, How to sell your work, How to run a creative department. All this is illustrated by some of the best advertising, direct and digital work ever produced, plus 12 case studies featuring ideas that have not only sold millions of pounds worth of products, but also won dozens of the world's most coveted awards. \"Steve writes like he talks, with great intelligence, wisdom and common sense. He's one of the few people capable of looking at a notoriously self-obsessed industry and saying, \"The Emperor has no clothes.\" And he's one of an even smaller number who can look at its problems and say, \"here's how you fix it.\" Creative Work is as challenging as it is engaging. When I reached the end I felt like I wanted to continue the conversation, which is probably the highest compliment you can offer a book.\" - Jon Steel, author of Truth, Lies & Advertising and Perfect Pitch. \"This is genuinely essential reading for anyone who wants to demystify the advertising creative process and vastly more entertaining than your average business book. Harrison s simple, commonsense approach makes you wonder why so many ad campaigns fail so spectacularly. Buy it, read it and learn from it! - Larissa Vince, Campaign magazine. \"This is a smart, straightforward and very special book. It affirmed so much I knew already, but my eyes were opened afresh to what is genuinely important about the work that we do. I came away with ten or twelve things I wanted to share with the rest of the team at glue and it also fortunately gave me some confidence that we re getting a lot of this right already.\" - Mark Cridge, CEO, glue London. \"Steve is one of the dying breed of creative directors that clients crave. He tells it like it is and delivers. How to do better creative work is a refreshingly honest must-read for any client, suit or creative who want to cut through the bullshit and produce great creative work that does the job. Harrison has the right to say what he likes about the ad industry - and he does!\" - Charlie Smith, Head of Brand Marketing, Vodafone UK. \"This book isn't just about how clients can help get the best work from their agency. I loved the insight into the thinking that goes on before the creative idea is had and realise it applies to every business that takes a creative approach to problem solving.\" - Paul Ferraiolo, President, Rolls-Royce Motor Cars, North America. If, one day, my son tells me that he wants to be part of this business, I will make sure that he reads Steve s book and, if possible, find a way for him to spend a couple of hours with Steve himself - Pablo Alzugary, President, Shackleton Madrid." ],
+        "pub" : [ "Pearson" ],
+        "oclcid" : [ "(ocolc)1348646767", "(ocolc-p)1348646767", "(ocolc)1467879906" ],
+        "edition" : [ "[First edition]." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "How to do better creative work" ]
+      },
+      "sort" : {
+        "title" : [ "How to do better creative work /" ],
+        "author" : [ "Harrison, Steve." ],
+        "creationdate" : [ "2009" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9010108125382806058" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0273742191,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9914784899306531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The riddle : where ideas come from and how to have better ones  / Andrew Razeghi." ],
+        "identifier" : [ "$$CISBN$$V9786611221867;$$CISBN$$V9781281221865;$$CISBN$$V1281221864;$$CISBN$$V9780470229125;$$CISBN$$V0470229128;$$COCLC$$V(OCoLC)611581846;$$COCLC$$V(OCoLC)402442092;$$COCLC$$V(OCoLC)ocm402442092 ;$$COCLC$$V(OCoLC)173218665;$$CISBN$$V9781119161325;$$CISBN$$V1119161320;$$CISBN$$V9780787996321;$$CISBN$$V0787996327" ],
+        "creationdate" : [ "c2008" ],
+        "lds09" : [ "Description based upon print version of record.", "Includes bibliographical references (p. 229) and index." ],
+        "lds11" : [ "English" ],
+        "creator" : [ "Razeghi, Andrew, 1970-$$QRazeghi, Andrew" ],
+        "publisher" : [ "San Francisco : Jossey-Bass" ],
+        "description" : [ "While organizations claim to value creativity, they are often at a loss when attempting to conjure up novel ideas, particularly in a world where technology has made information readily available to everyone. As a result, leaders ask, \"\"Where will the next big idea come from?\"\" In response, they allocate significant resources for innovation; however the source of creative inspiration has remained a mystery. Science has shown that it's possible to create conditions under which the mind is more prepared to have insights, or \"\"a-ha! moments.\"\" In this fascinating book, Andrew Razeghi examines th" ],
+        "mms" : [ "9914784899306531" ],
+        "addtitle" : [ "Where ideas come from and how to have better ones" ],
+        "edition" : [ "1st ed." ],
+        "contents" : [ "The innovation intent -- The gods must be crazy (or is it just me?) -- The eureka moment -- It came to me in a dream -- In the mood for innovation -- Endlessly intriguing : curiosity -- Painfully obvious : constraints -- Distantly related : connections -- Diametrically opposed : conventions -- Suddenly brilliant : codes." ],
+        "relation" : [ "$$Cform$$VLink to related record$$Z9915136691906531" ],
+        "place" : [ "San Francisco :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds35" : [ "text file" ],
+        "lds39" : [ "1 online resource (257 p.)" ],
+        "subject" : [ "Creative ability.", "Creative ability in business." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9914784899306531" ],
+        "recordid" : [ "alma9914784899306531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "991000000000410112" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "110.239136" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2006011304" ],
+        "aulast" : [ "Razeghi" ],
+        "aufirst" : [ "Andrew" ],
+        "auinit" : [ "A" ],
+        "au" : [ "Razeghi, Andrew" ],
+        "creatorfull" : [ "$$NRazeghi, Andrew$$LRazeghi$$FAndrew$$Rauthor" ],
+        "addtitle" : [ "Where ideas come from and how to have better ones" ],
+        "date" : [ "2008", "c2008" ],
+        "isbn" : [ "9786611221867", "9781281221865", "1281221864", "9780470229125", "0470229128", "9781119161325", "1119161320", "9780787996321", "0787996327" ],
+        "notes" : [ "Includes bibliographical references (p. 229) and index." ],
+        "abstract" : [ "While organizations claim to value creativity, they are often at a loss when attempting to conjure up novel ideas, particularly in a world where technology has made information readily available to everyone. As a result, leaders ask, \"\"Where will the next big idea come from?\"\" In response, they allocate significant resources for innovation; however the source of creative inspiration has remained a mystery. Science has shown that it's possible to create conditions under which the mind is more prepared to have insights, or \"\"a-ha! moments.\"\" In this fascinating book, Andrew Razeghi examines th" ],
+        "cop" : [ "San Francisco" ],
+        "pub" : [ "Jossey-Bass" ],
+        "oclcid" : [ "(ocolc)611581846", "(ocolc)402442092", "(ocolc)173218665" ],
+        "edition" : [ "1st ed." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The riddle : where ideas come from and how to have better ones" ]
+      },
+      "sort" : {
+        "title" : [ "The riddle : where ideas come from and how to have better ones /" ],
+        "author" : [ "Razeghi, Andrew, 1970-" ],
+        "creationdate" : [ "2008" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9009267062979222793" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9915136691906531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9786611221867,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991006936349706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The psychology of creativity." ],
+        "identifier" : [ "$$CLC$$V   73163032 ;$$CISBN$$V0522840248;$$CISBN$$V9780522840247;$$COCLC$$V(OCoLC)00684296;$$COCLC$$V(OCoLC)ocm00684296 " ],
+        "creationdate" : [ "1972" ],
+        "lds09" : [ "Includes bibliographical references." ],
+        "lds01" : [ ".b14401174" ],
+        "creator" : [ "Gilchrist, Margaret.$$QGilchrist, Margaret." ],
+        "publisher" : [ "Melbourne Melbourne University Press" ],
+        "mms" : [ "991006936349706535" ],
+        "series" : [ "Second century in Australian education ; 4.$$QSecond century in Australian education ", "The second century in Australian education, 4$$QThe second century in Australian education" ],
+        "relation" : [ "$$Cform$$VOnline version: Gilchrist, Margaret. Psychology of creativity. [Melbourne] Melbourne University Press [1972]$$QPsychology of creativity." ],
+        "place" : [ "Melbourne]" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "vii, 101 pages 22 cm." ],
+        "subject" : [ "Creative ability.", "Creativity", "creativity.", "Creative ability", "Creativity." ],
+        "mesh" : [ "Creativity" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991006936349706535" ],
+        "recordid" : [ "alma991006936349706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b14401174-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "103.11926" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "no2002064442" ],
+        "aulast" : [ "Gilchrist" ],
+        "aufirst" : [ "Margaret." ],
+        "auinit" : [ "M" ],
+        "au" : [ "Gilchrist, Margaret." ],
+        "creatorfull" : [ "$$NGilchrist, Margaret.$$LGilchrist$$FMargaret.$$Rauthor" ],
+        "date" : [ "1972" ],
+        "isbn" : [ "0522840248", "9780522840247" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "cop" : [ "Melbourne" ],
+        "pub" : [ "Melbourne University Press" ],
+        "oclcid" : [ "(ocolc)684296" ],
+        "lccn" : [ "73163032" ],
+        "seriestitle" : [ "The second century in Australian education, 4" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The psychology of creativity." ]
+      },
+      "sort" : {
+        "title" : [ "psychology of creativity." ],
+        "author" : [ "Gilchrist, Margaret." ],
+        "creationdate" : [ "1972" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9045731094668539957" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor5, Books",
+        "subLocationCode" : "bks_fl5",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF408 .G47 1972",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991006936349706535",
+        "holdId" : "22158270080006535",
+        "holKey" : "HoldingResultKey [mid=22158270080006535, libraryId=124157410006535, locationCode=bks_fl5, callNumber=BF408 .G47 1972]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor5, Books",
+        "subLocationCode" : "bks_fl5",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF408 .G47 1972",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991006936349706535",
+        "holdId" : "22158270080006535",
+        "holKey" : "HoldingResultKey [mid=22158270080006535, libraryId=124157410006535, locationCode=bks_fl5, callNumber=BF408 .G47 1972]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912493525806531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912493525806531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912493525806531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912493525806531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991006936349706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780522840247,OCLC:,LCCN:73163032&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "BF408 .G47 1972",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "bf\"408ǂ g47 1972",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024243905306535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Language, creativity and humour online  / Camilla Vásquez." ],
+        "identifier" : [ "$$CISBN$$V1-315-15902-3;$$CISBN$$V1-351-65832-8;$$CISBN$$V1-351-65833-6;$$CISBN$$V9781315159027;$$COCLC$$V(OCoLC)1100071605;$$COCLC$$V(OCoLC-P)1100071605;$$CISBN$$V1-138-06683-4;$$CISBN$$V1-138-06682-6" ],
+        "creationdate" : [ "2019" ],
+        "lds09" : [ "Includes bibliographical references and index." ],
+        "creator" : [ "Vasquez, Camilla, author.$$QVasquez, Camilla" ],
+        "publisher" : [ "New York : Routledge" ],
+        "description" : [ "Language, Creativity and Humour Online offers new insights into the creative linguistic practices found in diverse digital contexts, such as social media platforms. It introduces new digital genres and contexts, expanding existing research on computer mediated communication (CMC) and covering key concepts in research on linguistic creativity. The book presents original linguistic analyses of a variety of digital genres, including: Novelty Twitter accounts and political humour Tumblr Chats Amazon review parodies. This timely book uncovers the linguistic and interactional mechanisms underlying various types of creative, playful, and humorous texts online. It is essential reading for students and researchers working in the areas of language and media, and language and communication." ],
+        "mms" : [ "991024243905306535" ],
+        "dedupmemberids" : [ "991034125883504706", "991024973506404876" ],
+        "edition" : [ "1st ed." ],
+        "series" : [ "Language and digital media$$QLanguage and digital media" ],
+        "contents" : [ "Research on linguistic creativity online -- Novelty Twitter accounts -- Tumblr chats -- Amazon review parodies." ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (203 pages)." ],
+        "subject" : [ "Creativity (Linguistics)", "Wit and humor in social media." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024243905306535" ],
+        "recordid" : [ "alma991024243905306535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)4100000008152945" ],
+        "sourcesystem" : [ "TAYLORFRANCIS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "101.261116" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2014006291" ],
+        "aulast" : [ "Vasquez" ],
+        "aufirst" : [ "Camilla" ],
+        "auinit" : [ "C" ],
+        "au" : [ "Vasquez, Camilla" ],
+        "creatorfull" : [ "$$NVasquez, Camilla$$LVasquez$$FCamilla$$Rauthor" ],
+        "date" : [ "2019" ],
+        "isbn" : [ "1-315-15902-3", "1-351-65832-8", "1-351-65833-6", "9781315159027", "1-138-06683-4", "1-138-06682-6" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "Language, Creativity and Humour Online offers new insights into the creative linguistic practices found in diverse digital contexts, such as social media platforms. It introduces new digital genres and contexts, expanding existing research on computer mediated communication (CMC) and covering key concepts in research on linguistic creativity. The book presents original linguistic analyses of a variety of digital genres, including: Novelty Twitter accounts and political humour Tumblr Chats Amazon review parodies. This timely book uncovers the linguistic and interactional mechanisms underlying various types of creative, playful, and humorous texts online. It is essential reading for students and researchers working in the areas of language and media, and language and communication." ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Routledge" ],
+        "oclcid" : [ "(ocolc)1100071605", "(ocolc-p)1100071605" ],
+        "edition" : [ "1st ed." ],
+        "seriestitle" : [ "Language and digital media" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Language, creativity and humour online" ]
+      },
+      "sort" : {
+        "title" : [ "Language, creativity and humour online /" ],
+        "author" : [ "Vasquez, Camilla, author." ],
+        "creationdate" : [ "2019" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9046740571473624667" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912326474806531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912326474806531"
+        } ],
+        "instCode" : "01UCS_UCM",
+        "instName" : "University of California Merced",
+        "instId" : "6534",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1351658328,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "p!37.5 c74ǂ v377 2019",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023716637906535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Speech Play : Research and Resources for the Study of Linguistic Creativity  / Barbara Kirshenblatt-Gimblett." ],
+        "identifier" : [ "$$CISBN$$V9781512803150;$$CISBN$$V1512803154;$$COCLC$$V(OCoLC)979585238;$$COCLC$$V(OCoLC)1121140919;$$CISBN$$V9780812277067;$$CISBN$$V0812277066" ],
+        "creationdate" : [ "2016" ],
+        "lds11" : [ "In English." ],
+        "publisher" : [ "Philadelphia : University of Pennsylvania Press" ],
+        "description" : [ "From riddles to proverbs, from jingles to jokes, from mnemonics to pig Latin to dueling with words, speech play is central to social life in all of its forms. These essays describe a variety of speech play genres, formulate the \"rules\" for play with language, and discuss the relevance of speech play to current issues in linguistic theory, cognitive development, and the ethnography of speaking." ],
+        "mms" : [ "991023716637906535" ],
+        "contributor" : [ "Kirshenblatt-Gimblett, Barbara, editor.$$QKirshenblatt-Gimblett, Barbara" ],
+        "edition" : [ "Reprint 2016" ],
+        "series" : [ "Anniversary Collection$$QAnniversary Collection", "Conduct and Communication$$QConduct and Communication" ],
+        "contents" : [ "Frontmatter -- Contents -- Acknowledgments -- Introduction: Barbara Kirshenblatt-Gimblett and Joel Sherzer -- PART I: Speech Play as Language Structure -- 1. Play Languages: Implications for (Socio) Linguistics -- 2. Secret Play Languages in Saramaka: Linguistic Disguise in a Caribbean Creole -- 3. Some Zinacanteco Joking Strategies -- PART II: Initial and Continuing Acquisition -- 4. Children's Traditional Speech Play and Child Language -- 5. A Developmental Structural Account of Riddles -- 6. Verbal Dueling in Chamula -- PART III: Creativity: Institutional and Individual -- 7. How to Remember Numbers in Japanese -- 8. Saying Is Inventing: Gnomic Expressions in Molloy -- PART IV: Conclusion -- 9. Directions for Future Research -- 10. Bibliographic Survey of the Literature on Speech Play and Related Subjects -- Bibliography -- Contributors -- Index" ],
+        "genre" : [ "Electronic books. " ],
+        "relation" : [ "$$Cform$$VLink to related record$$Z991008842829706535" ],
+        "place" : [ "Philadelphia :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©1976" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (308 p.)" ],
+        "subject" : [ "Creativity (Linguistics)", "Language and culture.", "LANGUAGE ARTS & DISCIPLINES / Linguistics / Sociolinguistics." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023716637906535" ],
+        "recordid" : [ "alma991023716637906535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)3710000000981236" ],
+        "sourcesystem" : [ "EBC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "101.261116" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n87887848" ],
+        "aulast" : [ "Kirshenblatt-Gimblett" ],
+        "aufirst" : [ "Barbara" ],
+        "auinit" : [ "B" ],
+        "addau" : [ "Kirshenblatt-Gimblett, Barbara" ],
+        "contributorfull" : [ "$$NKirshenblatt-Gimblett, Barbara$$LKirshenblatt-Gimblett$$FBarbara$$Reditor" ],
+        "date" : [ "2016 - 1976", "2016" ],
+        "isbn" : [ "9781512803150", "1512803154", "9780812277067", "0812277066" ],
+        "abstract" : [ "From riddles to proverbs, from jingles to jokes, from mnemonics to pig Latin to dueling with words, speech play is central to social life in all of its forms. These essays describe a variety of speech play genres, formulate the \"rules\" for play with language, and discuss the relevance of speech play to current issues in linguistic theory, cognitive development, and the ethnography of speaking." ],
+        "cop" : [ "Philadelphia" ],
+        "pub" : [ "University of Pennsylvania Press," ],
+        "oclcid" : [ "(ocolc)979585238", "(ocolc)1121140919" ],
+        "doi" : [ "10.9783/9781512803150" ],
+        "edition" : [ "Reprint 2016" ],
+        "seriestitle" : [ "Conduct and Communication" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Speech Play : Research and Resources for the Study of Linguistic Creativity" ]
+      },
+      "sort" : {
+        "title" : [ "Speech Play : Research and Resources for the Study of Linguistic Creativity /" ],
+        "author" : [ "Kirshenblatt-Gimblett, Barbara, editor." ],
+        "creationdate" : [ "2016" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9069887070817635932" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1512803154,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "p!35ǂ s6",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991017959959706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The keys to creativity  / Peter Evans and Geoff Deehan." ],
+        "identifier" : [ "$$CISBN$$V0246132744;$$CISBN$$V9780246132741;$$COCLC$$V(OCoLC)59782003;$$COCLC$$V(OCoLC)ocm59782003 " ],
+        "creationdate" : [ "1988" ],
+        "lds09" : [ "Includes bibliographical references (pages 215-216)." ],
+        "lds01" : [ ".b22570251" ],
+        "creator" : [ "Evans, Peter, 1940-$$QEvans, Peter" ],
+        "publisher" : [ "London : Grafton" ],
+        "mms" : [ "991017959959706535" ],
+        "dedupmemberids" : [ "9987912353606533" ],
+        "contributor" : [ "Deehan, Geoff.$$QDeehan, Geoff." ],
+        "place" : [ "London :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "224 unnumbered pages : illustrations ; 22 cm" ],
+        "subject" : [ "Creative ability -- Psychological aspects", "Kreativität" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991017959959706535" ],
+        "recordid" : [ "alma991017959959706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b22570251-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "101.261116" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n82213531" ],
+        "originatingSystemIDContributor" : [ "n91107499" ],
+        "aulast" : [ "Evans" ],
+        "aufirst" : [ "Peter" ],
+        "auinit" : [ "P" ],
+        "au" : [ "Evans, Peter" ],
+        "addau" : [ "Deehan, Geoff." ],
+        "creatorfull" : [ "$$NEvans, Peter$$LEvans$$FPeter$$Rauthor" ],
+        "contributorfull" : [ "$$NDeehan, Geoff.$$LDeehan$$FGeoff.$$Rcontributor" ],
+        "date" : [ "1988" ],
+        "isbn" : [ "0246132744", "9780246132741" ],
+        "notes" : [ "Includes bibliographical references (pages 215-216)." ],
+        "cop" : [ "London" ],
+        "pub" : [ "Grafton" ],
+        "oclcid" : [ "(ocolc)59782003" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The keys to creativity" ]
+      },
+      "sort" : {
+        "title" : [ "keys to creativity /" ],
+        "author" : [ "Evans, Peter, 1940-" ],
+        "creationdate" : [ "1988" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9081435620170475249" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor5, Books",
+        "subLocationCode" : "bks_fl5",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF408 .E936 1988",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991017959959706535",
+        "holdId" : "22166087830006535",
+        "holKey" : "HoldingResultKey [mid=22166087830006535, libraryId=124157410006535, locationCode=bks_fl5, callNumber=BF408 .E936 1988]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor5, Books",
+        "subLocationCode" : "bks_fl5",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF408 .E936 1988",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991017959959706535",
+        "holdId" : "22166087830006535",
+        "holKey" : "HoldingResultKey [mid=22166087830006535, libraryId=124157410006535, locationCode=bks_fl5, callNumber=BF408 .E936 1988]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912388598806531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912388598806531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9987912353606533"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991017959959706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780246132741,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "BF408 .E936 1988",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "bf\"410ǂ e83 1988 (lc) 0",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991004196159706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The Cambridge handbook of creativity  / edited by James C. Kaufman, Robert J. Sternberg." ],
+        "identifier" : [ "$$CISBN$$V9780511912740;$$CISBN$$V9780511916359;$$CISBN$$V0511916353;$$CISBN$$V9780511914553;$$CISBN$$V0511914555;$$CISBN$$V9780511910777;$$CISBN$$V9780511918322;$$CISBN$$V0511918321;$$CISBN$$V9780511763205;$$CISBN$$V0511763204;$$CISBN$$V0511912749;$$CISBN$$V0511910770;$$CISBN$$V661281862X;$$CISBN$$V9786612818622;$$COCLC$$V(OCoLC)670411479;$$COCLC$$V(OCoLC)ocn670411479;$$CISBN$$V9780521730259" ],
+        "creationdate" : [ "2010" ],
+        "lds09" : [ "Includes bibliographical references and index." ],
+        "lds01" : [ ".b72140999" ],
+        "publisher" : [ "Cambridge ; New York : Cambridge University Press" ],
+        "description" : [ "\"The Cambridge Handbook of Creativity is a comprehensive scholarly handbook on creativity from the most respected psychologists, researchers, and educators. This handbook serves both as a thorough introduction to the field of creativity and as an invaluable reference and current source of important information. It covers such diverse topics as the brain, education, business, and world cultures. The first section, 'Basic Concepts, ' is designed to introduce readers to both the history of and key concepts in the field of creativity. The next section, 'Diverse Perspectives of Creativity, ' contains chapters on the many ways of approaching creativity. Several of these approaches, such as the functional, evolutionary, and neuroscientific approaches, have been invented or greatly reconceptualized in the last decade. The third section, 'Contemporary Debates, ' highlights ongoing topics that still inspire discussion. Finally, the editors summarize and discuss important concepts from the book and look to what lies ahead\"--Provided by publisher." ],
+        "mms" : [ "991004196159706535" ],
+        "contributor" : [ "Kaufman, James C.$$QKaufman, James C.", "Sternberg, Robert J.$$QSternberg, Robert J." ],
+        "addtitle" : [ "Handbook of creativity" ],
+        "series" : [ "Cambridge handbooks in psychology$$QCambridge handbooks in psychology", "Cambridge handbooks in psychology.$$QCambridge handbooks in psychology." ],
+        "contents" : [ "Creativity research: a historical view / Mark A. Runco and Robert S. Albert -- Theories of creativity / Aaron Kozbelt, Ronald A. Beghetto, and Mark A. Runco -- Assessment of creativity Jonathan A. Plucker and Matthew C. Makel -- The roles of creativity in society Seana Moran -- Cognition and creativity Thomas B. Ward and Yuliya Kolomyts -- The function of personality in creativity: the nature and nurture of the creative personality Gregory J. Feist -- How does a visual artist create an artwork? / Paul J. Locher -- Organizational creativity: a systems approach Gerard J. Puccio and John F. Cabra -- Creativity in highly eminent individuals Dean Keith Simonton -- Everyday creativity: process and way of life -- four key issues / Ruth Richards -- The neurobiological foundation of creative cognition / Allison B. Kaufman, Sergey A. Kornilov, Adam S. Bristol, Mei Tan, and Elena L. Grigorenko -- Developmental approaches to creativity / Sandra W. Russ and Julie A. Fiorelli -- Educational creativity / Jeffrey K. Smith and Lisa F. Smith -- Cross cultural perspectives on creativity / Todd Lubart -- Evolutionary approaches to creativity / Liane Gabora and Scott Barry Kaufman -- Functional creativity: \"products\" and the generation of effective novelty / David Cropley and Arthur Cropley -- Is creativity domain specific? / John Baer -- The creativity-motivation connection / Beth A. Hennessey -- Individual and group creativity / R. Keith Sawyer -- Creativity and mental illness / Paul J. Silvia and James C. Kaufman -- The relationship between creativity and intelligence / Kyung Hee Kim, Bonnie Cramond, and Joyce VanTassel-Baska -- Divergent thinking, creativity, and ideation / Mark A. Runco -- Creativity in the classroom Ronald A. Beghetto -- Constraints on creativity: obvious and not so obvious Robert J. Sternberg and James C. Kaufman." ],
+        "relation" : [ "$$Cform$$VPrint version: Cambridge handbook of creativity. Cambridge ; New York : Cambridge University Press, 2010$$QCambridge handbook of creativity." ],
+        "place" : [ "Cambridge ; New York :" ],
+        "version" : [ "1" ],
+        "lds04" : [ "ProQuest (UCSD). Ebook Central online monographs." ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "1 online resource (xvii, 489 pages) : illustrations" ],
+        "subject" : [ "Creative ability.", "Creativity", "creativity.", "SELF-HELP -- Creativity", "PSYCHOLOGY -- Creative Ability", "Creative ability", "Kreativität", "Creativiteit.", "Kreativitet." ],
+        "mesh" : [ "Creativity" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991004196159706535" ],
+        "recordid" : [ "alma991004196159706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b72140999-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "90.22936" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n79081284", "n92111677" ],
+        "aulast" : [ "Kaufman", "Sternberg" ],
+        "aufirst" : [ "James C.", "Robert J." ],
+        "auinit" : [ "J", "R" ],
+        "addau" : [ "Kaufman, James C.", "Sternberg, Robert J." ],
+        "contributorfull" : [ "$$NKaufman, James C.$$LKaufman$$FJames C.$$Rcontributor", "$$NSternberg, Robert J.$$Rcontributor" ],
+        "addtitle" : [ "Handbook of creativity" ],
+        "date" : [ "2010" ],
+        "isbn" : [ "9780511912740", "9780511916359", "0511916353", "9780511914553", "0511914555", "9780511910777", "9780511918322", "0511918321", "9780511763205", "0511763204", "0511912749", "0511910770", "661281862X", "9786612818622", "9780521730259" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "\"The Cambridge Handbook of Creativity is a comprehensive scholarly handbook on creativity from the most respected psychologists, researchers, and educators. This handbook serves both as a thorough introduction to the field of creativity and as an invaluable reference and current source of important information. It covers such diverse topics as the brain, education, business, and world cultures. The first section, 'Basic Concepts, ' is designed to introduce readers to both the history of and key concepts in the field of creativity. The next section, 'Diverse Perspectives of Creativity, ' contains chapters on the many ways of approaching creativity. Several of these approaches, such as the functional, evolutionary, and neuroscientific approaches, have been invented or greatly reconceptualized in the last decade. The third section, 'Contemporary Debates, ' highlights ongoing topics that still inspire discussion. Finally, the editors summarize and discuss important concepts from the book and look to what lies ahead\"--Provided by publisher." ],
+        "cop" : [ "Cambridge" ],
+        "pub" : [ "Cambridge University Press" ],
+        "oclcid" : [ "(ocolc)670411479" ],
+        "lccn" : [ "2010000993" ],
+        "seriestitle" : [ "Cambridge handbooks in psychology" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The Cambridge handbook of creativity" ]
+      },
+      "sort" : {
+        "title" : [ "Cambridge handbook of creativity /" ],
+        "author" : [ "Kaufman, James C." ],
+        "creationdate" : [ "2010" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9030358648427866059" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913140567806531"
+        } ],
+        "instCode" : "01CDL_SCR_INST",
+        "instName" : "University of California Santa Cruz",
+        "instId" : "4876",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913140567806531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913140567806531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913140567806531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913140567806531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0511916353,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "addlink",
+        "linkURL" : "http://catdir.loc.gov/catdir/enhancements/fy1005/2010000993-b.html",
+        "displayLabel" : "Contributor biographical information"
+      }, {
+        "@id" : ":_2",
+        "linkType" : "addlink",
+        "linkURL" : "http://catdir.loc.gov/catdir/enhancements/fy1005/2010000993-d.html",
+        "displayLabel" : "Publisher description"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "bf\"408ǂ c173 2010eb 0",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991013197819706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Psychology of creativity : cognitive, emotional, and social processes  / editors, Giovanni B. Moneta, and Jekaterina Rogaten (London Metropolitan University, London, UK, and University of the Arts London, UK)." ],
+        "identifier" : [ "$$CLC$$V  2016015110;$$CISBN$$V9781634849692;$$CISBN$$V1634849698;$$COCLC$$V(OCoLC)945767581;$$COCLC$$V(OCoLC)ocn945767581;$$CISBN$$V9781634849340" ],
+        "creationdate" : [ "2016" ],
+        "lds09" : [ "Includes index.", "Includes bibliographical references and index." ],
+        "lds01" : [ ".b105458065" ],
+        "publisher" : [ "Hauppauge, New York : Nova Science Publishers, Inc." ],
+        "mms" : [ "991013197819706535" ],
+        "contributor" : [ "Moneta, Giovanni B., editor.$$QMoneta, Giovanni B.", "Rogaten, Jekaterina, editor.$$QRogaten, Jekaterina" ],
+        "series" : [ "Psychology research progress$$QPsychology research progress", "Psychology research progress series.$$QPsychology research progress series." ],
+        "relation" : [ "$$Cform$$VPrint version: Psychology of creativity. Hauppauge, New York : Nova Science Publishers, Inc., [2016]$$QPsychology of creativity." ],
+        "place" : [ "Hauppauge, New York :" ],
+        "version" : [ "1" ],
+        "lds04" : [ "ProQuest (UCSD). Ebook Central online monographs." ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource" ],
+        "subject" : [ "Creative ability.", "Creativity", "creativity.", "PSYCHOLOGY -- Cognitive Psychology", "SCIENCE -- Cognitive Science", "Creative ability" ],
+        "mesh" : [ "Creativity" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991013197819706535" ],
+        "recordid" : [ "alma991013197819706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b105458065-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "76.25774" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n2013067957", "n2016016375" ],
+        "aulast" : [ "Moneta", "Rogaten" ],
+        "aufirst" : [ "Giovanni B.", "Jekaterina" ],
+        "auinit" : [ "G", "J" ],
+        "addau" : [ "Moneta, Giovanni B.", "Rogaten, Jekaterina" ],
+        "contributorfull" : [ "$$NMoneta, Giovanni B.$$LMoneta$$FGiovanni B.$$Reditor", "$$NRogaten, Jekaterina$$Reditor" ],
+        "date" : [ "2016" ],
+        "isbn" : [ "9781634849692", "1634849698", "9781634849340" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "cop" : [ "Hauppauge, New York" ],
+        "pub" : [ "Nova Science Publishers, Inc." ],
+        "oclcid" : [ "(ocolc)945767581" ],
+        "lccn" : [ "2016015110" ],
+        "seriestitle" : [ "Psychology research progress" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Psychology of creativity : cognitive, emotional, and social processes" ]
+      },
+      "sort" : {
+        "title" : [ "Psychology of creativity : cognitive, emotional, and social processes /" ],
+        "author" : [ "Moneta, Giovanni B., editor." ],
+        "creationdate" : [ "2016" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9025809867519769936" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1634849698,OCLC:,LCCN:2016015110&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "bf\"408",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "459",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "177",
+    "PC_SEARCH_TIME_TOTAL" : "636",
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "207",
+    "CALL_SOLR_GET_IDS_LIST" : "487",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "93",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "1",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "1",
+    "RETRIVE_FROM_DB_RECORDS" : "141",
+    "RETRIVE_FROM_DB_RELATIONS" : "11",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "83",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "10",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "493",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "1284",
+    "REMOTEVE_CALL_SEARCH" : "789",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "5",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "794",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 1377,
+    "COMBINED_SEARCH_TIME" : 1506,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ {
+    "name" : "creator",
+    "values" : [ {
+      "value" : "Creativelive Inc",
+      "count" : "23"
+    }, {
+      "value" : "John W Hartman Center For Sales Advertising Marketing History",
+      "count" : "51"
+    }, {
+      "value" : "Sinner Dominik",
+      "count" : "14"
+    }, {
+      "value" : "Christensen Clayton M",
+      "count" : "21"
+    }, {
+      "value" : "Big Think",
+      "count" : "10"
+    }, {
+      "value" : "Torrance E Paul",
+      "count" : "28"
+    }, {
+      "value" : "Sternberg Robert J",
+      "count" : "33"
+    }, {
+      "value" : "Bourdain Anthony",
+      "count" : "21"
+    }, {
+      "value" : "Travel Channel Firm",
+      "count" : "12"
+    }, {
+      "value" : "Gardner Howard",
+      "count" : "13"
+    }, {
+      "value" : "Bühler Peter",
+      "count" : "14"
+    }, {
+      "value" : "Kaufman James C",
+      "count" : "35"
+    }, {
+      "value" : "Makematic Firm",
+      "count" : "11"
+    }, {
+      "value" : "Educational Testing Service Princeton Nj",
+      "count" : "16"
+    }, {
+      "value" : "Glǎveanu Vlad Petre",
+      "count" : "9"
+    }, {
+      "value" : "Sawyer R Keith",
+      "count" : "11"
+    }, {
+      "value" : "Collins Christopher",
+      "count" : "15"
+    }, {
+      "value" : "Taylor And Francis",
+      "count" : "13"
+    }, {
+      "value" : "Barron Frank",
+      "count" : "10"
+    }, {
+      "value" : "Zero Point Zero Production Inc",
+      "count" : "19"
+    }, {
+      "value" : "National Art Education Association Reston Va",
+      "count" : "11"
+    }, {
+      "value" : "Wgbh Television Station Boston Mass",
+      "count" : "13"
+    }, {
+      "value" : "Robinson Ken",
+      "count" : "10"
+    }, {
+      "value" : "Schlaich Patrick",
+      "count" : "14"
+    }, {
+      "value" : "Cameron Julia",
+      "count" : "10"
+    }, {
+      "value" : "Tenaglia Lydia",
+      "count" : "15"
+    }, {
+      "value" : "Ebscohost",
+      "count" : "21"
+    }, {
+      "value" : "Runco Mark A",
+      "count" : "15"
+    }, {
+      "value" : "Pbs Distribution Firm",
+      "count" : "13"
+    }, {
+      "value" : "Beghetto Ronald A",
+      "count" : "10"
+    }, {
+      "value" : "De Bono Edward",
+      "count" : "14"
+    }, {
+      "value" : "Cropley David",
+      "count" : "9"
+    }, {
+      "value" : "Participate Learning",
+      "count" : "10"
+    }, {
+      "value" : "Kanopy Firm",
+      "count" : "16"
+    }, {
+      "value" : "Baer John",
+      "count" : "12"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "1951",
+      "count" : "1"
+    }, {
+      "value" : "1960",
+      "count" : "1"
+    }, {
+      "value" : "1969",
+      "count" : "2"
+    }, {
+      "value" : "1972",
+      "count" : "2"
+    }, {
+      "value" : "1976",
+      "count" : "1"
+    }, {
+      "value" : "1986",
+      "count" : "1"
+    }, {
+      "value" : "1994",
+      "count" : "1"
+    }, {
+      "value" : "1995",
+      "count" : "2"
+    }, {
+      "value" : "1998",
+      "count" : "2"
+    }, {
+      "value" : "1999",
+      "count" : "1"
+    }, {
+      "value" : "2001",
+      "count" : "2"
+    }, {
+      "value" : "2003",
+      "count" : "3"
+    }, {
+      "value" : "2004",
+      "count" : "1"
+    }, {
+      "value" : "2005",
+      "count" : "10"
+    }, {
+      "value" : "2006",
+      "count" : "11"
+    }, {
+      "value" : "2007",
+      "count" : "1"
+    }, {
+      "value" : "2008",
+      "count" : "4"
+    }, {
+      "value" : "2009",
+      "count" : "3"
+    }, {
+      "value" : "2010",
+      "count" : "1"
+    }, {
+      "value" : "2011",
+      "count" : "2"
+    }, {
+      "value" : "2012",
+      "count" : "3"
+    }, {
+      "value" : "2013",
+      "count" : "7"
+    }, {
+      "value" : "2014",
+      "count" : "7"
+    }, {
+      "value" : "2015",
+      "count" : "3"
+    }, {
+      "value" : "2016",
+      "count" : "8"
+    }, {
+      "value" : "2017",
+      "count" : "8"
+    }, {
+      "value" : "2018",
+      "count" : "10"
+    }, {
+      "value" : "2019",
+      "count" : "8"
+    }, {
+      "value" : "2020",
+      "count" : "14"
+    }, {
+      "value" : "2021",
+      "count" : "17"
+    }, {
+      "value" : "2022",
+      "count" : "16"
+    }, {
+      "value" : "2023",
+      "count" : "16"
+    }, {
+      "value" : "2024",
+      "count" : "19"
+    }, {
+      "value" : "2025",
+      "count" : "25"
+    }, {
+      "value" : "2026",
+      "count" : "168"
+    }, {
+      "value" : "1603",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "newrecords",
+    "values" : [ {
+      "value" : "90 days back",
+      "count" : "4"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "open_access",
+      "count" : "176"
+    }, {
+      "value" : "peer_reviewed",
+      "count" : "136"
+    }, {
+      "value" : "online_resources",
+      "count" : "973"
+    }, {
+      "value" : "available_p",
+      "count" : "5291"
+    } ]
+  }, {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "collection",
+      "count" : "1"
+    }, {
+      "value" : "text_resources",
+      "count" : "3"
+    }, {
+      "value" : "journals",
+      "count" : "60"
+    }, {
+      "value" : "conference_proceedings",
+      "count" : "170"
+    }, {
+      "value" : "reviews",
+      "count" : "1"
+    }, {
+      "value" : "newsletterarticle",
+      "count" : "2"
+    }, {
+      "value" : "books",
+      "count" : "6492"
+    }, {
+      "value" : "datasets",
+      "count" : "12"
+    }, {
+      "value" : "reference_entrys",
+      "count" : "1"
+    }, {
+      "value" : "audios",
+      "count" : "54"
+    }, {
+      "value" : "book_chapters",
+      "count" : "25"
+    }, {
+      "value" : "magazinearticle",
+      "count" : "8"
+    }, {
+      "value" : "realia",
+      "count" : "1"
+    }, {
+      "value" : "archival_material_manuscripts",
+      "count" : "2"
+    }, {
+      "value" : "dissertations",
+      "count" : "94"
+    }, {
+      "value" : "articles",
+      "count" : "139"
+    }, {
+      "value" : "videos",
+      "count" : "207"
+    } ]
+  }, {
+    "name" : "institution",
+    "values" : [ {
+      "value" : "3126",
+      "count" : "1213"
+    }, {
+      "value" : "6536",
+      "count" : "34"
+    }, {
+      "value" : "6535",
+      "count" : "863"
+    }, {
+      "value" : "6534",
+      "count" : "244"
+    }, {
+      "value" : "6533",
+      "count" : "2120"
+    }, {
+      "value" : "6532",
+      "count" : "3486"
+    }, {
+      "value" : "4701",
+      "count" : "1345"
+    }, {
+      "value" : "4706",
+      "count" : "832"
+    }, {
+      "value" : "3776",
+      "count" : "994"
+    }, {
+      "value" : "4876",
+      "count" : "685"
+    } ]
+  }, {
+    "name" : "library",
+    "values" : [ {
+      "value" : "6535–124157410006535",
+      "count" : "821"
+    }, {
+      "value" : "6535–124156770006535",
+      "count" : "35"
+    }, {
+      "value" : "6535–124157730006535",
+      "count" : "12"
+    }, {
+      "value" : "6535–6849217370006535",
+      "count" : "5"
+    } ]
+  }, {
+    "name" : "location_code",
+    "values" : [ {
+      "value" : "6535–124157410006535–bks fl5",
+      "count" : "324"
+    }, {
+      "value" : "6535–124157410006535–bks fl1",
+      "count" : "177"
+    }, {
+      "value" : "6535–124157410006535–bks fl6",
+      "count" : "170"
+    }, {
+      "value" : "6535–124157410006535–bks fl7",
+      "count" : "115"
+    }, {
+      "value" : "6535–124156770006535–bks",
+      "count" : "17"
+    }, {
+      "value" : "6535–124157410006535–ea",
+      "count" : "16"
+    }, {
+      "value" : "6535–124156770006535–ea",
+      "count" : "7"
+    }, {
+      "value" : "6535–124157730006535–anp",
+      "count" : "7"
+    }, {
+      "value" : "6535–124156770006535–jrnl",
+      "count" : "5"
+    }, {
+      "value" : "6535–124157410006535–video",
+      "count" : "5"
+    }, {
+      "value" : "6535–6849217370006535–bks",
+      "count" : "5"
+    }, {
+      "value" : "6535–124156770006535–video",
+      "count" : "4"
+    }, {
+      "value" : "6535–124157410006535–jrnl fl1",
+      "count" : "3"
+    }, {
+      "value" : "6535–124157410006535–cc fl1",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157410006535–meet spot",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157410006535–pop sci",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157730006535–rare",
+      "count" : "2"
+    }, {
+      "value" : "6535–124156770006535–audio",
+      "count" : "1"
+    }, {
+      "value" : "6535–124156770006535–film",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–bks fl8",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–doc mfiche",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–doc us2",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–graph nov",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–gsl",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–in ct req",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–new books",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–ov fl6",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157730006535–aiwf",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157730006535–rare f",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157730006535–sca slfs",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "Walter De Gruyter: Open Access Journals",
+      "count" : "8"
+    }, {
+      "value" : "YBP/eBrary DDA Purchased",
+      "count" : "42"
+    }, {
+      "value" : "JSTOR Archival Journals and Primary Sources Collection",
+      "count" : "8"
+    }, {
+      "value" : "DataCite (Open Access)",
+      "count" : "12"
+    }, {
+      "value" : "Torrossa",
+      "count" : "9"
+    }, {
+      "value" : "EBSCOhost Education Source",
+      "count" : "9"
+    }, {
+      "value" : "Springer Nature - Complete eBooks",
+      "count" : "17"
+    }, {
+      "value" : "EBSCO Japanese DDA Purchased",
+      "count" : "40"
+    }, {
+      "value" : "IngentaConnect Journals",
+      "count" : "27"
+    }, {
+      "value" : "EBSCOhost Academic Search Complete",
+      "count" : "8"
+    }, {
+      "value" : "Literature Online (LION) – US Customers Only",
+      "count" : "8"
+    }, {
+      "value" : "Gale OneFile: Business",
+      "count" : "13"
+    }, {
+      "value" : "DOAJ Directory of Open Access Journals",
+      "count" : "77"
+    }, {
+      "value" : "Elsevier ScienceDirect Books Complete",
+      "count" : "8"
+    }, {
+      "value" : "Gale eBooks",
+      "count" : "10"
+    }, {
+      "value" : "EBSCOhost Business Source Complete",
+      "count" : "10"
+    }, {
+      "value" : "EZB-FREE-00999 freely available EZB journals",
+      "count" : "44"
+    }, {
+      "value" : "ROAD: Directory of Open Access Scholarly Resources",
+      "count" : "28"
+    }, {
+      "value" : "Publicly Available Content Database",
+      "count" : "16"
+    }, {
+      "value" : "De Gruyter journals",
+      "count" : "11"
+    } ]
+  }, {
+    "name" : "genre",
+    "values" : [ {
+      "value" : "Opinion Papers",
+      "count" : "93"
+    }, {
+      "value" : "Reports Descriptive",
+      "count" : "84"
+    }, {
+      "value" : "Periodicals",
+      "count" : "54"
+    }, {
+      "value" : "Romans Nouvelles Etc",
+      "count" : "50"
+    }, {
+      "value" : "Biography",
+      "count" : "167"
+    }, {
+      "value" : "Études De Cas",
+      "count" : "146"
+    }, {
+      "value" : "History",
+      "count" : "193"
+    }, {
+      "value" : "Proceedings Reports",
+      "count" : "63"
+    }, {
+      "value" : "Reports Research",
+      "count" : "188"
+    }, {
+      "value" : "Guides Non Classroom",
+      "count" : "73"
+    }, {
+      "value" : "Fiction",
+      "count" : "109"
+    }, {
+      "value" : "Criticism Interpretation Etc",
+      "count" : "218"
+    }, {
+      "value" : "Guides Classroom Teacher",
+      "count" : "95"
+    }, {
+      "value" : "Abstracts",
+      "count" : "99"
+    }, {
+      "value" : "Speeches Meeting Papers",
+      "count" : "215"
+    }, {
+      "value" : "Academic Theses",
+      "count" : "84"
+    }, {
+      "value" : "Case Studies",
+      "count" : "171"
+    }, {
+      "value" : "Thèses Et Écrits Académiques",
+      "count" : "75"
+    }, {
+      "value" : "Actes De Congrès",
+      "count" : "75"
+    }, {
+      "value" : "Romans",
+      "count" : "50"
+    }, {
+      "value" : "Congresses",
+      "count" : "158"
+    }, {
+      "value" : "Information Analyses",
+      "count" : "54"
+    }, {
+      "value" : "Electronic Books",
+      "count" : "360"
+    }, {
+      "value" : "Interviews",
+      "count" : "68"
+    }, {
+      "value" : "Congrès",
+      "count" : "144"
+    }, {
+      "value" : "Biographies",
+      "count" : "160"
+    }, {
+      "value" : "Books",
+      "count" : "94"
+    }, {
+      "value" : "Juvenile Fiction",
+      "count" : "56"
+    }, {
+      "value" : "Essays",
+      "count" : "55"
+    }, {
+      "value" : "Romans Nouvelles Etc Pour La Jeunesse",
+      "count" : "56"
+    }, {
+      "value" : "Conference Papers And Proceedings",
+      "count" : "163"
+    }, {
+      "value" : "Case Reports",
+      "count" : "62"
+    }, {
+      "value" : "Aufsatzsammlung",
+      "count" : "162"
+    }, {
+      "value" : "Nonfiction",
+      "count" : "97"
+    }, {
+      "value" : "Juvenile Works",
+      "count" : "77"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Creative Thinking",
+      "count" : "561"
+    }, {
+      "value" : "Higher Education",
+      "count" : "176"
+    }, {
+      "value" : "Créativité En Sciences",
+      "count" : "139"
+    }, {
+      "value" : "Literature",
+      "count" : "8"
+    }, {
+      "value" : "Aufsatzsammlung",
+      "count" : "123"
+    }, {
+      "value" : "Creation Literary Artistic Etc",
+      "count" : "549"
+    }, {
+      "value" : "Imagination",
+      "count" : "197"
+    }, {
+      "value" : "Kunst",
+      "count" : "128"
+    }, {
+      "value" : "Psychologie",
+      "count" : "146"
+    }, {
+      "value" : "Linguistics",
+      "count" : "48"
+    }, {
+      "value" : "Kreativität",
+      "count" : "973"
+    }, {
+      "value" : "Philosophy",
+      "count" : "7"
+    }, {
+      "value" : "Management",
+      "count" : "188"
+    }, {
+      "value" : "English Language",
+      "count" : "8"
+    }, {
+      "value" : "Creative Ability In Business",
+      "count" : "1176"
+    }, {
+      "value" : "Elementary Secondary Education",
+      "count" : "219"
+    }, {
+      "value" : "Creativiteit",
+      "count" : "351"
+    }, {
+      "value" : "Metaphor",
+      "count" : "14"
+    }, {
+      "value" : "Créativité",
+      "count" : "1990"
+    }, {
+      "value" : "Social Sciences",
+      "count" : "53"
+    }, {
+      "value" : "Intelligence",
+      "count" : "153"
+    }, {
+      "value" : "Study and Teaching",
+      "count" : "9"
+    }, {
+      "value" : "Creativity And Arts Education",
+      "count" : "226"
+    }, {
+      "value" : "Créativité Dans Les Affaires",
+      "count" : "644"
+    }, {
+      "value" : "Entrepreneurship",
+      "count" : "196"
+    }, {
+      "value" : "Language and Languages",
+      "count" : "7"
+    }, {
+      "value" : "Innovation",
+      "count" : "140"
+    }, {
+      "value" : "Advertising",
+      "count" : "7"
+    }, {
+      "value" : "Innovations",
+      "count" : "144"
+    }, {
+      "value" : "Success In Business",
+      "count" : "201"
+    }, {
+      "value" : "Sociolinguistics",
+      "count" : "11"
+    }, {
+      "value" : "Organizational Change",
+      "count" : "185"
+    }, {
+      "value" : "Art",
+      "count" : "183"
+    }, {
+      "value" : "Psychology",
+      "count" : "158"
+    }, {
+      "value" : "Education",
+      "count" : "13"
+    }, {
+      "value" : "United States",
+      "count" : "233"
+    }, {
+      "value" : "Changement Organisationnel",
+      "count" : "137"
+    }, {
+      "value" : "Art Study And Teaching",
+      "count" : "248"
+    }, {
+      "value" : "Creative Ability In Technology",
+      "count" : "170"
+    }, {
+      "value" : "Creative Ability In Science",
+      "count" : "204"
+    }, {
+      "value" : "Technological Innovations",
+      "count" : "226"
+    }, {
+      "value" : "Applied Linguistics",
+      "count" : "6"
+    }, {
+      "value" : "Leadership",
+      "count" : "158"
+    }, {
+      "value" : "77 32 Intelligence Creativity",
+      "count" : "135"
+    }, {
+      "value" : "Problem Solving",
+      "count" : "216"
+    }, {
+      "value" : "Creativity",
+      "count" : "3197"
+    }, {
+      "value" : "Creative Ability",
+      "count" : "2680"
+    }, {
+      "value" : "Language",
+      "count" : "13"
+    }, {
+      "value" : "Creativity in Literature",
+      "count" : "17"
+    }, {
+      "value" : "Semantics",
+      "count" : "10"
+    }, {
+      "value" : "Creativity in Advertising",
+      "count" : "15"
+    }, {
+      "value" : "Creativity (linguistics)",
+      "count" : "183"
+    }, {
+      "value" : "Words, New",
+      "count" : "10"
+    } ]
+  }, {
+    "name" : "jtitle",
+    "values" : [ {
+      "value" : "Aktualʹnye Problemy Filologii I Pedagogičeskoj Lingvistiki",
+      "count" : "8"
+    }, {
+      "value" : "Nz Marketing Magazine",
+      "count" : "6"
+    }, {
+      "value" : "Ea Journal",
+      "count" : "2"
+    }, {
+      "value" : "Admedia",
+      "count" : "2"
+    }, {
+      "value" : "Duke Law Journal",
+      "count" : "2"
+    }, {
+      "value" : "Russian Journal of Linguistics",
+      "count" : "3"
+    }, {
+      "value" : "Nauc̆nyj Dialog",
+      "count" : "3"
+    }, {
+      "value" : "Slovo.Ru : Baltiĭskiĭ Akt͡s︡ent",
+      "count" : "3"
+    }, {
+      "value" : "Vestnik Volgogradskogo Gosudarstvennogo Universiteta. Serii͡a︡ 2, I͡a︡zykoznanie.",
+      "count" : "3"
+    }, {
+      "value" : "Linguistics Vanguard : Multimodal Online Journal",
+      "count" : "3"
+    } ]
+  }, {
+    "name" : "attribute",
+    "values" : [ {
+      "value" : "online_first",
+      "count" : "2"
+    }, {
+      "value" : "review_article",
+      "count" : "4"
+    }, {
+      "value" : "primary_source",
+      "count" : "4"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "dut",
+      "count" : "16"
+    }, {
+      "value" : "tur",
+      "count" : "2"
+    }, {
+      "value" : "vie",
+      "count" : "7"
+    }, {
+      "value" : "deu",
+      "count" : "4"
+    }, {
+      "value" : "fin",
+      "count" : "4"
+    }, {
+      "value" : "ind",
+      "count" : "15"
+    }, {
+      "value" : "jpn",
+      "count" : "123"
+    }, {
+      "value" : "por",
+      "count" : "21"
+    }, {
+      "value" : "pol",
+      "count" : "17"
+    }, {
+      "value" : "ara",
+      "count" : "51"
+    }, {
+      "value" : "dan",
+      "count" : "5"
+    }, {
+      "value" : "hin",
+      "count" : "5"
+    }, {
+      "value" : "kor",
+      "count" : "39"
+    }, {
+      "value" : "mal",
+      "count" : "2"
+    }, {
+      "value" : "spa",
+      "count" : "217"
+    }, {
+      "value" : "lat",
+      "count" : "5"
+    }, {
+      "value" : "hun",
+      "count" : "4"
+    }, {
+      "value" : "zxx",
+      "count" : "2"
+    }, {
+      "value" : "heb",
+      "count" : "13"
+    }, {
+      "value" : "eng",
+      "count" : "6106"
+    }, {
+      "value" : "und",
+      "count" : "5"
+    }, {
+      "value" : "slv",
+      "count" : "6"
+    }, {
+      "value" : "slo",
+      "count" : "2"
+    }, {
+      "value" : "geo",
+      "count" : "6"
+    }, {
+      "value" : "ger",
+      "count" : "339"
+    }, {
+      "value" : "fre",
+      "count" : "230"
+    }, {
+      "value" : "swe",
+      "count" : "11"
+    }, {
+      "value" : "bul",
+      "count" : "2"
+    }, {
+      "value" : "rus",
+      "count" : "106"
+    }, {
+      "value" : "rum",
+      "count" : "7"
+    }, {
+      "value" : "arm",
+      "count" : "3"
+    }, {
+      "value" : "nor",
+      "count" : "2"
+    }, {
+      "value" : "cze",
+      "count" : "3"
+    }, {
+      "value" : "chi",
+      "count" : "52"
+    }, {
+      "value" : "ita",
+      "count" : "31"
+    } ]
+  } ],
+  "facetsCacheKey" : -325920284
+}

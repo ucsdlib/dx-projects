@@ -57,6 +57,47 @@ was made.
 - **Unverified links:** if a link pattern was not verified for the record type,
   say so in the file rather than presenting it as confirmed.
 
+## Progressive Disclosure (2026-12-17)
+
+Deliver results first; investigate ambiguity second, and only when invited or
+when evidence conflicts. A gap that is honestly labeled is a valid deliverable.
+
+- **Default pass.** Produce the deliverable with per-record evidence, label
+  every gap as a documented limitation with its plain-language consequence, and
+  end the delivery with an explicit offer: "I can investigate <specific gap>
+  further if you want."
+- **Known-benign gaps: report, don't chase.** Verified examples: brand-new
+  records with `no_inventory` and no best-location; full display restricted to
+  signed-in or on-campus users; peer-institution blocks showing `no_inventory`;
+  no beyond-UC records in the newest slice. These are catalog data states, not
+  connector errors.
+- **Investigate now only when:** two signals conflict (for example,
+  `recordOwner` says UCSD but holdings are empty, after consulting the field
+  dictionary); the user asks for deeper verification; or the deliverable
+  requires working links or permalinks.
+- **Deep pass is opt-in and scoped.** Name the specific checks (tab
+  comparison, owner calibration, full-display check) and the rough time before
+  running anything.
+
+## Efficiency Rules (2026-12-17)
+
+These remove repeat work that slowed verified exploratory runs without
+reducing output quality.
+
+1. **Fetch the working page first.** A single sorted request returns
+   `info.total`; skip a separate count probe when the ask fits one page.
+2. **One cross-check page before per-title work.** Compare the main tab against
+   one Library Catalog page using the same sort, matching by record ID or
+   title. Fall back to targeted per-title searches only for unmatched titles,
+   and batch them in one command rather than sequential loops.
+3. **Use the Institution Code Table** in
+   [primo-search-api.md](primo-search-api.md) instead of live owner-code
+   calibration. Extend the table by harvesting codes from API-returned
+   `instName` values, never by guessing.
+4. **Web/full-display spot-checks are conditional.** Run them only when API
+   evidence conflicts or when links/permalinks are deliverables - not by
+   default.
+
 ## Pagination Chunking (verified 2026-12-16)
 
 Requests beyond 500 total results (offset + limit) are rejected with HTTP 401

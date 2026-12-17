@@ -1,0 +1,3768 @@
+{
+  "info" : {
+    "totalResultsLocal" : 7048,
+    "totalResultsPC" : 507,
+    "total" : 12252,
+    "first" : 1,
+    "last" : 20
+  },
+  "highlights" : {
+    "termsUnion" : [ "creativity", "Creativity" ],
+    "subject" : [ "creativity" ],
+    "toc" : [ "creativity", "Creativity" ],
+    "description" : [ "creativity", "Creativity" ],
+    "title" : [ "creativity", "Creativity" ],
+    "lds61" : [ "creativity" ]
+  },
+  "docs" : [ {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024359451002917",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Strategic creativity for leaders(hip) : practice beyond theory " ],
+        "format" : [ "1 online resource" ],
+        "identifier" : [ "$$CISBN$$V9781040954218;$$CISBN$$V9781040954188;$$CISBN$$V1040954219;$$CISBN$$V1040954189;$$COCLC$$V(OCoLC)1617959127;$$COCLC$$V(OCoLC-P)1617959127" ],
+        "creationdate" : [ "2027" ],
+        "creator" : [ "Fazlagić, Jan, author.$$QFazlagić, Jan" ],
+        "publisher" : [ "Abingdon, Oxon ; New York, NY : Routledge" ],
+        "description" : [ "\"This book explores how creativity is being redefined in the age of artificial intelligence and information overload. Tracing the evolution from Drucker's knowledge worker to Florida's creative class, it examines how generative AI reshapes work, decision-making, and measurement. Drawing on major psychological thinkers such as Mihaly Csikszentmihalyi, Teresa Amabile, Daniel Kahneman, and Herbert Simon, it connects creativity research with cognitive science and behavioral decision theory. By combining management theory, creativity studies, and historical insight, the book reveals what remains uniquely human in a world increasingly shaped by algorithms. Readers will gain a nuanced understanding of creativity as a dynamic human capacity rather than a vague buzzword or mystical gift. The book clarifies key distinctions-between abilities, skills, and competences; between Big-C and little-c creativity; and between algorithmic novelty and human originality rooted in intention and cultural meaning. It integrates major psychological traditions, from Guilford and Torrance to Boden and Sawyer, while critically engaging with contemporary definitions such as those proposed by PISA and the OECD. Through historical examples, theoretical reflection, and contemporary cases-including the role of AI in creative production-the book shows how creativity operates cognitively, socially, and culturally. It equips leaders, educators, and professionals with conceptual tools to cultivate creativity intentionally, without romanticizing it or reducing it to measurable output alone. At its core, this book argues that creativity remains the decisive strategic advantage in the AI era - but only when organizations consciously design environments that protect attention, nurture intrinsic motivation, and cultivate reflective leadership. Written for scholars, managers, policymakers, and advanced students in management, innovation, and education, it provides a rigorous yet accessible framework for navigating creativity, knowledge, and human agency in the algorithmic age\"-- Provided by publisher." ],
+        "mms" : [ "991024359451002917" ],
+        "contributor" : [ "Jędrych, Elżbieta, author.$$QJędrych, Elżbieta" ],
+        "contents" : [ "Creativity: Definitions and Typologies, their Benefits, Challenges, and related Myths -- The Creative Mind: Competencies and Cognitive Processes -- How Creativity Really Works: Unpacking the Process Behind the Innovations -- The Environment: What Makes Creativity Thrive -- Unlocking Potential: Influence Of Central and Eastern European History on Highlights and Hesitancies of Innovative Iterations -- Measuring Creativity as a Gateway to Innovation -- Navigating Creativity in the Modern Workforce." ],
+        "place" : [ "Abingdon, Oxon ; New York, NY :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Creative ability in business", "Creative thinking", "Strategic planning", "Leadership" ],
+        "lds51" : [ "1617959127" ],
+        "lds64" : [ "2027" ],
+        "subject" : [ "Creative ability in business", "Creative thinking", "Strategic planning", "Leadership" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024359451002917" ],
+        "recordid" : [ "alma991024359451002917" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9781003785545" ],
+        "sourcesystem" : [ "TAYLORFRANCIS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.3409796" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2026021253" ],
+        "originatingSystemIDContributor" : [ "n80142539" ],
+        "aulast" : [ "Fazlagić" ],
+        "aufirst" : [ "Jan" ],
+        "auinit" : [ "J" ],
+        "au" : [ "Fazlagić, Jan" ],
+        "addau" : [ "Jędrych, Elżbieta" ],
+        "creatorfull" : [ "$$NFazlagić, Jan$$LFazlagić$$FJan$$Rauthor" ],
+        "contributorfull" : [ "$$NJędrych, Elżbieta$$LJędrych$$FElżbieta$$Rcontributor" ],
+        "date" : [ "2027" ],
+        "isbn" : [ "9781040954218", "9781040954188", "1040954219", "1040954189" ],
+        "abstract" : [ "\"This book explores how creativity is being redefined in the age of artificial intelligence and information overload. Tracing the evolution from Drucker's knowledge worker to Florida's creative class, it examines how generative AI reshapes work, decision-making, and measurement. Drawing on major psychological thinkers such as Mihaly Csikszentmihalyi, Teresa Amabile, Daniel Kahneman, and Herbert Simon, it connects creativity research with cognitive science and behavioral decision theory. By combining management theory, creativity studies, and historical insight, the book reveals what remains uniquely human in a world increasingly shaped by algorithms. Readers will gain a nuanced understanding of creativity as a dynamic human capacity rather than a vague buzzword or mystical gift. The book clarifies key distinctions-between abilities, skills, and competences; between Big-C and little-c creativity; and between algorithmic novelty and human originality rooted in intention and cultural meaning. It integrates major psychological traditions, from Guilford and Torrance to Boden and Sawyer, while critically engaging with contemporary definitions such as those proposed by PISA and the OECD. Through historical examples, theoretical reflection, and contemporary cases-including the role of AI in creative production-the book shows how creativity operates cognitively, socially, and culturally. It equips leaders, educators, and professionals with conceptual tools to cultivate creativity intentionally, without romanticizing it or reducing it to measurable output alone. At its core, this book argues that creativity remains the decisive strategic advantage in the AI era - but only when organizations consciously design environments that protect attention, nurture intrinsic motivation, and cultivate reflective leadership. Written for scholars, managers, policymakers, and advanced students in management, innovation, and education, it provides a rigorous yet accessible framework for navigating creativity, knowledge, and human agency in the algorithmic age\"-- Provided by publisher." ],
+        "cop" : [ "Abingdon, Oxon" ],
+        "pub" : [ "Routledge" ],
+        "oclcid" : [ "(ocolc)1617959127", "(ocolc-p)1617959127" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Strategic creativity for leaders(hip) : practice beyond theory" ],
+        "url" : [ "https://www.taylorfrancis.com/books/9781003785545" ]
+      },
+      "sort" : {
+        "title" : [ "Strategic creativity for leaders(hip) : practice beyond theory /" ],
+        "author" : [ "Fazlagić, Jan, author." ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9031621986299355917" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1003785549,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_SDL",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1003785549,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://www.taylorfrancis.com/books/9781003785545",
+        "displayLabel" : "Taylor & Francis"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024359357602917",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "From silence to sound : unlocking creativity in music production " ],
+        "format" : [ "1 online resource (244 pages) : illustrations (black and white)" ],
+        "identifier" : [ "$$CISBN$$V9781040767269;$$CISBN$$V9781040767207;$$CISBN$$V1040767265;$$CISBN$$V1040767206;$$COCLC$$V(OCoLC)1578992083;$$COCLC$$V(OCoLC-P)1578992083" ],
+        "creationdate" : [ "2027" ],
+        "creator" : [ "Lemmer, Thomas, author.$$QLemmer, Thomas" ],
+        "publisher" : [ "New York : Focal Press" ],
+        "description" : [ "From Silence to Sound is a transformative guide that explores the creative, emotional, and philosophical dimensions of music production.Written by award-winning producer and composer Thomas Lemmer, the book invites readers to move beyond technical manuals and into the heart of artistic expression. It is designed to empower aspiring and experienced music producers--alongside music educators, audio engineers, sound designers, immersive sound designers, and composers working for sync--to unlock their creative potential by addressing both the psychological and practical aspects of making music. It covers the full journey from the initial spark of inspiration to the completion of a fully produced track, placing equal emphasis on artistic mindset and production techniques. Readers will gain a refreshed creative mindset, practical tools and exercises for staying productive, and inspiration to push artistic boundaries. The book acts as both a mentor and a companion in the studio, offering technical guidance as well as emotional and motivational support for navigating the challenges of creative work.Bridging the technical and artistic aspects of music production, this book is a valuable resource for producers, songwriters, recording artists, audio engineers, sound designers, and music educators.Further resources and supporting material are available at fromsilencetosound.com." ],
+        "mms" : [ "991024359357602917" ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Creation (Literary, artistic, etc.)", "Creative ability", "Music -- Psychological aspects", "Music -- Production and direction", "Sound recordings -- Production and direction" ],
+        "lds51" : [ "1578992083" ],
+        "lds64" : [ "2027" ],
+        "subject" : [ "Creation (Literary, artistic, etc.)", "Creative ability", "Music -- Psychological aspects", "Music -- Production and direction", "Sound recordings -- Production and direction" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024359357602917" ],
+        "recordid" : [ "alma991024359357602917" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9781003710622" ],
+        "sourcesystem" : [ "TAYLORFRANCIS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.9386858" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2026009848" ],
+        "aulast" : [ "Lemmer" ],
+        "aufirst" : [ "Thomas" ],
+        "auinit" : [ "T" ],
+        "au" : [ "Lemmer, Thomas" ],
+        "creatorfull" : [ "$$NLemmer, Thomas$$LLemmer$$FThomas$$Rauthor" ],
+        "date" : [ "2027" ],
+        "isbn" : [ "9781040767269", "9781040767207", "1040767265", "1040767206" ],
+        "abstract" : [ "From Silence to Sound is a transformative guide that explores the creative, emotional, and philosophical dimensions of music production.Written by award-winning producer and composer Thomas Lemmer, the book invites readers to move beyond technical manuals and into the heart of artistic expression. It is designed to empower aspiring and experienced music producers--alongside music educators, audio engineers, sound designers, immersive sound designers, and composers working for sync--to unlock their creative potential by addressing both the psychological and practical aspects of making music. It covers the full journey from the initial spark of inspiration to the completion of a fully produced track, placing equal emphasis on artistic mindset and production techniques. Readers will gain a refreshed creative mindset, practical tools and exercises for staying productive, and inspiration to push artistic boundaries. The book acts as both a mentor and a companion in the studio, offering technical guidance as well as emotional and motivational support for navigating the challenges of creative work.Bridging the technical and artistic aspects of music production, this book is a valuable resource for producers, songwriters, recording artists, audio engineers, sound designers, and music educators.Further resources and supporting material are available at fromsilencetosound.com." ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Focal Press" ],
+        "oclcid" : [ "(ocolc)1578992083", "(ocolc-p)1578992083" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "From silence to sound : unlocking creativity in music production" ],
+        "url" : [ "https://www.taylorfrancis.com/books/9781003710622" ]
+      },
+      "sort" : {
+        "title" : [ "From silence to sound : unlocking creativity in music production /" ],
+        "author" : [ "Lemmer, Thomas, author." ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9032783361666856006" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781041192060,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_SDL",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781041192060,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://www.taylorfrancis.com/books/9781003710622",
+        "displayLabel" : "Taylor & Francis"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024358355802917",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Generative AI and the nature of creativity " ],
+        "format" : [ "1 online resource : illustrations." ],
+        "identifier" : [ "$$CISBN$$V9781040570494;$$CISBN$$V9781040672624;$$CISBN$$V1040570496;$$CISBN$$V1040672620;$$COCLC$$V(OCoLC)1606193829;$$COCLC$$V(OCoLC-P)1606193829" ],
+        "creationdate" : [ "2027" ],
+        "creator" : [ "Danesi, Marcel, 1946- author.$$QDanesi, Marcel" ],
+        "publisher" : [ "Boca Raton : CRC Press" ],
+        "description" : [ "Generative AI is now a fact of everyday life, and it is moving into creative domains that were once considered unique to human beings, from painting to composing music and solving complex problems in mathematics. This development raises fundamental questions - What does AI tell us about human creativity? Can it discover new ways of creating art? Can AI become creative independently of humans? If so, what does this imply for the future course of humanity? These questions are explored in this book, which focuses on examining the meaning of creativity as it has been traditionally understood and how AI is changing it." ],
+        "mms" : [ "991024358355802917" ],
+        "edition" : [ "First edition." ],
+        "contents" : [ "Generative AI -- The architecture of creativity -- Creativity in humans and machines -- AI-generated arts -- AI in problem-solving -- Robot creativity -- The phenomenon of creativity." ],
+        "place" : [ "Boca Raton :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Creation (Literary, artistic, etc.)", "Creative ability", "Generative artificial intelligence", "AI art" ],
+        "lds51" : [ "1606193829" ],
+        "lds63" : [ "\"A Science Publishers book.\"" ],
+        "lds64" : [ "2027" ],
+        "subject" : [ "Creation (Literary, artistic, etc.)", "Creative ability", "Generative artificial intelligence", "AI art" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024358355802917" ],
+        "recordid" : [ "alma991024358355802917" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9781003633266" ],
+        "sourcesystem" : [ "TAYLORFRANCIS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.0727837" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n81088474" ],
+        "aulast" : [ "Danesi" ],
+        "aufirst" : [ "Marcel" ],
+        "auinit" : [ "M" ],
+        "au" : [ "Danesi, Marcel" ],
+        "creatorfull" : [ "$$NDanesi, Marcel$$LDanesi$$FMarcel$$Rauthor" ],
+        "date" : [ "2027" ],
+        "isbn" : [ "9781040570494", "9781040672624", "1040570496", "1040672620" ],
+        "abstract" : [ "Generative AI is now a fact of everyday life, and it is moving into creative domains that were once considered unique to human beings, from painting to composing music and solving complex problems in mathematics. This development raises fundamental questions - What does AI tell us about human creativity? Can it discover new ways of creating art? Can AI become creative independently of humans? If so, what does this imply for the future course of humanity? These questions are explored in this book, which focuses on examining the meaning of creativity as it has been traditionally understood and how AI is changing it." ],
+        "cop" : [ "Boca Raton" ],
+        "pub" : [ "CRC Press" ],
+        "oclcid" : [ "(ocolc)1606193829", "(ocolc-p)1606193829" ],
+        "edition" : [ "First edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Generative AI and the nature of creativity" ],
+        "url" : [ "https://www.taylorfrancis.com/books/9781003633266" ]
+      },
+      "sort" : {
+        "title" : [ "Generative AI and the nature of creativity /" ],
+        "author" : [ "Danesi, Marcel, 1946- author." ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9016857704110872399" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781041053163,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_SDL",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781041053163,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://www.taylorfrancis.com/books/9781003633266",
+        "displayLabel" : "Taylor & Francis"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024357966702917",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creative intuition : a philosophical exploration into a fluid way of being " ],
+        "format" : [ "1 online resource (178 pages) : illustrations (black and white)." ],
+        "identifier" : [ "$$CISBN$$V9781003769798;$$CISBN$$V1003769799;$$CISBN$$V9781042551354;$$CISBN$$V1042551359;$$CISBN$$V9781042551323;$$CISBN$$V1042551324;$$COCLC$$V(OCoLC)1605483829;$$COCLC$$V(OCoLC-P)1605483829" ],
+        "creationdate" : [ "2027" ],
+        "creator" : [ "Hardman, Theresa, author$$QHardman, Theresa" ],
+        "publisher" : [ "Abingdon, Oxon ; New York, NY : Routledge ; Pretoria, South Africa : UNISA Press" ],
+        "description" : [ "This book explores the intricate relationship between intuition and creativity, offering readers a deep dive into the expanded states of consciousness that fuel innovative thinking. Drawing on psychological theories, including Jung's exploration of the unconscious, it also: Explores the concept of creative intuition and its role in bridging creativity and consciousness. Examines Jung's theories of the unconscious and their relevance to intuitive thinking. Provides practical insights into nurturing intuition through meditation and emotional fusion. Discusses the interplay between intellect and intuition, offering new ways of knowing reality. Offers a comprehensive framework for embracing uncertainty and fostering innovative thinking. This title has been co-published with UNISA Press. T&F does not sell or distribute the print versions in Sub-Saharan Africa." ],
+        "mms" : [ "991024357966702917" ],
+        "contents" : [ "Creative intuition--what is it? -- An expanded state of consciousness -- An open, fluid way of being -- A focus on the particular -- Fusion through emotion -- Nurturing creative intuition -- a way of being in the world." ],
+        "place" : [ "Abingdon, Oxon ; New York, NY : Pretoria, South Africa] :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Creation (Literary, artistic, etc.) -- Psychological aspects", "Creative ability" ],
+        "lds51" : [ "1605483829" ],
+        "lds64" : [ "2027" ],
+        "subject" : [ "Creation (Literary, artistic, etc.) -- Psychological aspects", "Creative ability" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024357966702917" ],
+        "recordid" : [ "alma991024357966702917" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9781003769798" ],
+        "sourcesystem" : [ "TAYLORFRANCIS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.8773715" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "no2017078586" ],
+        "aulast" : [ "Hardman" ],
+        "aufirst" : [ "Theresa" ],
+        "auinit" : [ "T" ],
+        "au" : [ "Hardman, Theresa" ],
+        "creatorfull" : [ "$$NHardman, Theresa$$LHardman$$FTheresa$$Rauthor" ],
+        "date" : [ "2027 - 2027", "2027" ],
+        "isbn" : [ "9781003769798", "1003769799", "9781042551354", "1042551359", "9781042551323", "1042551324" ],
+        "abstract" : [ "This book explores the intricate relationship between intuition and creativity, offering readers a deep dive into the expanded states of consciousness that fuel innovative thinking. Drawing on psychological theories, including Jung's exploration of the unconscious, it also: Explores the concept of creative intuition and its role in bridging creativity and consciousness. Examines Jung's theories of the unconscious and their relevance to intuitive thinking. Provides practical insights into nurturing intuition through meditation and emotional fusion. Discusses the interplay between intellect and intuition, offering new ways of knowing reality. Offers a comprehensive framework for embracing uncertainty and fostering innovative thinking. This title has been co-published with UNISA Press. T&F does not sell or distribute the print versions in Sub-Saharan Africa." ],
+        "cop" : [ "Abingdon, Oxon" ],
+        "pub" : [ "Routledge" ],
+        "oclcid" : [ "(ocolc)1605483829", "(ocolc-p)1605483829" ],
+        "doi" : [ "10.4324/9781003769798" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creative intuition : a philosophical exploration into a fluid way of being" ],
+        "url" : [ "https://www.taylorfrancis.com/books/9781003769798" ]
+      },
+      "sort" : {
+        "title" : [ "Creative intuition : a philosophical exploration into a fluid way of being /" ],
+        "author" : [ "Hardman, Theresa, author" ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9085360239285814004" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1003769799,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_SDL",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1003769799,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://www.taylorfrancis.com/books/9781003769798",
+        "displayLabel" : "Taylor & Francis"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024357537802917",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The future creative : 10 actions for fueling creativity in education " ],
+        "format" : [ "1 online resource (216 pages) : illustrations (black and white)" ],
+        "identifier" : [ "$$CISBN$$V9781040618912;$$CISBN$$V9781040558409;$$CISBN$$V104061891X;$$CISBN$$V1040558402;$$CISBN$$V9781003663775;$$CISBN$$V100366377X;$$COCLC$$V(OCoLC)1610426647;$$COCLC$$V(OCoLC-P)1610426647" ],
+        "creationdate" : [ "2027" ],
+        "creator" : [ "Worwood, Matthew J., author.$$QWorwood, Matthew J." ],
+        "publisher" : [ "London : Routledge" ],
+        "description" : [ "Drawing from over 100 interviews with world-renowned creativity researchers, scholars, practitioners, and educators, this groundbreaking book provides a powerful roadmap for preparing your students for tomorrow's challenges by nurturing creativity in today's classrooms.Grounded in research and shaped by real-world application, this book bridges the science of creativity and the art of teaching. You will begin your journey with a crash course in creativity as a scientific field of study, and then explore the concept of \"The Future Creative\" and why students must engage in higher levels of creativity as they pursue solutions beyond the reach of Artifical Intelligence.Featuring ten cross-disciplinary creativity-fostering actions, you will find real-world stories and practical strategies adaptable for every grade level and subject. This book has everything you need to cultivate the transformational creativity that benefits both students and society.Whether you are a classroom teacher, administrator, or educational researcher, The Future Creative offers a must-have toolkit for cultivating the creative thinkers our future demands." ],
+        "mms" : [ "991024357537802917" ],
+        "contributor" : [ "Burnett, Cyndi, author.$$QBurnett, Cyndi" ],
+        "place" : [ "London :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Activity programs in education", "Creative ability" ],
+        "lds51" : [ "1610426647" ],
+        "lds64" : [ "2027" ],
+        "subject" : [ "Activity programs in education", "Creative ability" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024357537802917" ],
+        "recordid" : [ "alma991024357537802917" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9781003663775" ],
+        "sourcesystem" : [ "TAYLORFRANCIS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.8773715" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "no2026042157" ],
+        "aulast" : [ "Worwood" ],
+        "aufirst" : [ "Matthew J." ],
+        "auinit" : [ "M" ],
+        "au" : [ "Worwood, Matthew J." ],
+        "addau" : [ "Burnett, Cyndi" ],
+        "creatorfull" : [ "$$NWorwood, Matthew J.$$LWorwood$$FMatthew J.$$Rauthor" ],
+        "contributorfull" : [ "$$NBurnett, Cyndi$$LBurnett$$FCyndi$$Rcontributor" ],
+        "date" : [ "2027" ],
+        "isbn" : [ "9781040618912", "9781040558409", "104061891X", "1040558402", "9781003663775", "100366377X" ],
+        "abstract" : [ "Drawing from over 100 interviews with world-renowned creativity researchers, scholars, practitioners, and educators, this groundbreaking book provides a powerful roadmap for preparing your students for tomorrow's challenges by nurturing creativity in today's classrooms.Grounded in research and shaped by real-world application, this book bridges the science of creativity and the art of teaching. You will begin your journey with a crash course in creativity as a scientific field of study, and then explore the concept of \"The Future Creative\" and why students must engage in higher levels of creativity as they pursue solutions beyond the reach of Artifical Intelligence.Featuring ten cross-disciplinary creativity-fostering actions, you will find real-world stories and practical strategies adaptable for every grade level and subject. This book has everything you need to cultivate the transformational creativity that benefits both students and society.Whether you are a classroom teacher, administrator, or educational researcher, The Future Creative offers a must-have toolkit for cultivating the creative thinkers our future demands." ],
+        "cop" : [ "London" ],
+        "pub" : [ "Routledge" ],
+        "oclcid" : [ "(ocolc)1610426647", "(ocolc-p)1610426647" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The future creative : 10 actions for fueling creativity in education" ],
+        "url" : [ "https://www.taylorfrancis.com/books/9781003663775" ]
+      },
+      "sort" : {
+        "title" : [ "future creative : 10 actions for fueling creativity in education /" ],
+        "author" : [ "Worwood, Matthew J., author." ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9071481095516769201" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781041122357,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_SDL",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781041122357,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://www.taylorfrancis.com/books/9781003663775",
+        "displayLabel" : "Taylor & Francis"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024357407402917",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Two women walking along the emergent edge : more-than-human entanglements in an all-too-vulnerable world " ],
+        "format" : [ "1 online resource (192 pages) : color illustrations" ],
+        "identifier" : [ "$$CISBN$$V9781040984703;$$CISBN$$V9781040984758;$$CISBN$$V1040984703;$$CISBN$$V1040984754;$$COCLC$$V(OCoLC)1611159078;$$COCLC$$V(OCoLC-P)1611159078" ],
+        "creationdate" : [ "2027" ],
+        "creator" : [ "Speedy, Jane, 1954- author.$$QSpeedy, Jane" ],
+        "publisher" : [ "Abingdon, Oxon ; New York, NY : Routledge, Taylor & Francis Group" ],
+        "description" : [ "Two Women Walking Along the Emergent Edge is not a methods book in the traditional sense, but methodology as lived praxis, and as artistic, poetic worlding. It weaves thoughts and emotions together, through words and paint, through art, literature, poetry, ecology, history and auto-ethnography. It moves back and forth in-between the two authors, Jane and Bronwyn, as they explore their different scholarly approaches to life itself, as they have lived it, imagined it, thought about it, and occasionally argued about it. It is partly historical, wondering how we humans arrived at this point, partly speculative, considering our (im)possible futures, and it is highly personal and intra-personal. It explores the acts of living and dying, not an individualistic living and dying, but the living and dying of the more-than-human, who are of the world, entangled in the matter and mattering of the world. The analysis draws on new materialism, post-humanism, post-qualitative inquiry, ecology, autoethnography, art, literature, and the authors' own everyday relationality. It seeks to find/forge a new and sometimes hopeful sense of the world, and of thought and action. It does so mindful of the broader context of the new populism being deployed by autocrats, a populism that limits and controls human thought, and with it, creativity and freedom." ],
+        "mms" : [ "991024357407402917" ],
+        "contributor" : [ "Davies, Bronwyn, 1945- author.$$QDavies, Bronwyn" ],
+        "place" : [ "Abingdon, Oxon ; New York, NY :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Davies, Bronwyn, 1945-", "Speedy, Jane, 1954-", "Creative ability", "Interdisciplinary research", "Qualitative research" ],
+        "lds51" : [ "1611159078" ],
+        "lds64" : [ "2027" ],
+        "subject" : [ "Davies, Bronwyn, 1945-", "Speedy, Jane, 1954-", "Creative ability", "Interdisciplinary research", "Qualitative research" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024357407402917" ],
+        "recordid" : [ "alma991024357407402917" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9781003791331" ],
+        "sourcesystem" : [ "TAYLORFRANCIS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.3409796" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2007185283" ],
+        "originatingSystemIDSubject" : [ "n82094194", "n2007185283" ],
+        "originatingSystemIDContributor" : [ "n82094194" ],
+        "aulast" : [ "Speedy" ],
+        "aufirst" : [ "Jane" ],
+        "auinit" : [ "J" ],
+        "au" : [ "Speedy, Jane" ],
+        "addau" : [ "Davies, Bronwyn" ],
+        "creatorfull" : [ "$$NSpeedy, Jane$$LSpeedy$$FJane$$Rauthor" ],
+        "contributorfull" : [ "$$NDavies, Bronwyn$$LDavies$$FBronwyn$$Rcontributor" ],
+        "date" : [ "2027" ],
+        "isbn" : [ "9781040984703", "9781040984758", "1040984703", "1040984754" ],
+        "abstract" : [ "Two Women Walking Along the Emergent Edge is not a methods book in the traditional sense, but methodology as lived praxis, and as artistic, poetic worlding. It weaves thoughts and emotions together, through words and paint, through art, literature, poetry, ecology, history and auto-ethnography. It moves back and forth in-between the two authors, Jane and Bronwyn, as they explore their different scholarly approaches to life itself, as they have lived it, imagined it, thought about it, and occasionally argued about it. It is partly historical, wondering how we humans arrived at this point, partly speculative, considering our (im)possible futures, and it is highly personal and intra-personal. It explores the acts of living and dying, not an individualistic living and dying, but the living and dying of the more-than-human, who are of the world, entangled in the matter and mattering of the world. The analysis draws on new materialism, post-humanism, post-qualitative inquiry, ecology, autoethnography, art, literature, and the authors' own everyday relationality. It seeks to find/forge a new and sometimes hopeful sense of the world, and of thought and action. It does so mindful of the broader context of the new populism being deployed by autocrats, a populism that limits and controls human thought, and with it, creativity and freedom." ],
+        "cop" : [ "Abingdon, Oxon" ],
+        "pub" : [ "Routledge, Taylor & Francis Group" ],
+        "oclcid" : [ "(ocolc)1611159078", "(ocolc-p)1611159078" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Two women walking along the emergent edge : more-than-human entanglements in an all-too-vulnerable world" ],
+        "url" : [ "https://www.taylorfrancis.com/books/9781003791331" ]
+      },
+      "sort" : {
+        "title" : [ "Two women walking along the emergent edge : more-than-human entanglements in an all-too-vulnerable world /" ],
+        "author" : [ "Speedy, Jane, 1954- author." ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9068658780288968861" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781041341543,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_SDL",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781041341543,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://www.taylorfrancis.com/books/9781003791331",
+        "displayLabel" : "Taylor & Francis"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991035856436304701",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Critical thinking and creativity in content and language integrated learning : global perspectives  / edited by Chantal Hemmi and Takanori Sato." ],
+        "identifier" : [ "$$CLC$$V  2026026057;$$CISBN$$V9781032664446;$$CISBN$$V1032664444;$$CISBN$$V9781040722718;$$CISBN$$V9781040504024;$$CISBN$$V1040722717;$$CISBN$$V1040504027;$$COCLC$$V(OCoLC)1591371602;$$COCLC$$V(OCoLC)on1591371602;$$CISBN$$V9781032664415" ],
+        "creationdate" : [ "2027" ],
+        "lds09" : [ "Includes bibliographical references and index." ],
+        "publisher" : [ "Abingdon, Oxon ; New York, NY : Routledge" ],
+        "description" : [ "\"This volume addresses the theory and practice of Critical Thinking and Creativity (CT&C) in the context of Content and Language Integrated Learning (CLIL) by presenting how it is applied to cultivate these two important elements, CT&C, in education in different parts of the world. The chapters present original research on CT&C from a variety of countries including Argentina, Italy, Japan, Spain, Taiwan and USA, and covers different educational levels such as primary, secondary and university. Providing varying perspectives on theory and practice, this book focuses on the challenge of embedding CT and integrating CT&C in our practice through the processes and end-products of a dual-focused education. The book consists of three parts: critical thinking in CLIL, creativity in CLIL, and critical thinking and creativity in CLIL. The chapters consist of empirical research and theoretical perspectives, and explores CLIL's potential to foster students' CT&C. This volume offers a good balance of internationally recognised and up-and-coming researchers. The book will be of interest to researchers and graduate school students in the fields of TESOL, Applied Linguistics and Education, as well as initial training students aiming to become teachers of subjects or language, and CLIL\"-- Provided by publisher." ],
+        "mms" : [ "991035856436304701" ],
+        "contributor" : [ "Hemmi, Chantal editor$$QHemmi, Chantal", "Sato, Takanori (Professor of language education) editor.$$QSato, Takanori" ],
+        "series" : [ "Routledge series in language and content integrated teaching & plurilingual education$$QRoutledge series in language and content integrated teaching & plurilingual education" ],
+        "genre" : [ "Essays" ],
+        "relation" : [ "$$Cform$$VPrint version :", "$$Cform$$VPrint version: Critical thinking and creativity in content and language integrated learning Abingdon, Oxon ; New York, NY : Routledge, 2027$$QCritical thinking and creativity in content and language integrated learning" ],
+        "place" : [ "Abingdon, Oxon ; New York, NY :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds33" : [ "illustration", "monochrome" ],
+        "lds39" : [ "1 online resource." ],
+        "subject" : [ "Language arts -- Correlation with content subjects", "Critical thinking -- Study and teaching", "Creative ability -- Study and teaching", "Creative thinking -- Study and teaching", "Critical thinking.", "Language and education.", "Critical thinking", "Language and education", "Language and languages -- Study and teaching" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991035856436304701" ],
+        "recordid" : [ "alma991035856436304701" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1591371602" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.5568593" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n2026547707", "n2026547708" ],
+        "aulast" : [ "Hemmi", "Sato" ],
+        "aufirst" : [ "Chantal", "Takanori" ],
+        "auinit" : [ "C", "T" ],
+        "addau" : [ "Hemmi, Chantal", "Sato, Takanori" ],
+        "contributorfull" : [ "$$NHemmi, Chantal$$LHemmi$$FChantal$$Reditor", "$$NSato, Takanori$$Reditor" ],
+        "date" : [ "2027" ],
+        "isbn" : [ "9781032664446", "1032664444", "9781040722718", "9781040504024", "1040722717", "1040504027", "9781032664415" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "\"This volume addresses the theory and practice of Critical Thinking and Creativity (CT&C) in the context of Content and Language Integrated Learning (CLIL) by presenting how it is applied to cultivate these two important elements, CT&C, in education in different parts of the world. The chapters present original research on CT&C from a variety of countries including Argentina, Italy, Japan, Spain, Taiwan and USA, and covers different educational levels such as primary, secondary and university. Providing varying perspectives on theory and practice, this book focuses on the challenge of embedding CT and integrating CT&C in our practice through the processes and end-products of a dual-focused education. The book consists of three parts: critical thinking in CLIL, creativity in CLIL, and critical thinking and creativity in CLIL. The chapters consist of empirical research and theoretical perspectives, and explores CLIL's potential to foster students' CT&C. This volume offers a good balance of internationally recognised and up-and-coming researchers. The book will be of interest to researchers and graduate school students in the fields of TESOL, Applied Linguistics and Education, as well as initial training students aiming to become teachers of subjects or language, and CLIL\"-- Provided by publisher." ],
+        "cop" : [ "Abingdon, Oxon" ],
+        "pub" : [ "Routledge" ],
+        "oclcid" : [ "(ocolc)1591371602", "(ocolc)on1591371602" ],
+        "lccn" : [ "2026026057" ],
+        "seriestitle" : [ "Routledge series in language and content integrated teaching & plurilingual education" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Critical thinking and creativity in content and language integrated learning : global perspectives" ]
+      },
+      "sort" : {
+        "title" : [ "Critical thinking and creativity in content and language integrated learning : global perspectives /" ],
+        "author" : [ "Hemmi, Chantal editor" ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9010302881060250629" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CDL_IRV_INST",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1032664444,OCLC:,LCCN:2026026057&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991035847245804701",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Generative AI and the nature of creativity  / Marcel Danesi." ],
+        "identifier" : [ "$$CISBN$$V9781040570494;$$CISBN$$V9781040672624;$$CISBN$$V1040570496;$$CISBN$$V1040672620;$$COCLC$$V(OCoLC)1606193829;$$COCLC$$V(OCoLC)on1606193829" ],
+        "creationdate" : [ "2027" ],
+        "lds09" : [ "\"A Science Publishers book.\"", "Includes bibliographical references and index." ],
+        "creator" : [ "Danesi, Marcel, 1946- author.$$QDanesi, Marcel" ],
+        "publisher" : [ "Boca Raton : CRC Press" ],
+        "description" : [ "Generative AI is now a fact of everyday life, and it is moving into creative domains that were once considered unique to human beings, from painting to composing music and solving complex problems in mathematics. This development raises fundamental questions - What does AI tell us about human creativity? Can it discover new ways of creating art? Can AI become creative independently of humans? If so, what does this imply for the future course of humanity? These questions are explored in this book, which focuses on examining the meaning of creativity as it has been traditionally understood and how AI is changing it." ],
+        "mms" : [ "991035847245804701" ],
+        "edition" : [ "First edition." ],
+        "contents" : [ "Generative AI -- The architecture of creativity -- Creativity in humans and machines -- AI-generated arts -- AI in problem-solving -- Robot creativity -- The phenomenon of creativity." ],
+        "place" : [ "Boca Raton :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource : illustrations." ],
+        "subject" : [ "Creation (Literary, artistic, etc.)", "Creative ability.", "Generative artificial intelligence.", "AI art." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991035847245804701" ],
+        "recordid" : [ "alma991035847245804701" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1606193829" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.1137186" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n81088474" ],
+        "aulast" : [ "Danesi" ],
+        "aufirst" : [ "Marcel" ],
+        "auinit" : [ "M" ],
+        "au" : [ "Danesi, Marcel" ],
+        "creatorfull" : [ "$$NDanesi, Marcel$$LDanesi$$FMarcel$$Rauthor" ],
+        "date" : [ "2027" ],
+        "isbn" : [ "9781040570494", "9781040672624", "1040570496", "1040672620" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "Generative AI is now a fact of everyday life, and it is moving into creative domains that were once considered unique to human beings, from painting to composing music and solving complex problems in mathematics. This development raises fundamental questions - What does AI tell us about human creativity? Can it discover new ways of creating art? Can AI become creative independently of humans? If so, what does this imply for the future course of humanity? These questions are explored in this book, which focuses on examining the meaning of creativity as it has been traditionally understood and how AI is changing it." ],
+        "cop" : [ "Boca Raton" ],
+        "pub" : [ "CRC Press" ],
+        "oclcid" : [ "(ocolc)1606193829", "(ocolc)on1606193829" ],
+        "edition" : [ "First edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Generative AI and the nature of creativity" ]
+      },
+      "sort" : {
+        "title" : [ "Generative AI and the nature of creativity /" ],
+        "author" : [ "Danesi, Marcel, 1946- author." ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9016857704110872399" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CDL_IRV_INST",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781041053163,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991035843989504701",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creative intuition : a philosophical exploration into a fluid way of being  / Theresa Hardman." ],
+        "identifier" : [ "$$CISBN$$V9781003769798;$$CISBN$$V1003769799;$$CISBN$$V9781042551354;$$CISBN$$V1042551359;$$CISBN$$V9781042551323;$$CISBN$$V1042551324;$$COCLC$$V(OCoLC)1605483829;$$COCLC$$V(OCoLC)on1605483829;$$CISBN$$V9781041294832" ],
+        "creationdate" : [ "2027" ],
+        "lds09" : [ "Includes bibliographical references and index." ],
+        "creator" : [ "Hardman, Theresa, author$$QHardman, Theresa" ],
+        "publisher" : [ "Abingdon, Oxon ; New York, NY : Routledge ; [Pretoria, South Africa] : UNISA Press" ],
+        "description" : [ "This book explores the intricate relationship between intuition and creativity, offering readers a deep dive into the expanded states of consciousness that fuel innovative thinking. Drawing on psychological theories, including Jung's exploration of the unconscious, it also: Explores the concept of creative intuition and its role in bridging creativity and consciousness. Examines Jung's theories of the unconscious and their relevance to intuitive thinking. Provides practical insights into nurturing intuition through meditation and emotional fusion. Discusses the interplay between intellect and intuition, offering new ways of knowing reality. Offers a comprehensive framework for embracing uncertainty and fostering innovative thinking. This title has been co-published with UNISA Press. T&F does not sell or distribute the print versions in Sub-Saharan Africa." ],
+        "mms" : [ "991035843989504701" ],
+        "contents" : [ "Creative intuition--what is it? -- An expanded state of consciousness -- An open, fluid way of being -- A focus on the particular -- Fusion through emotion -- Nurturing creative intuition -- a way of being in the world." ],
+        "relation" : [ "$$Cform$$VPrint version :" ],
+        "place" : [ "Abingdon, Oxon ; New York, NY : Pretoria, South Africa] :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©2027" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (178 pages) : illustrations (black and white)." ],
+        "subject" : [ "Creative ability.", "creativity.", "Creation (Literary, artistic, etc.) -- Psychological aspects", "Creative ability" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991035843989504701" ],
+        "recordid" : [ "alma991035843989504701" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1605483829" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.9290172" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "no2017078586" ],
+        "aulast" : [ "Hardman" ],
+        "aufirst" : [ "Theresa" ],
+        "auinit" : [ "T" ],
+        "au" : [ "Hardman, Theresa" ],
+        "creatorfull" : [ "$$NHardman, Theresa$$LHardman$$FTheresa$$Rauthor" ],
+        "date" : [ "2027 - 2027", "2027" ],
+        "isbn" : [ "9781003769798", "1003769799", "9781042551354", "1042551359", "9781042551323", "1042551324", "9781041294832" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "This book explores the intricate relationship between intuition and creativity, offering readers a deep dive into the expanded states of consciousness that fuel innovative thinking. Drawing on psychological theories, including Jung's exploration of the unconscious, it also: Explores the concept of creative intuition and its role in bridging creativity and consciousness. Examines Jung's theories of the unconscious and their relevance to intuitive thinking. Provides practical insights into nurturing intuition through meditation and emotional fusion. Discusses the interplay between intellect and intuition, offering new ways of knowing reality. Offers a comprehensive framework for embracing uncertainty and fostering innovative thinking. This title has been co-published with UNISA Press. T&F does not sell or distribute the print versions in Sub-Saharan Africa." ],
+        "cop" : [ "Abingdon, Oxon" ],
+        "pub" : [ "Routledge" ],
+        "oclcid" : [ "(ocolc)1605483829", "(ocolc)on1605483829" ],
+        "doi" : [ "10.4324/9781003769798" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creative intuition : a philosophical exploration into a fluid way of being" ]
+      },
+      "sort" : {
+        "title" : [ "Creative intuition : a philosophical exploration into a fluid way of being /" ],
+        "author" : [ "Hardman, Theresa, author" ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9085360239285814004" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CDL_IRV_INST",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1003769799,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991035843913704701",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Two women walking along the emergent edge : more-than-human entanglements in an all-too-vulnerable world  / Jane Speedy, Bronwyn Davies." ],
+        "identifier" : [ "$$CISBN$$V9781040984703;$$CISBN$$V9781040984758;$$CISBN$$V1040984703;$$CISBN$$V1040984754;$$COCLC$$V(OCoLC)1611159078;$$COCLC$$V(OCoLC)on1611159078" ],
+        "creationdate" : [ "2027" ],
+        "lds09" : [ "Includes bibliographical references." ],
+        "creator" : [ "Speedy, Jane, 1954- author.$$QSpeedy, Jane" ],
+        "publisher" : [ "Abingdon, Oxon ; New York, NY : Routledge, Taylor & Francis Group" ],
+        "description" : [ "Two Women Walking Along the Emergent Edge is not a methods book in the traditional sense, but methodology as lived praxis, and as artistic, poetic worlding. It weaves thoughts and emotions together, through words and paint, through art, literature, poetry, ecology, history and auto-ethnography. It moves back and forth in-between the two authors, Jane and Bronwyn, as they explore their different scholarly approaches to life itself, as they have lived it, imagined it, thought about it, and occasionally argued about it. It is partly historical, wondering how we humans arrived at this point, partly speculative, considering our (im)possible futures, and it is highly personal and intra-personal. It explores the acts of living and dying, not an individualistic living and dying, but the living and dying of the more-than-human, who are of the world, entangled in the matter and mattering of the world. The analysis draws on new materialism, post-humanism, post-qualitative inquiry, ecology, autoethnography, art, literature, and the authors' own everyday relationality. It seeks to find/forge a new and sometimes hopeful sense of the world, and of thought and action. It does so mindful of the broader context of the new populism being deployed by autocrats, a populism that limits and controls human thought, and with it, creativity and freedom." ],
+        "mms" : [ "991035843913704701" ],
+        "contributor" : [ "Davies, Bronwyn, 1945- author.$$QDavies, Bronwyn" ],
+        "place" : [ "Abingdon, Oxon ; New York, NY :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (192 pages) : color illustrations" ],
+        "subject" : [ "Davies, Bronwyn, 1945-", "Speedy, Jane, 1954-", "Creative ability.", "Interdisciplinary research.", "Qualitative research.", "creativity." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991035843913704701" ],
+        "recordid" : [ "alma991035843913704701" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1611159078" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.68789" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2007185283" ],
+        "originatingSystemIDSubject" : [ "n82094194", "n2007185283" ],
+        "originatingSystemIDContributor" : [ "n82094194" ],
+        "aulast" : [ "Speedy" ],
+        "aufirst" : [ "Jane" ],
+        "auinit" : [ "J" ],
+        "au" : [ "Speedy, Jane" ],
+        "addau" : [ "Davies, Bronwyn" ],
+        "creatorfull" : [ "$$NSpeedy, Jane$$LSpeedy$$FJane$$Rauthor" ],
+        "contributorfull" : [ "$$NDavies, Bronwyn$$LDavies$$FBronwyn$$Rcontributor" ],
+        "date" : [ "2027" ],
+        "isbn" : [ "9781040984703", "9781040984758", "1040984703", "1040984754" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "abstract" : [ "Two Women Walking Along the Emergent Edge is not a methods book in the traditional sense, but methodology as lived praxis, and as artistic, poetic worlding. It weaves thoughts and emotions together, through words and paint, through art, literature, poetry, ecology, history and auto-ethnography. It moves back and forth in-between the two authors, Jane and Bronwyn, as they explore their different scholarly approaches to life itself, as they have lived it, imagined it, thought about it, and occasionally argued about it. It is partly historical, wondering how we humans arrived at this point, partly speculative, considering our (im)possible futures, and it is highly personal and intra-personal. It explores the acts of living and dying, not an individualistic living and dying, but the living and dying of the more-than-human, who are of the world, entangled in the matter and mattering of the world. The analysis draws on new materialism, post-humanism, post-qualitative inquiry, ecology, autoethnography, art, literature, and the authors' own everyday relationality. It seeks to find/forge a new and sometimes hopeful sense of the world, and of thought and action. It does so mindful of the broader context of the new populism being deployed by autocrats, a populism that limits and controls human thought, and with it, creativity and freedom." ],
+        "cop" : [ "Abingdon, Oxon" ],
+        "pub" : [ "Routledge, Taylor & Francis Group" ],
+        "oclcid" : [ "(ocolc)1611159078", "(ocolc)on1611159078" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Two women walking along the emergent edge : more-than-human entanglements in an all-too-vulnerable world" ]
+      },
+      "sort" : {
+        "title" : [ "Two women walking along the emergent edge : more-than-human entanglements in an all-too-vulnerable world /" ],
+        "author" : [ "Speedy, Jane, 1954- author." ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9022309825033106088" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CDL_IRV_INST",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781041341543,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991035821526304701",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The future creative : 10 actions for fueling creativity in education  / Matthew J. Worwood, Cyndi Burnett." ],
+        "identifier" : [ "$$CISBN$$V9781040618912;$$CISBN$$V9781040558409;$$CISBN$$V104061891X;$$CISBN$$V1040558402;$$CISBN$$V9781003663775;$$CISBN$$V100366377X;$$COCLC$$V(OCoLC)1610426647;$$COCLC$$V(OCoLC)on1610426647;$$CISBN$$V9781041122364" ],
+        "creationdate" : [ "2027" ],
+        "creator" : [ "Worwood, Matthew J., author.$$QWorwood, Matthew J." ],
+        "publisher" : [ "London : Routledge" ],
+        "description" : [ "Drawing from over 100 interviews with world-renowned creativity researchers, scholars, practitioners, and educators, this groundbreaking book provides a powerful roadmap for preparing your students for tomorrow's challenges by nurturing creativity in today's classrooms.Grounded in research and shaped by real-world application, this book bridges the science of creativity and the art of teaching. You will begin your journey with a crash course in creativity as a scientific field of study, and then explore the concept of \"The Future Creative\" and why students must engage in higher levels of creativity as they pursue solutions beyond the reach of Artifical Intelligence.Featuring ten cross-disciplinary creativity-fostering actions, you will find real-world stories and practical strategies adaptable for every grade level and subject. This book has everything you need to cultivate the transformational creativity that benefits both students and society.Whether you are a classroom teacher, administrator, or educational researcher, The Future Creative offers a must-have toolkit for cultivating the creative thinkers our future demands." ],
+        "mms" : [ "991035821526304701" ],
+        "dedupmemberids" : [ "991034127911804706" ],
+        "contributor" : [ "Burnett, Cyndi, author.$$QBurnett, Cyndi" ],
+        "relation" : [ "$$Cform$$VPrint version :" ],
+        "place" : [ "London :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (216 pages) : illustrations (black and white)" ],
+        "subject" : [ "Activity programs in education.", "Creative ability.", "creativity.", "Activity programs in education", "Creative ability" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991035821526304701" ],
+        "recordid" : [ "alma991035821526304701" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1610426647" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.9290172" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "no2026042157" ],
+        "aulast" : [ "Worwood" ],
+        "aufirst" : [ "Matthew J." ],
+        "auinit" : [ "M" ],
+        "au" : [ "Worwood, Matthew J." ],
+        "addau" : [ "Burnett, Cyndi" ],
+        "creatorfull" : [ "$$NWorwood, Matthew J.$$LWorwood$$FMatthew J.$$Rauthor" ],
+        "contributorfull" : [ "$$NBurnett, Cyndi$$LBurnett$$FCyndi$$Rcontributor" ],
+        "date" : [ "2027" ],
+        "isbn" : [ "9781040618912", "9781040558409", "104061891X", "1040558402", "9781003663775", "100366377X", "9781041122364" ],
+        "abstract" : [ "Drawing from over 100 interviews with world-renowned creativity researchers, scholars, practitioners, and educators, this groundbreaking book provides a powerful roadmap for preparing your students for tomorrow's challenges by nurturing creativity in today's classrooms.Grounded in research and shaped by real-world application, this book bridges the science of creativity and the art of teaching. You will begin your journey with a crash course in creativity as a scientific field of study, and then explore the concept of \"The Future Creative\" and why students must engage in higher levels of creativity as they pursue solutions beyond the reach of Artifical Intelligence.Featuring ten cross-disciplinary creativity-fostering actions, you will find real-world stories and practical strategies adaptable for every grade level and subject. This book has everything you need to cultivate the transformational creativity that benefits both students and society.Whether you are a classroom teacher, administrator, or educational researcher, The Future Creative offers a must-have toolkit for cultivating the creative thinkers our future demands." ],
+        "cop" : [ "London" ],
+        "pub" : [ "Routledge" ],
+        "oclcid" : [ "(ocolc)1610426647", "(ocolc)on1610426647" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The future creative : 10 actions for fueling creativity in education" ]
+      },
+      "sort" : {
+        "title" : [ "future creative : 10 actions for fueling creativity in education /" ],
+        "author" : [ "Worwood, Matthew J., author." ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9027574139084550546" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CDL_IRV_INST",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781041122357,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9926486330006531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Repositioning musical creativity in higher education : leading change toward a more panoptic, creative future  / Suzanne N. Hall." ],
+        "identifier" : [ "$$CISBN$$V1003406920;$$COCLC$$V(OCoLC)1620783952;$$COCLC$$V(OCoLC)on1620783952;$$CISBN$$V9781003406921" ],
+        "creationdate" : [ "2027" ],
+        "lds09" : [ "\"Routledge Focus\" -- front cover.", "Includes bibliographical references and index." ],
+        "creator" : [ "Hall, Suzanne N., author.$$QHall, Suzanne N." ],
+        "publisher" : [ "New York, NY : Routledge" ],
+        "description" : [ "\"Repositioning Musical Creativity in Higher Education: Leading Change toward a More Panoptic, Creative Future explores how centering creativity can enable today's schools of music to keep up with the demands of a changing cultural and musical landscape, and equip students with the versatility to meet the demands of the music marketplace. The author considers the nature of creativity as an essential human experience, and examines existing epistemologies that address the person as a creative being, before exploring how this vital dimension of creativity intersects with social and cultural identities and how creativity can be centered within the music educational experience. Sharing the personal stories of faculty, students, and administrators from various music disciplines, and drawing on the author's experiences as a Jamaican American musician, scholar, and educator, this concise book provides a guide for music educators seeking to center individual creativity in their teaching\"-- Provided by publisher." ],
+        "mms" : [ "9926486330006531" ],
+        "series" : [ "CMS emerging fields in music.$$QCMS emerging fields in music.", "Emerging fields in music$$QEmerging fields in music" ],
+        "relation" : [ "$$Cform$$VOnline version http://id.loc.gov/entities/relationships/onlineversion Hall, Suzanne N. Repositioning musical creativity in higher education New York, NY : Routledge, 2027$$QRepositioning musical creativity in higher education$$Z9925564848106531" ],
+        "place" : [ "New York, NY :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©2027" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource." ],
+        "subject" : [ "Creative ability.", "Music in universities and colleges.", "Education, Higher.", "creativity.", "higher education.", "Creative ability", "Education, Higher", "Music in universities and colleges", "Music -- Instruction and study -- Philosophy" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9926486330006531" ],
+        "recordid" : [ "alma9926486330006531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1620783952" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.2056358" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2026016689" ],
+        "aulast" : [ "Hall" ],
+        "aufirst" : [ "Suzanne N." ],
+        "auinit" : [ "S" ],
+        "au" : [ "Hall, Suzanne N." ],
+        "creatorfull" : [ "$$NHall, Suzanne N.$$LHall$$FSuzanne N.$$Rauthor" ],
+        "date" : [ "2027 - 2027", "2027" ],
+        "isbn" : [ "1003406920", "9781003406921" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "\"Repositioning Musical Creativity in Higher Education: Leading Change toward a More Panoptic, Creative Future explores how centering creativity can enable today's schools of music to keep up with the demands of a changing cultural and musical landscape, and equip students with the versatility to meet the demands of the music marketplace. The author considers the nature of creativity as an essential human experience, and examines existing epistemologies that address the person as a creative being, before exploring how this vital dimension of creativity intersects with social and cultural identities and how creativity can be centered within the music educational experience. Sharing the personal stories of faculty, students, and administrators from various music disciplines, and drawing on the author's experiences as a Jamaican American musician, scholar, and educator, this concise book provides a guide for music educators seeking to center individual creativity in their teaching\"-- Provided by publisher." ],
+        "cop" : [ "New York, NY" ],
+        "pub" : [ "Routledge" ],
+        "oclcid" : [ "(ocolc)1620783952", "(ocolc)on1620783952" ],
+        "seriestitle" : [ "Emerging fields in music" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Repositioning musical creativity in higher education : leading change toward a more panoptic, creative future" ]
+      },
+      "sort" : {
+        "title" : [ "Repositioning musical creativity in higher education : leading change toward a more panoptic, creative future /" ],
+        "author" : [ "Hall, Suzanne N., author." ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9002286290807925225" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781032525075,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9926305467706531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creative ways to explore identity : work creatively with intersectionality within the therapeutic professions  / Kristina Stamatiou and Natasha D'Aguiar." ],
+        "identifier" : [ "$$CISBN$$V9781839978999;$$CISBN$$V1839978996;$$COCLC$$V(OCoLC)1517983245;$$COCLC$$V(OCoLC)on1517983245;$$CISBN$$V9781839978944" ],
+        "creationdate" : [ "2027" ],
+        "lds09" : [ "Includes bibliographical references.", "Electronic reproduction. Ipswich, MA Available via World Wide Web." ],
+        "creator" : [ "Stamatiou, Kristina, author.$$QStamatiou, Kristina" ],
+        "publisher" : [ "London : Jessica Kingsley Publishers" ],
+        "mms" : [ "9926305467706531" ],
+        "contributor" : [ "EBSCOhost$$QEBSCOhost", "D'Aguiar, Natasha, author.$$QD'Aguiar, Natasha" ],
+        "relation" : [ "$$Cform$$VPrint version :" ],
+        "place" : [ "London :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds33" : [ "illustration", "monochrome" ],
+        "lds39" : [ "1 online resource ( 272 pages) : illustrations." ],
+        "subject" : [ "Creative ability.", "Ethnicity.", "creativity.", "ethnicity.", "Creative ability", "Ethnicity", "Identity (Psychology)", "Identity (Psychology) -- Social aspects" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9926305467706531" ],
+        "recordid" : [ "alma9926305467706531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9926305467706531" ],
+        "sourcesystem" : [ "GOBI" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.4467629" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "aulast" : [ "Stamatiou" ],
+        "aufirst" : [ "Kristina" ],
+        "auinit" : [ "K" ],
+        "au" : [ "Stamatiou, Kristina" ],
+        "addau" : [ "EBSCOhost", "D'Aguiar, Natasha" ],
+        "creatorfull" : [ "$$NStamatiou, Kristina$$LStamatiou$$FKristina$$Rauthor" ],
+        "contributorfull" : [ "$$ND'Aguiar, Natasha$$LD'Aguiar$$FNatasha$$Rcontributor" ],
+        "date" : [ "2027" ],
+        "isbn" : [ "9781839978999", "1839978996", "9781839978944" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "cop" : [ "London" ],
+        "pub" : [ "Jessica Kingsley Publishers" ],
+        "oclcid" : [ "(ocolc)1517983245", "(ocolc)on1517983245" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creative ways to explore identity : work creatively with intersectionality within the therapeutic professions" ]
+      },
+      "sort" : {
+        "title" : [ "Creative ways to explore identity : work creatively with intersectionality within the therapeutic professions /" ],
+        "author" : [ "Stamatiou, Kristina, author." ],
+        "creationdate" : [ "2027" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9064816645326785822" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1839978996,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991079839774202901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creativity and human development : insights from Ireland's cultural and policy landscape " ],
+        "format" : [ "1 online resource (xx, 307 pages) : illustrations.", "illustration", "text file PDF" ],
+        "identifier" : [ "$$CISBN$$V9783032344045;$$CISBN$$V3032344042;$$COCLC$$V(OCoLC)1619097592;$$COCLC$$V(OCoLC)on1619097592;$$CISBN$$V3032344034;$$CISBN$$V9783032344038" ],
+        "creationdate" : [ "2026" ],
+        "publisher" : [ "Cham : Palgrave Macmillan" ],
+        "description" : [ "This open access book examines how creativity has been mobilised as a cultural, social and policy resource in contemporary Ireland, using the Creative Ireland Programme as a lens through which to understand the wider relationship between creativity, public value and democratic life. Organised across historical, philosophical, educational and practice-based perspectives, this edited collection traces how creativity has shaped Irish political culture, national identity and public policy from the early twentieth century to the present. Chapters explore creativity as a foundation for human agency and care; creativity as a science of possibility; the implications of artificial intelligence; creativity in education, childhood and ageing; theatre, literature and spatial design as engines of civic imagination; and the role of music, migration, hospitality and legal frameworks in shaping creative societies. Together, the contributions show how Ireland's cultural institutions, artistic practices and policy experiments offer distinctive case studies in how creativity can inform governance, community development and social cohesion. The book also reflects on the challenges of developing a shared language of creativity across sectors, and on the opportunities for embedding creative thinking within public administration and the UN Sustainable Development Goals. Intended for scholars and practitioners in creativity studies, cultural policy, arts management, education, sociology, political science, design, architecture, migration studies and Irish studies, this is an invaluable resource for policymakers and cultural organisations seeking to understand how creativity can be leveraged as a strategic resource for societal and human development." ],
+        "mms" : [ "991079839774202901" ],
+        "dedupmemberids" : [ "991079662844102901" ],
+        "contributor" : [ "O'Reilly, Michael, editor.$$QO'Reilly, Michael" ],
+        "series" : [ "Palgrave studies in creativity and culture, 2755-4511$$QPalgrave studies in creativity and culture", "Palgrave studies in creativity and culture, 2755-4511$$QPalgrave studies in creativity and culture" ],
+        "contents" : [ "1. Human Creativity: Value and Values -- 2. Creativity as the Practice of Widened Possibilities -- 3. Metamorphic Tools and Human Creativity: Why AI Cannot Create -- 4. Creativity and the Musical Being -- 5. A Second History of Architecture -- 6. Our Finest Work Yet -- 7. Place and Knowledge Creation -- 8. Bunreacht na hÉireann: The 1937 Irish Constitution: A Sufficiently Creative Instrument to Meet the Challenges of Our Age? -- 9. Irish Universities as Profoundly Creative Spaces -- 10. 'Suddenly, Occasionally, Eventually...' Cultivating Creativity in the Curriculum -- 11. Children's Rights and Creativity: A Policy Review -- 12. Creativity, Connection, and Care: Changing Minds and Bridging Health Divides -- 13. Creativity and Social Transformation: Lessons from the Irish Revival -- 14. Making Something Happen: Irish Theatre as a Creative Laboratory -- 15. The Creative Nation Revisited." ],
+        "genre" : [ "Electronic books" ],
+        "relation" : [ "$$Cform$$VOriginal", "$$Cform$$VPrint version :" ],
+        "place" : [ "Cham :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Ireland -- Cultural policy", "Creative ability -- Government policy -- Ireland", "Creative ability -- Government policy", "Ireland -- Politics and government" ],
+        "lds51" : [ "1619097592" ],
+        "lds52" : [ "991079839774202901" ],
+        "lds61" : [ "Palgrave studies in creativity and culture, 2755-4511$$QPalgrave studies in creativity and culture$$X27554511" ],
+        "lds63" : [ "Includes index." ],
+        "lds64" : [ "2026" ],
+        "subject" : [ "Ireland -- Cultural policy", "Creative ability -- Government policy -- Ireland", "Creative ability -- Government policy", "Ireland -- Politics and government" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991079839774202901" ],
+        "recordid" : [ "alma991079839774202901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1619097592" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.8045878" ],
+        "isDedup" : true,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDSubject" : [ "fst01205427", "sh85067964", "sh85068032" ],
+        "originatingSystemIDContributor" : [ "n81076299" ],
+        "aulast" : [ "O'Reilly" ],
+        "aufirst" : [ "Michael" ],
+        "auinit" : [ "M" ],
+        "addau" : [ "O'Reilly, Michael" ],
+        "contributorfull" : [ "$$NO'Reilly, Michael$$LO'Reilly$$FMichael$$Reditor" ],
+        "date" : [ "2026" ],
+        "isbn" : [ "9783032344045", "3032344042", "3032344034", "9783032344038" ],
+        "abstract" : [ "This open access book examines how creativity has been mobilised as a cultural, social and policy resource in contemporary Ireland, using the Creative Ireland Programme as a lens through which to understand the wider relationship between creativity, public value and democratic life. Organised across historical, philosophical, educational and practice-based perspectives, this edited collection traces how creativity has shaped Irish political culture, national identity and public policy from the early twentieth century to the present. Chapters explore creativity as a foundation for human agency and care; creativity as a science of possibility; the implications of artificial intelligence; creativity in education, childhood and ageing; theatre, literature and spatial design as engines of civic imagination; and the role of music, migration, hospitality and legal frameworks in shaping creative societies. Together, the contributions show how Ireland's cultural institutions, artistic practices and policy experiments offer distinctive case studies in how creativity can inform governance, community development and social cohesion. The book also reflects on the challenges of developing a shared language of creativity across sectors, and on the opportunities for embedding creative thinking within public administration and the UN Sustainable Development Goals. Intended for scholars and practitioners in creativity studies, cultural policy, arts management, education, sociology, political science, design, architecture, migration studies and Irish studies, this is an invaluable resource for policymakers and cultural organisations seeking to understand how creativity can be leveraged as a strategic resource for societal and human development." ],
+        "cop" : [ "Cham" ],
+        "pub" : [ "Palgrave Macmillan" ],
+        "oclcid" : [ "(ocolc)1619097592", "(ocolc)on1619097592" ],
+        "doi" : [ "10.1007/978-3-032-34404-5" ],
+        "seriestitle" : [ "Palgrave studies in creativity and culture" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creativity and human development : insights from Ireland's cultural and policy landscape" ],
+        "url" : [ "https://doi.org/10.1007/978-3-032-34404-5" ]
+      },
+      "sort" : {
+        "title" : [ "Creativity and human development : insights from Ireland's cultural and policy landscape /" ],
+        "author" : [ "O'Reilly, Michael, editor." ],
+        "creationdate" : [ "2026" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9057045870573967900" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:3032344042,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:3032344042,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://doi.org/10.1007/978-3-032-34404-5",
+        "displayLabel" : "SpringerLink"
+      }, {
+        "@id" : ":_2",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://public.ebookcentral.proquest.com/choice/PublicFullRecord.aspx?p=33042949",
+        "displayLabel" : "Click here to view book"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991079831820702901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Language, imitation and creativity : dialogic resonance in grammar and pragmatics " ],
+        "identifier" : [ "$$CISBN$$V1-009-37418-4;$$CISBN$$V1-009-37422-2" ],
+        "creationdate" : [ "2026" ],
+        "creator" : [ "Tantucci, Vittorio author$$QTantucci, Vittorio" ],
+        "publisher" : [ "Cambridge University Press" ],
+        "description" : [ "\"Combining evidence from diverse domains, this book shows how linguistic imitation is a creative phenomenon that shapes grammar, pragmatics and social interaction across cultures and contexts. It is essential reading for scholars and students of linguistics, and anyone interested in how language emerges from the creative interplay of human voices\"-- Provided by publisher." ],
+        "mms" : [ "991079831820702901" ],
+        "edition" : [ "1st ed." ],
+        "version" : [ "1" ],
+        "lds19" : [ "Creativity (Linguistics)", "Pragmatics", "Imitation", "Sociolinguistics", "Construction grammar" ],
+        "lds64" : [ "2026" ],
+        "subject" : [ "Creativity (Linguistics)", "Pragmatics", "Imitation", "Sociolinguistics", "Construction grammar" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991079831820702901" ],
+        "recordid" : [ "alma991079831820702901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9943948308100041" ],
+        "sourcesystem" : [ "CKB" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "2.322645" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2020053321" ],
+        "aulast" : [ "Tantucci" ],
+        "aufirst" : [ "Vittorio" ],
+        "auinit" : [ "V" ],
+        "au" : [ "Tantucci, Vittorio" ],
+        "creatorfull" : [ "$$NTantucci, Vittorio$$LTantucci$$FVittorio$$Rauthor" ],
+        "date" : [ "2026" ],
+        "isbn" : [ "1-009-37418-4", "1-009-37422-2" ],
+        "abstract" : [ "\"Combining evidence from diverse domains, this book shows how linguistic imitation is a creative phenomenon that shapes grammar, pragmatics and social interaction across cultures and contexts. It is essential reading for scholars and students of linguistics, and anyone interested in how language emerges from the creative interplay of human voices\"-- Provided by publisher." ],
+        "pub" : [ "Cambridge University Press" ],
+        "oclcid" : [ "(ckb)43948308100041" ],
+        "edition" : [ "1st ed." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Language, imitation and creativity : dialogic resonance in grammar and pragmatics" ]
+      },
+      "sort" : {
+        "title" : [ "Language, imitation and creativity : dialogic resonance in grammar and pragmatics /" ],
+        "author" : [ "Tantucci, Vittorio author" ],
+        "creationdate" : [ "2026" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9028304006352439432" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1009374184,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1009374184,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991079816526402901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Bioinspired : how nature made us modern, drives today's technological innovation, and inspires a future worth inventing " ],
+        "format" : [ "394 pages : illustrations ; 24 cm", "illustration" ],
+        "identifier" : [ "$$CISBN$$V9781643261447;$$CISBN$$V1643261444;$$COCLC$$V(OCoLC)1593459935;$$COCLC$$V(OCoLC)on1593459935" ],
+        "creationdate" : [ "2026" ],
+        "creator" : [ "Stier, Samuel Cord, author.$$QStier, Samuel Cord" ],
+        "publisher" : [ "Portland, Oregon : Timber Press" ],
+        "description" : [ "The human species is recognized for its intelligence and creativity, but where do these stand-out smarts come from? Our celebrated brains play a role, but it turns out something else altogether is going on." ],
+        "mms" : [ "991079816526402901" ],
+        "contents" : [ "Introduction: Infinite monkey, staggering world -- The natural history of cell phones -- Machines that flow -- Aristotle in Silicon -- Ancient technologies -- Inception of awe -- Solar system in a bottle -- Dancing with dinosaurs -- Know thy frenemy -- A future worth inventing -- Acknowledgments -- Endnotes -- Photo and illustration credits -- Index." ],
+        "genre" : [ "Informational works", "Documents d'information" ],
+        "place" : [ "Portland, Oregon :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Technology -- Environmental aspects", "Intellect", "Cognition", "Brain", "Technological innovations", "Creative ability", "Inspiration", "Bionics" ],
+        "lds51" : [ "1593459935" ],
+        "lds52" : [ "991079816526402901" ],
+        "lds58" : [ "Informational works." ],
+        "lds63" : [ "Includes bibliographical references (pages 325-375) and index." ],
+        "lds64" : [ "2026" ],
+        "subject" : [ "Technology -- Environmental aspects", "Intellect", "Cognition", "Brain", "Technological innovations", "Creative ability", "Inspiration", "Bionics" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991079816526402901" ],
+        "recordid" : [ "alma991079816526402901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1593459935" ],
+        "sourcesystem" : [ "WorldCat (OCLC)" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.1613225" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2004058422" ],
+        "aulast" : [ "Stier" ],
+        "aufirst" : [ "Samuel Cord" ],
+        "auinit" : [ "S" ],
+        "au" : [ "Stier, Samuel Cord" ],
+        "creatorfull" : [ "$$NStier, Samuel Cord$$LStier$$FSamuel Cord$$Rauthor" ],
+        "date" : [ "2026 - 2026", "2026" ],
+        "isbn" : [ "9781643261447", "1643261444" ],
+        "notes" : [ "Includes bibliographical references (pages 325-375) and index." ],
+        "abstract" : [ "The human species is recognized for its intelligence and creativity, but where do these stand-out smarts come from? Our celebrated brains play a role, but it turns out something else altogether is going on." ],
+        "cop" : [ "Portland, Oregon" ],
+        "pub" : [ "Timber Press" ],
+        "oclcid" : [ "(ocolc)1593459935", "(ocolc)on1593459935" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Bioinspired : how nature made us modern, drives today's technological innovation, and inspires a future worth inventing" ]
+      },
+      "sort" : {
+        "title" : [ "Bioinspired : how nature made us modern, drives today's technological innovation, and inspires a future worth inventing /" ],
+        "author" : [ "Stier, Samuel Cord, author." ],
+        "creationdate" : [ "2026" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9006178056910519949" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1643261444,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991079816526402901"
+        } ],
+        "instCode" : "01CALS_MLM",
+        "instName" : "California State University Moss Landing Marine Laboratories",
+        "instId" : "2913",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991079816526402901"
+        } ],
+        "instCode" : "01CALS_UMB",
+        "instName" : "California State University, Monterey Bay",
+        "instId" : "2923",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1643261444,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991079800624802901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Your creative brain and AI : how we learn and consciously experience art, music, and meaning " ],
+        "format" : [ "xiii, 235 pages : illustrations (some color) ; 29 cm", "monochrome", "polychrome", "illustration" ],
+        "identifier" : [ "$$CLC$$V  2025940693;$$CISBN$$V9780198965374;$$CISBN$$V0198965370;$$COCLC$$V(OCoLC)1570890618;$$COCLC$$V(OCoLC)on1570890618" ],
+        "creationdate" : [ "2026" ],
+        "creator" : [ "Grossberg, Stephen, 1939- author.$$QGrossberg, Stephen" ],
+        "publisher" : [ "Oxford, United Kingdom ; New York, NY : Oxford University Press" ],
+        "description" : [ "\"How do our brains give rise to our conscious minds? How do our minds learn and consciously experience miraculous creations of our civilizations, such as visual art, music, and the languages whose meanings enable us to think and communicate about our experiences in the world? How does human learning and language differ from some Artificial Intelligence algorithms that fail to explain how human minds work? Unlike these AI algorithms, whose flaws are explained in the book, human brains provide a blueprint for the paradigm of autonomous adaptive intelligence that promises to revolutionize all aspects of society during this century and beyond. This book provides an introductory and self-contained description of exciting answers to these questions that modern theories of mind and brain have proposed. For over 50 years, Stephen Grossberg has been internationally acknowledged to be the most important pioneer and current research leader whose work explains how our brains make our minds. He is often called the Father of AI because he introduced the modern neural networks paradigm in 1957 as a Dartmouth college Freshman, as well as the main equations that help to explain how our brains make our minds. He has also been called the Newton and Einstein of the Mind because he and many gifted collaborators have subsequently developed neural network models of essentially all the main processes whereby our brains make our conscious and unconscious minds in both healthy individuals and clinical patients. Grossberg published his award-winning Magnum Opus, Conscious Mind, Resonant Brain: How Each Brain Makes a Mind, in 2021 to provide a self-contained and non-technical overview and synthesis of these discoveries. The current book describes his recent discoveries about art, music, and meaning in accessible language intended to appeal to all readers who love art and music, and who wonder about the mystery of how languages acquire meaning.\"--Provided by publisher." ],
+        "mms" : [ "991079800624802901" ],
+        "contributor" : [ "Oxford University Press, publisher.$$QOxford University Press" ],
+        "contents" : [ "Overview -- Art -- Music -- Language and meaning -- Explainable AI and biological intelligence." ],
+        "relation" : [ "$$Cform$$VYour Creative Brain and AI : How We Learn and Consciously Experience Art, Music, and Meaning.$$Z991078765619502901" ],
+        "place" : [ "Oxford, United Kingdom ; New York, NY :" ],
+        "version" : [ "2" ],
+        "lds19" : [ "Creative ability -- Data processing", "Artificial intelligence -- Psychological aspects", "Art appreciation", "Artificial intelligence", "Music -- Instruction and study", "Language acquisition", "Cognition and culture", "Learning ability" ],
+        "lds51" : [ "1570890618" ],
+        "lds52" : [ "991079800624802901" ],
+        "lds63" : [ "Includes bibliographical references (pages [209]-229) and indexes." ],
+        "lds64" : [ "2026" ],
+        "subject" : [ "Creative ability -- Data processing", "Artificial intelligence -- Psychological aspects", "Art appreciation", "Artificial intelligence", "Music -- Instruction and study", "Language acquisition", "Cognition and culture", "Learning ability" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991079800624802901" ],
+        "recordid" : [ "alma991079800624802901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "991079800624802901" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.53639185" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n81034272" ],
+        "originatingSystemIDContributor" : [ "n80126136" ],
+        "aulast" : [ "Grossberg" ],
+        "aufirst" : [ "Stephen" ],
+        "auinit" : [ "S" ],
+        "au" : [ "Grossberg, Stephen" ],
+        "addau" : [ "Oxford University Press, publisher." ],
+        "creatorfull" : [ "$$NGrossberg, Stephen$$LGrossberg$$FStephen$$Rauthor" ],
+        "date" : [ "2026" ],
+        "isbn" : [ "9780198965374", "0198965370" ],
+        "notes" : [ "Includes bibliographical references (pages [209]-229) and indexes." ],
+        "abstract" : [ "\"How do our brains give rise to our conscious minds? How do our minds learn and consciously experience miraculous creations of our civilizations, such as visual art, music, and the languages whose meanings enable us to think and communicate about our experiences in the world? How does human learning and language differ from some Artificial Intelligence algorithms that fail to explain how human minds work? Unlike these AI algorithms, whose flaws are explained in the book, human brains provide a blueprint for the paradigm of autonomous adaptive intelligence that promises to revolutionize all aspects of society during this century and beyond. This book provides an introductory and self-contained description of exciting answers to these questions that modern theories of mind and brain have proposed. For over 50 years, Stephen Grossberg has been internationally acknowledged to be the most important pioneer and current research leader whose work explains how our brains make our minds. He is often called the Father of AI because he introduced the modern neural networks paradigm in 1957 as a Dartmouth college Freshman, as well as the main equations that help to explain how our brains make our minds. He has also been called the Newton and Einstein of the Mind because he and many gifted collaborators have subsequently developed neural network models of essentially all the main processes whereby our brains make our conscious and unconscious minds in both healthy individuals and clinical patients. Grossberg published his award-winning Magnum Opus, Conscious Mind, Resonant Brain: How Each Brain Makes a Mind, in 2021 to provide a self-contained and non-technical overview and synthesis of these discoveries. The current book describes his recent discoveries about art, music, and meaning in accessible language intended to appeal to all readers who love art and music, and who wonder about the mystery of how languages acquire meaning.\"--Provided by publisher." ],
+        "cop" : [ "Oxford, United Kingdom" ],
+        "pub" : [ "Oxford University Press" ],
+        "oclcid" : [ "(ocolc)1570890618", "(ocolc)on1570890618" ],
+        "lccn" : [ "2025940693" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Your creative brain and AI : how we learn and consciously experience art, music, and meaning" ]
+      },
+      "sort" : {
+        "title" : [ "Your creative brain and AI : how we learn and consciously experience art, music, and meaning /" ],
+        "author" : [ "Grossberg, Stephen, 1939- author." ],
+        "creationdate" : [ "2026" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "5" ],
+        "frbrgroupid" : [ "9065588364258767254" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0198965370,OCLC:,LCCN:2025940693&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991079800624802901"
+        } ],
+        "instCode" : "01CALS_PUP",
+        "instName" : "California State Polytechnic University Pomona",
+        "instId" : "2915",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0198965370,OCLC:,LCCN:2025940693&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991079800321202901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The ABC's of creativity : awakening to the wonder of life " ],
+        "format" : [ "vii, 123 pages : illustrations ; 23 cm" ],
+        "identifier" : [ "$$CISBN$$V9781962081665;$$CISBN$$V1962081664;$$COCLC$$V(OCoLC)1635061118;$$COCLC$$V(OCoLC)on1635061118" ],
+        "creationdate" : [ "2026" ],
+        "creator" : [ "Ferrett, Sharon K., author.$$QFerrett, Sharon K." ],
+        "publisher" : [ "Arcata, CA : Press at Cal Poly Humboldt" ],
+        "description" : [ "\"This little book urges us to be more open, joyful, aware, and embracing of the mystery of creativity. We explore different experiences and perspectives on removing the blocks to inspiration. We discuss the importance of a positive mindset and simple practices that help us clarify and tackle our creative projects. This book is an exploration of possibilities and an invitation to wake up to the wonder of life and the mysterious, creative force within us all.\"--Provided by the publisher." ],
+        "mms" : [ "991079800321202901" ],
+        "place" : [ "Arcata, CA :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Creative ability", "Creation (Literary, artistic, etc.)" ],
+        "lds51" : [ "1635061118" ],
+        "lds52" : [ "991079800321202901" ],
+        "lds64" : [ "2026" ],
+        "subject" : [ "Creative ability", "Creation (Literary, artistic, etc.)" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991079800321202901" ],
+        "recordid" : [ "alma991079800321202901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "991079800321202901" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.8581159" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n92050127" ],
+        "aulast" : [ "Ferrett" ],
+        "aufirst" : [ "Sharon K." ],
+        "auinit" : [ "S" ],
+        "au" : [ "Ferrett, Sharon K." ],
+        "creatorfull" : [ "$$NFerrett, Sharon K.$$LFerrett$$FSharon K.$$Rauthor" ],
+        "date" : [ "2026" ],
+        "isbn" : [ "9781962081665", "1962081664" ],
+        "abstract" : [ "\"This little book urges us to be more open, joyful, aware, and embracing of the mystery of creativity. We explore different experiences and perspectives on removing the blocks to inspiration. We discuss the importance of a positive mindset and simple practices that help us clarify and tackle our creative projects. This book is an exploration of possibilities and an invitation to wake up to the wonder of life and the mysterious, creative force within us all.\"--Provided by the publisher." ],
+        "cop" : [ "Arcata, CA" ],
+        "pub" : [ "Press at Cal Poly Humboldt" ],
+        "oclcid" : [ "(ocolc)1635061118", "(ocolc)on1635061118" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The ABC's of creativity : awakening to the wonder of life" ]
+      },
+      "sort" : {
+        "title" : [ "ABC's of creativity : awakening to the wonder of life /" ],
+        "author" : [ "Ferrett, Sharon K., author." ],
+        "creationdate" : [ "2026" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9001850214667959986" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1962081664,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991079800321202901"
+        } ],
+        "instCode" : "01CALS_HUL",
+        "instName" : "Cal Poly Humboldt",
+        "instId" : "2909",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1962081664,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991079800016402901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Multidisciplinary perspectives on creative processes in musical improvisation : insights from Brazil " ],
+        "format" : [ "xvii, 173 pages : illustrations ; 23 cm.", "illustration", "polychrome", "monochrome" ],
+        "identifier" : [ "$$CISBN$$V9783032269300;$$CISBN$$V303226930X;$$COCLC$$V(OCoLC)1602525636;$$COCLC$$V(OCoLC)on1602525636;$$CISBN$$V9783032269317" ],
+        "creationdate" : [ "2026" ],
+        "publisher" : [ "Cham : Palgrave Macmillan" ],
+        "mms" : [ "991079800016402901" ],
+        "dedupmemberids" : [ "991078897128102901", "991024323977602917" ],
+        "contributor" : [ "Monzo, Diogo, 1985- editor.$$QMonzo, Diogo", "Neves-Pereira, Mônica Souza, editor.$$QNeves-Pereira, Mônica Souza" ],
+        "series" : [ "Palgrave pivot$$QPalgrave pivot", "Palgrave pivot.$$QPalgrave pivot.", "Palgrave studies in creativity and culture$$QPalgrave studies in creativity and culture", "Palgrave studies in creativity and culture.$$QPalgrave studies in creativity and culture." ],
+        "relation" : [ "$$Cform$$Vebook version :$$Z991078897128102901" ],
+        "place" : [ "Cham :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Improvisation (Music)", "Creative ability", "Creative ability -- Cross-cultural studies", "Improvisation (Music) -- Brazil" ],
+        "lds51" : [ "1602525636" ],
+        "lds52" : [ "991079800016402901" ],
+        "lds61" : [ "Palgrave studies in creativity and culture.$$QPalgrave studies in creativity and culture.", "Palgrave pivot.$$QPalgrave pivot." ],
+        "lds63" : [ "Includes bibliographical references and index." ],
+        "lds64" : [ "2026" ],
+        "subject" : [ "Improvisation (Music)", "Creative ability", "Creative ability -- Cross-cultural studies", "Improvisation (Music) -- Brazil" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991079800016402901" ],
+        "recordid" : [ "alma991079800016402901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1602525636" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.8581159" ],
+        "isDedup" : true,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n2023004510", "no2020135155" ],
+        "aulast" : [ "Monzo", "Neves-Pereira" ],
+        "aufirst" : [ "Diogo", "Mônica Souza" ],
+        "auinit" : [ "D", "M" ],
+        "addau" : [ "Monzo, Diogo", "Neves-Pereira, Mônica Souza" ],
+        "contributorfull" : [ "$$NMonzo, Diogo$$LMonzo$$FDiogo$$Reditor", "$$NNeves-Pereira, Mônica Souza$$Reditor" ],
+        "date" : [ "2026" ],
+        "isbn" : [ "9783032269300", "303226930X", "9783032269317" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "cop" : [ "Cham" ],
+        "pub" : [ "Palgrave Macmillan" ],
+        "oclcid" : [ "(ocolc)1602525636", "(ocolc)on1602525636" ],
+        "seriestitle" : [ "Palgrave studies in creativity and culture" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Multidisciplinary perspectives on creative processes in musical improvisation : insights from Brazil" ]
+      },
+      "sort" : {
+        "title" : [ "Multidisciplinary perspectives on creative processes in musical improvisation : insights from Brazil /" ],
+        "author" : [ "Monzo, Diogo, 1985- editor." ],
+        "creationdate" : [ "2026" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9002823887176651042" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:303226930X,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991079800016402901"
+        } ],
+        "instCode" : "01CALS_USL",
+        "instName" : "Sacramento State",
+        "instId" : "1671",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:303226930X,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991079772438802901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Inside the box : how constraints make us better " ],
+        "format" : [ "xxxii, 395 pages (large print) : illustration ; 24 cm", "large print", "illustration" ],
+        "identifier" : [ "$$CISBN$$V9798217294657;$$COCLC$$V(OCoLC)1588653130;$$COCLC$$V(OCoLC)on1588653130;$$CISBN$$V9780593715734" ],
+        "creationdate" : [ "2026" ],
+        "creator" : [ "Epstein, David, 1980- author.$$QEpstein, David" ],
+        "publisher" : [ "New York, NY : Random House Large Print" ],
+        "description" : [ "\"How to do more with less and use limits to achieve greater creativity, innovation, and success, from the #1 New York Times bestselling author of Range We live in a world that gives us seemingly infinite choices and values freedom above all else. We have an unprecedented number of options regarding what to do, who to be, and how to spend our time. All that choice is wonderful; it is also overwhelming. The irony is that total freedom can be paralyzing, and unlimited resources don't necessarily lead to the biggest breakthroughs. In fact, overvaluing complete freedom can be disastrous for everything from starting a company to harnessing creativity to finding personal satisfaction. David Epstein argues that all of us-individuals, businesses, institutions, even societies-can benefit from narrowing our options. He dives into the science and practice of constraints, exploring exactly when and how guardrails can be beneficial, whether we're working with limited resources or using self-imposed boundaries to tap unexpected wells of focus and innovation. Original, galvanizing, and deeply researched, Inside the Box tells absorbing stories of people and organizations that embraced constraints to transform themselves, and the world-as well as a few that struggled from a lack of limits. Epstein celebrates the surprising potential of hard deadlines, boring goals, and unexpected obstacles. He reveals how boundaries create breakthroughs, and how setting the right constraints can help you become the most creative, productive, and satisfied version of yourself\"-- Provided by publisher." ],
+        "mms" : [ "991079772438802901" ],
+        "dedupmemberids" : [ "991078792542202901", "99258327372201671", "991013924746302908" ],
+        "edition" : [ "First large print edition." ],
+        "genre" : [ "large print books", "Informational works", "Large print books", "Documents d'information", "Livres en gros caractères" ],
+        "relation" : [ "$$Cform$$VOnline version http://id.loc.gov/entities/relationships/onlineversion Epstein, David J., 1980- Inside the box New York : Riverhead Books, 2026$$QInside the box" ],
+        "place" : [ "New York, NY :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Choice (Psychology)", "Adjustment (Psychology)", "Creative ability", "Success", "Large type books" ],
+        "lds51" : [ "1588653130" ],
+        "lds52" : [ "991079772438802901" ],
+        "lds58" : [ "Informational works.", "Large print books." ],
+        "lds63" : [ "Includes bibliographical references and index." ],
+        "lds64" : [ "2026" ],
+        "subject" : [ "Choice (Psychology)", "Adjustment (Psychology)", "Creative ability", "Success", "Large type books" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991079772438802901" ],
+        "recordid" : [ "alma991079772438802901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1588653130" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.3935869" ],
+        "isDedup" : true,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2013018287" ],
+        "aulast" : [ "Epstein" ],
+        "aufirst" : [ "David" ],
+        "auinit" : [ "D" ],
+        "au" : [ "Epstein, David" ],
+        "creatorfull" : [ "$$NEpstein, David$$LEpstein$$FDavid$$Rauthor" ],
+        "date" : [ "2026 - 2026", "2026" ],
+        "isbn" : [ "9798217294657", "9780593715734" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "\"How to do more with less and use limits to achieve greater creativity, innovation, and success, from the #1 New York Times bestselling author of Range We live in a world that gives us seemingly infinite choices and values freedom above all else. We have an unprecedented number of options regarding what to do, who to be, and how to spend our time. All that choice is wonderful; it is also overwhelming. The irony is that total freedom can be paralyzing, and unlimited resources don't necessarily lead to the biggest breakthroughs. In fact, overvaluing complete freedom can be disastrous for everything from starting a company to harnessing creativity to finding personal satisfaction. David Epstein argues that all of us-individuals, businesses, institutions, even societies-can benefit from narrowing our options. He dives into the science and practice of constraints, exploring exactly when and how guardrails can be beneficial, whether we're working with limited resources or using self-imposed boundaries to tap unexpected wells of focus and innovation. Original, galvanizing, and deeply researched, Inside the Box tells absorbing stories of people and organizations that embraced constraints to transform themselves, and the world-as well as a few that struggled from a lack of limits. Epstein celebrates the surprising potential of hard deadlines, boring goals, and unexpected obstacles. He reveals how boundaries create breakthroughs, and how setting the right constraints can help you become the most creative, productive, and satisfied version of yourself\"-- Provided by publisher." ],
+        "cop" : [ "New York, NY" ],
+        "pub" : [ "Random House Large Print" ],
+        "oclcid" : [ "(ocolc)1588653130", "(ocolc)on1588653130" ],
+        "edition" : [ "First large print edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Inside the box : how constraints make us better" ]
+      },
+      "sort" : {
+        "title" : [ "Inside the box : how constraints make us better /" ],
+        "author" : [ "Epstein, David, 1980- author." ],
+        "creationdate" : [ "2026" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9032857803090972027" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9798217294657,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991079772438802901"
+        } ],
+        "instCode" : "01CALS_UMB",
+        "instName" : "California State University, Monterey Bay",
+        "instId" : "2923",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991078792542202901"
+        } ],
+        "instCode" : "01CALS_SDL",
+        "instName" : "San Diego State University Library",
+        "instId" : "2917",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9798217294657,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "538",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "191",
+    "PC_SEARCH_TIME_TOTAL" : "729",
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "311",
+    "CALL_SOLR_GET_IDS_LIST" : "457",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "63",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "4",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "1",
+    "RETRIVE_FROM_DB_RECORDS" : "204",
+    "RETRIVE_FROM_DB_RELATIONS" : "16",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "52",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "11",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "959",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "1794",
+    "REMOTEVE_CALL_SEARCH" : "1036",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "8",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "1044",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 1873,
+    "COMBINED_SEARCH_TIME" : 1988,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ {
+    "name" : "creator",
+    "values" : [ {
+      "value" : "Creativelive Inc",
+      "count" : "23"
+    }, {
+      "value" : "John W Hartman Center For Sales Advertising Marketing History",
+      "count" : "51"
+    }, {
+      "value" : "Sinner Dominik",
+      "count" : "14"
+    }, {
+      "value" : "Christensen Clayton M",
+      "count" : "21"
+    }, {
+      "value" : "Big Think",
+      "count" : "10"
+    }, {
+      "value" : "Torrance E Paul",
+      "count" : "28"
+    }, {
+      "value" : "Sternberg Robert J",
+      "count" : "33"
+    }, {
+      "value" : "Bourdain Anthony",
+      "count" : "21"
+    }, {
+      "value" : "Travel Channel Firm",
+      "count" : "12"
+    }, {
+      "value" : "Gardner Howard",
+      "count" : "13"
+    }, {
+      "value" : "Bühler Peter",
+      "count" : "14"
+    }, {
+      "value" : "Kaufman James C",
+      "count" : "35"
+    }, {
+      "value" : "Makematic Firm",
+      "count" : "11"
+    }, {
+      "value" : "Educational Testing Service Princeton Nj",
+      "count" : "16"
+    }, {
+      "value" : "Glǎveanu Vlad Petre",
+      "count" : "9"
+    }, {
+      "value" : "Sawyer R Keith",
+      "count" : "11"
+    }, {
+      "value" : "Collins Christopher",
+      "count" : "15"
+    }, {
+      "value" : "Taylor And Francis",
+      "count" : "13"
+    }, {
+      "value" : "Barron Frank",
+      "count" : "10"
+    }, {
+      "value" : "Zero Point Zero Production Inc",
+      "count" : "19"
+    }, {
+      "value" : "National Art Education Association Reston Va",
+      "count" : "11"
+    }, {
+      "value" : "Wgbh Television Station Boston Mass",
+      "count" : "13"
+    }, {
+      "value" : "Robinson Ken",
+      "count" : "10"
+    }, {
+      "value" : "Schlaich Patrick",
+      "count" : "14"
+    }, {
+      "value" : "Cameron Julia",
+      "count" : "10"
+    }, {
+      "value" : "Tenaglia Lydia",
+      "count" : "15"
+    }, {
+      "value" : "Ebscohost",
+      "count" : "21"
+    }, {
+      "value" : "Runco Mark A",
+      "count" : "15"
+    }, {
+      "value" : "Pbs Distribution Firm",
+      "count" : "13"
+    }, {
+      "value" : "Beghetto Ronald A",
+      "count" : "10"
+    }, {
+      "value" : "De Bono Edward",
+      "count" : "14"
+    }, {
+      "value" : "Cropley David",
+      "count" : "9"
+    }, {
+      "value" : "Participate Learning",
+      "count" : "10"
+    }, {
+      "value" : "Kanopy Firm",
+      "count" : "16"
+    }, {
+      "value" : "Baer John",
+      "count" : "12"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "1951",
+      "count" : "1"
+    }, {
+      "value" : "1960",
+      "count" : "1"
+    }, {
+      "value" : "1966",
+      "count" : "1"
+    }, {
+      "value" : "1967",
+      "count" : "1"
+    }, {
+      "value" : "1969",
+      "count" : "2"
+    }, {
+      "value" : "1970",
+      "count" : "1"
+    }, {
+      "value" : "1971",
+      "count" : "1"
+    }, {
+      "value" : "1972",
+      "count" : "3"
+    }, {
+      "value" : "1974",
+      "count" : "2"
+    }, {
+      "value" : "1975",
+      "count" : "3"
+    }, {
+      "value" : "1976",
+      "count" : "1"
+    }, {
+      "value" : "1981",
+      "count" : "2"
+    }, {
+      "value" : "1982",
+      "count" : "2"
+    }, {
+      "value" : "1986",
+      "count" : "3"
+    }, {
+      "value" : "1987",
+      "count" : "2"
+    }, {
+      "value" : "1989",
+      "count" : "2"
+    }, {
+      "value" : "1990",
+      "count" : "2"
+    }, {
+      "value" : "1992",
+      "count" : "3"
+    }, {
+      "value" : "1993",
+      "count" : "3"
+    }, {
+      "value" : "1994",
+      "count" : "3"
+    }, {
+      "value" : "1995",
+      "count" : "6"
+    }, {
+      "value" : "1996",
+      "count" : "2"
+    }, {
+      "value" : "1997",
+      "count" : "2"
+    }, {
+      "value" : "1998",
+      "count" : "2"
+    }, {
+      "value" : "1999",
+      "count" : "2"
+    }, {
+      "value" : "2000",
+      "count" : "3"
+    }, {
+      "value" : "2001",
+      "count" : "2"
+    }, {
+      "value" : "2002",
+      "count" : "1"
+    }, {
+      "value" : "2003",
+      "count" : "10"
+    }, {
+      "value" : "2004",
+      "count" : "2"
+    }, {
+      "value" : "2005",
+      "count" : "15"
+    }, {
+      "value" : "2006",
+      "count" : "17"
+    }, {
+      "value" : "2007",
+      "count" : "20"
+    }, {
+      "value" : "2008",
+      "count" : "11"
+    }, {
+      "value" : "2009",
+      "count" : "19"
+    }, {
+      "value" : "2010",
+      "count" : "11"
+    }, {
+      "value" : "2011",
+      "count" : "14"
+    }, {
+      "value" : "2012",
+      "count" : "16"
+    }, {
+      "value" : "2013",
+      "count" : "18"
+    }, {
+      "value" : "2014",
+      "count" : "26"
+    }, {
+      "value" : "2015",
+      "count" : "19"
+    }, {
+      "value" : "2016",
+      "count" : "31"
+    }, {
+      "value" : "2017",
+      "count" : "19"
+    }, {
+      "value" : "2018",
+      "count" : "17"
+    }, {
+      "value" : "2019",
+      "count" : "25"
+    }, {
+      "value" : "2020",
+      "count" : "29"
+    }, {
+      "value" : "2021",
+      "count" : "28"
+    }, {
+      "value" : "2022",
+      "count" : "26"
+    }, {
+      "value" : "2023",
+      "count" : "26"
+    }, {
+      "value" : "2024",
+      "count" : "36"
+    }, {
+      "value" : "2025",
+      "count" : "39"
+    }, {
+      "value" : "2026",
+      "count" : "180"
+    }, {
+      "value" : "1603",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "newrecords",
+    "values" : [ {
+      "value" : "07 days back",
+      "count" : "6"
+    }, {
+      "value" : "90 days back",
+      "count" : "20"
+    }, {
+      "value" : "30 days back",
+      "count" : "10"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "open_access",
+      "count" : "238"
+    }, {
+      "value" : "peer_reviewed",
+      "count" : "170"
+    }, {
+      "value" : "online_resources",
+      "count" : "973"
+    }, {
+      "value" : "available_p",
+      "count" : "5291"
+    } ]
+  }, {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "collection",
+      "count" : "1"
+    }, {
+      "value" : "text_resources",
+      "count" : "4"
+    }, {
+      "value" : "journals",
+      "count" : "60"
+    }, {
+      "value" : "conference_proceedings",
+      "count" : "173"
+    }, {
+      "value" : "reviews",
+      "count" : "3"
+    }, {
+      "value" : "newsletterarticle",
+      "count" : "3"
+    }, {
+      "value" : "books",
+      "count" : "6631"
+    }, {
+      "value" : "datasets",
+      "count" : "15"
+    }, {
+      "value" : "reference_entrys",
+      "count" : "5"
+    }, {
+      "value" : "audios",
+      "count" : "54"
+    }, {
+      "value" : "book_chapters",
+      "count" : "38"
+    }, {
+      "value" : "magazinearticle",
+      "count" : "13"
+    }, {
+      "value" : "realia",
+      "count" : "1"
+    }, {
+      "value" : "web_resources",
+      "count" : "5"
+    }, {
+      "value" : "archival_material_manuscripts",
+      "count" : "2"
+    }, {
+      "value" : "dissertations",
+      "count" : "133"
+    }, {
+      "value" : "articles",
+      "count" : "210"
+    }, {
+      "value" : "videos",
+      "count" : "213"
+    } ]
+  }, {
+    "name" : "institution",
+    "values" : [ {
+      "value" : "3126",
+      "count" : "1213"
+    }, {
+      "value" : "6536",
+      "count" : "34"
+    }, {
+      "value" : "6535",
+      "count" : "863"
+    }, {
+      "value" : "6534",
+      "count" : "244"
+    }, {
+      "value" : "6533",
+      "count" : "2120"
+    }, {
+      "value" : "6532",
+      "count" : "3486"
+    }, {
+      "value" : "4701",
+      "count" : "1345"
+    }, {
+      "value" : "4706",
+      "count" : "832"
+    }, {
+      "value" : "3776",
+      "count" : "994"
+    }, {
+      "value" : "4876",
+      "count" : "685"
+    } ]
+  }, {
+    "name" : "library",
+    "values" : [ {
+      "value" : "6535–124157410006535",
+      "count" : "821"
+    }, {
+      "value" : "6535–124156770006535",
+      "count" : "35"
+    }, {
+      "value" : "6535–124157730006535",
+      "count" : "12"
+    }, {
+      "value" : "6535–6849217370006535",
+      "count" : "5"
+    } ]
+  }, {
+    "name" : "location_code",
+    "values" : [ {
+      "value" : "6535–124157410006535–bks fl5",
+      "count" : "324"
+    }, {
+      "value" : "6535–124157410006535–bks fl1",
+      "count" : "177"
+    }, {
+      "value" : "6535–124157410006535–bks fl6",
+      "count" : "170"
+    }, {
+      "value" : "6535–124157410006535–bks fl7",
+      "count" : "115"
+    }, {
+      "value" : "6535–124156770006535–bks",
+      "count" : "17"
+    }, {
+      "value" : "6535–124157410006535–ea",
+      "count" : "16"
+    }, {
+      "value" : "6535–124156770006535–ea",
+      "count" : "7"
+    }, {
+      "value" : "6535–124157730006535–anp",
+      "count" : "7"
+    }, {
+      "value" : "6535–124156770006535–jrnl",
+      "count" : "5"
+    }, {
+      "value" : "6535–124157410006535–video",
+      "count" : "5"
+    }, {
+      "value" : "6535–6849217370006535–bks",
+      "count" : "5"
+    }, {
+      "value" : "6535–124156770006535–video",
+      "count" : "4"
+    }, {
+      "value" : "6535–124157410006535–jrnl fl1",
+      "count" : "3"
+    }, {
+      "value" : "6535–124157410006535–cc fl1",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157410006535–meet spot",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157410006535–pop sci",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157730006535–rare",
+      "count" : "2"
+    }, {
+      "value" : "6535–124156770006535–audio",
+      "count" : "1"
+    }, {
+      "value" : "6535–124156770006535–film",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–bks fl8",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–doc mfiche",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–doc us2",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–graph nov",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–gsl",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–in ct req",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–new books",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–ov fl6",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157730006535–aiwf",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157730006535–rare f",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157730006535–sca slfs",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "Digitalia Hispanica",
+      "count" : "18"
+    }, {
+      "value" : "YBP/eBrary DDA Purchased",
+      "count" : "132"
+    }, {
+      "value" : "DataCite (Open Access)",
+      "count" : "12"
+    }, {
+      "value" : "Elsevier SD Reference Works",
+      "count" : "11"
+    }, {
+      "value" : "Oxford University Press Books All Titles",
+      "count" : "10"
+    }, {
+      "value" : "Torrossa",
+      "count" : "39"
+    }, {
+      "value" : "EBSCOhost Education Source",
+      "count" : "16"
+    }, {
+      "value" : "Springer Nature - Complete eBooks",
+      "count" : "20"
+    }, {
+      "value" : "de Gruyter eBooks Complete",
+      "count" : "13"
+    }, {
+      "value" : "EBSCO Japanese DDA Purchased",
+      "count" : "109"
+    }, {
+      "value" : "IngentaConnect Journals",
+      "count" : "31"
+    }, {
+      "value" : "Gale OneFile: Business",
+      "count" : "13"
+    }, {
+      "value" : "DOAJ Directory of Open Access Journals",
+      "count" : "81"
+    }, {
+      "value" : "Elsevier ScienceDirect Books Complete",
+      "count" : "11"
+    }, {
+      "value" : "Gale eBooks",
+      "count" : "16"
+    }, {
+      "value" : "EBSCOhost Business Source Complete",
+      "count" : "10"
+    }, {
+      "value" : "EZB-FREE-00999 freely available EZB journals",
+      "count" : "53"
+    }, {
+      "value" : "ROAD: Directory of Open Access Scholarly Resources",
+      "count" : "30"
+    }, {
+      "value" : "Publicly Available Content Database",
+      "count" : "18"
+    }, {
+      "value" : "De Gruyter journals",
+      "count" : "16"
+    } ]
+  }, {
+    "name" : "genre",
+    "values" : [ {
+      "value" : "Opinion Papers",
+      "count" : "93"
+    }, {
+      "value" : "Reports Descriptive",
+      "count" : "84"
+    }, {
+      "value" : "Periodicals",
+      "count" : "54"
+    }, {
+      "value" : "Romans Nouvelles Etc",
+      "count" : "50"
+    }, {
+      "value" : "Biography",
+      "count" : "167"
+    }, {
+      "value" : "Études De Cas",
+      "count" : "146"
+    }, {
+      "value" : "History",
+      "count" : "193"
+    }, {
+      "value" : "Proceedings Reports",
+      "count" : "63"
+    }, {
+      "value" : "Reports Research",
+      "count" : "188"
+    }, {
+      "value" : "Guides Non Classroom",
+      "count" : "73"
+    }, {
+      "value" : "Fiction",
+      "count" : "109"
+    }, {
+      "value" : "Criticism Interpretation Etc",
+      "count" : "218"
+    }, {
+      "value" : "Guides Classroom Teacher",
+      "count" : "95"
+    }, {
+      "value" : "Abstracts",
+      "count" : "99"
+    }, {
+      "value" : "Speeches Meeting Papers",
+      "count" : "215"
+    }, {
+      "value" : "Academic Theses",
+      "count" : "84"
+    }, {
+      "value" : "Case Studies",
+      "count" : "171"
+    }, {
+      "value" : "Thèses Et Écrits Académiques",
+      "count" : "75"
+    }, {
+      "value" : "Actes De Congrès",
+      "count" : "75"
+    }, {
+      "value" : "Romans",
+      "count" : "50"
+    }, {
+      "value" : "Congresses",
+      "count" : "158"
+    }, {
+      "value" : "Information Analyses",
+      "count" : "54"
+    }, {
+      "value" : "Electronic Books",
+      "count" : "360"
+    }, {
+      "value" : "Interviews",
+      "count" : "68"
+    }, {
+      "value" : "Congrès",
+      "count" : "144"
+    }, {
+      "value" : "Biographies",
+      "count" : "160"
+    }, {
+      "value" : "Books",
+      "count" : "94"
+    }, {
+      "value" : "Juvenile Fiction",
+      "count" : "56"
+    }, {
+      "value" : "Essays",
+      "count" : "55"
+    }, {
+      "value" : "Romans Nouvelles Etc Pour La Jeunesse",
+      "count" : "56"
+    }, {
+      "value" : "Conference Papers And Proceedings",
+      "count" : "163"
+    }, {
+      "value" : "Case Reports",
+      "count" : "62"
+    }, {
+      "value" : "Aufsatzsammlung",
+      "count" : "162"
+    }, {
+      "value" : "Nonfiction",
+      "count" : "97"
+    }, {
+      "value" : "Juvenile Works",
+      "count" : "77"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Creative Thinking",
+      "count" : "567"
+    }, {
+      "value" : "Higher Education",
+      "count" : "176"
+    }, {
+      "value" : "Créativité En Sciences",
+      "count" : "139"
+    }, {
+      "value" : "Literature",
+      "count" : "23"
+    }, {
+      "value" : "Aufsatzsammlung",
+      "count" : "123"
+    }, {
+      "value" : "Creation Literary Artistic Etc",
+      "count" : "549"
+    }, {
+      "value" : "Imagination",
+      "count" : "202"
+    }, {
+      "value" : "Kunst",
+      "count" : "128"
+    }, {
+      "value" : "Psychologie",
+      "count" : "146"
+    }, {
+      "value" : "Linguistics",
+      "count" : "77"
+    }, {
+      "value" : "Kreativität",
+      "count" : "973"
+    }, {
+      "value" : "Philosophy",
+      "count" : "27"
+    }, {
+      "value" : "Management",
+      "count" : "192"
+    }, {
+      "value" : "English Language",
+      "count" : "19"
+    }, {
+      "value" : "Creative Ability In Business",
+      "count" : "1182"
+    }, {
+      "value" : "Elementary Secondary Education",
+      "count" : "219"
+    }, {
+      "value" : "Creativiteit",
+      "count" : "351"
+    }, {
+      "value" : "Metaphor",
+      "count" : "24"
+    }, {
+      "value" : "Créativité",
+      "count" : "1990"
+    }, {
+      "value" : "Social Sciences",
+      "count" : "63"
+    }, {
+      "value" : "Intelligence",
+      "count" : "153"
+    }, {
+      "value" : "Study and Teaching",
+      "count" : "20"
+    }, {
+      "value" : "Creativity And Arts Education",
+      "count" : "226"
+    }, {
+      "value" : "Créativité Dans Les Affaires",
+      "count" : "644"
+    }, {
+      "value" : "Entrepreneurship",
+      "count" : "197"
+    }, {
+      "value" : "Language and Languages",
+      "count" : "32"
+    }, {
+      "value" : "Innovation",
+      "count" : "140"
+    }, {
+      "value" : "Advertising",
+      "count" : "42"
+    }, {
+      "value" : "Innovations",
+      "count" : "144"
+    }, {
+      "value" : "Success In Business",
+      "count" : "202"
+    }, {
+      "value" : "Sociolinguistics",
+      "count" : "18"
+    }, {
+      "value" : "Organizational Change",
+      "count" : "185"
+    }, {
+      "value" : "Art",
+      "count" : "188"
+    }, {
+      "value" : "Psychology",
+      "count" : "166"
+    }, {
+      "value" : "Education",
+      "count" : "22"
+    }, {
+      "value" : "United States",
+      "count" : "235"
+    }, {
+      "value" : "Changement Organisationnel",
+      "count" : "137"
+    }, {
+      "value" : "Art Study And Teaching",
+      "count" : "248"
+    }, {
+      "value" : "Creative Ability In Technology",
+      "count" : "170"
+    }, {
+      "value" : "Creative Ability In Science",
+      "count" : "205"
+    }, {
+      "value" : "Technological Innovations",
+      "count" : "229"
+    }, {
+      "value" : "Leadership",
+      "count" : "161"
+    }, {
+      "value" : "77 32 Intelligence Creativity",
+      "count" : "135"
+    }, {
+      "value" : "Problem Solving",
+      "count" : "217"
+    }, {
+      "value" : "Psycholinguistics",
+      "count" : "28"
+    }, {
+      "value" : "Creativity",
+      "count" : "3197"
+    }, {
+      "value" : "Creative Ability",
+      "count" : "2688"
+    }, {
+      "value" : "Language",
+      "count" : "30"
+    }, {
+      "value" : "Creativity in Literature",
+      "count" : "79"
+    }, {
+      "value" : "Semantics",
+      "count" : "19"
+    }, {
+      "value" : "Creativity in Advertising",
+      "count" : "80"
+    }, {
+      "value" : "Creativity (linguistics)",
+      "count" : "348"
+    } ]
+  }, {
+    "name" : "jtitle",
+    "values" : [ {
+      "value" : "Aktualʹnye Problemy Filologii I Pedagogičeskoj Lingvistiki",
+      "count" : "8"
+    }, {
+      "value" : "Nz Marketing Magazine",
+      "count" : "6"
+    }, {
+      "value" : "English in Australia",
+      "count" : "5"
+    }, {
+      "value" : "Admedia",
+      "count" : "2"
+    }, {
+      "value" : "Training & Development",
+      "count" : "3"
+    }, {
+      "value" : "Russian Journal of Linguistics",
+      "count" : "3"
+    }, {
+      "value" : "Nauc̆nyj Dialog",
+      "count" : "3"
+    }, {
+      "value" : "Slovo.Ru : Baltiĭskiĭ Akt͡s︡ent",
+      "count" : "3"
+    }, {
+      "value" : "Vestnik Volgogradskogo Gosudarstvennogo Universiteta. Serii͡a︡ 2, I͡a︡zykoznanie.",
+      "count" : "3"
+    }, {
+      "value" : "Linguistics Vanguard : Multimodal Online Journal",
+      "count" : "3"
+    } ]
+  }, {
+    "name" : "attribute",
+    "values" : [ {
+      "value" : "online_first",
+      "count" : "3"
+    }, {
+      "value" : "review_article",
+      "count" : "5"
+    }, {
+      "value" : "primary_source",
+      "count" : "4"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "dut",
+      "count" : "16"
+    }, {
+      "value" : "tur",
+      "count" : "2"
+    }, {
+      "value" : "vie",
+      "count" : "7"
+    }, {
+      "value" : "deu",
+      "count" : "4"
+    }, {
+      "value" : "fin",
+      "count" : "4"
+    }, {
+      "value" : "ind",
+      "count" : "15"
+    }, {
+      "value" : "cat",
+      "count" : "22"
+    }, {
+      "value" : "jpn",
+      "count" : "124"
+    }, {
+      "value" : "por",
+      "count" : "22"
+    }, {
+      "value" : "pol",
+      "count" : "18"
+    }, {
+      "value" : "ara",
+      "count" : "53"
+    }, {
+      "value" : "dan",
+      "count" : "5"
+    }, {
+      "value" : "hin",
+      "count" : "5"
+    }, {
+      "value" : "kor",
+      "count" : "42"
+    }, {
+      "value" : "mal",
+      "count" : "2"
+    }, {
+      "value" : "spa",
+      "count" : "253"
+    }, {
+      "value" : "lat",
+      "count" : "5"
+    }, {
+      "value" : "hun",
+      "count" : "4"
+    }, {
+      "value" : "zxx",
+      "count" : "2"
+    }, {
+      "value" : "heb",
+      "count" : "13"
+    }, {
+      "value" : "eng",
+      "count" : "6290"
+    }, {
+      "value" : "und",
+      "count" : "5"
+    }, {
+      "value" : "slv",
+      "count" : "6"
+    }, {
+      "value" : "slo",
+      "count" : "2"
+    }, {
+      "value" : "geo",
+      "count" : "6"
+    }, {
+      "value" : "ger",
+      "count" : "356"
+    }, {
+      "value" : "fre",
+      "count" : "241"
+    }, {
+      "value" : "swe",
+      "count" : "12"
+    }, {
+      "value" : "bul",
+      "count" : "2"
+    }, {
+      "value" : "rus",
+      "count" : "111"
+    }, {
+      "value" : "rum",
+      "count" : "7"
+    }, {
+      "value" : "arm",
+      "count" : "3"
+    }, {
+      "value" : "nor",
+      "count" : "2"
+    }, {
+      "value" : "cze",
+      "count" : "5"
+    }, {
+      "value" : "chi",
+      "count" : "56"
+    }, {
+      "value" : "ukr",
+      "count" : "1"
+    }, {
+      "value" : "ita",
+      "count" : "33"
+    } ]
+  } ],
+  "facetsCacheKey" : 1299617233
+}
