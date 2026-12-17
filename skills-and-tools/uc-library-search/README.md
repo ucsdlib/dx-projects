@@ -25,7 +25,9 @@ builder.
 ## Files
 
 - `SKILL.md` — core workflow and behavioral constraints
-- `references/primo-ve-syntax.md` — verified Primo VE syntax, encoding rules, filters, pitfalls
+- `references/primo-ve-syntax.md` — verified Primo VE syntax, encoding rules, filters, pitfalls,
+  and a cross-surface warning: the UI filter formats documented here are not API syntax (the
+  keyed Primo Search API uses different parameters and date forms; verified 2026-12-16/17)
 - `references/response-template.md` — required output layout with a worked example
 - `scripts/build_url.py` — deterministic search-link builder (stdlib only) supporting fields,
   filters, and Advanced Search mode, with `--self-test`

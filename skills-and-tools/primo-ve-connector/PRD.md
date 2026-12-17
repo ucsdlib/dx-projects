@@ -58,6 +58,14 @@ designed to grow.
   `scripts/isbn_report.py`. Installed to the harness skills directory and
   passing the skill validator. Round 1 testing results are recorded in
   Section 8.
+- **v0.2 documentation updates (2026-12-17):** the API dictionary is now the
+  single authoritative field reference - verified availability vocabulary,
+  delivery/PNX record field dictionary, institution code table (harvested from
+  API-returned names), and a collections-strategist field map. Syntax verified
+  live (sorts, facets, pagination, error codes; see `testing/`). Capability
+  discovery updated for collections strategists. Keyless PNX path deprecated
+  and archived at the repository level; the keyed Search API is the only
+  supported connection.
 - **2026-12-17 expansion:** the skill added the exploratory mode (Mode B) and
   report request packages (Mode C) with supporting references
   (`capability-discovery.md`, `exploratory-mode.md`,
@@ -83,7 +91,8 @@ designed to grow.
 ## 5. Non-Goals
 
 - No keyless PNX fallback in the POC. The keyed path is the only execution
-  path in round 1; the PNX knowledge is preserved as documented-but-dormant.
+  path; as of 2026-12-17 the keyless PNX path is deprecated (archived at the
+  repository level), not merely dormant.
 - No Google Docs or Google Sheets integration in round 1. The demo simulates
   the manual workflow's catalog checks only.
 - No multi-institution generalization. Configuration is parameterized but
@@ -175,8 +184,9 @@ dictionary and report script:
    adapted from `annotated-bibliography`: activation, parameter recipe, query
    syntax, facet filter syntax (including the bracket-date warning),
    pagination limits, optional parameters, and troubleshooting.
-2. The keyless PNX REST path is documented as **dormant**: present for future
-   use, clearly marked as not exercised by the POC.
+2. The keyless PNX REST path is **deprecated** (2026-12-17): removed from
+   `skill/`, archived at the repository level for reference only, and not
+   exercised by the POC.
 3. Later endpoints (record retrieval by ID, additional Primo VE surfaces) are
    added to the dictionary when a registered report needs them.
 4. Every execution logs endpoint, query, status, result counts, and any skips
@@ -338,7 +348,8 @@ Status as of 2026-12-16:
 ### Decisions
 
 1. UCSD-only configuration, parameterized for future override.
-2. Keyed Search API only in the POC; keyless PNX documented as dormant.
+2. Keyed Search API only in the POC; keyless PNX deprecated and archived
+   (2026-12-17).
 3. Harness variable `PRIMO_API_KEY` as the skill contract; no compatibility
    shim is needed because the existing test key has been renamed to the
    standard variable name. Ex Libris-side key labels remain purpose-based and
@@ -360,8 +371,9 @@ Status as of 2026-12-16:
    ISBN be weighted when a title is available both ways? (Round 1 reports
    each zone independently and notes the overlap; stakeholder feedback will
    say whether that is enough.)
-4. When does the keyless PNX fallback become worth adding (for example, for
-   users who cannot hold a key)?
+4. Resolved (2026-12-17): the keyless PNX fallback was deprecated rather than
+   extended; users who cannot hold a key are coached through key activation,
+   and missing keys produce documented skips.
 5. Should the yes/maybe/no approved-publisher decision join report 1 or
    become report 2?
 6. When should Google Sheets integration be added, and via which mechanism?
