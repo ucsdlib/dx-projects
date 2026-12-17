@@ -1,9 +1,12 @@
 # Primo VE Connector
 
 Data-utility skill for the TritonAI Harness that connects to UC Library Search
-(UC San Diego's Primo VE catalog) and turns catalog data into report files.
-The first registered report answers, per ISBN: **Do we have this title at UC
-San Diego? Elsewhere in the UC system? Through libraries beyond UC?**
+(UC San Diego's Primo VE catalog) and turns catalog data into report files. It
+runs vetted registered reports, helps staff explore what the catalog can do
+when nothing registered fits, and packages successful exploratory workflows as
+report requests for future registration. The first registered report answers,
+per ISBN: **Do we have this title at UC San Diego? Elsewhere in the UC system?
+Through libraries beyond UC?**
 
 ## Status
 
@@ -28,8 +31,8 @@ confirm the key works before running anything.
 
 - [PRD.md](PRD.md) - product requirements and decisions.
 - `skill/` - the skill itself: `SKILL.md`, `references/` (API dictionary,
-  dormant PNX documentation, report specs), and `scripts/` (report
-  implementation).
+  dormant PNX documentation, report specs, capability discovery, exploratory
+  mode), and `scripts/` (report implementation).
 
 ## Usage
 
@@ -41,6 +44,7 @@ python skill/scripts/isbn_report.py isbns.txt -o report.csv --log run.jsonl
 ```
 
 The script writes one CSV row per ISBN with title, found status, the three
-zone columns, UCSD holding locations, a catalog permalink, and notes. Zone
-classification and the permalink pattern were verified live against UCSD's
-instance on 2026-12-16.
+zone columns, UCSD holding locations, a catalog permalink, and notes.
+Duplicate input ISBNs collapse into one row with the collapsed count noted.
+Zone classification and the permalink pattern were verified live against
+UCSD's instance on 2026-12-16.

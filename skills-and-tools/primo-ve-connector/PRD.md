@@ -12,7 +12,9 @@ is the build contract and record of verified decisions.
 API and turns catalog data into useful reports. It is a generalized extraction
 of the Primo API knowledge embedded in `annotated-bibliography`, repositioned as
 a data-utility skill rather than a research skill: it does not screen, annotate,
-or synthesize scholarship; it searches, retrieves, explains, and reports.
+or synthesize scholarship; it searches, retrieves, explains, and reports -
+through vetted registered reports, guided exploratory catalog work, and report
+request packages for recurring needs.
 
 The immediate context is a UC San Diego Library proof of concept. The first
 registered report answers the question "Do we have this title at UC San Diego?
@@ -30,7 +32,9 @@ designed to grow.
   integration (for example, the connector supplying Primo execution to the
   research skill) is anticipated but not planned in this phase.
 - **What it is:** a connector and report tool. It explains what catalog data it
-  can reach, executes registered report workflows, and produces files.
+  can reach, executes registered report workflows, guides exploratory work
+  beyond the registry, and produces files (including report request packages
+  for successful exploratory workflows).
 - **What it is not:** a literature-review, screening, or annotation tool; an
   ILS write tool (it is strictly read-only); a multi-institution product.
 - **Inherited principles from `annotated-bibliography`:** faithful over
@@ -54,6 +58,13 @@ designed to grow.
   `scripts/isbn_report.py`. Installed to the harness skills directory and
   passing the skill validator. Round 1 testing results are recorded in
   Section 8.
+- **2026-12-17 expansion:** the skill added the exploratory mode (Mode B) and
+  report request packages (Mode C) with supporting references
+  (`capability-discovery.md`, `exploratory-mode.md`,
+  `report-request-package.md`), a holdings pilot script
+  (`scripts/holdings_pilot.py`), and new live-verified API findings recorded
+  in Section 7.0. The project `skill/` directory was re-synced from the
+  installed skill on 2026-12-17.
 
 ## 4. Goals
 
@@ -117,6 +128,17 @@ dictionary and report script:
 4. **Permalinks.** `https://search-library.ucsd.edu/permalink/01UCS_SDI/1be9fsd/alma{MMS_ID}`
    verified to resolve (HTTP 302); constructed only for `alma`-prefixed
    record IDs.
+5. **Pagination cap (2026-12-16).** Keyed requests beyond 500 total results
+   (`offset + limit`) are rejected with HTTP 401 "Restricted offset for guest
+   users". The earlier assumption that keyed requests could reach 2000 is
+   wrong for this key tier; large pulls must chunk the query (for example, by
+   year range) and log each chunk separately. Seven year-pair chunks
+   retrieving 2,010 records verified full recall in round 1 testing.
+6. **Call-number retrieval and sort (2026-12-17).** The Search API accepts
+   `holding_call_number,begins_with,<prefix>` for local holdings retrieval and
+   `sort=title` for stable page order across resumed runs. Verified via the
+   holdings pilot (`scripts/holdings_pilot.py`) with a `PT` prefix; other
+   prefixes are untested.
 
 ### 7.1 Key handling and coaching
 
@@ -164,7 +186,9 @@ dictionary and report script:
 
 1. The skill's entrypoint carries a concise capability summary. When the skill
    is activated without a concrete task, or the user asks what it can do, the
-   skill presents its capabilities with copyable example prompts.
+   skill presents its three paths - registered reports, exploratory catalog
+   work, and report request packages - with copyable example prompts. Detailed
+   discovery routes to `references/capability-discovery.md`.
 2. Capabilities are stated in terms of data reachable through the API (search
    the catalog by keyword or ISBN; report title, holdings, and zone
    membership; produce CSV files), never in terms of API mechanics.
@@ -183,6 +207,8 @@ dictionary and report script:
    matches that report.
 3. The registry is designed to grow; new reports are added by adding a
    reference and a routing line, then updating this PRD's report list.
+4. Successful exploratory runs can be packaged as report requests (see 7.7)
+   to feed this registry.
 
 ### 7.6 Report 1: ISBN availability
 
@@ -197,7 +223,9 @@ Requirements:
 1. **Input:** a list of ISBNs provided in the prompt or attached as a file.
    ISBNs are normalized (dashes removed) before searching. Blank, "0", or
    otherwise missing ISBNs are reported as not found with a note, never
-   silently dropped. Duplicate ISBNs are deduplicated to one report row.
+   silently dropped. Duplicate ISBNs are deduplicated to one report row, with
+   the collapsed count recorded in that row's notes. Records found without any
+   zone signals are noted as likely electronic-only or otherwise unclassified.
 2. **Output:** a CSV file with one row per ISBN. Proposed round-1 columns
    (to be verified against live API responses and stakeholder feedback before
    freezing):
@@ -228,6 +256,29 @@ The Course Materials decision layer from the process documentation
 (yes/maybe/no with approved-publisher matching) is a candidate round-2
 extension of this report; it is listed here so the registry anticipates it but
 is not committed to round 1.
+
+### 7.7 Exploratory mode and report request packages
+
+Beyond the registered registry, the skill supports two adjacent workflows
+(added 2026-12-17):
+
+1. **Exploratory mode (Mode B).** For requests matching no registered report,
+   the skill does not stop at "unsupported": it clarifies the goal and scope,
+   explains in plain language what the catalog can and cannot provide, runs a
+   cheap count probe for unknown result sets, and presents the exact method,
+   chunking plan, runtime estimate, and output schema before executing. Large
+   jobs (roughly over 2,000 records or 10 chunks) require an explicit
+   pilot-versus-full-run decision. Every query is logged, output is written
+   per chunk with a resumable status file, and all output separates
+   catalog-sourced fields from any model-assessed fields (the latter only on
+   request, named with an `_assessed` suffix and stated criteria).
+2. **Report request packages (Mode C).** After a successful exploratory run,
+   the skill can package the workflow as `report-request-<slug>/` containing
+   the request document, a sample CSV from the actual run, and the query log,
+   for the skill developers to register in a future version.
+
+Both modes inherit the report contract in 7.6: read-only access, faithful
+reporting, documented skips, and full query logs.
 
 ## 8. Testing Plan
 
