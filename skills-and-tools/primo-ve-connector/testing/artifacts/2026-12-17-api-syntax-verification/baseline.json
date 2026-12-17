@@ -1,0 +1,1089 @@
+{
+  "info" : {
+    "totalResultsLocal" : 7048,
+    "totalResultsPC" : 215,
+    "total" : 11961,
+    "first" : 1,
+    "last" : 1
+  },
+  "highlights" : {
+    "termsUnion" : [ "Creativity", "creativity" ],
+    "subject" : [ "Creativity" ],
+    "title" : [ "creativity" ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9919182150106531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The many faces of creativity : exploring synaesthesia through a metaphorical lens  / Sarah Turner and Jeanette Littlemore." ],
+        "identifier" : [ "$$CISBN$$V9781108974813;$$CISBN$$V1108974813;$$COCLC$$V(OCoLC)1372579911" ],
+        "creationdate" : [ "2023" ],
+        "lds05" : [ "Cambridge online monographs" ],
+        "lds09" : [ "Includes bibliographical references.", "Electronic reproduction. Cambridge Available via World Wide Web." ],
+        "creator" : [ "Turner, Sarah, author.$$QTurner, Sarah" ],
+        "publisher" : [ "Cambridge ; New York : Cambridge University Press" ],
+        "mms" : [ "9919182150106531" ],
+        "contributor" : [ "Littlemore, Jeannette, author.$$QLittlemore, Jeannette" ],
+        "series" : [ "Cambridge elements in cognitive linguistics$$QCambridge elements in cognitive linguistics" ],
+        "relation" : [ "$$Cform$$VThe many faces of creativity : exploring synaesthesia through a metaphorical lens$$Z9919804279806531" ],
+        "place" : [ "Cambridge ; New York :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource." ],
+        "subject" : [ "Synesthesia.", "Creativity (Linguistics)", "Metaphor -- Psychological aspects" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9919182150106531" ],
+        "recordid" : [ "alma9919182150106531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9919182150106531" ],
+        "sourcesystem" : [ "GOBI" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "118.1387" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "nb2001075481" ],
+        "originatingSystemIDContributor" : [ "n2005026778" ],
+        "aulast" : [ "Turner" ],
+        "aufirst" : [ "Sarah" ],
+        "auinit" : [ "S" ],
+        "au" : [ "Turner, Sarah" ],
+        "addau" : [ "Littlemore, Jeannette" ],
+        "creatorfull" : [ "$$NTurner, Sarah$$LTurner$$FSarah$$Rauthor" ],
+        "contributorfull" : [ "$$NLittlemore, Jeannette$$LLittlemore$$FJeannette$$Rcontributor" ],
+        "date" : [ "2023" ],
+        "isbn" : [ "9781108974813", "1108974813" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "cop" : [ "Cambridge" ],
+        "pub" : [ "Cambridge University Press" ],
+        "oclcid" : [ "(ocolc)1372579911" ],
+        "seriestitle" : [ "Cambridge elements in cognitive linguistics" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The many faces of creativity : exploring synaesthesia through a metaphorical lens" ]
+      },
+      "sort" : {
+        "title" : [ "many faces of creativity : exploring synaesthesia through a metaphorical lens /" ],
+        "author" : [ "Turner, Sarah, author." ],
+        "creationdate" : [ "2023" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9061413650871790974" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781108983525,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "285",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "15",
+    "PC_SEARCH_TIME_TOTAL" : "300",
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "36",
+    "CALL_SOLR_GET_IDS_LIST" : "500",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "19",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "1",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "2",
+    "RETRIVE_FROM_DB_RECORDS" : "18",
+    "RETRIVE_FROM_DB_RELATIONS" : "8",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "18",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "1",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "20",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "577",
+    "REMOTEVE_CALL_SEARCH" : "327",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "2",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "329",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 596,
+    "COMBINED_SEARCH_TIME" : 675,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ {
+    "name" : "creator",
+    "values" : [ {
+      "value" : "Creativelive Inc",
+      "count" : "23"
+    }, {
+      "value" : "John W Hartman Center For Sales Advertising Marketing History",
+      "count" : "51"
+    }, {
+      "value" : "Sinner Dominik",
+      "count" : "14"
+    }, {
+      "value" : "Christensen Clayton M",
+      "count" : "21"
+    }, {
+      "value" : "Big Think",
+      "count" : "10"
+    }, {
+      "value" : "Torrance E Paul",
+      "count" : "28"
+    }, {
+      "value" : "Sternberg Robert J",
+      "count" : "33"
+    }, {
+      "value" : "Bourdain Anthony",
+      "count" : "21"
+    }, {
+      "value" : "Travel Channel Firm",
+      "count" : "12"
+    }, {
+      "value" : "Gardner Howard",
+      "count" : "13"
+    }, {
+      "value" : "Bühler Peter",
+      "count" : "14"
+    }, {
+      "value" : "Kaufman James C",
+      "count" : "35"
+    }, {
+      "value" : "Makematic Firm",
+      "count" : "11"
+    }, {
+      "value" : "Educational Testing Service Princeton Nj",
+      "count" : "16"
+    }, {
+      "value" : "Glǎveanu Vlad Petre",
+      "count" : "9"
+    }, {
+      "value" : "Sawyer R Keith",
+      "count" : "11"
+    }, {
+      "value" : "Collins Christopher",
+      "count" : "15"
+    }, {
+      "value" : "Taylor And Francis",
+      "count" : "13"
+    }, {
+      "value" : "Barron Frank",
+      "count" : "10"
+    }, {
+      "value" : "Zero Point Zero Production Inc",
+      "count" : "19"
+    }, {
+      "value" : "National Art Education Association Reston Va",
+      "count" : "11"
+    }, {
+      "value" : "Wgbh Television Station Boston Mass",
+      "count" : "13"
+    }, {
+      "value" : "Robinson Ken",
+      "count" : "10"
+    }, {
+      "value" : "Schlaich Patrick",
+      "count" : "14"
+    }, {
+      "value" : "Cameron Julia",
+      "count" : "10"
+    }, {
+      "value" : "Tenaglia Lydia",
+      "count" : "15"
+    }, {
+      "value" : "Ebscohost",
+      "count" : "21"
+    }, {
+      "value" : "Runco Mark A",
+      "count" : "15"
+    }, {
+      "value" : "Pbs Distribution Firm",
+      "count" : "13"
+    }, {
+      "value" : "Beghetto Ronald A",
+      "count" : "10"
+    }, {
+      "value" : "De Bono Edward",
+      "count" : "14"
+    }, {
+      "value" : "Cropley David",
+      "count" : "9"
+    }, {
+      "value" : "Participate Learning",
+      "count" : "10"
+    }, {
+      "value" : "Kanopy Firm",
+      "count" : "16"
+    }, {
+      "value" : "Baer John",
+      "count" : "12"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "1951",
+      "count" : "1"
+    }, {
+      "value" : "1960",
+      "count" : "1"
+    }, {
+      "value" : "1969",
+      "count" : "2"
+    }, {
+      "value" : "1972",
+      "count" : "2"
+    }, {
+      "value" : "1976",
+      "count" : "1"
+    }, {
+      "value" : "1986",
+      "count" : "1"
+    }, {
+      "value" : "1994",
+      "count" : "1"
+    }, {
+      "value" : "1995",
+      "count" : "2"
+    }, {
+      "value" : "1998",
+      "count" : "2"
+    }, {
+      "value" : "1999",
+      "count" : "1"
+    }, {
+      "value" : "2001",
+      "count" : "2"
+    }, {
+      "value" : "2003",
+      "count" : "3"
+    }, {
+      "value" : "2004",
+      "count" : "1"
+    }, {
+      "value" : "2005",
+      "count" : "10"
+    }, {
+      "value" : "2006",
+      "count" : "11"
+    }, {
+      "value" : "2007",
+      "count" : "1"
+    }, {
+      "value" : "2008",
+      "count" : "4"
+    }, {
+      "value" : "2009",
+      "count" : "3"
+    }, {
+      "value" : "2010",
+      "count" : "1"
+    }, {
+      "value" : "2011",
+      "count" : "2"
+    }, {
+      "value" : "2012",
+      "count" : "3"
+    }, {
+      "value" : "2013",
+      "count" : "7"
+    }, {
+      "value" : "2014",
+      "count" : "7"
+    }, {
+      "value" : "2015",
+      "count" : "3"
+    }, {
+      "value" : "2016",
+      "count" : "8"
+    }, {
+      "value" : "2017",
+      "count" : "8"
+    }, {
+      "value" : "2018",
+      "count" : "10"
+    }, {
+      "value" : "2019",
+      "count" : "8"
+    }, {
+      "value" : "2020",
+      "count" : "14"
+    }, {
+      "value" : "2021",
+      "count" : "17"
+    }, {
+      "value" : "2022",
+      "count" : "16"
+    }, {
+      "value" : "2023",
+      "count" : "16"
+    }, {
+      "value" : "2024",
+      "count" : "19"
+    }, {
+      "value" : "2025",
+      "count" : "25"
+    }, {
+      "value" : "2026",
+      "count" : "168"
+    }, {
+      "value" : "1603",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "newrecords",
+    "values" : [ {
+      "value" : "90 days back",
+      "count" : "4"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "open_access",
+      "count" : "176"
+    }, {
+      "value" : "peer_reviewed",
+      "count" : "136"
+    }, {
+      "value" : "online_resources",
+      "count" : "973"
+    }, {
+      "value" : "available_p",
+      "count" : "5291"
+    } ]
+  }, {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "collection",
+      "count" : "1"
+    }, {
+      "value" : "text_resources",
+      "count" : "3"
+    }, {
+      "value" : "journals",
+      "count" : "60"
+    }, {
+      "value" : "conference_proceedings",
+      "count" : "170"
+    }, {
+      "value" : "reviews",
+      "count" : "1"
+    }, {
+      "value" : "newsletterarticle",
+      "count" : "2"
+    }, {
+      "value" : "books",
+      "count" : "6492"
+    }, {
+      "value" : "datasets",
+      "count" : "12"
+    }, {
+      "value" : "reference_entrys",
+      "count" : "1"
+    }, {
+      "value" : "audios",
+      "count" : "54"
+    }, {
+      "value" : "book_chapters",
+      "count" : "25"
+    }, {
+      "value" : "magazinearticle",
+      "count" : "8"
+    }, {
+      "value" : "realia",
+      "count" : "1"
+    }, {
+      "value" : "archival_material_manuscripts",
+      "count" : "2"
+    }, {
+      "value" : "dissertations",
+      "count" : "94"
+    }, {
+      "value" : "articles",
+      "count" : "139"
+    }, {
+      "value" : "videos",
+      "count" : "207"
+    } ]
+  }, {
+    "name" : "institution",
+    "values" : [ {
+      "value" : "3126",
+      "count" : "1213"
+    }, {
+      "value" : "6536",
+      "count" : "34"
+    }, {
+      "value" : "6535",
+      "count" : "863"
+    }, {
+      "value" : "6534",
+      "count" : "244"
+    }, {
+      "value" : "6533",
+      "count" : "2120"
+    }, {
+      "value" : "6532",
+      "count" : "3486"
+    }, {
+      "value" : "4701",
+      "count" : "1345"
+    }, {
+      "value" : "4706",
+      "count" : "832"
+    }, {
+      "value" : "3776",
+      "count" : "994"
+    }, {
+      "value" : "4876",
+      "count" : "685"
+    } ]
+  }, {
+    "name" : "library",
+    "values" : [ {
+      "value" : "6535–124157410006535",
+      "count" : "821"
+    }, {
+      "value" : "6535–124156770006535",
+      "count" : "35"
+    }, {
+      "value" : "6535–124157730006535",
+      "count" : "12"
+    }, {
+      "value" : "6535–6849217370006535",
+      "count" : "5"
+    } ]
+  }, {
+    "name" : "location_code",
+    "values" : [ {
+      "value" : "6535–124157410006535–bks fl5",
+      "count" : "324"
+    }, {
+      "value" : "6535–124157410006535–bks fl1",
+      "count" : "177"
+    }, {
+      "value" : "6535–124157410006535–bks fl6",
+      "count" : "170"
+    }, {
+      "value" : "6535–124157410006535–bks fl7",
+      "count" : "115"
+    }, {
+      "value" : "6535–124156770006535–bks",
+      "count" : "17"
+    }, {
+      "value" : "6535–124157410006535–ea",
+      "count" : "16"
+    }, {
+      "value" : "6535–124156770006535–ea",
+      "count" : "7"
+    }, {
+      "value" : "6535–124157730006535–anp",
+      "count" : "7"
+    }, {
+      "value" : "6535–124156770006535–jrnl",
+      "count" : "5"
+    }, {
+      "value" : "6535–124157410006535–video",
+      "count" : "5"
+    }, {
+      "value" : "6535–6849217370006535–bks",
+      "count" : "5"
+    }, {
+      "value" : "6535–124156770006535–video",
+      "count" : "4"
+    }, {
+      "value" : "6535–124157410006535–jrnl fl1",
+      "count" : "3"
+    }, {
+      "value" : "6535–124157410006535–cc fl1",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157410006535–meet spot",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157410006535–pop sci",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157730006535–rare",
+      "count" : "2"
+    }, {
+      "value" : "6535–124156770006535–audio",
+      "count" : "1"
+    }, {
+      "value" : "6535–124156770006535–film",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–bks fl8",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–doc mfiche",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–doc us2",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–graph nov",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–gsl",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–in ct req",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–new books",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–ov fl6",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157730006535–aiwf",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157730006535–rare f",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157730006535–sca slfs",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "Walter De Gruyter: Open Access Journals",
+      "count" : "8"
+    }, {
+      "value" : "YBP/eBrary DDA Purchased",
+      "count" : "42"
+    }, {
+      "value" : "JSTOR Archival Journals and Primary Sources Collection",
+      "count" : "8"
+    }, {
+      "value" : "DataCite (Open Access)",
+      "count" : "12"
+    }, {
+      "value" : "Torrossa",
+      "count" : "9"
+    }, {
+      "value" : "EBSCOhost Education Source",
+      "count" : "9"
+    }, {
+      "value" : "Springer Nature - Complete eBooks",
+      "count" : "17"
+    }, {
+      "value" : "EBSCO Japanese DDA Purchased",
+      "count" : "40"
+    }, {
+      "value" : "IngentaConnect Journals",
+      "count" : "27"
+    }, {
+      "value" : "EBSCOhost Academic Search Complete",
+      "count" : "8"
+    }, {
+      "value" : "Literature Online (LION) – US Customers Only",
+      "count" : "8"
+    }, {
+      "value" : "Gale OneFile: Business",
+      "count" : "13"
+    }, {
+      "value" : "DOAJ Directory of Open Access Journals",
+      "count" : "77"
+    }, {
+      "value" : "Elsevier ScienceDirect Books Complete",
+      "count" : "8"
+    }, {
+      "value" : "Gale eBooks",
+      "count" : "10"
+    }, {
+      "value" : "EBSCOhost Business Source Complete",
+      "count" : "10"
+    }, {
+      "value" : "EZB-FREE-00999 freely available EZB journals",
+      "count" : "44"
+    }, {
+      "value" : "ROAD: Directory of Open Access Scholarly Resources",
+      "count" : "28"
+    }, {
+      "value" : "Publicly Available Content Database",
+      "count" : "16"
+    }, {
+      "value" : "De Gruyter journals",
+      "count" : "11"
+    } ]
+  }, {
+    "name" : "genre",
+    "values" : [ {
+      "value" : "Opinion Papers",
+      "count" : "93"
+    }, {
+      "value" : "Reports Descriptive",
+      "count" : "84"
+    }, {
+      "value" : "Periodicals",
+      "count" : "54"
+    }, {
+      "value" : "Romans Nouvelles Etc",
+      "count" : "50"
+    }, {
+      "value" : "Biography",
+      "count" : "167"
+    }, {
+      "value" : "Études De Cas",
+      "count" : "146"
+    }, {
+      "value" : "History",
+      "count" : "193"
+    }, {
+      "value" : "Proceedings Reports",
+      "count" : "63"
+    }, {
+      "value" : "Reports Research",
+      "count" : "188"
+    }, {
+      "value" : "Guides Non Classroom",
+      "count" : "73"
+    }, {
+      "value" : "Fiction",
+      "count" : "109"
+    }, {
+      "value" : "Criticism Interpretation Etc",
+      "count" : "218"
+    }, {
+      "value" : "Guides Classroom Teacher",
+      "count" : "95"
+    }, {
+      "value" : "Abstracts",
+      "count" : "99"
+    }, {
+      "value" : "Speeches Meeting Papers",
+      "count" : "215"
+    }, {
+      "value" : "Academic Theses",
+      "count" : "84"
+    }, {
+      "value" : "Case Studies",
+      "count" : "171"
+    }, {
+      "value" : "Thèses Et Écrits Académiques",
+      "count" : "75"
+    }, {
+      "value" : "Actes De Congrès",
+      "count" : "75"
+    }, {
+      "value" : "Romans",
+      "count" : "50"
+    }, {
+      "value" : "Congresses",
+      "count" : "158"
+    }, {
+      "value" : "Information Analyses",
+      "count" : "54"
+    }, {
+      "value" : "Electronic Books",
+      "count" : "360"
+    }, {
+      "value" : "Interviews",
+      "count" : "68"
+    }, {
+      "value" : "Congrès",
+      "count" : "144"
+    }, {
+      "value" : "Biographies",
+      "count" : "160"
+    }, {
+      "value" : "Books",
+      "count" : "94"
+    }, {
+      "value" : "Juvenile Fiction",
+      "count" : "56"
+    }, {
+      "value" : "Essays",
+      "count" : "55"
+    }, {
+      "value" : "Romans Nouvelles Etc Pour La Jeunesse",
+      "count" : "56"
+    }, {
+      "value" : "Conference Papers And Proceedings",
+      "count" : "163"
+    }, {
+      "value" : "Case Reports",
+      "count" : "62"
+    }, {
+      "value" : "Aufsatzsammlung",
+      "count" : "162"
+    }, {
+      "value" : "Nonfiction",
+      "count" : "97"
+    }, {
+      "value" : "Juvenile Works",
+      "count" : "77"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Creative Thinking",
+      "count" : "561"
+    }, {
+      "value" : "Higher Education",
+      "count" : "176"
+    }, {
+      "value" : "Créativité En Sciences",
+      "count" : "139"
+    }, {
+      "value" : "Literature",
+      "count" : "8"
+    }, {
+      "value" : "Aufsatzsammlung",
+      "count" : "123"
+    }, {
+      "value" : "Creation Literary Artistic Etc",
+      "count" : "549"
+    }, {
+      "value" : "Imagination",
+      "count" : "197"
+    }, {
+      "value" : "Kunst",
+      "count" : "128"
+    }, {
+      "value" : "Psychologie",
+      "count" : "146"
+    }, {
+      "value" : "Linguistics",
+      "count" : "48"
+    }, {
+      "value" : "Kreativität",
+      "count" : "973"
+    }, {
+      "value" : "Philosophy",
+      "count" : "7"
+    }, {
+      "value" : "Management",
+      "count" : "188"
+    }, {
+      "value" : "English Language",
+      "count" : "8"
+    }, {
+      "value" : "Creative Ability In Business",
+      "count" : "1176"
+    }, {
+      "value" : "Elementary Secondary Education",
+      "count" : "219"
+    }, {
+      "value" : "Creativiteit",
+      "count" : "351"
+    }, {
+      "value" : "Metaphor",
+      "count" : "14"
+    }, {
+      "value" : "Créativité",
+      "count" : "1990"
+    }, {
+      "value" : "Social Sciences",
+      "count" : "53"
+    }, {
+      "value" : "Intelligence",
+      "count" : "153"
+    }, {
+      "value" : "Study and Teaching",
+      "count" : "9"
+    }, {
+      "value" : "Creativity And Arts Education",
+      "count" : "226"
+    }, {
+      "value" : "Créativité Dans Les Affaires",
+      "count" : "644"
+    }, {
+      "value" : "Entrepreneurship",
+      "count" : "196"
+    }, {
+      "value" : "Language and Languages",
+      "count" : "7"
+    }, {
+      "value" : "Innovation",
+      "count" : "140"
+    }, {
+      "value" : "Advertising",
+      "count" : "7"
+    }, {
+      "value" : "Innovations",
+      "count" : "144"
+    }, {
+      "value" : "Success In Business",
+      "count" : "201"
+    }, {
+      "value" : "Sociolinguistics",
+      "count" : "11"
+    }, {
+      "value" : "Organizational Change",
+      "count" : "185"
+    }, {
+      "value" : "Art",
+      "count" : "183"
+    }, {
+      "value" : "Psychology",
+      "count" : "158"
+    }, {
+      "value" : "Education",
+      "count" : "13"
+    }, {
+      "value" : "United States",
+      "count" : "233"
+    }, {
+      "value" : "Changement Organisationnel",
+      "count" : "137"
+    }, {
+      "value" : "Art Study And Teaching",
+      "count" : "248"
+    }, {
+      "value" : "Creative Ability In Technology",
+      "count" : "170"
+    }, {
+      "value" : "Creative Ability In Science",
+      "count" : "204"
+    }, {
+      "value" : "Technological Innovations",
+      "count" : "226"
+    }, {
+      "value" : "Applied Linguistics",
+      "count" : "6"
+    }, {
+      "value" : "Leadership",
+      "count" : "158"
+    }, {
+      "value" : "77 32 Intelligence Creativity",
+      "count" : "135"
+    }, {
+      "value" : "Problem Solving",
+      "count" : "216"
+    }, {
+      "value" : "Creativity",
+      "count" : "3197"
+    }, {
+      "value" : "Creative Ability",
+      "count" : "2680"
+    }, {
+      "value" : "Language",
+      "count" : "13"
+    }, {
+      "value" : "Creativity in Literature",
+      "count" : "17"
+    }, {
+      "value" : "Semantics",
+      "count" : "10"
+    }, {
+      "value" : "Creativity in Advertising",
+      "count" : "15"
+    }, {
+      "value" : "Creativity (linguistics)",
+      "count" : "183"
+    }, {
+      "value" : "Words, New",
+      "count" : "10"
+    } ]
+  }, {
+    "name" : "jtitle",
+    "values" : [ {
+      "value" : "Aktualʹnye Problemy Filologii I Pedagogičeskoj Lingvistiki",
+      "count" : "8"
+    }, {
+      "value" : "Nz Marketing Magazine",
+      "count" : "6"
+    }, {
+      "value" : "Ea Journal",
+      "count" : "2"
+    }, {
+      "value" : "Admedia",
+      "count" : "2"
+    }, {
+      "value" : "Duke Law Journal",
+      "count" : "2"
+    }, {
+      "value" : "Russian Journal of Linguistics",
+      "count" : "3"
+    }, {
+      "value" : "Nauc̆nyj Dialog",
+      "count" : "3"
+    }, {
+      "value" : "Slovo.Ru : Baltiĭskiĭ Akt͡s︡ent",
+      "count" : "3"
+    }, {
+      "value" : "Vestnik Volgogradskogo Gosudarstvennogo Universiteta. Serii͡a︡ 2, I͡a︡zykoznanie.",
+      "count" : "3"
+    }, {
+      "value" : "Linguistics Vanguard : Multimodal Online Journal",
+      "count" : "3"
+    } ]
+  }, {
+    "name" : "attribute",
+    "values" : [ {
+      "value" : "online_first",
+      "count" : "2"
+    }, {
+      "value" : "review_article",
+      "count" : "4"
+    }, {
+      "value" : "primary_source",
+      "count" : "4"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "dut",
+      "count" : "16"
+    }, {
+      "value" : "tur",
+      "count" : "2"
+    }, {
+      "value" : "vie",
+      "count" : "7"
+    }, {
+      "value" : "deu",
+      "count" : "4"
+    }, {
+      "value" : "fin",
+      "count" : "4"
+    }, {
+      "value" : "ind",
+      "count" : "15"
+    }, {
+      "value" : "jpn",
+      "count" : "123"
+    }, {
+      "value" : "por",
+      "count" : "21"
+    }, {
+      "value" : "pol",
+      "count" : "17"
+    }, {
+      "value" : "ara",
+      "count" : "51"
+    }, {
+      "value" : "dan",
+      "count" : "5"
+    }, {
+      "value" : "hin",
+      "count" : "5"
+    }, {
+      "value" : "kor",
+      "count" : "39"
+    }, {
+      "value" : "mal",
+      "count" : "2"
+    }, {
+      "value" : "spa",
+      "count" : "217"
+    }, {
+      "value" : "lat",
+      "count" : "5"
+    }, {
+      "value" : "hun",
+      "count" : "4"
+    }, {
+      "value" : "zxx",
+      "count" : "2"
+    }, {
+      "value" : "heb",
+      "count" : "13"
+    }, {
+      "value" : "eng",
+      "count" : "6106"
+    }, {
+      "value" : "und",
+      "count" : "5"
+    }, {
+      "value" : "slv",
+      "count" : "6"
+    }, {
+      "value" : "slo",
+      "count" : "2"
+    }, {
+      "value" : "geo",
+      "count" : "6"
+    }, {
+      "value" : "ger",
+      "count" : "339"
+    }, {
+      "value" : "fre",
+      "count" : "230"
+    }, {
+      "value" : "swe",
+      "count" : "11"
+    }, {
+      "value" : "bul",
+      "count" : "2"
+    }, {
+      "value" : "rus",
+      "count" : "106"
+    }, {
+      "value" : "rum",
+      "count" : "7"
+    }, {
+      "value" : "arm",
+      "count" : "3"
+    }, {
+      "value" : "nor",
+      "count" : "2"
+    }, {
+      "value" : "cze",
+      "count" : "3"
+    }, {
+      "value" : "chi",
+      "count" : "52"
+    }, {
+      "value" : "ita",
+      "count" : "31"
+    } ]
+  } ],
+  "facetsCacheKey" : -325920284
+}

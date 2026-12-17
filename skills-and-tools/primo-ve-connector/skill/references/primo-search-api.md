@@ -14,6 +14,8 @@ dormant in this phase and documented separately in
 
 `GET https://api-na.hosted.exlibrisgroup.com/primo/v1/search` (JSON output).
 Documentation: Ex Libris Developer Network, Primo Search API.
+Current parameter contract:
+https://developers.exlibrisgroup.com/primo/apis/docs/primoSearch/R0VUIC9wcmltby92MS9zZWFyY2g=
 
 ## Activation and Authentication
 
@@ -61,6 +63,43 @@ GET https://api-na.hosted.exlibrisgroup.com/primo/v1/search?
 - Use `offset=0`, `limit=20`, `sort=rank` as a reproducible initial page.
   The ISBN report uses `limit=50` to capture all records for one ISBN in a
   single page.
+- The documented recommended maximum `limit` is 50. Larger single pages (for
+  example, `limit=203` in the 2026-12-17 creativity run) have been accepted,
+  but treat pages above 50 as unvetted and log the deviation.
+- `pcAvailability` semantics per the documented contract: `true` displays all
+  records even without full text; `false` displays full-text records only.
+  The documented Primo VE default is `false`. Always send it explicitly so
+  tab comparisons are reproducible.
+  Verified 2026-12-17: `false` returned a smaller total than `true` on the
+  creativity subject query, matching the documented full-text-only semantics.
+- `skipDelivery` is a Primo VE parameter the docs default to `true`, yet
+  observed responses include delivery data without sending it. If a response
+  ever lacks the `delivery` block the classification needs, retry with
+  `skipDelivery=false` and record the result.
+- `fromDate=<YYYYMMDDHHMMSS>` filters to records updated in the library
+  database since that timestamp; it is a catalog-update date, not a
+  publication date, and is the right tool for incremental refresh pulls.
+  Verified live 2026-12-17: `fromDate=20261201000000` returned 4,704 of 11,961
+  baseline records.
+- `conVoc` (controlled-vocabulary synonym expansion) defaults to `true` and
+  made no difference on the 2026-12-17 subject probe. Leave the default unless
+  a report needs exact-term behavior, and compare totals if it is changed.
+- Hosted-gateway note from the documented contract: Primo sees the gateway's
+  IP address, not the caller's, so IP-based Restricted Search Group behavior
+  may differ from the UI. Flag any local-result set that looks narrower than
+  the UI for the same query.
+
+**Sort syntax (documented contract, verified live 2026-12-17):** the Search
+API accepts `rank`, `title`, `author`, `date`, `date_d` (Date-newest), and
+`date_a` (Date-oldest). `date_d` is the correct "most recently published"
+sort; unlike catalog-alternative names such as `creationdate` or `st_date`,
+it visibly changes result order. Use `date_d` for newest-first reports, and
+verify the first page's `display.creationdate` values against the intended
+ordering before filtering or selecting records.
+Verified 2026-12-17: `author` and `title` sort distinctly; bare `date` was
+accepted but returned ordering identical to `rank`, so date ordering must use
+`date_d`/`date_a`, never bare `date`.
+
 The holdings pilot uses `sort=title` because page order should be stable when a
 run resumes. Both `rank` and `title` were accepted in a live probe on
 2026-12-17; do not assume any sort is immutable if results are added or updated
@@ -76,8 +115,9 @@ Multiple field clauses are separated by semicolons. Useful components:
 
 | Component | Values | Example |
 |---|---|---|
-| Field | `any`, `title`, `creator`, `sub`, `isbn` | `isbn,contains,9780135188743` |
-| Local holdings | `holding_call_number` | `holding_call_number,begins_with,PT1021` |
+| Field (documented) | `any`, `title`, `creator`, `sub`, `usertag` | `title,contains,home` |
+| Field (UCSD-verified extension) | `isbn` | `isbn,contains,9780135188743` |
+| Local holdings (UCSD-verified extension) | `holding_call_number` | `holding_call_number,begins_with,PT1021` |
 | Precision | `exact`, `begins_with`, `contains` | `title,exact,"AI ethics"` |
 | Boolean operator within a value | `AND`, `OR`, `NOT`; group with parentheses | `any,contains,("AI ethics" OR "machine learning")` |
 | Field-clause operator | `AND`, `OR`, `NOT`; defaults to `AND` | `title,contains,pop music,AND;sub,contains,korean` |
@@ -99,7 +139,13 @@ before becoming a registered report.
 ## Filter Translation
 
 `qInclude` and `qExclude` use `<facet_category>,exact,<facet_name>`, joined by
-the literal separator `|,|`:
+the literal separator `|,|`. Documented facet categories: `facet_rtype`
+(resource type), `facet_topic` (subject), `facet_creator` (author),
+`facet_tlevel` (availability), `facet_domain` (collection), `facet_library`
+(library name), `facet_lang` (language), `facet_lcc` (LCC classification),
+and, for inclusion only, `facet_searchcreationdate` (creation date).
+All categories with values present in a result set were verified live
+2026-12-17 (`facet_lcc` was not present in the probe set and remains untested).
 
 | Goal | Filter |
 |---|---|
@@ -112,6 +158,27 @@ the literal separator `|,|`:
 returns zero results. Use the bracket form. Any filter that cannot be
 translated confidently must be applied during screening and logged.
 
+**`multiFacets` (documented contract, verified live 2026-12-17):** for OR
+logic between facet values and AND logic between facet categories, send
+`multiFacets=<facet_category>,<include|exclude>,<facet_name>`, also joined by
+`|,|`. A live probe showed `multiFacets=facet_rtype,include,books` matching
+the equivalent `qInclude` filtered total, while the legacy spellings
+`mfacets` and `facet=` were accepted but ignored (totals identical to the
+unfiltered baseline). This resolves the 2026-12-11 open loop that concluded
+API-side facet filtering was impossible: the parameter name was wrong.
+Verified OR logic 2026-12-17: books OR journals returned exactly the sum of the
+single-value includes. Two caveats from the same run: excluding books produced
+14 more records than the simple baseline-minus-books complement in both
+`qExclude` and `multiFacets exclude`, so verify totals empirically rather than
+deriving them; and an unknown facet category is silently ignored (near-baseline
+total, not zero or an error), so always compare filtered totals against a
+baseline probe.
+
+**Date-facet misuse warning (verified 2026-12-17):** the creation-date facet is
+include-only via `qInclude`. Sending it through `qExclude` or `multiFacets`
+does not error or get ignored; it returns unintended result sets (103 and 1,918
+respectively in the probe). Never filter dates through those two parameters.
+
 ## Pagination
 
 1. Begin with `offset=0`.
@@ -120,6 +187,13 @@ translated confidently must be applied during screening and logged.
    (`offset + limit`) are rejected with HTTP 401 "Restricted offset for guest
    users" even with a valid institutional key. The earlier claim that keyed
    requests can reach 2000 was wrong for this key tier.
+   The documented contract was updated in September 2026 to allow
+   `offset + limit` up to 2,000 for non-guest searches. A 2026-12-17 retest on
+   this key still returned HTTP 401 at `offset=500&limit=1`, so the 500-result
+   tier remains in force for the connector regardless of the documented
+   general limit. Recheck after any key change.
+   The boundary itself was confirmed the same day: HTTP 200 at
+   `offset=499&limit=1` (exactly 500 total results).
 4. For large result sets, chunk the query - by year range or facet - so each
    request stays within 500, and log each chunk separately. Seven year-pair
    chunks retrieving 2,010 records verified full recall in round 1 testing.
@@ -173,10 +247,11 @@ must be left blank rather than guessed.
 |---|---|---|
 | HTTP 401 | Missing or rejected key | Follow the Key Activation coaching; confirm with ILS Manager |
 | HTTP 401 "Restricted offset for guest users" on a keyed request | Pagination past 500 results | Chunk the query; see Pagination |
-| HTTP 400, empty body | Malformed `q` | Check field/precision prefix, phrase quotes, OR groups, no semicolons in values |
 | HTTP 404 | Wrong resource path | Use exactly `/primo/v1/search` |
-| HTTP 500 | Mismatched `tab`/`scope` pairing, or transient server error | Fix the pairing; retry once after a short delay |
+| Unexpected zero results | Missing field/precision/value, unknown `q` field, or a semicolon inside a clause value | These all returned HTTP 200 with 0 results on 2026-12-17; no HTTP 400 was reproduced. Rebuild `q` and re-probe against a known-good baseline |
+| HTTP 500 | Invalid scope name (for example `scope=ArticleBooksEtc`, missing the S), or transient server error | Fix the scope name; retry once after a short delay. A valid scope name paired with the other tab was accepted (HTTP 200) on 2026-12-17, so the failure is the scope name itself |
 | Zero results with a date filter | UI deep-link date form | Use `facet_searchcreationdate,exact,[YYYY TO YYYY]` |
+| Facet filter accepted but ignored | Legacy `mfacets` or `facet=` spelling | Use `qInclude`/`qExclude`, or `multiFacets` for OR logic |
 | Zero results on an expected-held ISBN | Wrong tab/scope, or ISBN variant mismatch | Retry in the Everything tab; check the record's own identifier list |
 
 ## Logging
@@ -188,6 +263,14 @@ automatically when `--log` is supplied.
 
 ## Source Notes
 
-- Ex Libris Primo Search API parameter contract (Ex Libris Developer Network).
+- Ex Libris Primo Search API parameter contract (Clarivate Developer
+  Network), accessed 2026-12-17:
+  https://developers.exlibrisgroup.com/primo/apis/docs/primoSearch/R0VUIC9wcmltby92MS9zZWFyY2g=
 - Live verification against UCSD's instance, 2026-12-16 (spike recorded in the
   project PRD).
+- Live retests against UCSD's instance, 2026-12-17: `date_d`/`date_a` sorts,
+  `multiFacets` versus `qInclude` versus legacy `mfacets`, pagination past
+  500, and `pcAvailability` best-location behavior on both tabs.
+- Full syntax verification suite, 2026-12-17: repository
+  `testing/2026-12-17-api-syntax-verification.md` with the probe matrix and
+  query log under `testing/artifacts/2026-12-17-api-syntax-verification/`.
