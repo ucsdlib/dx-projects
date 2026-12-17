@@ -93,6 +93,21 @@ between facets. Useful categories include:
 | Peer-reviewed articles | `facet_rtype,exact,articles\|,\|facet_tlevel,exact,peer_reviewed` |
 | Publication years YYYY–YYYY | `facet_searchcreationdate,exact,[YYYY TO YYYY]` |
 
+**Verified 2026-12-17:** every documented facet category with values present in
+a result set worked (`facet_topic`, `facet_creator`, `facet_domain`,
+`facet_library`, `facet_lang`; `facet_lcc` was not present in the probe set).
+Three caveats from the same run:
+
+- The creation-date facet is include-only via `qInclude`. Sending it through
+  `qExclude` or `multiFacets` does not error or get ignored; it returns
+  unintended result sets (103 and 1,918 respectively). Never filter dates
+  through those two parameters.
+- Excluding a facet is not an exact complement: `qExclude` and
+  `multiFacets exclude` both left 14 more records than baseline-minus-included.
+  Verify totals empirically rather than deriving them.
+- An unknown facet category is silently ignored (near-baseline total, not zero
+  or an error). Always compare filtered totals against a baseline probe.
+
 **Critical warning:** do not use the UI deep-link date form
 `searchcreationdate,include,2022|,|2026,lk` through the API. Use the bracket form
 above. If a UI filter cannot be translated confidently, apply it during screening
@@ -102,13 +117,13 @@ and record that decision in the search log.
 
 | Parameter | Type / default | Behavior |
 |---|---|---|
-| `offset` | integer, `0` | Starting result offset. The maximum value of `offset + limit` is 2000. |
+| `offset` | integer, `0` | Starting result offset. The documented ceiling is 2,000, but the verified ceiling for this skill's key is 500 total results; see Pagination. |
 | `limit` | integer, `10` | Results per response. Recommended maximum is 50. |
-| `sort` | string, `rank` | `rank`, `title`, `author`, `date`, `date_d` (newest), or `date_a` (oldest). |
-| `pcAvailability` | boolean | `true` displays records without full text; `false` limits the response to full-text records. Primo VE commonly uses `false`. |
+| `sort` | string, `rank` | `rank`, `title`, `author`, `date`, `date_d` (newest), or `date_a` (oldest). Verified 2026-12-17: `date_d` and `date_a` visibly change ordering; bare `date` was accepted but returned ordering identical to `rank`, so use `date_d`/`date_a` for date ordering. |
+| `pcAvailability` | boolean | `true` displays records without full text; `false` limits the response to full-text records. Primo VE commonly uses `false`. Verified 2026-12-17: `false` returned a smaller total than `true` on the same query. |
 | `lang` | string, `eng` | Language. Use the format appropriate to the Primo version. |
-| `fromDate` | string | Database-update cutoff in `YYYYMMDDHHMMSS` format. |
-| `multiFacets` | string | Include/exclude facets with OR logic between values and AND logic between categories. |
+| `fromDate` | string | Database-update cutoff in `YYYYMMDDHHMMSS` format. Verified 2026-12-17: `fromDate=20261201000000` returned 4,704 of 11,961 baseline records. |
+| `multiFacets` | string | Include/exclude facets with OR logic between values and AND logic between categories. Verified 2026-12-17: `multiFacets=facet_rtype,include,books` matched the equivalent `qInclude` total, and books-OR-journals exactly equaled the sum of the single-value includes. The legacy spellings `mfacets` and `facet=` are accepted but ignored. |
 | `newspapersSearch` | boolean | Enables newspaper search; pair with `pcAvailability=true`. |
 | `newspapersActive` | boolean, `true` | Indicates whether newspaper search is active. |
 | `skipDelivery` | boolean, `true` | Primo VE option to omit delivery data and improve speed. |
@@ -117,6 +132,12 @@ and record that decision in the search log.
 | `personalization` | string | Up to five semicolon-delimited Primo Central disciplines; boosts records in those disciplines. |
 | `journals`, `databases`, `getMore` | string | Narrower or legacy options; use only when the script has a separate requirement for them. |
 
+Verified parameter notes (2026-12-17): `skipDelivery` responses included
+delivery data with the parameter unset and with `skipDelivery=false`
+(identical totals either way; if delivery data is ever missing, retry with
+`skipDelivery=false`), and `conVoc` true/false returned identical totals on a
+subject probe, so leave its default unless exact-term behavior is required.
+
 ## Pagination
 
 1. Begin with `offset=0` and `limit=20`.
@@ -124,25 +145,35 @@ and record that decision in the search log.
    results.
 3. Continue only while returned results remain materially relevant to the search
    strategy.
-4. Stop when `offset + limit >= min(2000, info.total)` or relevance drops.
+4. Stop when `offset + limit >= min(500, info.total)` or relevance drops.
 5. Log pages examined and the stop reason.
 
-Guest requests are reported to be limited to 500 results. Authenticated requests
-can retrieve up to 2000 through the `offset + limit` ceiling.
+**Verified 500-result tier (2026-12-17, this skill's own `PRIMO_KEY`):** the
+documented contract was updated in September 2026 to allow `offset + limit` up
+to 2,000 for non-guest searches, but this key still returns HTTP 401
+("Restricted offset for guest users") at `offset=500&limit=1` while
+`offset=499&limit=1` (exactly 500 total results) succeeds. Treat 500 as the
+hard ceiling and chunk larger searches by facet or year range; recheck only
+after a key change.
 
 ## Troubleshooting
 
 - **HTTP 401:** verify that `.env` exists and contains a non-empty, valid
   `PRIMO_KEY`.
-- **HTTP 400 with an empty body:** check that `q` has a field and precision
-  prefix, phrase quotes are preserved, OR groups are literal, and no clause value
-  contains a semicolon.
+- **HTTP 401 "Restricted offset for guest users":** pagination past 500 total
+  results on this key tier. Chunk the query; see Pagination.
+- **Unexpected zero results (no HTTP 400):** malformed `q` shapes — missing
+  value, unknown field, or a semicolon inside a clause value — all returned
+  HTTP 200 with 0 results on 2026-12-17. No HTTP 400 was reproduced. Rebuild
+  `q` and re-probe against a known-good baseline.
 - **HTTP 404:** verify the exact `/primo/v1/search` resource path and base URL.
 - **Zero results with a date filter:** use
   `facet_searchcreationdate,exact,[YYYY TO YYYY]`, not the UI deep-link date form.
 - **30+ second query:** keep the 120-second timeout rather than simplifying the
   query prematurely.
-- **HTTP 500:** retry once after a short delay; otherwise fail loudly while
+- **HTTP 500:** most likely an invalid scope name (verified 2026-12-17: a
+  misspelled scope returned 500 while a valid scope paired with the other tab
+  returned 200). Fix the scope name and retry once; otherwise fail loudly while
   preserving the query and response context.
 
 Every request should log the endpoint, complete query parameters, status,
@@ -153,3 +184,8 @@ translation.
 
 Ex Libris Primo Search parameter contract:
 `https://developers.exlibrisgroup.com/primo/apis/docs/primoSearch/R0VUIC9wcmltby92MS9zZWFyY2g=/`
+
+Live verification against UCSD's instance, 2026-12-16 and 2026-12-17: sort
+behavior, facet include/exclude/multiFacets semantics, pagination tier and
+boundary, `pcAvailability`, `fromDate`, `skipDelivery`, and error-code behavior.
+Full probe matrix in `skills-and-tools/primo-ve-connector/testing/2026-12-17-api-syntax-verification.md`.

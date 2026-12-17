@@ -133,6 +133,15 @@ Verified filter parameters (append in any order after `&vid=...`):
 Decision rule: include filters when explicitly requested (peer-reviewed, date range, material
 type), or when precision clearly benefits. Omit for exploratory searches and when uncertain.
 
+**Cross-surface warning (verified 2026-12-16/17):** these filter formats are UI
+deep-link forms, not API syntax. The keyed Primo Search API uses different
+parameters (`qInclude`/`qExclude` with `facet_*` categories, `multiFacets` for
+OR logic) and a different date form (`facet_searchcreationdate,exact,[YYYY TO YYYY]`).
+The UI date form above silently fails through the API, and UI `mfacet=` has no
+API equivalent — the API's `multiFacets` is a different parameter with different
+syntax. Never paste a generated UI URL's filter parameters into an API request
+or vice versa.
+
 ## Pitfall: chained query parameters
 
 Primo's own UI can rewrite a typed query into multiple `query` parameters:
