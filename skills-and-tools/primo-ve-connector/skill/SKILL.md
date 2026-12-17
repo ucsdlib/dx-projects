@@ -131,7 +131,10 @@ registered report. The connector does not stop at "unsupported"; it explores:
 6. **Deliver with provenance.** Output file, status summary, and method notes:
    queries used, scope/count probe result, chunks and coverage,
    screening criteria if any, what is not vetted, and the separation between
-   catalog-sourced and model-assessed fields.
+   catalog-sourced and model-assessed fields. Follow progressive disclosure:
+   report known gaps as labeled limitations with an explicit offer of a deeper
+   investigation pass, rather than running one unprompted (see
+   [references/exploratory-mode.md](references/exploratory-mode.md)).
 7. **Offer next steps.** Refine the output; make it a recurring workflow;
    generate a report request package (Mode C); capture the unmet need for the
    registry.
