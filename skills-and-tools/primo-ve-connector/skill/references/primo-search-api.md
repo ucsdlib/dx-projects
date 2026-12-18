@@ -91,6 +91,20 @@ GET https://api-na.hosted.exlibrisgroup.com/primo/v1/search?
   may differ from the UI. Flag any local-result set that looks narrower than
   the UI for the same query.
 
+**Documented but out-of-scope parameters (contract cross-reference
+2026-12-18):** these exist in the OpenAPI contract but have no connector use
+case yet. Do not send them unless a report explicitly needs them, and mark any
+use as unvetted.
+
+| Parameter | Platform scope | Notes |
+|---|---|---|
+| `journals` | Alma customers | Journal-only search: `journals=any,{text or ISSN}` or `journals=letter,{initial}` |
+| `databases` | Alma customers | Database-only search, same shape as `journals`; `letter` is classic Primo only |
+| `newspapersSearch` | Newspapers | `true` requires pairing with `pcAvailability=true` |
+| `newspapersActive` | Newspapers | Default `true`; indicates newspapers search is active |
+| `personalization` | Primo Central only | Up to five semicolon-delimited disciplines boost matching PC records |
+| `getMore` | Metalib only | Legacy; `0` or `1` to expand result count |
+
 **Sort syntax (documented contract, verified live 2026-12-17):** the Search
 API accepts `rank`, `title`, `author`, `date`, `date_d` (Date-newest), and
 `date_a` (Date-oldest). `date_d` is the correct "most recently published"
@@ -181,6 +195,16 @@ include-only via `qInclude`. Sending it through `qExclude` or `multiFacets`
 does not error or get ignored; it returns unintended result sets (103 and 1,918
 respectively in the probe). Never filter dates through those two parameters.
 
+**Cited/citing retrieval (documented contract, not yet live-verified):** the
+contract allows `qInclude=[facet_citing or facet_citedby],exact,cdi_[citation
+key]` to retrieve the cited or citing references for a community-zone record.
+The citation key is a `FETCH-...` value taken from `citedby`, `cites`, or
+`citing` fields in a prior search response. None of the 2026-12-17 study
+batches contained those fields, so this remains contract-only until a live
+probe confirms the field names and key format. Attempt it only for explicit
+citation-chain requests, and report it as unverified if the first probe finds
+no citation keys.
+
 ## Pagination
 
 1. Begin with `offset=0`.
@@ -199,6 +223,30 @@ respectively in the probe). Never filter dates through those two parameters.
 4. For large result sets, chunk the query - by year range or facet - so each
    request stays within 500, and log each chunk separately. Seven year-pair
    chunks retrieving 2,010 records verified full recall in round 1 testing.
+
+## Response Envelope (verified 2026-12-17)
+
+Every response carries these top-level keys beyond `docs`. Verified against
+the availability-field-study batches; raw responses in
+`testing/artifacts/2026-12-17-availability-field-study/`.
+
+| Key | Contents | Use |
+|---|---|---|
+| `info` | `totalResultsLocal`, `totalResultsPC`, `total`, `first`, `last` | Paging and scope arithmetic. `totalResultsPC` is `-1` when there are no Primo Central results (observed on catalog-tab queries); otherwise `total` equals Local + PC. |
+| `facets` | Aggregated facet array, each entry `{name, values[]}` with `values[].value` and `values[].count` | Harvest candidate facet values here before translating them into `qInclude`/`multiFacets`. Distinct from per-doc `pnx.facets`. |
+| `highlights` | Matched-term snippets keyed `termsUnion`, `subject`, `toc`, `description`, `title`, `addtitle`, `lds61` | Shows which field each search term matched; useful for relevance debugging. |
+| `timelog` | Named timing stages with millisecond strings (`PC_SEARCH_CALL_TIME`, `PRIMA_LOCAL_SEARCH_TOTAL`, etc.) | Diagnostics only; do not interpret for reports. |
+| `facetsCacheKey` | Integer (observed `1299617233`) | Observed but semantics unmapped; do not rely on it. |
+
+Facet-vocabulary caveats from the Everything-tab study batch: the response
+`facets` array uses short names (`tlevel`, `rtype`, `creationdate`, `topic`,
+`lang`), while `qInclude` expects the `facet_`-prefixed contract names
+(`facet_tlevel`, `facet_searchcreationdate`, etc.) - and for `institution`
+and `library`, response values are internal numeric or compound codes (for
+example `3126`, `6535-124157410006535`), not readable names. Harvest values
+from the array, but verify each harvested value actually filters as intended
+against a baseline probe before using it in a report. Never assume a response
+facet name maps one-to-one to a `qInclude` category.
 
 ## Verified Zone and Holdings Findings (2026-12-16)
 
@@ -376,6 +424,7 @@ must be left blank rather than guessed.
 | HTTP 401 "Restricted offset for guest users" on a keyed request | Pagination past 500 results | Chunk the query; see Pagination |
 | HTTP 404 | Wrong resource path | Use exactly `/primo/v1/search` |
 | Unexpected zero results | Missing field/precision/value, unknown `q` field, or a semicolon inside a clause value | These all returned HTTP 200 with 0 results on 2026-12-17; no HTTP 400 was reproduced. Rebuild `q` and re-probe against a known-good baseline |
+| HTTP 400 | Documented for malformed requests in the OpenAPI contract | Not reproduced by 2026-12-17 probes (malformed `q` returned 200 with 0 results), but treat a 400 as a request-syntax signal and rebuild `q` |
 | HTTP 500 | Invalid scope name (for example `scope=ArticleBooksEtc`, missing the S), or transient server error | Fix the scope name; retry once after a short delay. A valid scope name paired with the other tab was accepted (HTTP 200) on 2026-12-17, so the failure is the scope name itself |
 | Zero results with a date filter | UI deep-link date form | Use `facet_searchcreationdate,exact,[YYYY TO YYYY]` |
 | Facet filter accepted but ignored | Legacy `mfacets` or `facet=` spelling | Use `qInclude`/`qExclude`, or `multiFacets` for OR logic |
@@ -387,6 +436,8 @@ Every request must log: timestamp, endpoint, complete query parameters (key
 redacted), HTTP status, `info.total`, returned doc count, and any retry or
 manual-filter translation. The ISBN report script writes this log
 automatically when `--log` is supplied.
+Log the `X-Exl-Api-Remaining` response header (governance threshold remaining
+calls) on every request when present; it is the documented rate-limit signal.
 
 ## Source Notes
 
@@ -404,3 +455,7 @@ automatically when `--log` is supplied.
 - Availability field study, 2026-12-17: 190 records across held/subject/sorted
   batches; raw responses in `testing/artifacts/2026-12-17-availability-field-study/`.
   Source of the Availability Field Dictionary and Institution Code Table.
+- Search Output page (JSON/XML envelope samples) and Search API OpenAPI
+  console parameter list (Clarivate Developer Network), accessed 2026-12-18:
+  https://developers.exlibrisgroup.com/primo/apis/search-output/
+  and https://developers.exlibrisgroup.com/console/?url=/wp-content/uploads/primo/openapi/primoSearch.json
