@@ -1,0 +1,13 @@
+HTTP/1.1 200 
+X-Request-ID: LnCODia4Q8
+p3p: CP="IDC DSP COR ADM DEVi TAIi PSA PSD IVAi IVDi CONi HIS OUR IND CNT"
+vary: accept-encoding
+X-Exl-Api-Remaining: 3993063
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET,POST,DELETE,PUT,OPTIONS
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+Content-Type: application/json;charset=UTF-8
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 16:56:45 GMT
+Server: Layer7-API-Gateway
+

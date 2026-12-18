@@ -1,0 +1,3073 @@
+{
+  "info" : {
+    "totalResultsLocal" : 29298,
+    "totalResultsPC" : 1593236,
+    "total" : 1635154,
+    "first" : 1,
+    "last" : 10
+  },
+  "highlights" : {
+    "snippet" : [ "Oceanography", "oceanography", "OCEANOGRAPHY" ],
+    "title" : [ "Oceanography", "oceanography" ],
+    "termsUnion" : [ "Oceanography", "oceanography", "OCEANOGRAPHY" ],
+    "creator" : [ "Oceanography" ],
+    "contributor" : [ "Oceanography" ],
+    "subject" : [ "Oceanography" ],
+    "toc" : [ "Oceanography" ],
+    "addtitle" : [ "oceanography" ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991010226029706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Oceanography  / William Corso, Paul S. Joyce." ],
+        "identifier" : [ "$$CLC$$V   94016317 ;$$CISBN$$V0874346088;$$CISBN$$V9780874346084;$$COCLC$$V(OCoLC)30360268;$$COCLC$$V(OCoLC)ocm30360268 " ],
+        "creationdate" : [ "©1995" ],
+        "lds09" : [ "Includes bibliographical references (page 178) and index." ],
+        "lds01" : [ ".b33945019" ],
+        "creator" : [ "Corso, William.$$QCorso, William." ],
+        "publisher" : [ "Springhouse, Pa. : Springhouse Corp." ],
+        "mms" : [ "991010226029706535" ],
+        "contributor" : [ "Joyce, Paul S.$$QJoyce, Paul S." ],
+        "series" : [ "Applied science review$$QApplied science review", "Applied science review.$$QApplied science review." ],
+        "contents" : [ "1. Overview of the Science of Oceanography -- 2. Geologic Structure of the Oceans -- 3. Plate Tectonics -- 4. Marine Sediments -- 5. Global Processes -- 6. Waves -- 7. Tides -- 8. Wind-Driven Circulation -- 9. Thrmohaline Circulation -- 10. Seawater Chemistry -- 11. Biogeochemistry -- 12. Primary production -- 13. The Plankton -- 14. The Nekton -- 15. The Benthos -- 16. Mesopelagic and Bathypelagic Life -- 17. Pelagic Biogeography." ],
+        "relation" : [ "$$Cform$$VOnline version: Corso, William. Oceanography. Springhouse, Pa. : Springhouse Corp., ©1995$$QOceanography." ],
+        "place" : [ "Springhouse, Pa. :" ],
+        "version" : [ "1" ],
+        "lds04" : [ "SIO Collection", "HathiTrust Shared Print." ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration", "map" ],
+        "lds39" : [ "viii, 182 pages : illustrations, map ; 23 cm." ],
+        "subject" : [ "Oceanography", "oceanography.", "Oceanography.", "Océanographie." ],
+        "mesh" : [ "Oceanography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991010226029706535" ],
+        "recordid" : [ "alma991010226029706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b33945019-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "12.925997" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n94035081" ],
+        "originatingSystemIDContributor" : [ "n94035085" ],
+        "aulast" : [ "Corso" ],
+        "aufirst" : [ "William." ],
+        "auinit" : [ "W" ],
+        "au" : [ "Corso, William." ],
+        "addau" : [ "Joyce, Paul S." ],
+        "creatorfull" : [ "$$NCorso, William.$$LCorso$$FWilliam.$$Rauthor" ],
+        "contributorfull" : [ "$$NJoyce, Paul S.$$LJoyce$$FPaul S.$$Rcontributor" ],
+        "date" : [ "1995", "©1995" ],
+        "isbn" : [ "0874346088", "9780874346084" ],
+        "notes" : [ "Includes bibliographical references (page 178) and index." ],
+        "cop" : [ "Springhouse, Pa" ],
+        "pub" : [ "Springhouse Corp." ],
+        "oclcid" : [ "(ocolc)30360268" ],
+        "lccn" : [ "94016317" ],
+        "seriestitle" : [ "Applied science review" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Oceanography" ]
+      },
+      "sort" : {
+        "title" : [ "Oceanography /" ],
+        "author" : [ "Corso, William." ],
+        "creationdate" : [ "1995" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9080209308789758795" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "GC11.2 .C67 1995",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991010226029706535",
+        "holdId" : "22131875310006535",
+        "holKey" : "HoldingResultKey [mid=22131875310006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=GC11.2 .C67 1995]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "GC11.2 .C67 1995",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991010226029706535",
+        "holdId" : "22131875310006535",
+        "holKey" : "HoldingResultKey [mid=22131875310006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=GC11.2 .C67 1995]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991010226029706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780874346084,OCLC:,LCCN:94016317&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "GC11.2 .C67 1995",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "gc!11.2ǂ c67 1995",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991014980169706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Oceanography  / M. Grant Gross." ],
+        "identifier" : [ "$$CLC$$V   84062176 ;$$CISBN$$V0675204151;$$CISBN$$V9780675204156;$$COCLC$$V(OCoLC)11695015;$$COCLC$$V(OCoLC)ocm11695015 " ],
+        "creationdate" : [ "©1985" ],
+        "lds09" : [ "Includes bibliographical references and index." ],
+        "lds01" : [ ".b19272340" ],
+        "creator" : [ "Gross, M. Grant (Meredith Grant), 1933-2017$$QGross, M. Grant" ],
+        "publisher" : [ "Columbus : C.E. Merrill" ],
+        "mms" : [ "991014980169706535" ],
+        "edition" : [ "5th ed." ],
+        "series" : [ "Merrill earth science series$$QMerrill earth science series", "Merrill earth science series.$$QMerrill earth science series." ],
+        "relation" : [ "$$Cform$$VOnline version: Gross, M. Grant (Meredith Grant), 1933- Oceanography. 5th ed. Columbus : C.E. Merrill, ©1985$$QOceanography." ],
+        "place" : [ "Columbus :" ],
+        "version" : [ "1" ],
+        "lds04" : [ "SIO Collection", "HathiTrust Shared Print." ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "vii, 168 pages : illustrations ; 26 cm." ],
+        "subject" : [ "Oceanography", "oceanográfia", "oceanography.", "Oceanography.", "OCEANOGRAPHY." ],
+        "mesh" : [ "Oceanography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991014980169706535" ],
+        "recordid" : [ "alma991014980169706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b19272340-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "10.340649" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n50032960" ],
+        "aulast" : [ "Gross" ],
+        "aufirst" : [ "M. Grant" ],
+        "auinit" : [ "M" ],
+        "au" : [ "Gross, M. Grant" ],
+        "creatorfull" : [ "$$NGross, M. Grant$$LGross$$FM. Grant$$Rauthor" ],
+        "date" : [ "1985", "©1985" ],
+        "isbn" : [ "0675204151", "9780675204156" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "cop" : [ "Columbus" ],
+        "pub" : [ "C.E. Merrill" ],
+        "oclcid" : [ "(ocolc)11695015" ],
+        "lccn" : [ "84062176" ],
+        "edition" : [ "5th ed." ],
+        "seriestitle" : [ "Merrill earth science series" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Oceanography" ]
+      },
+      "sort" : {
+        "title" : [ "Oceanography /" ],
+        "author" : [ "Gross, M. Grant (Meredith Grant), 1933-2017" ],
+        "creationdate" : [ "1985" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9021901514002532526" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "GC11.2 .G76 1985",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991014980169706535",
+        "holdId" : "22173870800006535",
+        "holKey" : "HoldingResultKey [mid=22173870800006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=GC11.2 .G76 1985]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "GC11.2 .G76 1985",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991014980169706535",
+        "holdId" : "22173870800006535",
+        "holKey" : "HoldingResultKey [mid=22173870800006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=GC11.2 .G76 1985]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912415054706531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991014980169706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780675204156,OCLC:,LCCN:84062176&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "GC11.2 .G76 1985",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "gc!11.2ǂ g76 1985",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991009459849706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Oceanography  / Charles L. Drake [and others]." ],
+        "identifier" : [ "$$CLC$$V   77013571 ;$$CISBN$$V0030856442;$$CISBN$$V9780030856440;$$COCLC$$V(OCoLC)03311174;$$COCLC$$V(OCoLC)ocm03311174 " ],
+        "creationdate" : [ "©1978" ],
+        "lds09" : [ "Includes bibliographical references and index." ],
+        "lds01" : [ ".b16210864" ],
+        "publisher" : [ "New York : Holt, Rinehart and Winston" ],
+        "mms" : [ "991009459849706535" ],
+        "contributor" : [ "Drake, Charles L.$$QDrake, Charles L." ],
+        "relation" : [ "$$Cform$$VOnline version: Oceanography. New York : Holt, Rinehart and Winston, ©1978$$QOceanography." ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds04" : [ "SIO Collection", "HathiTrust Shared Print." ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "xvi, 447 pages : illustrations ; 25 cm" ],
+        "subject" : [ "Oceanography", "oceanography.", "Océanographie.", "Oceanography.", "Meereskunde" ],
+        "mesh" : [ "Oceanography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991009459849706535" ],
+        "recordid" : [ "alma991009459849706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b16210864-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "10.339249" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n50027512" ],
+        "aulast" : [ "Drake" ],
+        "aufirst" : [ "Charles L." ],
+        "auinit" : [ "C" ],
+        "addau" : [ "Drake, Charles L." ],
+        "contributorfull" : [ "$$NDrake, Charles L.$$LDrake$$FCharles L.$$Rcontributor" ],
+        "date" : [ "1978", "©1978" ],
+        "isbn" : [ "0030856442", "9780030856440" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Holt, Rinehart and Winston" ],
+        "oclcid" : [ "(ocolc)3311174" ],
+        "lccn" : [ "77013571" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Oceanography" ]
+      },
+      "sort" : {
+        "title" : [ "Oceanography /" ],
+        "author" : [ "Drake, Charles L." ],
+        "creationdate" : [ "1978" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9029834322236460082" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "GC16 .O26",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991009459849706535",
+        "holdId" : "22139079900006535",
+        "holKey" : "HoldingResultKey [mid=22139079900006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=GC16 .O26]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "GC16 .O26",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991009459849706535",
+        "holdId" : "22139079900006535",
+        "holKey" : "HoldingResultKey [mid=22139079900006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=GC16 .O26]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912432105406531"
+        } ],
+        "instCode" : "01CDL_RIV_INST",
+        "instName" : "University of California Riverside",
+        "instId" : "4706",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912432105406531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912432105406531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991009459849706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780030856440,OCLC:,LCCN:77013571&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "GC16 .O26",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "gc!16ǂ o26",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991008045649706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Oceanography / [by] M. Grant Gross." ],
+        "identifier" : [ "$$CLC$$V   67025451 ;$$COCLC$$V(OCoLC)01454191;$$COCLC$$V(OCoLC)ocm01454191 " ],
+        "creationdate" : [ "1967" ],
+        "lds09" : [ "Includes bibliographical references." ],
+        "lds01" : [ ".b15179515" ],
+        "creator" : [ "Gross, M. Grant (Meredith Grant), 1933-2017$$QGross, M. Grant" ],
+        "publisher" : [ "Columbus, Ohio, C.E. Merrill Books" ],
+        "mms" : [ "991008045649706535" ],
+        "series" : [ "Merrill physical science series$$QMerrill physical science series", "Merrill physical science series.$$QMerrill physical science series." ],
+        "relation" : [ "$$Cform$$VOnline version: Gross, M. Grant (Meredith Grant), 1933- Oceanography. Columbus, Ohio, C.E. Merrill Books [1967]$$QOceanography." ],
+        "place" : [ "Columbus, Ohio," ],
+        "version" : [ "1" ],
+        "lds04" : [ "SIO Collection", "HathiTrust Shared Print." ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration", "map" ],
+        "lds39" : [ "viii, 135 pages illustrations, maps 23 cm." ],
+        "subject" : [ "Oceanography", "oceanography.", "Oceanography.", "Meereskunde" ],
+        "mesh" : [ "Oceanography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991008045649706535" ],
+        "recordid" : [ "alma991008045649706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b15179515-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "10.339187" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n50032960" ],
+        "aulast" : [ "Gross" ],
+        "aufirst" : [ "M. Grant" ],
+        "auinit" : [ "M" ],
+        "au" : [ "Gross, M. Grant" ],
+        "creatorfull" : [ "$$NGross, M. Grant$$LGross$$FM. Grant$$Rauthor" ],
+        "date" : [ "1967" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "cop" : [ "Columbus, Ohio" ],
+        "pub" : [ "C.E. Merrill Books" ],
+        "oclcid" : [ "(ocolc)1454191" ],
+        "lccn" : [ "67025451" ],
+        "seriestitle" : [ "Merrill physical science series" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Oceanography" ]
+      },
+      "sort" : {
+        "title" : [ "Oceanography" ],
+        "author" : [ "Gross, M. Grant (Meredith Grant), 1933-2017" ],
+        "creationdate" : [ "1967" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9021901514002532526" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "GC11 .G76",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991008045649706535",
+        "holdId" : "22174115680006535",
+        "holKey" : "HoldingResultKey [mid=22174115680006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=GC11 .G76]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "GC11 .G76",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991008045649706535",
+        "holdId" : "22174115680006535",
+        "holKey" : "HoldingResultKey [mid=22174115680006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=GC11 .G76]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912549228606531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912549228606531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991008045649706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:,LCCN:67025451&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "GC11 .G76",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "gc!11ǂ g76",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991012166879706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Oceanography  / prepared by a Course Team for the Open University ; [I.G. Gass, chairman] ; with financial assistance from the United Nations Educational Scientific and Cultural Organization." ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)08471412;$$COCLC$$V(OCoLC)ocm08471412 " ],
+        "creationdate" : [ "1977-1978" ],
+        "lds09" : [ "\"S334.\"", "Includes bibliographical references." ],
+        "lds01" : [ ".b18079453" ],
+        "publisher" : [ "Milton Keynes England : Open University Press" ],
+        "mms" : [ "991012166879706535" ],
+        "contributor" : [ "Open University.$$QOpen University.", "Unesco.$$QUnesco.", "Gass, I. G. (Ian Graham)$$QGass, I. G." ],
+        "series" : [ "Science, a third level course.$$QScience, a third level course.", "Science: a third level course$$QScience: a third level course" ],
+        "contents" : [ "v. l. Introduction to the oceans (Units 1-3)--v. 2. Physical processes (Units 4-6)--v. 2. Chemical processes (Units 7 & 8)--v. 4. Biological environments (Units 9 & 10)--v. 5. Sediments (Units 11 & 12)--v. 6. The changing oceans (Units 13 & 14)--v. 7. Law of the sea (Units 15 & 16)." ],
+        "place" : [ "Milton Keynes England] :" ],
+        "version" : [ "1" ],
+        "lds04" : [ "SIO Collection" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration", "polychrome", "map" ],
+        "lds39" : [ "16 units in 7 volumes : illustrations (some color), maps ; 30 cm." ],
+        "subject" : [ "Oceanography.", "oceanography.", "Oceanography" ],
+        "mesh" : [ "Oceanography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991012166879706535" ],
+        "recordid" : [ "alma991012166879706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b18079453-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "7.755111" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n79054523", "n50018234", "n79032959" ],
+        "aulast" : [ "Gass" ],
+        "aufirst" : [ "I. G." ],
+        "auinit" : [ "I" ],
+        "addau" : [ "Open University.", "Unesco.", "Gass, I. G." ],
+        "contributorfull" : [ "$$NGass, I. G.$$LGass$$FI. G.$$Rcontributor" ],
+        "date" : [ "1977 - 1978", "1977-1978" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "cop" : [ "Milton Keynes [England" ],
+        "pub" : [ "Open University Press" ],
+        "oclcid" : [ "(ocolc)8471412" ],
+        "seriestitle" : [ "Science: a third level course" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Oceanography" ]
+      },
+      "sort" : {
+        "title" : [ "Oceanography /" ],
+        "author" : [ "Gass, I. G. (Ian Graham)" ],
+        "creationdate" : [ "1977" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9073763453121877514" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "ANNEX",
+        "availabilityStatus" : "available",
+        "subLocation" : "Offsite (Annex), Oversize",
+        "subLocationCode" : "ov",
+        "mainLocation" : "Library Annex",
+        "callNumber" : "GC11.2 .O3",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991012166879706535",
+        "holdId" : "22164032340006535",
+        "holKey" : "HoldingResultKey [mid=22164032340006535, libraryId=124156770006535, locationCode=ov, callNumber=GC11.2 .O3]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "ANNEX",
+        "availabilityStatus" : "available",
+        "subLocation" : "Offsite (Annex), Oversize",
+        "subLocationCode" : "ov",
+        "mainLocation" : "Library Annex",
+        "callNumber" : "GC11.2 .O3",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991012166879706535",
+        "holdId" : "22164032340006535",
+        "holKey" : "HoldingResultKey [mid=22164032340006535, libraryId=124156770006535, locationCode=ov, callNumber=GC11.2 .O3]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991012166879706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:08471412,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "GC11.2 .O3",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "gc\"380.15ǂ o6",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991010410549706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "conference_proceeding" ],
+        "language" : [ "eng" ],
+        "title" : [ "Oceanography  / Megascience, the OECD Forum." ],
+        "identifier" : [ "$$CLC$$V   95129795 ;$$CISBN$$V9264142053;$$CISBN$$V9789264142053;$$COCLC$$V(OCoLC)31156916;$$COCLC$$V(OCoLC)ocm31156916 " ],
+        "creationdate" : [ "©1994" ],
+        "lds09" : [ "Proceedings of an expert meeting sponsored by the Megascience Forum in Tokyo, 28-30 September, 1993.", "Includes bibliographical references." ],
+        "lds01" : [ ".b34059520" ],
+        "publisher" : [ "Paris, France : Organisation for Economic Co-operation and Development" ],
+        "mms" : [ "991010410549706535" ],
+        "contributor" : [ "Megascience, the OECD Forum.$$QMegascience, the OECD Forum." ],
+        "series" : [ "Megascience, OECD Forum.$$QMegascience, OECD Forum." ],
+        "genre" : [ "Kongreß -- Tokio -- 1993", "Conference papers and proceedings", "Tokio (1993)" ],
+        "relation" : [ "$$Cform$$VOnline version: Oceanography. Paris, France : Organisation for Economic Co-operation and Development, ©1994$$QOceanography." ],
+        "place" : [ "Paris, France :" ],
+        "version" : [ "1" ],
+        "lds04" : [ "SIO Collection" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "167 pages : illustrations ; 23 cm" ],
+        "subject" : [ "Oceanography -- Congresses", "Oceanography", "Meereskunde", "Kongress", "Oceanografie.", "Kongreß.", "OCEANOGRAPHY.", "CONFERENCES." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991010410549706535" ],
+        "recordid" : [ "alma991010410549706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b34059520-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "7.7461686" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "no94019987" ],
+        "addau" : [ "Megascience, the OECD Forum." ],
+        "title" : [ "Oceanography /" ],
+        "date" : [ "1994", "©1994" ],
+        "isbn" : [ "9264142053", "9789264142053" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "cop" : [ "Paris, France" ],
+        "pub" : [ "Organisation for Economic Co-operation and Development" ],
+        "oclcid" : [ "(ocolc)31156916" ],
+        "lccn" : [ "95129795" ],
+        "seriestitle" : [ "Megascience, OECD Forum." ],
+        "format" : [ "book" ],
+        "genre" : [ "proceeding" ],
+        "ristype" : [ "BOOK" ]
+      },
+      "sort" : {
+        "title" : [ "Oceanography /" ],
+        "author" : [ "Megascience, the OECD Forum." ],
+        "creationdate" : [ "1994" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9028274556506157151" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "GC11.2 .O28 1994",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991010410549706535",
+        "holdId" : "22174645410006535",
+        "holKey" : "HoldingResultKey [mid=22174645410006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=GC11.2 .O28 1994]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "GC11.2 .O28 1994",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991010410549706535",
+        "holdId" : "22174645410006535",
+        "holKey" : "HoldingResultKey [mid=22174645410006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=GC11.2 .O28 1994]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912346156706531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912346156706531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912346156706531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912346156706531"
+        } ],
+        "instCode" : "01CDL_RIV_INST",
+        "instName" : "University of California Riverside",
+        "instId" : "4706",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912346156706531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912346156706531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991010410549706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9789264142053,OCLC:,LCCN:95129795&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "GC11.2 .O28 1994",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "gc 2ǂ o27 1994",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991033331029702901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Oceanography " ],
+        "format" : [ "v, 581 pages : illustrations ; 26 cm.", "illustration" ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)07041644;$$COCLC$$V(OCoLC)ocm07041644 " ],
+        "creationdate" : [ "1932" ],
+        "creator" : [ "National Research Council (U.S.). Division of Physical Sciences. Subsidiary Committee on Oceanography.$$QNational Research Council (U.S.). Division of Physical Sciences. Subsidiary Committee on Oceanography." ],
+        "publisher" : [ "Washington : The Council" ],
+        "mms" : [ "991033331029702901" ],
+        "series" : [ "Bulletin of the National Research Council ; no. 85.$$QBulletin of the National Research Council ", "National Research Council (U.S.) Bulletin ; no. 85$$QNational Research Council (U.S.) Bulletin ", "Physics of the earth ; 5$$QPhysics of the earth ", "Physics of the earth ; 5.$$QPhysics of the earth " ],
+        "relation" : [ "$$Cform$$VOnline version: National Research Council (U.S.). Division of Physical Sciences. Subsidiary Committee on Oceanography. Oceanography. Washington : The Council, 1932$$QOceanography." ],
+        "place" : [ "Washington :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Oceanography" ],
+        "lds51" : [ "07041644" ],
+        "lds52" : [ "991033331029702901" ],
+        "lds61" : [ "Physics of the earth ; 5.$$QPhysics of the earth ", "Bulletin of the National Research Council ; no. 85.$$QBulletin of the National Research Council " ],
+        "lds63" : [ "Includes bibliographical references and index." ],
+        "lds64" : [ "1932" ],
+        "subject" : [ "Oceanography" ],
+        "mesh" : [ "Oceanography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991033331029702901" ],
+        "recordid" : [ "alma991033331029702901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "ocm07041644-01cals_network" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.62411916" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "aucorp" : [ "National Research Council (U.S.). Division of Physical Sciences. Subsidiary Committee on Oceanography." ],
+        "date" : [ "1932" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "cop" : [ "Washington" ],
+        "pub" : [ "The Council" ],
+        "oclcid" : [ "(ocolc)7041644" ],
+        "seriestitle" : [ "Physics of the earth ; 5" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Oceanography" ]
+      },
+      "sort" : {
+        "title" : [ "Oceanography /" ],
+        "author" : [ "National Research Council (U.S.). Division of Physical Sciences. Subsidiary Committee on Oceanography." ],
+        "creationdate" : [ "1932" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9048840440369047901" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:07041644,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991033331029702901"
+        } ],
+        "instCode" : "01CALS_HUL",
+        "instName" : "Cal Poly Humboldt",
+        "instId" : "2909",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991033331029702901"
+        } ],
+        "instCode" : "01CALS_SJO",
+        "instName" : "San Jose State University",
+        "instId" : "2919",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:07041644,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991058085179702901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Oceanography " ],
+        "format" : [ "vii, 168 pages : illustrations ; 26 cm.", "illustration" ],
+        "identifier" : [ "$$CLC$$V   84062176 ;$$CISBN$$V0675204151;$$CISBN$$V9780675204156;$$COCLC$$V(OCoLC)11695015;$$COCLC$$V(OCoLC)ocm11695015 " ],
+        "creationdate" : [ "©1985" ],
+        "creator" : [ "Gross, M. Grant (Meredith Grant), 1933-2017$$QGross, M. Grant" ],
+        "publisher" : [ "Columbus : C.E. Merrill" ],
+        "mms" : [ "991058085179702901" ],
+        "dedupmemberids" : [ "991000037949702913" ],
+        "edition" : [ "5th ed." ],
+        "series" : [ "Merrill earth science series$$QMerrill earth science series", "Merrill earth science series.$$QMerrill earth science series." ],
+        "relation" : [ "$$Cform$$VOnline version: Gross, M. Grant (Meredith Grant), 1933- Oceanography. 5th ed. Columbus : C.E. Merrill, ©1985$$QOceanography." ],
+        "place" : [ "Columbus :" ],
+        "version" : [ "5" ],
+        "lds19" : [ "Oceanography" ],
+        "lds51" : [ "11695015" ],
+        "lds52" : [ "991058085179702901" ],
+        "lds61" : [ "Merrill earth science series.$$QMerrill earth science series." ],
+        "lds63" : [ "Includes bibliographical references and index." ],
+        "lds64" : [ "©1985" ],
+        "subject" : [ "Oceanography" ],
+        "mesh" : [ "Oceanography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991058085179702901" ],
+        "recordid" : [ "alma991058085179702901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "ocm11695015-01cals_network" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.44525975" ],
+        "isDedup" : true,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n50032960" ],
+        "aulast" : [ "Gross" ],
+        "aufirst" : [ "M. Grant" ],
+        "auinit" : [ "M" ],
+        "au" : [ "Gross, M. Grant" ],
+        "creatorfull" : [ "$$NGross, M. Grant$$LGross$$FM. Grant$$Rauthor" ],
+        "date" : [ "1985", "©1985" ],
+        "isbn" : [ "0675204151", "9780675204156" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "cop" : [ "Columbus" ],
+        "pub" : [ "C.E. Merrill" ],
+        "oclcid" : [ "(ocolc)11695015" ],
+        "lccn" : [ "84062176" ],
+        "edition" : [ "5th ed." ],
+        "seriestitle" : [ "Merrill earth science series" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Oceanography" ]
+      },
+      "sort" : {
+        "title" : [ "Oceanography /" ],
+        "author" : [ "Gross, M. Grant (Meredith Grant), 1933-2017" ],
+        "creationdate" : [ "1985" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "5" ],
+        "frbrgroupid" : [ "9067263614805173101" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780675204156,OCLC:,LCCN:84062176&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991058085179702901"
+        } ],
+        "instCode" : "01CALS_FUL",
+        "instName" : "California State University, Fullerton",
+        "instId" : "2908",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991058085179702901"
+        } ],
+        "instCode" : "01CALS_SJO",
+        "instName" : "San Jose State University",
+        "instId" : "2919",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991000037949702913"
+        } ],
+        "instCode" : "01CALS_MLM",
+        "instName" : "California State University Moss Landing Marine Laboratories",
+        "instId" : "2913",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991058085179702901"
+        } ],
+        "instCode" : "01CALS_UDH",
+        "instName" : "California State University, Dominguez Hills",
+        "instId" : "2905",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780675204156,OCLC:,LCCN:84062176&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991079841451802901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Oceanography." ],
+        "format" : [ "volumes" ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)02148228;$$COCLC$$V(OCoLC)ocm02148228 " ],
+        "creator" : [ "Boy Scouts of America.$$QBoy Scouts of America." ],
+        "publisher" : [ "New Brunswick, N.J., Boy Scouts of America." ],
+        "mms" : [ "991079841451802901" ],
+        "series" : [ "Merit badge series$$QMerit badge series", "Merit badge series.$$QMerit badge series." ],
+        "relation" : [ "$$Cform$$VOnline version: Boy Scouts of America. Oceanography. New Brunswick, N.J., Boy Scouts of America$$QOceanography." ],
+        "place" : [ "New Brunswick, N.J.," ],
+        "version" : [ "1" ],
+        "lds19" : [ "Oceanography" ],
+        "lds51" : [ "02148228" ],
+        "lds52" : [ "991079841451802901" ],
+        "lds61" : [ "Merit badge series.$$QMerit badge series." ],
+        "lds63" : [ "\"Books about oceanography\": page 41." ],
+        "subject" : [ "Oceanography" ],
+        "mesh" : [ "Oceanography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991079841451802901" ],
+        "recordid" : [ "alma991079841451802901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "ocm02148228" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.44523677" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n79053967" ],
+        "aucorp" : [ "Boy Scouts of America." ],
+        "notes" : [ "\"Books about oceanography\": page 41." ],
+        "cop" : [ "New Brunswick, N.J" ],
+        "pub" : [ "Boy Scouts of America." ],
+        "oclcid" : [ "(ocolc)2148228" ],
+        "seriestitle" : [ "Merit badge series" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Oceanography." ]
+      },
+      "sort" : {
+        "title" : [ "Oceanography." ],
+        "author" : [ "Boy Scouts of America." ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9052647391046724649" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:02148228,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : null,
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:02148228,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991012354109702901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Oceanography " ],
+        "format" : [ "xvi, 447 pages : illustrations ; 25 cm", "illustration" ],
+        "identifier" : [ "$$CLC$$V   77013571 ;$$CISBN$$V0030856442;$$CISBN$$V9780030856440;$$COCLC$$V(OCoLC)03311174;$$COCLC$$V(OCoLC)ocm03311174 " ],
+        "creationdate" : [ "©1978" ],
+        "publisher" : [ "New York : Holt, Rinehart and Winston" ],
+        "mms" : [ "991012354109702901" ],
+        "contributor" : [ "Drake, Charles L.$$QDrake, Charles L." ],
+        "relation" : [ "$$Cform$$VOnline version: Oceanography. New York : Holt, Rinehart and Winston, ©1978$$QOceanography." ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Oceanography" ],
+        "lds51" : [ "03311174" ],
+        "lds52" : [ "991012354109702901" ],
+        "lds63" : [ "Includes bibliographical references and index." ],
+        "lds64" : [ "©1978" ],
+        "subject" : [ "Oceanography" ],
+        "mesh" : [ "Oceanography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991012354109702901" ],
+        "recordid" : [ "alma991012354109702901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "ocm03311174-01cals_network" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.44519305" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n50027512" ],
+        "aulast" : [ "Drake" ],
+        "aufirst" : [ "Charles L." ],
+        "auinit" : [ "C" ],
+        "addau" : [ "Drake, Charles L." ],
+        "contributorfull" : [ "$$NDrake, Charles L.$$LDrake$$FCharles L.$$Rcontributor" ],
+        "date" : [ "1978", "©1978" ],
+        "isbn" : [ "0030856442", "9780030856440" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Holt, Rinehart and Winston" ],
+        "oclcid" : [ "(ocolc)3311174" ],
+        "lccn" : [ "77013571" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Oceanography" ]
+      },
+      "sort" : {
+        "title" : [ "Oceanography /" ],
+        "author" : [ "Drake, Charles L." ],
+        "creationdate" : [ "1978" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9029834322236460082" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780030856440,OCLC:,LCCN:77013571&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991012354109702901"
+        } ],
+        "instCode" : "01CALS_HUL",
+        "instName" : "Cal Poly Humboldt",
+        "instId" : "2909",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991012354109702901"
+        } ],
+        "instCode" : "01CALS_SJO",
+        "instName" : "San Jose State University",
+        "instId" : "2919",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991012354109702901"
+        } ],
+        "instCode" : "01CALS_SOL",
+        "instName" : "Sonoma State University",
+        "instId" : "2921",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991012354109702901"
+        } ],
+        "instCode" : "01CALS_SDL",
+        "instName" : "San Diego State University Library",
+        "instId" : "2917",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991012354109702901"
+        } ],
+        "instCode" : "01CALS_UHL",
+        "instName" : "California State University, East Bay",
+        "instId" : "2906",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780030856440,OCLC:,LCCN:77013571&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "661",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "420",
+    "PC_SEARCH_TIME_TOTAL" : "1081",
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "91",
+    "CALL_SOLR_GET_IDS_LIST" : "1055",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "155",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "6",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "2",
+    "RETRIVE_FROM_DB_RECORDS" : "58",
+    "RETRIVE_FROM_DB_RELATIONS" : "13",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "137",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "18",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "336",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "1644",
+    "REMOTEVE_CALL_SEARCH" : "699",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "4",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "703",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 1692,
+    "COMBINED_SEARCH_TIME" : 1891,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ {
+    "name" : "creator",
+    "values" : [ {
+      "value" : "U S Fish And Wildlife Service",
+      "count" : "92"
+    }, {
+      "value" : "Scripps Institution Of Oceanography",
+      "count" : "861"
+    }, {
+      "value" : "American Meteorological Society",
+      "count" : "92"
+    }, {
+      "value" : "United States National Marine Fisheries Service",
+      "count" : "142"
+    }, {
+      "value" : "United States Congress House Committee On Merchant Marine And Fisheries Subcommittee On Fisheries And Wildlife Conservation And The Environment",
+      "count" : "95"
+    }, {
+      "value" : "Goddard Space Flight Center",
+      "count" : "140"
+    }, {
+      "value" : "Institut Okeanologii Im P P Shirshova",
+      "count" : "125"
+    }, {
+      "value" : "Vsesoi︠u︡znyĭ Nauchno Issledovatelʹskiĭ Institut Morskogo Rybnogo Khozi︠a︡ĭstva I Okeanografii Soviet Union",
+      "count" : "96"
+    }, {
+      "value" : "Coastal Engineering Research Center U S",
+      "count" : "129"
+    }, {
+      "value" : "Bedford Institute Of Oceanography",
+      "count" : "278"
+    }, {
+      "value" : "United States Hydrographic Office",
+      "count" : "97"
+    }, {
+      "value" : "Infobase",
+      "count" : "121"
+    }, {
+      "value" : "United States National Aeronautics And Space Administration",
+      "count" : "97"
+    }, {
+      "value" : "United States Naval Oceanographic Office",
+      "count" : "305"
+    }, {
+      "value" : "Intergovernmental Oceanographic Commission",
+      "count" : "142"
+    }, {
+      "value" : "Woods Hole Oceanographic Institution",
+      "count" : "832"
+    }, {
+      "value" : "California Cooperative Oceanic Fisheries Investigations Program",
+      "count" : "132"
+    }, {
+      "value" : "Canada Department Of Fisheries And Oceans",
+      "count" : "287"
+    }, {
+      "value" : "Marine Review Committee Inc",
+      "count" : "165"
+    }, {
+      "value" : "United States National Oceanic And Atmospheric Administration",
+      "count" : "278"
+    }, {
+      "value" : "United States Congress House Committee On Merchant Marine And Fisheries Subcommittee On Oceanography",
+      "count" : "188"
+    }, {
+      "value" : "National Science Foundation U S",
+      "count" : "182"
+    }, {
+      "value" : "University Of Washington Department Of Oceanography",
+      "count" : "98"
+    }, {
+      "value" : "Geological Survey U S",
+      "count" : "569"
+    }, {
+      "value" : "University Of California System Institute Of Marine Resources",
+      "count" : "344"
+    }, {
+      "value" : "United States Office Of Naval Research",
+      "count" : "332"
+    }, {
+      "value" : "Pacific Marine Environmental Laboratory U S",
+      "count" : "94"
+    }, {
+      "value" : "United States Army Corps Of Engineers",
+      "count" : "123"
+    }, {
+      "value" : "United States Bureau Of Commercial Fisheries",
+      "count" : "105"
+    }, {
+      "value" : "United States Minerals Management Service Gulf Of Mexico Ocs Region",
+      "count" : "103"
+    }, {
+      "value" : "Unesco",
+      "count" : "107"
+    }, {
+      "value" : "U S Army Engineer Waterways Experiment Station",
+      "count" : "103"
+    }, {
+      "value" : "United States Coast Guard Oceanographic Unit",
+      "count" : "101"
+    }, {
+      "value" : "Texas A M Research Foundation",
+      "count" : "124"
+    }, {
+      "value" : "Naval Postgraduate School U S",
+      "count" : "99"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "1001",
+      "count" : "1"
+    }, {
+      "value" : "1500",
+      "count" : "44"
+    }, {
+      "value" : "1600",
+      "count" : "3"
+    }, {
+      "value" : "1700",
+      "count" : "27"
+    }, {
+      "value" : "1800",
+      "count" : "59"
+    }, {
+      "value" : "1900",
+      "count" : "1621"
+    }, {
+      "value" : "1910",
+      "count" : "1832"
+    }, {
+      "value" : "1920",
+      "count" : "790"
+    }, {
+      "value" : "1930",
+      "count" : "3551"
+    }, {
+      "value" : "1940",
+      "count" : "6190"
+    }, {
+      "value" : "1950",
+      "count" : "4875"
+    }, {
+      "value" : "1951",
+      "count" : "748"
+    }, {
+      "value" : "1952",
+      "count" : "1635"
+    }, {
+      "value" : "1953",
+      "count" : "1462"
+    }, {
+      "value" : "1954",
+      "count" : "1097"
+    }, {
+      "value" : "1955",
+      "count" : "1167"
+    }, {
+      "value" : "1956",
+      "count" : "1187"
+    }, {
+      "value" : "1957",
+      "count" : "1425"
+    }, {
+      "value" : "1958",
+      "count" : "1686"
+    }, {
+      "value" : "1959",
+      "count" : "1947"
+    }, {
+      "value" : "1960",
+      "count" : "2398"
+    }, {
+      "value" : "1961",
+      "count" : "2614"
+    }, {
+      "value" : "1962",
+      "count" : "2965"
+    }, {
+      "value" : "1963",
+      "count" : "4085"
+    }, {
+      "value" : "1964",
+      "count" : "4551"
+    }, {
+      "value" : "1965",
+      "count" : "5697"
+    }, {
+      "value" : "1966",
+      "count" : "5639"
+    }, {
+      "value" : "1967",
+      "count" : "4025"
+    }, {
+      "value" : "1968",
+      "count" : "4644"
+    }, {
+      "value" : "1969",
+      "count" : "7978"
+    }, {
+      "value" : "1970",
+      "count" : "5763"
+    }, {
+      "value" : "1971",
+      "count" : "6201"
+    }, {
+      "value" : "1972",
+      "count" : "6873"
+    }, {
+      "value" : "1973",
+      "count" : "7542"
+    }, {
+      "value" : "1974",
+      "count" : "7163"
+    }, {
+      "value" : "1975",
+      "count" : "7728"
+    }, {
+      "value" : "1976",
+      "count" : "8072"
+    }, {
+      "value" : "1977",
+      "count" : "9495"
+    }, {
+      "value" : "1978",
+      "count" : "9812"
+    }, {
+      "value" : "1979",
+      "count" : "10377"
+    }, {
+      "value" : "1980",
+      "count" : "11940"
+    }, {
+      "value" : "1981",
+      "count" : "13626"
+    }, {
+      "value" : "1982",
+      "count" : "12519"
+    }, {
+      "value" : "1983",
+      "count" : "13597"
+    }, {
+      "value" : "1984",
+      "count" : "14691"
+    }, {
+      "value" : "1985",
+      "count" : "16082"
+    }, {
+      "value" : "1986",
+      "count" : "15397"
+    }, {
+      "value" : "1987",
+      "count" : "17338"
+    }, {
+      "value" : "1988",
+      "count" : "15875"
+    }, {
+      "value" : "1989",
+      "count" : "15725"
+    }, {
+      "value" : "1990",
+      "count" : "18041"
+    }, {
+      "value" : "1991",
+      "count" : "18569"
+    }, {
+      "value" : "1992",
+      "count" : "18508"
+    }, {
+      "value" : "1993",
+      "count" : "19531"
+    }, {
+      "value" : "1994",
+      "count" : "19271"
+    }, {
+      "value" : "1995",
+      "count" : "18997"
+    }, {
+      "value" : "1996",
+      "count" : "18995"
+    }, {
+      "value" : "1997",
+      "count" : "20754"
+    }, {
+      "value" : "1998",
+      "count" : "22190"
+    }, {
+      "value" : "1999",
+      "count" : "22846"
+    }, {
+      "value" : "2000",
+      "count" : "26803"
+    }, {
+      "value" : "2001",
+      "count" : "32606"
+    }, {
+      "value" : "2002",
+      "count" : "30800"
+    }, {
+      "value" : "2003",
+      "count" : "37001"
+    }, {
+      "value" : "2004",
+      "count" : "30939"
+    }, {
+      "value" : "2005",
+      "count" : "69370"
+    }, {
+      "value" : "2006",
+      "count" : "68077"
+    }, {
+      "value" : "2007",
+      "count" : "40205"
+    }, {
+      "value" : "2008",
+      "count" : "37088"
+    }, {
+      "value" : "2009",
+      "count" : "34188"
+    }, {
+      "value" : "2010",
+      "count" : "35538"
+    }, {
+      "value" : "2011",
+      "count" : "39549"
+    }, {
+      "value" : "2012",
+      "count" : "37004"
+    }, {
+      "value" : "2013",
+      "count" : "33048"
+    }, {
+      "value" : "2014",
+      "count" : "40616"
+    }, {
+      "value" : "2015",
+      "count" : "35722"
+    }, {
+      "value" : "2016",
+      "count" : "45814"
+    }, {
+      "value" : "2017",
+      "count" : "36139"
+    }, {
+      "value" : "2018",
+      "count" : "36333"
+    }, {
+      "value" : "2019",
+      "count" : "39453"
+    }, {
+      "value" : "2020",
+      "count" : "38514"
+    }, {
+      "value" : "2021",
+      "count" : "39852"
+    }, {
+      "value" : "2022",
+      "count" : "39924"
+    }, {
+      "value" : "2023",
+      "count" : "39822"
+    }, {
+      "value" : "2024",
+      "count" : "39430"
+    }, {
+      "value" : "2025",
+      "count" : "39733"
+    }, {
+      "value" : "2026",
+      "count" : "41540"
+    }, {
+      "value" : "2027",
+      "count" : "1684"
+    }, {
+      "value" : "2028",
+      "count" : "2"
+    }, {
+      "value" : "1079",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "newrecords",
+    "values" : [ {
+      "value" : "07 days back",
+      "count" : "21309"
+    }, {
+      "value" : "90 days back",
+      "count" : "59816"
+    }, {
+      "value" : "30 days back",
+      "count" : "48871"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "open_access",
+      "count" : "519258"
+    }, {
+      "value" : "peer_reviewed",
+      "count" : "877319"
+    }, {
+      "value" : "online_resources",
+      "count" : "1020592"
+    }, {
+      "value" : "available_p",
+      "count" : "24531"
+    } ]
+  }, {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "collection",
+      "count" : "252"
+    }, {
+      "value" : "manuscripts",
+      "count" : "82"
+    }, {
+      "value" : "text_resources",
+      "count" : "10761"
+    }, {
+      "value" : "journals",
+      "count" : "4469"
+    }, {
+      "value" : "newspapers",
+      "count" : "8"
+    }, {
+      "value" : "patents",
+      "count" : "5108"
+    }, {
+      "value" : "conference_proceedings",
+      "count" : "52441"
+    }, {
+      "value" : "reviews",
+      "count" : "18622"
+    }, {
+      "value" : "newsletterarticle",
+      "count" : "8986"
+    }, {
+      "value" : "images",
+      "count" : "13311"
+    }, {
+      "value" : "books",
+      "count" : "51050"
+    }, {
+      "value" : "datasets",
+      "count" : "188378"
+    }, {
+      "value" : "reference_entrys",
+      "count" : "5252"
+    }, {
+      "value" : "audios",
+      "count" : "164"
+    }, {
+      "value" : "book_chapters",
+      "count" : "56912"
+    }, {
+      "value" : "microform",
+      "count" : "657"
+    }, {
+      "value" : "magazinearticle",
+      "count" : "23067"
+    }, {
+      "value" : "nzlooseleaf",
+      "count" : "21"
+    }, {
+      "value" : "realia",
+      "count" : "1"
+    }, {
+      "value" : "web_resources",
+      "count" : "6729"
+    }, {
+      "value" : "government_documents",
+      "count" : "16794"
+    }, {
+      "value" : "archival_material_manuscripts",
+      "count" : "2942"
+    }, {
+      "value" : "scores",
+      "count" : "3"
+    }, {
+      "value" : "dissertations",
+      "count" : "40993"
+    }, {
+      "value" : "articles",
+      "count" : "1080295"
+    }, {
+      "value" : "reports",
+      "count" : "14435"
+    }, {
+      "value" : "videos",
+      "count" : "2244"
+    }, {
+      "value" : "newspaper_articles",
+      "count" : "13611"
+    }, {
+      "value" : "maps",
+      "count" : "3232"
+    }, {
+      "value" : "other",
+      "count" : "1866"
+    }, {
+      "value" : "databases",
+      "count" : "18"
+    } ]
+  }, {
+    "name" : "institution",
+    "values" : [ {
+      "value" : "3126",
+      "count" : "3244"
+    }, {
+      "value" : "6536",
+      "count" : "27"
+    }, {
+      "value" : "6535",
+      "count" : "12452"
+    }, {
+      "value" : "6534",
+      "count" : "186"
+    }, {
+      "value" : "6533",
+      "count" : "7893"
+    }, {
+      "value" : "6532",
+      "count" : "8552"
+    }, {
+      "value" : "4701",
+      "count" : "3040"
+    }, {
+      "value" : "4706",
+      "count" : "3337"
+    }, {
+      "value" : "3776",
+      "count" : "2809"
+    }, {
+      "value" : "4876",
+      "count" : "1200"
+    } ]
+  }, {
+    "name" : "library",
+    "values" : [ {
+      "value" : "6535–124157410006535",
+      "count" : "7604"
+    }, {
+      "value" : "6535–124156770006535",
+      "count" : "3164"
+    }, {
+      "value" : "6535–124157730006535",
+      "count" : "1970"
+    }, {
+      "value" : "6535–6849217370006535",
+      "count" : "67"
+    }, {
+      "value" : "6535–12900830000231",
+      "count" : "1"
+    }, {
+      "value" : "6535–9529102890006535",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "location_code",
+    "values" : [ {
+      "value" : "6535–124157410006535–bks fl6",
+      "count" : "2926"
+    }, {
+      "value" : "6535–124157410006535–bks fl1",
+      "count" : "2748"
+    }, {
+      "value" : "6535–124156770006535–jrnl",
+      "count" : "2714"
+    }, {
+      "value" : "6535–124157730006535–sca slfs",
+      "count" : "1373"
+    }, {
+      "value" : "6535–124157410006535–ov fl6",
+      "count" : "1012"
+    }, {
+      "value" : "6535–124157730006535–sio rbr",
+      "count" : "341"
+    }, {
+      "value" : "6535–124157410006535–jrnl fl1",
+      "count" : "258"
+    }, {
+      "value" : "6535–124156770006535–ov",
+      "count" : "172"
+    }, {
+      "value" : "6535–124157730006535–sio mss",
+      "count" : "146"
+    }, {
+      "value" : "6535–124157410006535–doc mfiche",
+      "count" : "142"
+    }, {
+      "value" : "6535–124157410006535–micro",
+      "count" : "117"
+    }, {
+      "value" : "6535–124156770006535–bks",
+      "count" : "106"
+    }, {
+      "value" : "6535–124156770006535–ea",
+      "count" : "103"
+    }, {
+      "value" : "6535–6849217370006535–bks",
+      "count" : "67"
+    }, {
+      "value" : "6535–124157410006535–maps cabin",
+      "count" : "55"
+    }, {
+      "value" : "6535–124157410006535–cc rad",
+      "count" : "47"
+    }, {
+      "value" : "6535–124157410006535–doc ca",
+      "count" : "43"
+    }, {
+      "value" : "6535–124157410006535–ovx fl6",
+      "count" : "41"
+    }, {
+      "value" : "6535–124157410006535–doc us",
+      "count" : "40"
+    }, {
+      "value" : "6535–124157410006535–doc us2",
+      "count" : "32"
+    }, {
+      "value" : "6535–124156770006535–cc",
+      "count" : "31"
+    }, {
+      "value" : "6535–124157410006535–ea",
+      "count" : "31"
+    }, {
+      "value" : "6535–124157730006535–sio rbr f",
+      "count" : "31"
+    }, {
+      "value" : "6535–124157410006535–video",
+      "count" : "30"
+    }, {
+      "value" : "6535–124157730006535–rare",
+      "count" : "30"
+    }, {
+      "value" : "6535–124157730006535–sio logs",
+      "count" : "28"
+    }, {
+      "value" : "6535–124157410006535–bks fl5",
+      "count" : "27"
+    }, {
+      "value" : "6535–124157410006535–maps cases",
+      "count" : "27"
+    }, {
+      "value" : "6535–124156770006535–cc ovx",
+      "count" : "26"
+    }, {
+      "value" : "6535–124157410006535–bks fl7",
+      "count" : "18"
+    }, {
+      "value" : "6535–124157410006535–doc sd",
+      "count" : "16"
+    }, {
+      "value" : "6535–124156770006535–ovx",
+      "count" : "15"
+    }, {
+      "value" : "6535–124157410006535–bks fl8",
+      "count" : "15"
+    }, {
+      "value" : "6535–124157410006535–pop sci",
+      "count" : "13"
+    }, {
+      "value" : "6535–124157730006535–av restrct",
+      "count" : "11"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "ASFA: Aquatic Sciences and Fisheries Abstracts",
+      "count" : "498151"
+    }, {
+      "value" : "Freely Accessible Science Journals",
+      "count" : "136305"
+    }, {
+      "value" : "Elsevier ScienceDirect Journals",
+      "count" : "236504"
+    }, {
+      "value" : "EBSCOhost Environment Complete",
+      "count" : "171639"
+    }, {
+      "value" : "Springer Nature - Complete Springer Journals",
+      "count" : "142402"
+    }, {
+      "value" : "Earth, Atmospheric & Aquatic Collection",
+      "count" : "355348"
+    }, {
+      "value" : "Wiley Online Library Journals",
+      "count" : "202226"
+    }, {
+      "value" : "EBSCOhost Academic Search Complete",
+      "count" : "161418"
+    }, {
+      "value" : "Wiley Online Library Free Content",
+      "count" : "162446"
+    }, {
+      "value" : "ScienceDirect Freedom Collection Journals",
+      "count" : "195424"
+    }, {
+      "value" : "Elsevier ScienceDirect Backfile",
+      "count" : "210434"
+    }, {
+      "value" : "DOAJ Directory of Open Access Journals",
+      "count" : "144664"
+    }, {
+      "value" : "Wiley Online Library Journals Frontfile Complete",
+      "count" : "183370"
+    }, {
+      "value" : "Wiley Online Library AGU Journal Collection",
+      "count" : "140563"
+    }, {
+      "value" : "Wiley Online Library AGU Free Content",
+      "count" : "138755"
+    }, {
+      "value" : "Elsevier SD Backfile Earth & Planetary Sciences Supplement",
+      "count" : "178177"
+    }, {
+      "value" : "EZB-FREE-00999 freely available EZB journals",
+      "count" : "312192"
+    }, {
+      "value" : "Elsevier ScienceDirect Journals Complete",
+      "count" : "193125"
+    }, {
+      "value" : "Elsevier SD Backfile Earth & Planetary Sciences",
+      "count" : "176741"
+    }, {
+      "value" : "Meteorological & Geoastrophysical Abstracts",
+      "count" : "150535"
+    } ]
+  }, {
+    "name" : "genre",
+    "values" : [ {
+      "value" : "Observations",
+      "count" : "914"
+    }, {
+      "value" : "Dissertations Academic Ucsd Scripps Institution Of Oceanography",
+      "count" : "1263"
+    }, {
+      "value" : "Periodicals",
+      "count" : "1519"
+    }, {
+      "value" : "History",
+      "count" : "464"
+    }, {
+      "value" : "Cartes Géographiques",
+      "count" : "155"
+    }, {
+      "value" : "Proceedings Reports",
+      "count" : "342"
+    }, {
+      "value" : "Charts Diagrams Etc",
+      "count" : "370"
+    }, {
+      "value" : "Graphiques",
+      "count" : "356"
+    }, {
+      "value" : "Graphs",
+      "count" : "357"
+    }, {
+      "value" : "Bibliography",
+      "count" : "547"
+    }, {
+      "value" : "Academic Dissertation",
+      "count" : "1014"
+    }, {
+      "value" : "Bibliographie",
+      "count" : "455"
+    }, {
+      "value" : "Legislative Hearings",
+      "count" : "266"
+    }, {
+      "value" : "Academic Theses",
+      "count" : "1985"
+    }, {
+      "value" : "Thèses Et Écrits Académiques",
+      "count" : "1863"
+    }, {
+      "value" : "Actes De Congrès",
+      "count" : "398"
+    }, {
+      "value" : "Tableaux Graphiques Etc",
+      "count" : "333"
+    }, {
+      "value" : "Dissertations",
+      "count" : "1124"
+    }, {
+      "value" : "Congresses",
+      "count" : "2340"
+    }, {
+      "value" : "Periodical",
+      "count" : "182"
+    }, {
+      "value" : "Electronic Books",
+      "count" : "446"
+    }, {
+      "value" : "Dissertations Academic Ucsd Marine Biology",
+      "count" : "266"
+    }, {
+      "value" : "Dissertations Academic Ucsd Oceanography",
+      "count" : "602"
+    }, {
+      "value" : "Congrès",
+      "count" : "2032"
+    }, {
+      "value" : "Records Documents",
+      "count" : "145"
+    }, {
+      "value" : "Archives",
+      "count" : "187"
+    }, {
+      "value" : "Dissertations Academic Ucsd Earth Sciences",
+      "count" : "273"
+    }, {
+      "value" : "Bibliographies",
+      "count" : "526"
+    }, {
+      "value" : "Conference Papers And Proceedings",
+      "count" : "2250"
+    }, {
+      "value" : "Congress",
+      "count" : "241"
+    }, {
+      "value" : "Aufsatzsammlung",
+      "count" : "146"
+    }, {
+      "value" : "Maps",
+      "count" : "769"
+    }, {
+      "value" : "Handbooks And Manuals",
+      "count" : "156"
+    }, {
+      "value" : "Périodiques",
+      "count" : "730"
+    }, {
+      "value" : "Juvenile Works",
+      "count" : "152"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Fisheries",
+      "count" : "48782"
+    }, {
+      "value" : "Marine Animals",
+      "count" : "2095"
+    }, {
+      "value" : "Freshwater And Marine Ecology",
+      "count" : "593"
+    }, {
+      "value" : "Marine Resources",
+      "count" : "7805"
+    }, {
+      "value" : "Marine Biology",
+      "count" : "35843"
+    }, {
+      "value" : "Submarine Geology",
+      "count" : "11712"
+    }, {
+      "value" : "Engineering",
+      "count" : "94475"
+    }, {
+      "value" : "Ocean Sciences",
+      "count" : "491"
+    }, {
+      "value" : "Océanographie",
+      "count" : "1519"
+    }, {
+      "value" : "Technology",
+      "count" : "100259"
+    }, {
+      "value" : "Physical Sciences",
+      "count" : "407616"
+    }, {
+      "value" : "Meteorology",
+      "count" : "33678"
+    }, {
+      "value" : "Pisco",
+      "count" : "49691"
+    }, {
+      "value" : "Geology",
+      "count" : "66884"
+    }, {
+      "value" : "Marine Sediments",
+      "count" : "6241"
+    }, {
+      "value" : "Freshwater Ecology",
+      "count" : "2198"
+    }, {
+      "value" : "Oceanography Periodicals",
+      "count" : "451"
+    }, {
+      "value" : "Marine Pollution",
+      "count" : "13306"
+    }, {
+      "value" : "Oceanografie",
+      "count" : "385"
+    }, {
+      "value" : "Ocean Temperature",
+      "count" : "8454"
+    }, {
+      "value" : "North Pacific Ocean",
+      "count" : "2042"
+    }, {
+      "value" : "Salinity",
+      "count" : "94445"
+    }, {
+      "value" : "Biologie Marine",
+      "count" : "1252"
+    }, {
+      "value" : "Ocean",
+      "count" : "47504"
+    }, {
+      "value" : "Ecology",
+      "count" : "200462"
+    }, {
+      "value" : "Chemical Oceanography",
+      "count" : "11207"
+    }, {
+      "value" : "Environmental Sciences",
+      "count" : "85402"
+    }, {
+      "value" : "Continental Shelf",
+      "count" : "57705"
+    }, {
+      "value" : "California",
+      "count" : "53291"
+    }, {
+      "value" : "Pacific Ocean",
+      "count" : "7239"
+    }, {
+      "value" : "Sédiments Marins",
+      "count" : "533"
+    }, {
+      "value" : "Temperature",
+      "count" : "83702"
+    }, {
+      "value" : "Marine Engineering",
+      "count" : "61005"
+    }, {
+      "value" : "Latitude",
+      "count" : "70856"
+    }, {
+      "value" : "United States",
+      "count" : "4699"
+    }, {
+      "value" : "North Atlantic Ocean",
+      "count" : "4748"
+    }, {
+      "value" : "Oceanography",
+      "count" : "448794"
+    }, {
+      "value" : "Oceanography Research",
+      "count" : "1611"
+    }, {
+      "value" : "Océanographie Recherche",
+      "count" : "360"
+    }, {
+      "value" : "Gulf Of Mexico",
+      "count" : "403"
+    }, {
+      "value" : "Oceanographic Instruments",
+      "count" : "1574"
+    }, {
+      "value" : "Marine Ecology",
+      "count" : "29975"
+    }, {
+      "value" : "Seawater",
+      "count" : "74634"
+    }, {
+      "value" : "Earth Sciences",
+      "count" : "191377"
+    }, {
+      "value" : "Life Sciences",
+      "count" : "87061"
+    }, {
+      "value" : "Longitude",
+      "count" : "66360"
+    }, {
+      "value" : "Atlantic Ocean",
+      "count" : "6634"
+    }, {
+      "value" : "Ocean Currents",
+      "count" : "14992"
+    } ]
+  }, {
+    "name" : "jtitle",
+    "values" : [ {
+      "value" : "Hydrobiologia",
+      "count" : "28773"
+    }, {
+      "value" : "Limnology and Oceanography",
+      "count" : "22094"
+    }, {
+      "value" : "Ocean Engineering",
+      "count" : "29349"
+    }, {
+      "value" : "Bulletin of the American Meteorological Society",
+      "count" : "45319"
+    }, {
+      "value" : "Marine Pollution Bulletin",
+      "count" : "32006"
+    }, {
+      "value" : "Journal of Geophysical Research Atmospheres",
+      "count" : "39352"
+    }, {
+      "value" : "Journal of Geophysical Research",
+      "count" : "103160"
+    }, {
+      "value" : "Sea Technology",
+      "count" : "20745"
+    } ]
+  }, {
+    "name" : "attribute",
+    "values" : [ {
+      "value" : "preprint",
+      "count" : "865"
+    }, {
+      "value" : "retraction_notice",
+      "count" : "145"
+    }, {
+      "value" : "online_first",
+      "count" : "613"
+    }, {
+      "value" : "retracted_publication",
+      "count" : "278"
+    }, {
+      "value" : "publication_corrigendum",
+      "count" : "1443"
+    }, {
+      "value" : "open_educational_resource",
+      "count" : "53"
+    }, {
+      "value" : "publication_addendum",
+      "count" : "2"
+    }, {
+      "value" : "review_article",
+      "count" : "23572"
+    }, {
+      "value" : "primary_source",
+      "count" : "13241"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "dut",
+      "count" : "389"
+    }, {
+      "value" : "tur",
+      "count" : "225"
+    }, {
+      "value" : "vie",
+      "count" : "79"
+    }, {
+      "value" : "deu",
+      "count" : "13"
+    }, {
+      "value" : "fin",
+      "count" : "27"
+    }, {
+      "value" : "ind",
+      "count" : "1339"
+    }, {
+      "value" : "cat",
+      "count" : "279"
+    }, {
+      "value" : "srp",
+      "count" : "13"
+    }, {
+      "value" : "jpn",
+      "count" : "22568"
+    }, {
+      "value" : "por",
+      "count" : "3671"
+    }, {
+      "value" : "pol",
+      "count" : "260"
+    }, {
+      "value" : "ara",
+      "count" : "982"
+    }, {
+      "value" : "dan",
+      "count" : "141"
+    }, {
+      "value" : "kor",
+      "count" : "7273"
+    }, {
+      "value" : "may",
+      "count" : "32"
+    }, {
+      "value" : "mul",
+      "count" : "19"
+    }, {
+      "value" : "spa",
+      "count" : "12274"
+    }, {
+      "value" : "lat",
+      "count" : "62"
+    }, {
+      "value" : "zxx",
+      "count" : "11"
+    }, {
+      "value" : "heb",
+      "count" : "55"
+    }, {
+      "value" : "eng",
+      "count" : "1460401"
+    }, {
+      "value" : "gre",
+      "count" : "8"
+    }, {
+      "value" : "afr",
+      "count" : "65"
+    }, {
+      "value" : "und",
+      "count" : "9"
+    }, {
+      "value" : "ger",
+      "count" : "5683"
+    }, {
+      "value" : "fre",
+      "count" : "14722"
+    }, {
+      "value" : "fra",
+      "count" : "16"
+    }, {
+      "value" : "swe",
+      "count" : "607"
+    }, {
+      "value" : "bul",
+      "count" : "119"
+    }, {
+      "value" : "rus",
+      "count" : "11686"
+    }, {
+      "value" : "rum",
+      "count" : "26"
+    }, {
+      "value" : "nob",
+      "count" : "463"
+    }, {
+      "value" : "nor",
+      "count" : "386"
+    }, {
+      "value" : "chi",
+      "count" : "99110"
+    }, {
+      "value" : "ita",
+      "count" : "667"
+    }, {
+      "value" : "hrv",
+      "count" : "548"
+    } ]
+  } ],
+  "facetsCacheKey" : 2064829050
+}

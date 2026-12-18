@@ -206,10 +206,13 @@ primo-ve-connector availability-field-study batches
 Facet-vocabulary caveat: the response `facets` array uses short names
 (`tlevel`, `rtype`, `creationdate`, `topic`, `lang`) while `qInclude` expects
 the `facet_`-prefixed contract names (`facet_tlevel`,
-`facet_searchcreationdate`, etc.), and for `institution` and `library` the
-response values are internal numeric or compound codes, not readable names.
-Harvest values from the array, but verify each harvested value actually
-filters as intended against a baseline probe before using it in a report.
+`facet_searchcreationdate`, etc.). Response `institution` values are numeric
+codes; verified 2026-12-18 they are the exact values
+`qInclude=facet_institution,exact,<code>` expects (UC campuses only; numeric
+mapping in the primo-ve-connector Institution Code Table). `library` values
+are compound codes; probe before use. Harvest values from the array, but
+verify each harvested value actually filters as intended against a baseline
+probe before using it in a report.
 
 ## Pagination
 

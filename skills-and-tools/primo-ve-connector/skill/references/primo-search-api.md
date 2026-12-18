@@ -195,6 +195,16 @@ include-only via `qInclude`. Sending it through `qExclude` or `multiFacets`
 does not error or get ignored; it returns unintended result sets (103 and 1,918
 respectively in the probe). Never filter dates through those two parameters.
 
+**Institution facet filtering (verified 2026-12-18):**
+`qInclude=facet_institution,exact,<numeric-code>` filters a result set to
+records held by one institution. The numeric codes come from the response
+`facets` array and are mapped in the Institution Code Table; they are
+view-scoped to `01UCS_SDI:UCSD`. The facet exposes the 9 UC campuses only -
+CSU presence is only visible through `otherInstDelivery`, not through this
+facet. The alphabetical owner-code spelling
+(`facet_institution,exact,01UCS_BER`) was accepted but returned an
+inconsistent, mixed-campus doc set; use numeric codes only.
+
 **Cited/citing retrieval (documented contract, not yet live-verified):** the
 contract allows `qInclude=[facet_citing or facet_citedby],exact,cdi_[citation
 key]` to retrieve the cited or citing references for a community-zone record.
@@ -241,12 +251,14 @@ the availability-field-study batches; raw responses in
 Facet-vocabulary caveats from the Everything-tab study batch: the response
 `facets` array uses short names (`tlevel`, `rtype`, `creationdate`, `topic`,
 `lang`), while `qInclude` expects the `facet_`-prefixed contract names
-(`facet_tlevel`, `facet_searchcreationdate`, etc.) - and for `institution`
-and `library`, response values are internal numeric or compound codes (for
-example `3126`, `6535-124157410006535`), not readable names. Harvest values
-from the array, but verify each harvested value actually filters as intended
-against a baseline probe before using it in a report. Never assume a response
-facet name maps one-to-one to a `qInclude` category.
+(`facet_tlevel`, `facet_searchcreationdate`, etc.). Response `institution`
+values are numeric codes; verified 2026-12-18 they are the exact values
+`qInclude=facet_institution,exact,<code>` expects - see the numeric mapping
+in the Institution Code Table. `library` values are compound codes and their
+filtering behavior is unverified - probe before use. Harvest values from the
+array, and verify each harvested value filters as intended against a baseline
+probe before using it in a report. Never assume a response facet name maps
+one-to-one to a `qInclude` category.
 
 ## Verified Zone and Holdings Findings (2026-12-16)
 
@@ -322,8 +334,10 @@ working link the search response did not return.
 
 ## Institution Code Table
 
-Harvested from API-returned `instName` values - never guessed. Extend by
-harvesting new codes the same way (from `delivery.almaInstitutionsList` or
+Harvested from API-returned `instName` values - never guessed. Extended
+2026-12-18 by targeted campus probes (harvest summary:
+`testing/2026-12-18-institution-code-harvest.md`). Extend by harvesting new
+codes the same way (from `delivery.almaInstitutionsList` or
 `otherInstDelivery.almaInstitutionsList` entries), then add the row.
 
 | Code | Institution |
@@ -334,6 +348,7 @@ harvesting new codes the same way (from `delivery.almaInstitutionsList` or
 | `01CDL_IRV_INST` | University of California Irvine |
 | `01CDL_RIV_INST` | University of California Riverside |
 | `01CDL_SCR_INST` | University of California Santa Cruz |
+| `01UCS_SAF` | University of California San Francisco |
 | `01UCD_INST` | University of California Davis |
 | `01UCSB_INST` | University of California Santa Barbara |
 | `01UCS_BER` | University of California Berkeley |
@@ -349,6 +364,43 @@ harvesting new codes the same way (from `delivery.almaInstitutionsList` or
 | `01CALS_UMB` | California State University, Monterey Bay |
 | `01CALS_USL` | Sacramento State |
 | `01CALS_UST` | California State University, Stanislaus |
+| `01CALS_UBA` | CSU Bakersfield |
+| `01CALS_CHI` | CSU, Chico |
+| `01CALS_UCI` | California State University, Channel Islands |
+| `01CALS_UDH` | California State University, Dominguez Hills |
+| `01CALS_UFR` | Fresno State |
+| `01CALS_FUL` | California State University, Fullerton |
+| `01CALS_PSU` | Cal Poly |
+| `01CALS_SJO` | San Jose State University |
+| `01CALS_UNO` | California State University, Northridge |
+| `01CALS_USB` | California State University, San Bernardino |
+| `01CALS_USM` | California State University San Marcos |
+| `01CALS_SOL` | Sonoma State University |
+| `01CALS_ULA` | California State University, Los Angeles |
+
+**Coverage note (2026-12-18):** all 9 UC campuses are mapped. 22 of 23 CSU
+campuses are mapped; Cal Maritime has not appeared in any harvested response
+(four query shapes tried) and stays out of the table until its code is
+observed. Moss Landing Marine Laboratories is a CSU research facility, not a
+campus. Names are recorded exactly as the API returned them.
+
+**Numeric institution-facet codes (verified 2026-12-18, UCSD view):** use
+with `qInclude=facet_institution,exact,<numeric-code>`; see the Filter
+Translation section. Derived from the intersection of `almaInstitutionsList`
+across each filtered doc set (6535 verified via `bestlocation`).
+
+| Numeric | Code | Institution |
+|---|---|---|
+| 3126 | `01UCD_INST` | UC Davis |
+| 3776 | `01UCSB_INST` | UC Santa Barbara |
+| 4876 | `01CDL_SCR_INST` | UC Santa Cruz |
+| 6532 | `01UCS_BER` | UC Berkeley |
+| 6533 | `01UCS_LAL` | UC Los Angeles |
+| 6534 | `01UCS_UCM` | UC Merced |
+| 6535 | `01UCS_SDI` | UC San Diego |
+| 6536 | `01UCS_SAF` | UC San Francisco |
+| 4701 | `01CDL_IRV_INST` | UC Irvine |
+| 4706 | `01CDL_RIV_INST` | UC Riverside |
 
 ## PNX Record Fields (verified 2026-12-17)
 
@@ -459,3 +511,6 @@ calls) on every request when present; it is the documented rate-limit signal.
   console parameter list (Clarivate Developer Network), accessed 2026-12-18:
   https://developers.exlibrisgroup.com/primo/apis/search-output/
   and https://developers.exlibrisgroup.com/console/?url=/wp-content/uploads/primo/openapi/primoSearch.json
+- Institution code and numeric-facet harvest, 2026-12-18: 58 probes;
+  repository `testing/2026-12-18-institution-code-harvest.md` with raw
+  responses under `testing/artifacts/2026-12-18-institution-code-harvest/`.

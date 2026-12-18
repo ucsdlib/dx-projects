@@ -1,0 +1,2912 @@
+{
+  "info" : {
+    "totalResultsLocal" : 586110,
+    "totalResultsPC" : 14646862,
+    "total" : 15529736,
+    "first" : 1,
+    "last" : 10
+  },
+  "highlights" : {
+    "snippet" : [ "thesis", "Thesis" ],
+    "title" : [ "THESIS", "thesis", "Thesis", "Theses", "theses" ],
+    "termsUnion" : [ "thesis", "Thesis", "theses", "THESIS", "Theses" ],
+    "subject" : [ "theses" ],
+    "genre" : [ "theses" ],
+    "toc" : [ "Thesis", "thesis" ],
+    "description" : [ "thesis" ],
+    "includes" : [ "Thesis" ],
+    "relatedwork" : [ "theses", "thesis" ],
+    "addtitle" : [ "thesis" ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991019973569706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "audio" ],
+        "language" : [ "zxx" ],
+        "title" : [ "Thesis  / Matthew Shipp duo with Joe Morris." ],
+        "identifier" : [ "$$CPUBNUM$$V506;$$COCLC$$V(OCoLC)50097966;$$COCLC$$V(OCoLC)ocm50097966 " ],
+        "creationdate" : [ "℗1997" ],
+        "lds09" : [ "Jazz.", "Includes program notes in English on container.", "Recorded January 23, 1997 at Seltzer Sound, New York." ],
+        "lds22" : [ "Matthew Shipp, piano ; Joe Morris, guitar." ],
+        "lds01" : [ ".b4263667x" ],
+        "creator" : [ "Shipp, Matthew.$$QShipp, Matthew." ],
+        "publisher" : [ "Therwil, Switzerland : HatOLOGY" ],
+        "mms" : [ "991019973569706535" ],
+        "contributor" : [ "Morris, Joe, 1955-$$QMorris, Joe" ],
+        "contents" : [ "Thesis -- Fable -- Simple relations -- Particle 1 -- The wand -- Action and reaction -- Center of -- The turnpike -- Form of \"Y\" -- Broader orders -- Particle 2 -- The middle region -- Our journey." ],
+        "genre" : [ "sound recordings", "Sound recordings", "Enregistrements sonores" ],
+        "place" : [ "Therwil, Switzerland :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "digital", "optical", "1.4 m/s" ],
+        "lds24" : [ "010327" ],
+        "lds29" : [ "performed music" ],
+        "lds30" : [ "audio disc" ],
+        "lds35" : [ "audio file", "CD audio" ],
+        "lds39" : [ "1 audio disc (63 min., 27 sec.) ; 4 3/4 in." ],
+        "subject" : [ "Jazz -- 1991-2000", "Jazz" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991019973569706535" ],
+        "recordid" : [ "alma991019973569706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b4263667x-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "5.9422426" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "no98127963" ],
+        "originatingSystemIDContributor" : [ "no97041335" ],
+        "aulast" : [ "Shipp" ],
+        "aufirst" : [ "Matthew." ],
+        "auinit" : [ "M" ],
+        "au" : [ "Shipp, Matthew." ],
+        "addau" : [ "Morris, Joe" ],
+        "creatorfull" : [ "$$NShipp, Matthew.$$LShipp$$FMatthew.$$Rauthor" ],
+        "contributorfull" : [ "$$NMorris, Joe$$LMorris$$FJoe$$Rcontributor" ],
+        "date" : [ "1997", "℗1997" ],
+        "cop" : [ "Therwil, Switzerland" ],
+        "pub" : [ "HatOLOGY" ],
+        "oclcid" : [ "(ocolc)50097966" ],
+        "format" : [ "book" ],
+        "genre" : [ "audio" ],
+        "ristype" : [ "SOUND" ],
+        "btitle" : [ "Thesis" ]
+      },
+      "sort" : {
+        "title" : [ "Thesis /" ],
+        "author" : [ "Shipp, Matthew." ],
+        "creationdate" : [ "1997" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9912396179406531" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "ANNEX",
+        "availabilityStatus" : "available",
+        "subLocation" : "Offsite (Annex), Limited Use Audio",
+        "subLocationCode" : "audio",
+        "mainLocation" : "Library Annex",
+        "callNumber" : "ORW 5586",
+        "callNumberType" : "8",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991019973569706535",
+        "holdId" : "22250955470006535",
+        "holKey" : "HoldingResultKey [mid=22250955470006535, libraryId=124156770006535, locationCode=audio, callNumber=ORW 5586]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "ANNEX",
+        "availabilityStatus" : "available",
+        "subLocation" : "Offsite (Annex), Limited Use Audio",
+        "subLocationCode" : "audio",
+        "mainLocation" : "Library Annex",
+        "callNumber" : "ORW 5586",
+        "callNumberType" : "8",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991019973569706535",
+        "holdId" : "22250955470006535",
+        "holKey" : "HoldingResultKey [mid=22250955470006535, libraryId=124156770006535, locationCode=audio, callNumber=ORW 5586]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      }, {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "ANNEX",
+        "availabilityStatus" : "available",
+        "subLocation" : "Offsite (Annex), Limited Use Audio",
+        "subLocationCode" : "audio",
+        "mainLocation" : "Library Annex",
+        "callNumber" : "MUD 54421",
+        "callNumberType" : "8",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991019973569706535",
+        "holdId" : "22156730800006535",
+        "holKey" : "HoldingResultKey [mid=22156730800006535, libraryId=124156770006535, locationCode=audio, callNumber=MUD 54421]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:1"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : true,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : true,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991019973569706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        }, {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991019973569706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:1"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:50097966,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "ORW 5586",
+        "callNumberBrowseField" : "8"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9913386650806531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Thesis." ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)428814746;$$COCLC$$V(OCoLC)ocn428814746" ],
+        "creationdate" : [ "19??" ],
+        "publisher" : [ "Bangkok : Asian Institute of Technology" ],
+        "mms" : [ "9913386650806531" ],
+        "contributor" : [ "Asian Institute of Technology.$$QAsian Institute of Technology." ],
+        "relation" : [ "$$Cform$$VOnline version: Thesis (Asian Institute of Technology)$$QThesis (Asian Institute of Technology)" ],
+        "unititle" : [ "Thesis (Asian Institute of Technology)" ],
+        "place" : [ "Bangkok :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "volumes : illustrations ; 30 cm" ],
+        "subject" : [ "Engineering.", "Soil mechanics.", "engineering.", "soil mechanics.", "Engineering", "Soil mechanics" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9913386650806531" ],
+        "recordid" : [ "alma9913386650806531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "UCB-b17026600x-01ucs_ber" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.34035534" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n79090082" ],
+        "addau" : [ "Asian Institute of Technology." ],
+        "date" : [ "19??" ],
+        "cop" : [ "Bangkok" ],
+        "pub" : [ "Asian Institute of Technology" ],
+        "oclcid" : [ "(ocolc)428814746" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Thesis (Asian Institute of Technology)" ]
+      },
+      "sort" : {
+        "title" : [ "Thesis (Asian Institute of Technology)" ],
+        "author" : [ "Asian Institute of Technology." ],
+        "creationdate" : [ "1900" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9080169835891182246" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913386650806531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:428814746,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9914794551506531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "journal" ],
+        "language" : [ "eng" ],
+        "title" : [ "Thesis" ],
+        "identifier" : [ "$$CLC$$V  2021221573;$$CISSN$$V2623-8381;$$COCLC$$V(OCoLC)1142458566;$$CISSN$$V1848-4298" ],
+        "creationdate" : [ "2012-" ],
+        "lds09" : [ "Refereed/Peer-reviewed" ],
+        "publisher" : [ "Prishtina : AAB College" ],
+        "mms" : [ "9914794551506531" ],
+        "contributor" : [ "Kolegji AAB, issuing body.$$QKolegji AAB" ],
+        "frequency" : [ "Twice a year" ],
+        "genre" : [ "Periodicals" ],
+        "unititle" : [ "Thesis (Pristina, Kosovo)" ],
+        "place" : [ "Prishtina :" ],
+        "version" : [ "1" ],
+        "lds25" : [ "Began with: Vol. 1, no. 1 (2012)" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource" ],
+        "subject" : [ "Social sciences -- Periodicals", "Humanities -- Periodicals", "Social sciences.", "Humanities." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9914794551506531" ],
+        "recordid" : [ "alma9914794551506531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "994100000009515660" ],
+        "sourcesystem" : [ "NON_SFX" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.2553727" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "no2021055683" ],
+        "addau" : [ "Kolegji AAB, issuing body." ],
+        "date" : [ "2012", "2012-" ],
+        "issn" : [ "2623-8381", "1848-4298" ],
+        "cop" : [ "Prishtina" ],
+        "pub" : [ "AAB College" ],
+        "oclcid" : [ "(ocolc)1142458566" ],
+        "lccn" : [ "2021221573" ],
+        "format" : [ "journal" ],
+        "genre" : [ "journal" ],
+        "ristype" : [ "JOUR" ],
+        "jtitle" : [ "Thesis (Pristina, Kosovo)" ],
+        "peerreview" : [ "true" ]
+      },
+      "sort" : {
+        "title" : [ "Thesis (Pristina, Kosovo)" ],
+        "author" : [ "Kolegji AAB, issuing body." ],
+        "creationdate" : [ "2012" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9012465183642803544" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:,LCCN:2021221573&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9912967862706531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "journal" ],
+        "language" : [ "spa" ],
+        "title" : [ "Thesis." ],
+        "identifier" : [ "$$CLC$$Vsc 82003032 ;$$COCLC$$V(OCoLC)05959432;$$COCLC$$V(OCoLC)ocm05959432 " ],
+        "creationdate" : [ "1979" ],
+        "lds09" : [ "\"Nueva revista de filosofía y letras.\"" ],
+        "publisher" : [ "México, Universidad Nacional Autónoma de México, Facultad de Filosofía y Letras." ],
+        "mms" : [ "9912967862706531" ],
+        "contributor" : [ "Universidad Nacional Autónoma de México. Facultad de Filosofía y Letras.$$QUniversidad Nacional Autónoma de México. Facultad de Filosofía y Letras." ],
+        "frequency" : [ "Quarterly" ],
+        "genre" : [ "Periodicals" ],
+        "relation" : [ "$$Cform$$VOnline version: Thesis$$QThesis" ],
+        "place" : [ "México," ],
+        "version" : [ "1" ],
+        "lds25" : [ "año 1- abr. 1979-" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "volumes illustrations 27 cm" ],
+        "subject" : [ "Philosophy -- Periodicals", "Psychology -- Periodicals", "Literature -- Periodicals", "Literature.", "Philosophy.", "Psychology." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9912967862706531" ],
+        "recordid" : [ "alma9912967862706531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "45921-ucladb" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.16975012" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n81126245" ],
+        "addau" : [ "Universidad Nacional Autónoma de México. Facultad de Filosofía y Letras." ],
+        "date" : [ "1979" ],
+        "cop" : [ "México" ],
+        "pub" : [ "Universidad Nacional Autónoma de México, Facultad de Filosofía y Letras." ],
+        "oclcid" : [ "(ocolc)5959432" ],
+        "lccn" : [ "sc 82003032" ],
+        "format" : [ "journal" ],
+        "genre" : [ "journal" ],
+        "ristype" : [ "JOUR" ],
+        "jtitle" : [ "Thesis." ]
+      },
+      "sort" : {
+        "title" : [ "Thesis." ],
+        "author" : [ "Universidad Nacional Autónoma de México. Facultad de Filosofía y Letras." ],
+        "creationdate" : [ "1979" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9071548753111532865" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912967862706531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912967862706531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:,LCCN:sc 82003032&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9913155158006531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Thesis  / Gloria Helfgott." ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)1048633592" ],
+        "creationdate" : [ "1998?" ],
+        "lds09" : [ "Issued in box.", "Unnumbered edition. Unique variants.", "Publisher's mixed media of folded paper with collage. Triangular shape that opens and unfolds. Black suede covers and housed in matching black linen box." ],
+        "creator" : [ "Helfgott, Gloria.$$QHelfgott, Gloria." ],
+        "publisher" : [ "Pacific Palisades, Calif. : Gloria Helfgott" ],
+        "mms" : [ "9913155158006531" ],
+        "genre" : [ "suede", "linen (material)", "California, Southern -- Imprints -- Specimens", "Artists' books -- California -- Los Angeles" ],
+        "place" : [ "Pacific Palisades, Calif.] :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "1 volume (unpaged) : chiefly color illustrations ; 15 x 17 x 12 cm in a 16 x 19 x 13 cm box" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9913155158006531" ],
+        "recordid" : [ "alma9913155158006531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "5027985-ucladb" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.084874414" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "no2002081435" ],
+        "aulast" : [ "Helfgott" ],
+        "aufirst" : [ "Gloria." ],
+        "auinit" : [ "G" ],
+        "au" : [ "Helfgott, Gloria." ],
+        "creatorfull" : [ "$$NHelfgott, Gloria.$$LHelfgott$$FGloria.$$Rauthor" ],
+        "date" : [ "1998", "1998?" ],
+        "cop" : [ "Pacific Palisades, Calif" ],
+        "pub" : [ "[Gloria Helfgott]" ],
+        "oclcid" : [ "(ocolc)1048633592" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Thesis" ]
+      },
+      "sort" : {
+        "title" : [ "Thesis /" ],
+        "author" : [ "Helfgott, Gloria." ],
+        "creationdate" : [ "1998" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9056659350328581132" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913155158006531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:1048633592,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991010177309706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "How to write a thesis : a guide to the research paper  / Harry Teitelbaum." ],
+        "identifier" : [ "$$CLC$$V   94026515 ;$$CISBN$$V0671870580;$$CISBN$$V9780671870584;$$COCLC$$V(OCoLC)30738946;$$COCLC$$V(OCoLC)ocm30738946 " ],
+        "creationdate" : [ "1994" ],
+        "lds09" : [ "At head of title: Arco.", "\"An Arco book\"--Title page verso.", "Revised edition of: How to write theses.", "Includes bibliographical references." ],
+        "lds01" : [ ".b33914187" ],
+        "creator" : [ "Teitelbaum, Harry, author.$$QTeitelbaum, Harry" ],
+        "publisher" : [ "New York, NY, USA : Macmillan" ],
+        "description" : [ "Covers every phase of writing a research paper or thesis, featuring advice on how to use the library, writing style, footnotes, and note cards, with a sample of a completed document." ],
+        "mms" : [ "991010177309706535" ],
+        "contributor" : [ "Teitelbaum, Harry.$$QTeitelbaum, Harry." ],
+        "addtitle" : [ "Arco how to write a thesis" ],
+        "edition" : [ "Third edition." ],
+        "genre" : [ "dissertations", "handbooks", "Handbooks and manuals", "Academic theses", "Thèses et écrits académiques", "Guides et manuels" ],
+        "relation" : [ "$$Cform$$VOnline version: Teitelbaum, Harry. How to write a thesis. 3rd ed. New York, NY, USA : Macmillan, ©1994$$QHow to write a thesis." ],
+        "relatedwork" : [ "Revision of: Teitelbaum, Harry. How to write theses.$$QTeitelbaum, Harry. How to write theses." ],
+        "place" : [ "New York, NY, USA :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©1994" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "136 pages : illustrations ; 21 cm" ],
+        "subject" : [ "Dissertations, Academic -- Handbooks, manuals, etc", "Report writing -- Handbooks, manuals, etc", "Dissertations, Academic", "Report writing" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991010177309706535" ],
+        "recordid" : [ "alma991010177309706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b33914187-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.04454413" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n85807827" ],
+        "originatingSystemIDContributor" : [ "n88168470" ],
+        "aulast" : [ "Teitelbaum" ],
+        "aufirst" : [ "Harry" ],
+        "auinit" : [ "H" ],
+        "au" : [ "Teitelbaum, Harry" ],
+        "creatorfull" : [ "$$NTeitelbaum, Harry$$LTeitelbaum$$FHarry$$Rauthor" ],
+        "addtitle" : [ "Arco how to write a thesis" ],
+        "date" : [ "1994 - 1994", "1994" ],
+        "isbn" : [ "0671870580", "9780671870584" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "abstract" : [ "Covers every phase of writing a research paper or thesis, featuring advice on how to use the library, writing style, footnotes, and note cards, with a sample of a completed document." ],
+        "cop" : [ "New York, NY, USA" ],
+        "pub" : [ "Macmillan" ],
+        "oclcid" : [ "(ocolc)30738946" ],
+        "lccn" : [ "94026515" ],
+        "edition" : [ "Third edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "How to write a thesis : a guide to the research paper" ]
+      },
+      "sort" : {
+        "title" : [ "How to write a thesis : a guide to the research paper /" ],
+        "author" : [ "Teitelbaum, Harry, author." ],
+        "creationdate" : [ "1994" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9029801015226753027" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "LB2369 .T36 1994",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991010177309706535",
+        "holdId" : "22150366670006535",
+        "holKey" : "HoldingResultKey [mid=22150366670006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=LB2369 .T36 1994]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "LB2369 .T36 1994",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991010177309706535",
+        "holdId" : "22150366670006535",
+        "holKey" : "HoldingResultKey [mid=22150366670006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=LB2369 .T36 1994]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991010177309706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780671870584,OCLC:,LCCN:94026515&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "LB2369 .T36 1994",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "lb#2369ǂ t36 1994",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991011917499706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Enjoy writing your science thesis or dissertation! : a step-by-step guide to planning and writing a thesis or dissertation for undergraduate and graduate science students  / Elizabeth Fisher, University College London, UK, Richard Thompson, Imperial College London, UK." ],
+        "identifier" : [ "$$CLC$$V  2014019115;$$CISBN$$V9781783264209;$$CISBN$$V1783264209;$$CISBN$$V9781783264216;$$CISBN$$V1783264217;$$COCLC$$V(OCoLC)880122496;$$COCLC$$V(OCoLC)ocn880122496" ],
+        "creationdate" : [ "2014" ],
+        "lds09" : [ "Previous edition by Daniel Holtom.", "Includes index.", "Includes bibliographical references and index." ],
+        "lds01" : [ ".b82359507" ],
+        "creator" : [ "Fisher, Elizabeth.$$QFisher, Elizabeth." ],
+        "publisher" : [ "London ; Hackensack, NJ : Imperial College Press" ],
+        "description" : [ "This book is a step by step illustrated guide to planning and writing dissertations and theses for undergraduate and graduate science students. Topics covered include advice on writing each section of a thesis as well as general discussions on collecting and organizing references, keeping records, presenting data, interacting with a supervisor and avoiding academic misconduct. Recommendations about how to use word processors and other software packages effectively are included, as well as advice on the use of other resources. A concise summary of important points of English grammar is given, along with appendices listing frequently confused words and wordy phrases to avoid. Further appendices are provided, including one on SI units. The aim is to provide an easy-to-read guide that gives students practical advice about all aspects of writing a science thesis or dissertation, starting from writing a thesis plan and finishing with the viva and corrections to the thesis." ],
+        "mms" : [ "991011917499706535" ],
+        "contributor" : [ "Thompson, Richard (Richard Charles), 1955-$$QThompson, Richard", "Holtom, Daniel.$$QHoltom, Daniel." ],
+        "edition" : [ "Second edition." ],
+        "contents" : [ "Overview -- Getting organised -- Your references or bibliography -- Planning and writing your literature review -- Planning and writing your materials and methods/experimental techniques -- Planning and writing your results -- Planning and writing your discussion and conclusion -- Planning and writing your introduction -- Deciding on your title and writing your abstract -- The other bits -- Other people's work -- Layout -- Numbers, errors, and statistics -- Figures and tables -- Proofreading, printing, binding, and submission -- The viva and thereafter or \"And you thought it was all over ...\" -- Supervision -- The use of English in scientific writing -- Appendix 1: Easily confused words -- Appendix 2: Prefixes and suffixes -- Appendix 3: Wordy words and phrases -- Appendix 4: Words that cause vagueness -- Appendix 5: Latin words and abbreviations -- Appendix 6: The Greek alphabet -- Appendix 7: SI units." ],
+        "genre" : [ "Academic Dissertation", "dissertations", "Academic theses", "Thèses et écrits académiques" ],
+        "relatedwork" : [ "Holtom, Daniel. Enjoy writing your science thesis or dissertation!$$QHoltom, Daniel. Enjoy writing your science thesis or dissertation!" ],
+        "place" : [ "London ; Hackensack, NJ :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "xii, 338 pages : illustrations ; 24 cm" ],
+        "subject" : [ "Technical writing.", "Dissertations, Academic.", "Writing.", "Academic Dissertations as Topic", "technical writing.", "doctoral dissertations.", "masters theses.", "theses.", "dissertations.", "writing (processes)", "Writing", "Dissertations, Academic", "Technical writing", "Dissertation", "Naturwissenschaften", "Wissenschaftliches Arbeiten" ],
+        "mesh" : [ "Academic Dissertations as Topic", "Writing", "Academic Dissertation" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991011917499706535" ],
+        "recordid" : [ "alma991011917499706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b82359507-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.024567666" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n79003087" ],
+        "originatingSystemIDContributor" : [ "n2014027857" ],
+        "aulast" : [ "Fisher" ],
+        "aufirst" : [ "Elizabeth." ],
+        "auinit" : [ "E" ],
+        "au" : [ "Fisher, Elizabeth." ],
+        "addau" : [ "Thompson, Richard", "Holtom, Daniel." ],
+        "creatorfull" : [ "$$NFisher, Elizabeth.$$LFisher$$FElizabeth.$$Rauthor" ],
+        "contributorfull" : [ "$$NThompson, Richard$$LThompson$$FRichard$$Rcontributor", "$$NHoltom, Daniel.$$Rcontributor" ],
+        "date" : [ "2014" ],
+        "isbn" : [ "9781783264209", "1783264209", "9781783264216", "1783264217" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "This book is a step by step illustrated guide to planning and writing dissertations and theses for undergraduate and graduate science students. Topics covered include advice on writing each section of a thesis as well as general discussions on collecting and organizing references, keeping records, presenting data, interacting with a supervisor and avoiding academic misconduct. Recommendations about how to use word processors and other software packages effectively are included, as well as advice on the use of other resources. A concise summary of important points of English grammar is given, along with appendices listing frequently confused words and wordy phrases to avoid. Further appendices are provided, including one on SI units. The aim is to provide an easy-to-read guide that gives students practical advice about all aspects of writing a science thesis or dissertation, starting from writing a thesis plan and finishing with the viva and corrections to the thesis." ],
+        "cop" : [ "London" ],
+        "pub" : [ "Imperial College Press" ],
+        "oclcid" : [ "(ocolc)880122496" ],
+        "lccn" : [ "2014019115" ],
+        "edition" : [ "Second edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Enjoy writing your science thesis or dissertation! : a step-by-step guide to planning and writing a thesis or dissertation for undergraduate and graduate science students" ]
+      },
+      "sort" : {
+        "title" : [ "Enjoy writing your science thesis or dissertation! : a step-by-step guide to planning and writing a thesis or dissertation for undergraduate and graduate science students /" ],
+        "author" : [ "Fisher, Elizabeth." ],
+        "creationdate" : [ "2014" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9006995796983282794" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor1 East, Books",
+        "subLocationCode" : "bks_fl1",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "T11 .H582 2014",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991011917499706535",
+        "holdId" : "22136203280006535",
+        "holKey" : "HoldingResultKey [mid=22136203280006535, libraryId=124157410006535, locationCode=bks_fl1, callNumber=T11 .H582 2014]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor1 East, Books",
+        "subLocationCode" : "bks_fl1",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "T11 .H582 2014",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991011917499706535",
+        "holdId" : "22136203280006535",
+        "holKey" : "HoldingResultKey [mid=22136203280006535, libraryId=124157410006535, locationCode=bks_fl1, callNumber=T11 .H582 2014]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912424884306531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912424884306531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912424884306531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991011917499706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1783264209,OCLC:,LCCN:2014019115&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "T11 .H582 2014",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "t!11ǂ h582 2014",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023457232706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "score" ],
+        "language" : [ "zxx" ],
+        "title" : [ "Thesis : for violoncello, 1985  / Boudewijn Tarenskeen." ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)894090718" ],
+        "creationdate" : [ "c1985" ],
+        "lds09" : [ "1 full score.", "Duration: ca. 5 min.", "Title from HTML t.p. (viewed Sep. 2, 2014).", "Written in 1985." ],
+        "creator" : [ "Tarenskeen, Boudewijn, 1952-$$QTarenskeen, Boudewijn" ],
+        "publisher" : [ "Amsterdam : Donemus" ],
+        "mms" : [ "991023457232706535" ],
+        "unititle" : [ "Thesis" ],
+        "includes" : [ "Tarenskeen, Boudewijn, 1952- Thesis$$QTarenskeen, Boudewijn, 1952- Thesis" ],
+        "place" : [ "Amsterdam :" ],
+        "version" : [ "1" ],
+        "lds39" : [ "1 online resource (7 p.)" ],
+        "subject" : [ "Tarenskeen, Boudewijn, 1952- -- Manuscripts -- Facsimiles", "Cello music -- Scores" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023457232706535" ],
+        "recordid" : [ "alma991023457232706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)4940000000302907" ],
+        "sourcesystem" : [ "ALEXANDER" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.023314243" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n81004890" ],
+        "originatingSystemIDSubject" : [ "n81004890" ],
+        "aulast" : [ "Tarenskeen" ],
+        "aufirst" : [ "Boudewijn" ],
+        "auinit" : [ "B" ],
+        "au" : [ "Tarenskeen, Boudewijn" ],
+        "creatorfull" : [ "$$NTarenskeen, Boudewijn$$LTarenskeen$$FBoudewijn$$Rauthor" ],
+        "date" : [ "1985", "c1985" ],
+        "cop" : [ "Amsterdam" ],
+        "pub" : [ "Donemus" ],
+        "oclcid" : [ "(ocolc)894090718" ],
+        "format" : [ "book" ],
+        "genre" : [ "score" ],
+        "ristype" : [ "GEN" ],
+        "btitle" : [ "Thesis : for violoncello, 1985" ]
+      },
+      "sort" : {
+        "title" : [ "Thesis : for violoncello, 1985 /" ],
+        "author" : [ "Tarenskeen, Boudewijn, 1952-" ],
+        "creationdate" : [ "1985" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9916980072006531" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:894090718,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991010996039706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Writing your thesis  / Paul Oliver." ],
+        "identifier" : [ "$$CISBN$$V9781446267844;$$CISBN$$V1446267849;$$CISBN$$V9781446267851;$$CISBN$$V1446267857;$$COCLC$$V(OCoLC)858655546;$$COCLC$$V(OCoLC)ocn858655546" ],
+        "creationdate" : [ "2014" ],
+        "lds09" : [ "Includes bibliographical references (pages 224-226) and index." ],
+        "lds01" : [ ".b80971702" ],
+        "creator" : [ "Oliver, Paul, author.$$QOliver, Paul" ],
+        "publisher" : [ "Los Angeles, California : Sage" ],
+        "description" : [ "Based on his extensive experience as a successful thesis supervisor, Paul Oliver shows you how to turn your notes and data into a finished Masters or PhD thesis or dissertation. Fully up-to-date with current HEFCE/other EU requirements, the book sets out a template for you to follow, including planning and preparation, theoretical perspectives, publishing preliminary findings, and preparing for the viva." ],
+        "mms" : [ "991010996039706535" ],
+        "edition" : [ "Third edition." ],
+        "series" : [ "Sage study skills$$QSage study skills", "Sage study skills.$$QSage study skills." ],
+        "contents" : [ "pt. 1. The process of academic writing -- The research thesis -- The intellectual content of the thesis -- Organizing your work -- The role of the supervisor -- Your role as a student -- Grammar, punctuation and conventions of academic writing -- Layout of the thesis -- pt. 2. Writing your thesis -- The preliminary pages and the introduction -- The literature review -- Methodology -- The data analysis chapters -- The conclusion -- Completing the thesis -- Publishing findings during preparation of the thesis -- The oral examination." ],
+        "place" : [ "Los Angeles, California :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "xi, 229 pages ; 25 cm." ],
+        "subject" : [ "Academic Dissertations as Topic", "Academic writing.", "Dissertations, Academic.", "Schrijven.", "Scripties.", "Proefschriften.", "Wetenschappelijke teksten.", "Literature." ],
+        "mesh" : [ "Academic Dissertations as Topic" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991010996039706535" ],
+        "recordid" : [ "alma991010996039706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b80971702-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.021261169" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "no95045985" ],
+        "aulast" : [ "Oliver" ],
+        "aufirst" : [ "Paul" ],
+        "auinit" : [ "P" ],
+        "au" : [ "Oliver, Paul" ],
+        "creatorfull" : [ "$$NOliver, Paul$$LOliver$$FPaul$$Rauthor" ],
+        "date" : [ "2014" ],
+        "isbn" : [ "9781446267844", "1446267849", "9781446267851", "1446267857" ],
+        "notes" : [ "Includes bibliographical references (pages 224-226) and index." ],
+        "abstract" : [ "Based on his extensive experience as a successful thesis supervisor, Paul Oliver shows you how to turn your notes and data into a finished Masters or PhD thesis or dissertation. Fully up-to-date with current HEFCE/other EU requirements, the book sets out a template for you to follow, including planning and preparation, theoretical perspectives, publishing preliminary findings, and preparing for the viva." ],
+        "cop" : [ "Los Angeles, California" ],
+        "pub" : [ "Sage" ],
+        "oclcid" : [ "(ocolc)858655546" ],
+        "edition" : [ "Third edition." ],
+        "seriestitle" : [ "Sage study skills" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Writing your thesis" ]
+      },
+      "sort" : {
+        "title" : [ "Writing your thesis /" ],
+        "author" : [ "Oliver, Paul, author." ],
+        "creationdate" : [ "2014" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9055319320574372340" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "unavailable",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "LB2369 .O55 2014",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991010996039706535",
+        "holdId" : "22178121620006535",
+        "holKey" : "HoldingResultKey [mid=22178121620006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=LB2369 .O55 2014]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "unavailable",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "LB2369 .O55 2014",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991010996039706535",
+        "holdId" : "22178121620006535",
+        "holKey" : "HoldingResultKey [mid=22178121620006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=LB2369 .O55 2014]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "unavailable" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912408292006531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991010996039706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1446267849,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "addlink",
+        "linkURL" : "http://catdir.loc.gov/catdir/enhancements/fy0804/2007939872-d.html",
+        "displayLabel" : "Publisher description"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "LB2369 .O55 2014",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "lb#2369ǂ o55 2014",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023742587006535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "How to write a thesis  / by Umberto Eco ; translated by Caterina Mongiat Farina & Geoff Farina." ],
+        "identifier" : [ "$$CISBN$$V9780262328760;$$CISBN$$V0262328763;$$CISBN$$V9780262328753;$$CISBN$$V0262328755;$$COCLC$$V(OCoLC)904598432;$$COCLC$$V(OCoLC-P)904598432;$$CISBN$$V9780262527132;$$CISBN$$V0262527138;$$CISBN$$V9781336183339;$$CISBN$$V1336183330" ],
+        "creationdate" : [ "2015" ],
+        "lds09" : [ "Includes bibliographical references and index." ],
+        "lds11" : [ "Text in English." ],
+        "creator" : [ "Eco, Umberto.$$QEco, Umberto." ],
+        "publisher" : [ "Cambridge, Massachusetts : MIT Press" ],
+        "description" : [ "Umberto Eco's wise and witty guide to researching and writing a thesis, published in English for the first time." ],
+        "mms" : [ "991023742587006535" ],
+        "contributor" : [ "Mongiat Farina, Caterina, translator.$$QMongiat Farina, Caterina", "Farina, Geoff, translator.$$QFarina, Geoff" ],
+        "edition" : [ "First edition." ],
+        "contents" : [ "Intro -- Contents -- Foreword -- Translators' Foreword -- Introduction to the Original 1977 Edition -- Introduction to the 1985 Edition -- 1 The Definition and Purpose of the Thesis -- 2 Choosing the Topic -- 3 Conducting Research -- 4 The Work Plan and the Index Cards -- 5 Writing the Thesis -- 6 The Final Draft -- 7 Conclusions -- Notes." ],
+        "relation" : [ "$$Cform$$VLink to related record$$Z991012399839706535" ],
+        "unititle" : [ "Come si fa una tesi di laurea. English" ],
+        "includes" : [ "Eco, Umberto. Come si fa una tesi di laurea. English$$QEco, Umberto. Come si fa una tesi di laurea. English" ],
+        "place" : [ "Cambridge, Massachusetts :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (256 p.)" ],
+        "subject" : [ "Dissertations, Academic." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023742587006535" ],
+        "recordid" : [ "alma991023742587006535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)2670000000600216" ],
+        "sourcesystem" : [ "MIT" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.021229" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n79021285" ],
+        "originatingSystemIDContributor" : [ "no2006127823", "no2014131357" ],
+        "aulast" : [ "Eco" ],
+        "aufirst" : [ "Umberto." ],
+        "auinit" : [ "U" ],
+        "au" : [ "Eco, Umberto." ],
+        "addau" : [ "Mongiat Farina, Caterina", "Farina, Geoff" ],
+        "creatorfull" : [ "$$NEco, Umberto.$$LEco$$FUmberto.$$Rauthor" ],
+        "contributorfull" : [ "$$NMongiat Farina, Caterina$$LMongiat Farina$$FCaterina$$Rtranslator", "$$NFarina, Geoff$$Rtranslator" ],
+        "date" : [ "2015" ],
+        "isbn" : [ "9780262328760", "0262328763", "9780262328753", "0262328755", "9780262527132", "0262527138", "9781336183339", "1336183330" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "Umberto Eco's wise and witty guide to researching and writing a thesis, published in English for the first time." ],
+        "cop" : [ "Cambridge, Massachusetts" ],
+        "pub" : [ "MIT Press" ],
+        "oclcid" : [ "(ocolc)904598432", "(ocolc-p)904598432" ],
+        "edition" : [ "First edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "How to write a thesis" ]
+      },
+      "sort" : {
+        "title" : [ "How to write a thesis /" ],
+        "author" : [ "Eco, Umberto." ],
+        "creationdate" : [ "2015" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9021065553621558677" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "LB2369 .E2813 2015",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991012399839706535",
+        "holdId" : "22138588000006535",
+        "holKey" : "HoldingResultKey [mid=22138588000006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=LB2369 .E2813 2015]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "LB2369 .E2813 2015",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991012399839706535",
+        "holdId" : "22138588000006535",
+        "holKey" : "HoldingResultKey [mid=22138588000006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=LB2369 .E2813 2015]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "ovp", "Viewit" ],
+      "availability" : [ "available_in_library", "not_restricted" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912518493006531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912518493006531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912518493006531"
+        } ],
+        "instCode" : "01CDL_SCR_INST",
+        "instName" : "University of California Santa Cruz",
+        "instId" : "4876",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912518493006531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912518493006531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991012399839706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0262328763,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "LB2369 .E2813 2015",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "lb#2369ǂ e2813 2015eb 0",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "1030",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "444",
+    "PC_SEARCH_TIME_TOTAL" : "1474",
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "111",
+    "CALL_SOLR_GET_IDS_LIST" : "3524",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "320",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "8",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "2",
+    "RETRIVE_FROM_DB_RECORDS" : "61",
+    "RETRIVE_FROM_DB_RELATIONS" : "14",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "297",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "23",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "262",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "4233",
+    "REMOTEVE_CALL_SEARCH" : "1096",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "4",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "1100",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 4279,
+    "COMBINED_SEARCH_TIME" : 4853,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 1
+  },
+  "facets" : [ {
+    "name" : "creator",
+    "values" : [ {
+      "value" : "University Of California Berkeley School Of Law",
+      "count" : "344"
+    }, {
+      "value" : "University Of California Irvine",
+      "count" : "6852"
+    }, {
+      "value" : "Lawrence Radiation Laboratory",
+      "count" : "197"
+    }, {
+      "value" : "University Of California Los Angeles",
+      "count" : "1556"
+    }, {
+      "value" : "University Of California San Francisco Nursing",
+      "count" : "318"
+    }, {
+      "value" : "Université De Paris",
+      "count" : "109"
+    }, {
+      "value" : "Friedrich Wilhelms Universität Berlin",
+      "count" : "179"
+    }, {
+      "value" : "University Of California Santa Cruz",
+      "count" : "548"
+    }, {
+      "value" : "Karrer Paul",
+      "count" : "108"
+    }, {
+      "value" : "Justus Liebig Universität Giessen",
+      "count" : "130"
+    }, {
+      "value" : "University Of California San Francisco Neuroscience",
+      "count" : "166"
+    }, {
+      "value" : "Eecs Department University Of California",
+      "count" : "267"
+    }, {
+      "value" : "Universität München",
+      "count" : "186"
+    }, {
+      "value" : "University Of California San Francisco Biomedical Sciences",
+      "count" : "298"
+    }, {
+      "value" : "University Of California Merced",
+      "count" : "221"
+    }, {
+      "value" : "Universität Leipzig 1409 1953",
+      "count" : "106"
+    }, {
+      "value" : "University Of California Riverside",
+      "count" : "631"
+    }, {
+      "value" : "University Of California Santa Barbara",
+      "count" : "1268"
+    }, {
+      "value" : "San Diego State University",
+      "count" : "406"
+    }, {
+      "value" : "University Of California Berkeley",
+      "count" : "3628"
+    }, {
+      "value" : "Harvard College 1636 1780",
+      "count" : "219"
+    }, {
+      "value" : "Universität Bonn",
+      "count" : "123"
+    }, {
+      "value" : "University Of California San Francisco Oral And Craniofacial Sciences",
+      "count" : "166"
+    }, {
+      "value" : "University Of California Davis",
+      "count" : "1398"
+    }, {
+      "value" : "Universität Heidelberg",
+      "count" : "104"
+    }, {
+      "value" : "Uppsala Universitet",
+      "count" : "110"
+    }, {
+      "value" : "University Of California San Diego",
+      "count" : "1657"
+    }, {
+      "value" : "Universiteit Van Amsterdam",
+      "count" : "166"
+    }, {
+      "value" : "University Of California San Francisco Biochemistry And Molecular Biology",
+      "count" : "182"
+    }, {
+      "value" : "University Of California San Francisco",
+      "count" : "2605"
+    }, {
+      "value" : "Universität Zürich",
+      "count" : "221"
+    }, {
+      "value" : "Universität Basel",
+      "count" : "138"
+    }, {
+      "value" : "University Of California San Francisco Bioengineering",
+      "count" : "129"
+    }, {
+      "value" : "Universität Tübingen",
+      "count" : "115"
+    }, {
+      "value" : "Universität Göttingen",
+      "count" : "105"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "1001",
+      "count" : "1"
+    }, {
+      "value" : "1500",
+      "count" : "442"
+    }, {
+      "value" : "1600",
+      "count" : "2481"
+    }, {
+      "value" : "1700",
+      "count" : "6034"
+    }, {
+      "value" : "1800",
+      "count" : "10866"
+    }, {
+      "value" : "1900",
+      "count" : "85046"
+    }, {
+      "value" : "1910",
+      "count" : "34781"
+    }, {
+      "value" : "1920",
+      "count" : "39422"
+    }, {
+      "value" : "1930",
+      "count" : "67752"
+    }, {
+      "value" : "1940",
+      "count" : "100855"
+    }, {
+      "value" : "1950",
+      "count" : "95709"
+    }, {
+      "value" : "1951",
+      "count" : "19261"
+    }, {
+      "value" : "1952",
+      "count" : "20202"
+    }, {
+      "value" : "1953",
+      "count" : "20523"
+    }, {
+      "value" : "1954",
+      "count" : "20871"
+    }, {
+      "value" : "1955",
+      "count" : "20916"
+    }, {
+      "value" : "1956",
+      "count" : "20347"
+    }, {
+      "value" : "1957",
+      "count" : "20812"
+    }, {
+      "value" : "1958",
+      "count" : "22166"
+    }, {
+      "value" : "1959",
+      "count" : "23530"
+    }, {
+      "value" : "1960",
+      "count" : "25191"
+    }, {
+      "value" : "1961",
+      "count" : "26365"
+    }, {
+      "value" : "1962",
+      "count" : "30669"
+    }, {
+      "value" : "1963",
+      "count" : "32858"
+    }, {
+      "value" : "1964",
+      "count" : "35905"
+    }, {
+      "value" : "1965",
+      "count" : "41695"
+    }, {
+      "value" : "1966",
+      "count" : "45958"
+    }, {
+      "value" : "1967",
+      "count" : "50382"
+    }, {
+      "value" : "1968",
+      "count" : "54687"
+    }, {
+      "value" : "1969",
+      "count" : "135313"
+    }, {
+      "value" : "1970",
+      "count" : "73543"
+    }, {
+      "value" : "1971",
+      "count" : "76220"
+    }, {
+      "value" : "1972",
+      "count" : "83668"
+    }, {
+      "value" : "1973",
+      "count" : "82305"
+    }, {
+      "value" : "1974",
+      "count" : "82415"
+    }, {
+      "value" : "1975",
+      "count" : "89788"
+    }, {
+      "value" : "1976",
+      "count" : "87387"
+    }, {
+      "value" : "1977",
+      "count" : "84819"
+    }, {
+      "value" : "1978",
+      "count" : "87125"
+    }, {
+      "value" : "1979",
+      "count" : "85262"
+    }, {
+      "value" : "1980",
+      "count" : "89014"
+    }, {
+      "value" : "1981",
+      "count" : "89458"
+    }, {
+      "value" : "1982",
+      "count" : "90179"
+    }, {
+      "value" : "1983",
+      "count" : "91866"
+    }, {
+      "value" : "1984",
+      "count" : "91499"
+    }, {
+      "value" : "1985",
+      "count" : "92280"
+    }, {
+      "value" : "1986",
+      "count" : "99520"
+    }, {
+      "value" : "1987",
+      "count" : "108003"
+    }, {
+      "value" : "1988",
+      "count" : "114573"
+    }, {
+      "value" : "1989",
+      "count" : "116888"
+    }, {
+      "value" : "1990",
+      "count" : "125601"
+    }, {
+      "value" : "1991",
+      "count" : "128371"
+    }, {
+      "value" : "1992",
+      "count" : "132039"
+    }, {
+      "value" : "1993",
+      "count" : "139152"
+    }, {
+      "value" : "1994",
+      "count" : "146768"
+    }, {
+      "value" : "1995",
+      "count" : "154714"
+    }, {
+      "value" : "1996",
+      "count" : "157470"
+    }, {
+      "value" : "1997",
+      "count" : "164600"
+    }, {
+      "value" : "1998",
+      "count" : "168957"
+    }, {
+      "value" : "1999",
+      "count" : "174206"
+    }, {
+      "value" : "2000",
+      "count" : "189621"
+    }, {
+      "value" : "2001",
+      "count" : "199613"
+    }, {
+      "value" : "2002",
+      "count" : "212573"
+    }, {
+      "value" : "2003",
+      "count" : "220100"
+    }, {
+      "value" : "2004",
+      "count" : "242530"
+    }, {
+      "value" : "2005",
+      "count" : "279681"
+    }, {
+      "value" : "2006",
+      "count" : "314359"
+    }, {
+      "value" : "2007",
+      "count" : "340699"
+    }, {
+      "value" : "2008",
+      "count" : "372798"
+    }, {
+      "value" : "2009",
+      "count" : "424069"
+    }, {
+      "value" : "2010",
+      "count" : "432411"
+    }, {
+      "value" : "2011",
+      "count" : "453886"
+    }, {
+      "value" : "2012",
+      "count" : "403025"
+    }, {
+      "value" : "2013",
+      "count" : "413148"
+    }, {
+      "value" : "2014",
+      "count" : "419748"
+    }, {
+      "value" : "2015",
+      "count" : "424461"
+    }, {
+      "value" : "2016",
+      "count" : "436659"
+    }, {
+      "value" : "2017",
+      "count" : "447165"
+    }, {
+      "value" : "2018",
+      "count" : "451661"
+    }, {
+      "value" : "2019",
+      "count" : "444094"
+    }, {
+      "value" : "2020",
+      "count" : "397283"
+    }, {
+      "value" : "2021",
+      "count" : "410856"
+    }, {
+      "value" : "2022",
+      "count" : "389196"
+    }, {
+      "value" : "2023",
+      "count" : "371694"
+    }, {
+      "value" : "2024",
+      "count" : "331880"
+    }, {
+      "value" : "2025",
+      "count" : "295390"
+    }, {
+      "value" : "2026",
+      "count" : "188097"
+    }, {
+      "value" : "2027",
+      "count" : "1180"
+    }, {
+      "value" : "2028",
+      "count" : "99"
+    }, {
+      "value" : "0",
+      "count" : "4"
+    } ]
+  }, {
+    "name" : "newrecords",
+    "values" : [ {
+      "value" : "07 days back",
+      "count" : "565579"
+    }, {
+      "value" : "90 days back",
+      "count" : "868375"
+    }, {
+      "value" : "30 days back",
+      "count" : "719045"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "open_access",
+      "count" : "2277844"
+    }, {
+      "value" : "peer_reviewed",
+      "count" : "361974"
+    }, {
+      "value" : "online_resources",
+      "count" : "789922"
+    }, {
+      "value" : "available_p",
+      "count" : "539654"
+    } ]
+  }, {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "collection",
+      "count" : "136"
+    }, {
+      "value" : "manuscripts",
+      "count" : "2027"
+    }, {
+      "value" : "text_resources",
+      "count" : "73484"
+    }, {
+      "value" : "journals",
+      "count" : "3518"
+    }, {
+      "value" : "newspapers",
+      "count" : "91"
+    }, {
+      "value" : "patents",
+      "count" : "41354"
+    }, {
+      "value" : "conference_proceedings",
+      "count" : "38756"
+    }, {
+      "value" : "reviews",
+      "count" : "15912"
+    }, {
+      "value" : "images",
+      "count" : "16188"
+    }, {
+      "value" : "books",
+      "count" : "373386"
+    }, {
+      "value" : "datasets",
+      "count" : "29210"
+    }, {
+      "value" : "reference_entrys",
+      "count" : "3865"
+    }, {
+      "value" : "audios",
+      "count" : "2524"
+    }, {
+      "value" : "book_chapters",
+      "count" : "122129"
+    }, {
+      "value" : "microform",
+      "count" : "3537"
+    }, {
+      "value" : "magazinearticle",
+      "count" : "11750"
+    }, {
+      "value" : "nzlooseleaf",
+      "count" : "5"
+    }, {
+      "value" : "realia",
+      "count" : "1"
+    }, {
+      "value" : "web_resources",
+      "count" : "98392"
+    }, {
+      "value" : "archival_material_manuscripts",
+      "count" : "39656"
+    }, {
+      "value" : "scores",
+      "count" : "1003"
+    }, {
+      "value" : "dissertations",
+      "count" : "13488463"
+    }, {
+      "value" : "articles",
+      "count" : "757428"
+    }, {
+      "value" : "reports",
+      "count" : "28740"
+    }, {
+      "value" : "videos",
+      "count" : "4175"
+    }, {
+      "value" : "newspaper_articles",
+      "count" : "40829"
+    }, {
+      "value" : "nzng",
+      "count" : "2"
+    }, {
+      "value" : "maps",
+      "count" : "433"
+    }, {
+      "value" : "other",
+      "count" : "32972"
+    }, {
+      "value" : "databases",
+      "count" : "118"
+    } ]
+  }, {
+    "name" : "institution",
+    "values" : [ {
+      "value" : "3126",
+      "count" : "40660"
+    }, {
+      "value" : "6536",
+      "count" : "2681"
+    }, {
+      "value" : "6535",
+      "count" : "32018"
+    }, {
+      "value" : "6534",
+      "count" : "947"
+    }, {
+      "value" : "6533",
+      "count" : "164457"
+    }, {
+      "value" : "6532",
+      "count" : "324019"
+    }, {
+      "value" : "4701",
+      "count" : "23959"
+    }, {
+      "value" : "4706",
+      "count" : "18576"
+    }, {
+      "value" : "3776",
+      "count" : "24415"
+    }, {
+      "value" : "4876",
+      "count" : "9751"
+    } ]
+  }, {
+    "name" : "library",
+    "values" : [ {
+      "value" : "6535–124157410006535",
+      "count" : "16775"
+    }, {
+      "value" : "6535–124157730006535",
+      "count" : "11176"
+    }, {
+      "value" : "6535–124156770006535",
+      "count" : "2607"
+    }, {
+      "value" : "6535–6849217370006535",
+      "count" : "2334"
+    }, {
+      "value" : "6535–12900830000231",
+      "count" : "10"
+    } ]
+  }, {
+    "name" : "location_code",
+    "values" : [ {
+      "value" : "6535–124157730006535–sca slfs",
+      "count" : "11020"
+    }, {
+      "value" : "6535–124157410006535–bks fl6",
+      "count" : "4591"
+    }, {
+      "value" : "6535–124157410006535–bks fl5",
+      "count" : "3943"
+    }, {
+      "value" : "6535–124157410006535–bks fl1",
+      "count" : "3617"
+    }, {
+      "value" : "6535–124157410006535–bks fl7",
+      "count" : "2187"
+    }, {
+      "value" : "6535–124156770006535–bks",
+      "count" : "2040"
+    }, {
+      "value" : "6535–6849217370006535–jrnl",
+      "count" : "1685"
+    }, {
+      "value" : "6535–124157410006535–micro",
+      "count" : "1491"
+    }, {
+      "value" : "6535–6849217370006535–bks",
+      "count" : "649"
+    }, {
+      "value" : "6535–124157410006535–ov fl6",
+      "count" : "616"
+    }, {
+      "value" : "6535–124156770006535–jrnl",
+      "count" : "363"
+    }, {
+      "value" : "6535–124156770006535–audio",
+      "count" : "104"
+    }, {
+      "value" : "6535–124157410006535–cc fl1",
+      "count" : "88"
+    }, {
+      "value" : "6535–124156770006535–ea",
+      "count" : "82"
+    }, {
+      "value" : "6535–124157410006535–video",
+      "count" : "76"
+    }, {
+      "value" : "6535–124157410006535–ea",
+      "count" : "57"
+    }, {
+      "value" : "6535–124157730006535–rare",
+      "count" : "53"
+    }, {
+      "value" : "6535–124157410006535–jrnl fl1",
+      "count" : "38"
+    }, {
+      "value" : "6535–124157410006535–bks fl8",
+      "count" : "33"
+    }, {
+      "value" : "6535–124157730006535–sth",
+      "count" : "32"
+    }, {
+      "value" : "6535–124157730006535–anp",
+      "count" : "19"
+    }, {
+      "value" : "6535–124157730006535–sio rbr",
+      "count" : "17"
+    }, {
+      "value" : "6535–124156770006535–video",
+      "count" : "16"
+    }, {
+      "value" : "6535–124157410006535–cc rad",
+      "count" : "15"
+    }, {
+      "value" : "6535–124157410006535–doc mfiche",
+      "count" : "15"
+    }, {
+      "value" : "6535–124157410006535–doc us2",
+      "count" : "14"
+    }, {
+      "value" : "6535–124157410006535–doc ca",
+      "count" : "10"
+    }, {
+      "value" : "6535–12900830000231–in rs req",
+      "count" : "9"
+    }, {
+      "value" : "6535–124157410006535–doc us",
+      "count" : "8"
+    }, {
+      "value" : "6535–124157410006535–doc us cd",
+      "count" : "7"
+    }, {
+      "value" : "6535–124157730006535–mss",
+      "count" : "7"
+    }, {
+      "value" : "6535–124157730006535–ref",
+      "count" : "7"
+    }, {
+      "value" : "6535–124157410006535–gsl",
+      "count" : "6"
+    }, {
+      "value" : "6535–124156770006535–ov",
+      "count" : "5"
+    }, {
+      "value" : "6535–124157730006535–sca annex",
+      "count" : "5"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "PERSEE - Portail de revues scientifiques en sciences humaines et sociales",
+      "count" : "64545"
+    }, {
+      "value" : "ProQuest Dissertations & Theses A&I",
+      "count" : "6672317"
+    }, {
+      "value" : "Sociological Abstracts",
+      "count" : "122856"
+    }, {
+      "value" : "YBP/eBrary DDA Purchased",
+      "count" : "102748"
+    }, {
+      "value" : "JSTOR Archival Journals and Primary Sources Collection",
+      "count" : "71651"
+    }, {
+      "value" : "Elsevier ScienceDirect Journals",
+      "count" : "59145"
+    }, {
+      "value" : "Digital Public Library of America dpla",
+      "count" : "38657"
+    }, {
+      "value" : "EBSCO Japanese DDA Purchased",
+      "count" : "83980"
+    }, {
+      "value" : "IngentaConnect Journals",
+      "count" : "44645"
+    }, {
+      "value" : "ERIC",
+      "count" : "49715"
+    }, {
+      "value" : "Materials Science & Engineering Collection",
+      "count" : "65173"
+    }, {
+      "value" : "DOAJ Directory of Open Access Journals",
+      "count" : "97256"
+    }, {
+      "value" : "Worldwide Political Science Abstracts",
+      "count" : "51438"
+    }, {
+      "value" : "EconLit",
+      "count" : "45597"
+    }, {
+      "value" : "CAIRN Journals General",
+      "count" : "65412"
+    }, {
+      "value" : "Dissertations & Theses @ University of California",
+      "count" : "151466"
+    }, {
+      "value" : "EZB-FREE-00999 freely available EZB journals",
+      "count" : "193720"
+    }, {
+      "value" : "ROAD: Directory of Open Access Scholarly Resources",
+      "count" : "69782"
+    }, {
+      "value" : "Elsevier ScienceDirect Journals Complete",
+      "count" : "45715"
+    }, {
+      "value" : "Publicly Available Content Database",
+      "count" : "134476"
+    } ]
+  }, {
+    "name" : "genre",
+    "values" : [ {
+      "value" : "Dissertations Academic Ucla Chemistry",
+      "count" : "2408"
+    }, {
+      "value" : "Études De Cas",
+      "count" : "2915"
+    }, {
+      "value" : "Biography",
+      "count" : "2732"
+    }, {
+      "value" : "History",
+      "count" : "26499"
+    }, {
+      "value" : "Dissertations Academic Ucla Mathematics",
+      "count" : "1296"
+    }, {
+      "value" : "Bibliography",
+      "count" : "3739"
+    }, {
+      "value" : "Dissertations Academic University Of California Irvine",
+      "count" : "5885"
+    }, {
+      "value" : "Reports Research",
+      "count" : "2188"
+    }, {
+      "value" : "Academic Dissertation",
+      "count" : "217347"
+    }, {
+      "value" : "Criticism Interpretation Etc",
+      "count" : "20423"
+    }, {
+      "value" : "Bibliographie",
+      "count" : "2018"
+    }, {
+      "value" : "Abstracts",
+      "count" : "1752"
+    }, {
+      "value" : "Hochschulschrift",
+      "count" : "17295"
+    }, {
+      "value" : "Academic Theses",
+      "count" : "460058"
+    }, {
+      "value" : "Dissertations Academic Ucla Physics",
+      "count" : "1339"
+    }, {
+      "value" : "Thèses Et Écrits Académiques",
+      "count" : "426983"
+    }, {
+      "value" : "Case Studies",
+      "count" : "3114"
+    }, {
+      "value" : "Dissertations Academic Ucla Computer Science",
+      "count" : "1880"
+    }, {
+      "value" : "Tests Questionnaires",
+      "count" : "1614"
+    }, {
+      "value" : "Tesis Y Escritos Académicos",
+      "count" : "2027"
+    }, {
+      "value" : "Dissertations",
+      "count" : "241634"
+    }, {
+      "value" : "Electronic Books",
+      "count" : "2440"
+    }, {
+      "value" : "Dissertations Academic Ucla Engineering",
+      "count" : "4686"
+    }, {
+      "value" : "Dissertations Academic Ucla Education",
+      "count" : "2861"
+    }, {
+      "value" : "Biographies",
+      "count" : "2715"
+    }, {
+      "value" : "Publication",
+      "count" : "5627"
+    }, {
+      "value" : "Bibliographies",
+      "count" : "3387"
+    }, {
+      "value" : "Online Resources",
+      "count" : "1973"
+    }, {
+      "value" : "Case Reports",
+      "count" : "1510"
+    }, {
+      "value" : "Dissertations Theses Practicum Papers",
+      "count" : "1946"
+    }, {
+      "value" : "Dissertations Theses",
+      "count" : "3964"
+    }, {
+      "value" : "Academic Dissertations",
+      "count" : "2204"
+    }, {
+      "value" : "Dissertations Theses Masters Theses",
+      "count" : "1791"
+    }, {
+      "value" : "Dissertations Academic Ucla Electrical Engineering",
+      "count" : "2296"
+    }, {
+      "value" : "Electronic Texts",
+      "count" : "1483"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Higher Education",
+      "count" : "2127"
+    }, {
+      "value" : "Literature",
+      "count" : "111959"
+    }, {
+      "value" : "Economic History",
+      "count" : "32623"
+    }, {
+      "value" : "1800 1899",
+      "count" : "2574"
+    }, {
+      "value" : "Sociology",
+      "count" : "154581"
+    }, {
+      "value" : "Doctoral Dissertations",
+      "count" : "2009"
+    }, {
+      "value" : "Economics",
+      "count" : "197916"
+    }, {
+      "value" : "Engineering",
+      "count" : "164884"
+    }, {
+      "value" : "Political Science",
+      "count" : "161938"
+    }, {
+      "value" : "Computer Science",
+      "count" : "325687"
+    }, {
+      "value" : "Management",
+      "count" : "216770"
+    }, {
+      "value" : "Medicine",
+      "count" : "183514"
+    }, {
+      "value" : "Materials Science",
+      "count" : "172434"
+    }, {
+      "value" : "History",
+      "count" : "157488"
+    }, {
+      "value" : "Japan",
+      "count" : "5688"
+    }, {
+      "value" : "China",
+      "count" : "11325"
+    }, {
+      "value" : "Electrical Engineering",
+      "count" : "243531"
+    }, {
+      "value" : "Geology",
+      "count" : "67923"
+    }, {
+      "value" : "Physics",
+      "count" : "134425"
+    }, {
+      "value" : "Germany",
+      "count" : "11731"
+    }, {
+      "value" : "Public Health",
+      "count" : "140560"
+    }, {
+      "value" : "Antiquities",
+      "count" : "6187"
+    }, {
+      "value" : "Mathematics",
+      "count" : "180229"
+    }, {
+      "value" : "Dissertations Academic",
+      "count" : "4068"
+    }, {
+      "value" : "University Of California Berkeley Department Of Electrical Engineering And Computer Sciences",
+      "count" : "1777"
+    }, {
+      "value" : "Switzerland",
+      "count" : "2222"
+    }, {
+      "value" : "Sweden",
+      "count" : "5132"
+    }, {
+      "value" : "Mexico",
+      "count" : "6653"
+    }, {
+      "value" : "University Of California Berkeley Department Of Electrical Engineering And Computer Sciences Dissertations",
+      "count" : "1644"
+    }, {
+      "value" : "Mechanical Engineering",
+      "count" : "199273"
+    }, {
+      "value" : "Molecular Biology",
+      "count" : "135109"
+    }, {
+      "value" : "California",
+      "count" : "8746"
+    }, {
+      "value" : "Diplomatic Relations",
+      "count" : "2984"
+    }, {
+      "value" : "Psychology",
+      "count" : "204626"
+    }, {
+      "value" : "1700 1799",
+      "count" : "1286"
+    }, {
+      "value" : "1900 1999",
+      "count" : "5964"
+    }, {
+      "value" : "Education",
+      "count" : "268600"
+    }, {
+      "value" : "United States",
+      "count" : "33503"
+    }, {
+      "value" : "Great Britain",
+      "count" : "6225"
+    }, {
+      "value" : "France",
+      "count" : "15147"
+    }, {
+      "value" : "Manners And Customs",
+      "count" : "6542"
+    }, {
+      "value" : "Chemistry",
+      "count" : "180613"
+    }, {
+      "value" : "Clinical Psychology",
+      "count" : "175190"
+    }, {
+      "value" : "Economic Policy",
+      "count" : "8252"
+    }, {
+      "value" : "Social Conditions",
+      "count" : "19189"
+    }, {
+      "value" : "Music",
+      "count" : "81299"
+    }, {
+      "value" : "Politics And Government",
+      "count" : "25031"
+    }, {
+      "value" : "California Los Angeles",
+      "count" : "1742"
+    }, {
+      "value" : "Biochemistry",
+      "count" : "164519"
+    } ]
+  }, {
+    "name" : "jtitle",
+    "values" : [ {
+      "value" : "The Washington Post",
+      "count" : "1778"
+    }, {
+      "value" : "Thesis Eleven",
+      "count" : "5080"
+    }, {
+      "value" : "Annales Médico Psychologiques",
+      "count" : "1485"
+    }, {
+      "value" : "Ce Noticias Financieras",
+      "count" : "3469"
+    }, {
+      "value" : "Scientific and Technical Aerospace Reports",
+      "count" : "1628"
+    }, {
+      "value" : "University Wire",
+      "count" : "1935"
+    }, {
+      "value" : "The New York Times",
+      "count" : "4269"
+    }, {
+      "value" : "News Bites - Private Companies",
+      "count" : "5373"
+    }, {
+      "value" : "Illumina Technology Records - Unstructured",
+      "count" : "2946"
+    }, {
+      "value" : "Ssrn Electronic Journal",
+      "count" : "1734"
+    } ]
+  }, {
+    "name" : "attribute",
+    "values" : [ {
+      "value" : "preprint",
+      "count" : "17794"
+    }, {
+      "value" : "retraction_notice",
+      "count" : "86"
+    }, {
+      "value" : "online_first",
+      "count" : "338"
+    }, {
+      "value" : "retracted_publication",
+      "count" : "164"
+    }, {
+      "value" : "publication_corrigendum",
+      "count" : "135"
+    }, {
+      "value" : "open_educational_resource",
+      "count" : "40"
+    }, {
+      "value" : "review_article",
+      "count" : "25201"
+    }, {
+      "value" : "primary_source",
+      "count" : "38377"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "dut",
+      "count" : "23048"
+    }, {
+      "value" : "tur",
+      "count" : "148492"
+    }, {
+      "value" : "vie",
+      "count" : "295"
+    }, {
+      "value" : "deu",
+      "count" : "131"
+    }, {
+      "value" : "fin",
+      "count" : "5549"
+    }, {
+      "value" : "ind",
+      "count" : "5631"
+    }, {
+      "value" : "cat",
+      "count" : "26003"
+    }, {
+      "value" : "srp",
+      "count" : "16213"
+    }, {
+      "value" : "jpn",
+      "count" : "33778"
+    }, {
+      "value" : "por",
+      "count" : "315198"
+    }, {
+      "value" : "pol",
+      "count" : "11108"
+    }, {
+      "value" : "ara",
+      "count" : "26801"
+    }, {
+      "value" : "dan",
+      "count" : "3228"
+    }, {
+      "value" : "hin",
+      "count" : "901"
+    }, {
+      "value" : "kor",
+      "count" : "110305"
+    }, {
+      "value" : "mul",
+      "count" : "126"
+    }, {
+      "value" : "spa",
+      "count" : "161659"
+    }, {
+      "value" : "lat",
+      "count" : "33688"
+    }, {
+      "value" : "hun",
+      "count" : "13349"
+    }, {
+      "value" : "zxx",
+      "count" : "431"
+    }, {
+      "value" : "heb",
+      "count" : "31066"
+    }, {
+      "value" : "enm",
+      "count" : "94"
+    }, {
+      "value" : "eng",
+      "count" : "11562610"
+    }, {
+      "value" : "gre",
+      "count" : "332"
+    }, {
+      "value" : "grc",
+      "count" : "515"
+    }, {
+      "value" : "afr",
+      "count" : "7989"
+    }, {
+      "value" : "und",
+      "count" : "35726"
+    }, {
+      "value" : "slo",
+      "count" : "28590"
+    }, {
+      "value" : "ger",
+      "count" : "387964"
+    }, {
+      "value" : "fro",
+      "count" : "117"
+    }, {
+      "value" : "fre",
+      "count" : "1008010"
+    }, {
+      "value" : "swe",
+      "count" : "66558"
+    }, {
+      "value" : "rus",
+      "count" : "8050"
+    }, {
+      "value" : "nor",
+      "count" : "25090"
+    }, {
+      "value" : "cze",
+      "count" : "575490"
+    }, {
+      "value" : "chi",
+      "count" : "605129"
+    }, {
+      "value" : "ita",
+      "count" : "11327"
+    }, {
+      "value" : "hrv",
+      "count" : "61779"
+    } ]
+  } ],
+  "facetsCacheKey" : 884188074
+}

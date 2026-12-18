@@ -1,0 +1,166 @@
+{
+  "info" : {
+    "totalResultsLocal" : 0,
+    "totalResultsPC" : 1,
+    "total" : 1,
+    "first" : 1,
+    "last" : 1
+  },
+  "highlights" : {
+    "title" : [ "GOLDEN BEAR", "VALLEJO", "\"Golden Bear Vallejo\"" ],
+    "termsUnion" : [ "GOLDEN BEAR", "VALLEJO", "\"Golden Bear Vallejo\"" ]
+  },
+  "docs" : [ {
+    "pnx" : {
+      "search" : {
+        "title" : [ "58 -- PROCUREMENT AND INSTALLATION OF INMARSAT-B SATELLITE COMMUNICATIONS SYSTEM FOR TRAINING SHIP GOLDEN BEAR, VALLEJO, CA", "Commerce business daily" ],
+        "creator" : [ "Provided by Federal Information & News Dispatch, Inc. (FIND) 202-544-4800" ],
+        "creatorcontrib" : [ "Provided by Federal Information & News Dispatch, Inc. (FIND) 202-544-4800" ],
+        "issn" : [ "0095-3423" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "U.S. Dept. of Commerce, Office of Field Services" ],
+        "rsrctype" : [ "newspaper_article" ],
+        "startdate" : [ "19990119" ],
+        "enddate" : [ "19990119" ],
+        "recordtype" : [ "newspaper_article" ],
+        "recordid" : [ "eNqNjL0KwjAURjvoIOo73MGxgdJabccYbzWSH0lSwal0iJNoNYqDL28RH8DlOxw4fINolCRlTrJ5mo2id14AIbA3mtUGJSoHVK2BK-uoENRxrUBXvUtqLHVkBf2iENwhMC1lrTj7Vhbs0TqUUGkDzlCuuNqA3fI9bLRYo4IVUhPDob_FnY6B0Uk0PLXn4Kc_jqNZhY5tSXe_3p4-PJqLf4Wu7fw9NGlepGW-XGTJn9kHQoZAGQ" ],
+        "scope" : [ "3V.", "7XB", "8FK", "8G5", "ABUWG", "AFKRA", "AZQEC", "BENPR", "CCPQU", "DWQXO", "GNUQQ", "GUQSH", "M2O", "MBDVC", "PHGZM", "PHGZT", "PKEHL", "PQEST", "PQQKQ", "PQUKI", "Q9U" ],
+        "creationdate" : [ "1999" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "newspaper_article" ],
+        "title" : [ "58 -- PROCUREMENT AND INSTALLATION OF INMARSAT-B SATELLITE COMMUNICATIONS SYSTEM FOR TRAINING SHIP GOLDEN BEAR, VALLEJO, CA" ],
+        "creator" : [ "Provided by Federal Information & News Dispatch, Inc. (FIND) 202-544-4800" ],
+        "publisher" : [ "Washington: U.S. Dept. of Commerce, Office of Field Services" ],
+        "ispartof" : [ "Commerce business daily, 1999-01-19" ],
+        "identifier" : [ "ISSN: 0095-3423" ],
+        "language" : [ "eng" ],
+        "rights" : [ "Copyright U.S. Dept. of Commerce, Office of Field Services Jan 19, 1999" ]
+      },
+      "addata" : {
+        "format" : [ "journal" ],
+        "jtitle" : [ "Commerce business daily" ],
+        "genre" : [ "article" ],
+        "issn" : [ "0095-3423" ],
+        "au" : [ "Provided by Federal Information & News Dispatch, Inc. (FIND) 202-544-4800" ],
+        "atitle" : [ "58 -- PROCUREMENT AND INSTALLATION OF INMARSAT-B SATELLITE COMMUNICATIONS SYSTEM FOR TRAINING SHIP GOLDEN BEAR, VALLEJO, CA" ],
+        "date" : [ "1999-01-19" ],
+        "risdate" : [ "1999" ],
+        "ristype" : [ "JOUR" ],
+        "cop" : [ "Washington" ],
+        "pub" : [ "U.S. Dept. of Commerce, Office of Field Services" ]
+      },
+      "facets" : {
+        "prefilter" : [ "newspaper_articles" ],
+        "collection" : [ "ProQuest Central (Corporate)", "ProQuest Central (purchase pre-March 2016)", "ProQuest Central (Alumni) (purchase pre-March 2016)", "ProQuest Research Library", "ProQuest Central (Alumni)", "ProQuest Central UK/Ireland", "ProQuest Central Essentials", "ProQuest Central", "ProQuest One Community College", "ProQuest Central Korea", "ProQuest Central Student", "ProQuest Research Library", "ProQuest Research Library", "Research Library (Corporate)", "ProQuest Central Premium", "Proquest One Academic", "ProQuest One Academic Middle East (New)", "ProQuest One Academic Eastern Edition (DO NOT USE)", "ProQuest One Academic (retired)", "ProQuest One Academic UKI Edition", "ProQuest Central Basic" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_newspapers_2582957630" ],
+        "frbrtype" : [ "5" ],
+        "jtitle" : [ "Commerce business daily" ],
+        "creatorcontrib" : [ "Provided by Federal Information & News Dispatch, Inc. (FIND) 202-544-4800" ],
+        "rsrctype" : [ "newspaper_articles" ],
+        "creationdate" : [ "1999" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "58 -- PROCUREMENT AND INSTALLATION OF INMARSAT-B SATELLITE COMMUNICATIONS SYSTEM FOR TRAINING SHIP GOLDEN BEAR, VALLEJO, CA" ],
+        "author" : [ "Provided by Federal Information & News Dispatch, Inc. (FIND) 202-544-4800" ],
+        "creationdate" : [ "19990119" ]
+      },
+      "control" : {
+        "recordtype" : [ "newspaper_article" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_newspapers_258295763" ],
+        "addsrcrecordid" : [ "eNqNjL0KwjAURjvoIOo73MGxgdJabccYbzWSH0lSwal0iJNoNYqDL28RH8DlOxw4fINolCRlTrJ5mo2id14AIbA3mtUGJSoHVK2BK-uoENRxrUBXvUtqLHVkBf2iENwhMC1lrTj7Vhbs0TqUUGkDzlCuuNqA3fI9bLRYo4IVUhPDob_FnY6B0Uk0PLXn4Kc_jqNZhY5tSXe_3p4-PJqLf4Wu7fw9NGlepGW-XGTJn9kHQoZAGQ" ],
+        "sourcerecordid" : [ "38072664" ],
+        "originalsourceid" : [ "FETCH-proquest_newspapers_2582957630" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "258295763" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.04896833" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:53:43&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=58+--+PROCUREMENT+AND+INSTALLATION+OF+INMARSAT-B+SATELLITE+COMMUNICATIONS+SYSTEM+FOR+TRAINING+SHIP+GOLDEN+BEAR%2C+VALLEJO%2C+CA&rft.jtitle=Commerce+business+daily&rft.au=Provided+by+Federal+Information+%26+News+Dispatch%2C+Inc.+%28FIND%29+202-544-4800&rft.date=1999-01-19&rft.issn=0095-3423&rft.pub=U.S.+Dept.+of+Commerce%2C+Office+of+Field+Services&rft.place=Washington&rft_dat=<proquest>38072664</proquest>&svc_dat=viewit&rft_pqid=258295763"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_newspapers_258295763"
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "275",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "11",
+    "PC_SEARCH_TIME_TOTAL" : "286",
+    "CALL_SOLR_GET_IDS_LIST" : "109",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "0",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "115",
+    "REMOTEVE_CALL_SEARCH" : "223",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "0",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "223",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 286,
+    "COMBINED_SEARCH_TIME" : 386,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "newspaper_articles",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "1991",
+      "count" : "1"
+    }, {
+      "value" : "1999",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "EZB-FREE-00999 freely available EZB journals",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "jtitle",
+    "values" : [ {
+      "value" : "Commerce Business Daily",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "eng",
+      "count" : "1"
+    } ]
+  } ],
+  "facetsCacheKey" : 1505080478
+}
