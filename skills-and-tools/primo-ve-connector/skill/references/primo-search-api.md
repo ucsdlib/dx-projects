@@ -269,7 +269,7 @@ Search result set can mix record types; classify per record, then aggregate:
 |---|---|---|
 | `pnx.control.recordid` starts with `cdi_` | Community-zone record (metadata aggregated from beyond UC) | Community-zone column; metadata-only |
 | `delivery.availability` contains `available_in_library` | Physical copy present (see `bestlocation` for where) | Local-zone column, "yes" signal |
-| `delivery.availability` contains `not_restricted` | Electronic record present with no access restriction | Digital column; pair with `deliveryCategory` Alma-E |
+| `delivery.availability` contains `not_restricted` | Electronic record present with no access restriction | Digital column; pair with `deliveryCategory` Alma-E **and** the scope rule below |
 | `delivery.recordOwner == "01UCS_NETWORK"` | Bib record lives in the shared UC network-zone catalog | Catalog membership, not holdings |
 | `delivery.bestlocation.organization == "01UCS_SDI"` | A UCSD holding is attached (physical or electronic) | Local-zone column |
 | `delivery.holding[].organization == "01UCS_SDI"` | Additional UCSD locations beyond the "best" one | Local-zone column and location detail |
@@ -315,7 +315,7 @@ Observed vocabulary:
 | Field | Location | Observed semantics |
 |---|---|---|
 | `availability`, `displayedAvailability` | `delivery` | Primary availability signal; see vocabulary above |
-| `deliveryCategory` | `delivery` | `Alma-P` (physical service), `Alma-E` (electronic service); a record may carry both |
+| `deliveryCategory` | `delivery` | `Alma-P` (physical service), `Alma-E` (electronic service); a record may carry both. Alma-E alone does not prove UCSD access - see the scope-refined electronic evidence rule below |
 | `bestlocation` | `delivery` | Object with `organization`, `availabilityStatus`, `callNumber`, `libraryCode`, `mainLocation`, `holdingURL`, `stackMapUrl`; null when no holding |
 | `holding` | `delivery` | Array of additional locations beyond the "best" one |
 | `recordOwner` | `delivery` | Bib-record owner (`01UCS_SDI`, `01UCS_NETWORK`, campus codes); bib owner, not material owner |
@@ -326,11 +326,20 @@ Observed vocabulary:
 | `context` | doc level | Observed `L` and `v2v` values in Everything-tab results; layer distinction is real but semantics are **unverified** - do not classify on it yet |
 | `electronicServices`, `additionalElectronicServices` | `delivery` | Null in every sampled record; search responses do **not** carry working online URLs |
 
-**Electronic evidence rule (verified):** a "digitally available" claim rests on
-`deliveryCategory` containing `Alma-E` plus `availability` `not_restricted`.
-Actual online links do not appear in search responses; they require full display
-or GetIt, which may be restricted to signed-in or on-campus users. Never claim a
-working link the search response did not return.
+**Electronic evidence rule (verified 2026-12-16; scope-refined 2026-12-18):** a
+"digitally available" claim rests on `deliveryCategory` containing `Alma-E`
+plus `availability` `not_restricted` - **and on the record being in UCSD's
+local scope**. Refined after a 7-ISBN probe: network-zone records that appear
+only in the Everything tab can carry the identical Alma-E + `not_restricted`
+signal without UCSD having activated the electronic collection (observed on
+The New Jim Crow and Introduction to Algorithms; the UI's own
+"Available online" facet does not count them). The authoritative check is the
+catalog-tab facet filter `qInclude=facet_tlevel,exact,online_resources` -
+the web UI's own definition of "Available online" - which returns exactly the
+records UCSD presents as online. Actual online links do not appear in search
+responses; they require full display or GetIt, which may be restricted to
+signed-in or on-campus users. Never claim a working link the search response
+did not return.
 
 ## Institution Code Table
 
@@ -445,7 +454,7 @@ Which fields answer which collection questions:
 | Question | Fields |
 |---|---|
 | Do we have it, and where? | `delivery.availability`, `delivery.bestlocation` (`organization`, `callNumber`, `libraryCode`, `mainLocation`), `delivery.holding` |
-| Is it digital? | `delivery.deliveryCategory` contains `Alma-E` plus `availability` `not_restricted`; actual links require full display |
+| Is it digital? | UCSD access: catalog-tab `qInclude=facet_tlevel,exact,online_resources` (UI-verified). Per-record support signal: `delivery.deliveryCategory` contains `Alma-E` plus `availability` `not_restricted` on a record in UCSD's local scope; Everything-tab Alma-E alone can be another campus's service. Actual links require full display |
 | Which UC campuses have it? | `delivery.almaInstitutionsList` (`instName`, `availabilityStatus`); other-campus doc-level records via `delivery.recordOwner` + Institution Code Table |
 | Is it available beyond UC? | `pnx.control.recordid` starting `cdi_` (community zone); `otherInstDelivery` (observed CSU peers) |
 | What format/edition is it? | `pnx.display.type`, `pnx.addata.ristype`/`format`/`genre`, `pnx.display.edition`, `pnx.display.lds39` (physical description) |

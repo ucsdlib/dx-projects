@@ -1,6 +1,6 @@
 # Report: ISBN Availability
 
-**Version:** 0.1 (2026-12-16)
+**Version:** 0.2 (2026-12-18)
 **Script:** `scripts/isbn_report.py`
 **Question answered:** For each ISBN - Do we have this title at UC San Diego?
 Elsewhere in the UC system? Through libraries beyond UC?
@@ -39,12 +39,15 @@ Run `scripts/isbn_report.py`:
 python scripts/isbn_report.py <isbn-input> -o <output.csv> --log <run-log.jsonl>
 ```
 
-The script reads `PRIMO_API_KEY` from the environment, searches each ISBN in
-the Everything tab (`tab=ArticleBooksEtc&scope=ArticlesBooksEtc`, `limit=50`),
-classifies records per the verified zone findings in
-[../primo-search-api.md](../primo-search-api.md), and writes the CSV. If the
-script cannot run, follow the parameter recipe manually and apply the
-classification rules below, recording the deviation in the reply.
+The script reads `PRIMO_API_KEY` from the environment and makes two requests
+per ISBN: the Everything-tab search
+(`tab=ArticleBooksEtc&scope=ArticlesBooksEtc`, `limit=50`,
+`pcAvailability=true`) and the UCSD "Available online" probe (catalog tab
+plus `qInclude=facet_tlevel,exact,online_resources`, the web UI's own
+definition, verified 2026-12-18). It classifies records per the verified zone
+findings in [../primo-search-api.md](../primo-search-api.md) and writes the
+CSV. If the script cannot run, follow the parameter recipe manually and apply
+the classification rules below, recording the deviation in the reply.
 
 ## Classification Rules (verified 2026-12-16)
 
@@ -52,9 +55,14 @@ Per record, then aggregate across all records for the ISBN:
 
 | Zone column | Set to `yes` when |
 |---|---|
-| `local_zone_ucsd` | Any Alma record shows a UCSD holding (`bestlocation.organization` or `holding[].organization` == `01UCS_SDI`, or `recordOwner` == `01UCS_SDI`) |
+| `local_zone_ucsd` | Any Alma record shows a UCSD holding (`bestlocation.organization` or `holding[].organization` == `01UCS_SDI`, or `recordOwner` == `01UCS_SDI`), **or** the "Available online" probe returns a verified record (UCSD electronic access) |
+| `ucsd_available_online` | The catalog-tab probe (`facet_tlevel,exact,online_resources`) returns at least one record listing the searched ISBN. This mirrors the web UI's "Available online" badge. An Alma-E signal on a network-zone record that appears only in the Everything tab is NOT UCSD access (verified 2026-12-18: The New Jim Crow and Introduction to Algorithms network records carry Alma-E but the UI does not count them as online at UCSD) |
 | `network_zone_uc_system` | Any Alma record lists other UC campuses in `almaInstitutionsList` |
 | `community_zone_non_uc` | Any record ID starts with `cdi_` |
+
+Both searches send `pcAvailability=true` explicitly (verified 2026-12-18:
+omitting it defaults to `false`, which drops metadata-only community-zone
+records and undercounts the beyond-UC column).
 
 Never use `recordOwner == "01UCS_NETWORK"` alone as evidence of holdings; it
 marks catalog membership. Electronic-only Alma records with null ownership and
@@ -76,6 +84,7 @@ title that does not carry the searched ISBN.
 | `title` | Title from the best record (UCSD-held Alma record preferred, then any Alma record, then community-zone); `Not found` when absent |
 | `found` | `yes` if any record was retrieved, else `no` |
 | `local_zone_ucsd` | `yes` / `no` |
+| `ucsd_available_online` | `yes` / `no` - UCSD electronic access per the "Available online" probe |
 | `network_zone_uc_system` | `yes` / `no` |
 | `community_zone_non_uc` | `yes` / `no` |
 | `holding_locations` | UCSD locations, semicolon-separated (`MainLocation, call no. CALLNUMBER`) |
@@ -111,6 +120,9 @@ When `--log` is supplied, the script writes one JSON object per ISBN:
   "total": 1,
   "docs": 1,
   "zones": {"local": false, "network": true, "community": false},
+  "available_online": false,
+  "online_probe_status": 200,
+  "online_probe_total": 0,
   "notes": []
 }
 ```
@@ -124,3 +136,9 @@ with the failure in `notes` - never as a blank row.
 - 2026-12-16 v0.1: first registered format; zone rules and permalink pattern
   verified live against UCSD's instance; schema proposed pending stakeholder
   feedback.
+- 2026-12-18 v0.2: added the UCSD "Available online" probe (catalog-tab
+  `facet_tlevel,exact,online_resources`, UI-verified), extended ISBN
+  verification to community-zone identifier formats and `addata.isbn`, and
+  made `pcAvailability=true` explicit after it was shown to drop
+  community-zone records. Verified against a 10-ISBN rerun; see
+  `testing/artifacts/2026-12-18-isbn-report-verification/`.

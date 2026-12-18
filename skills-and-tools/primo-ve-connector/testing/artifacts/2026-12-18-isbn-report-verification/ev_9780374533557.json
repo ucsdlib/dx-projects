@@ -1,0 +1,1395 @@
+{
+  "info" : {
+    "totalResultsLocal" : 1,
+    "totalResultsPC" : 5,
+    "total" : 7,
+    "first" : 1,
+    "last" : 7
+  },
+  "highlights" : {
+    "termsUnion" : [ ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991008760319706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Thinking, fast and slow  / Daniel Kahneman." ],
+        "identifier" : [ "$$CLC$$V  2011027143;$$CISBN$$V9780374275631;$$CISBN$$V0374275637;$$CISBN$$V9780374533557;$$CISBN$$V0374533555;$$CISBN$$V9780606275644;$$CISBN$$V0606275649;$$CISBN$$V9780141033570;$$CISBN$$V0141033576;$$COCLC$$V(OCoLC)706020998;$$COCLC$$V(OCoLC)ocn706020998;$$CISBN$$V9780385676526" ],
+        "creationdate" : [ "2011" ],
+        "lds09" : [ "Includes bibliographical references (pages 481-581) and index." ],
+        "lds44" : [ "ALA Notable Books, 2012.", "Los Angeles Times Book Prize for Current Interest, 2011" ],
+        "lds01" : [ ".b72087146" ],
+        "creator" : [ "Kahneman, Daniel, 1934-2024, author.$$QKahneman, Daniel" ],
+        "publisher" : [ "New York : Farrar, Straus and Giroux" ],
+        "description" : [ "In this work the author, a recipient of the Nobel Prize in Economic Sciences for his seminal work in psychology that challenged the rational model of judgment and decision making, has brought together his many years of research and thinking in one book. He explains the two systems that drive the way we think. System 1 is fast, intuitive, and emotional; System 2 is slower, more deliberative, and more logical. He exposes the extraordinary capabilities, and also the faults and biases, of fast thinking, and reveals the pervasive influence of intuitive impressions on our thoughts and behavior. He reveals where we can and cannot trust our intuitions and how we can tap into the benefits of slow thinking. He offers practical and enlightening insights into how choices are made in both our business and our personal lives, and how we can use different techniques to guard against the mental glitches that often get us into trouble. This author's work has transformed cognitive psychology and launched the new fields of behavioral economics and happiness studies. In this book, he takes us on a tour of the mind and explains the two systems that drive the way we think and the way we make choices." ],
+        "mms" : [ "991008760319706535" ],
+        "edition" : [ "First edition." ],
+        "contents" : [ "Part I. Two Systems. The characters of the story -- Attention and effort -- The lazy controller -- The associative machine -- Cognitive ease -- Norms, surprises, and causes -- A machine for jumping to conclusions -- How judgments happen -- Answering an easier question -- Part II. Heuristics and Biases. The law of small numbers -- Anchors -- The science of availability -- Availability, emotion, and risk -- Tom W's specialty -- Linda: less is more -- Causes trump statistics -- Regression to the mean -- Taming intuitive predictions -- Part III. Overconfidence. The illusion of understanding -- The illusion of validity -- Intuitions vs. formulas -- Expert intuition: when can we trust it? -- The outside view -- The engine of capitalism -- Part IV. Choices. Bernoulli's errors -- Prospect theory -- The endowment effect -- Bad events -- The fourfold pattern -- Rare events -- Risk policies -- Keeping score -- Reversals -- Frames and reality -- Part V. Two Selves. Two selves -- Life as a story -- Experienced well-being -- Thinking about life -- Appendix A. Judgment under uncertainty -- Appendix B. Choices, values, and frames." ],
+        "genre" : [ "Prof's picks -- 2012 -- 05 (May) -- Ferlo", "Self-help publications", "Livres de croissance personnelle" ],
+        "relation" : [ "$$Cform$$VOnline version: Kahneman, Daniel, 1934- Thinking, fast and slow. 1st ed. ©2011$$QThinking, fast and slow." ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©2011" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "ix, 610 pages : illustrations (black and white) ; 20 cm." ],
+        "subject" : [ "Thinking", "Decision Making", "thinking.", "decision making.", "intuition.", "77.32 intelligence, creativity.", "Decision making", "Intuition", "Reasoning", "Thought and thinking", "Besliskunde.", "Tänkande.", "Beslutsfattande -- psykologiska aspekter", "Resonerande.", "Kognition.", "Thought and thinking.", "Intuition.", "Reasoning.", "Decision making." ],
+        "mesh" : [ "Thinking", "Intuition", "Decision Making" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991008760319706535" ],
+        "recordid" : [ "alma991008760319706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "706020998-01ucs_ucm" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "177.3555" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n81055169" ],
+        "aulast" : [ "Kahneman" ],
+        "aufirst" : [ "Daniel" ],
+        "auinit" : [ "D" ],
+        "au" : [ "Kahneman, Daniel" ],
+        "creatorfull" : [ "$$NKahneman, Daniel$$LKahneman$$FDaniel$$Rauthor" ],
+        "date" : [ "2011 - 2011", "2011" ],
+        "isbn" : [ "9780374275631", "0374275637", "9780374533557", "0374533555", "9780606275644", "0606275649", "9780141033570", "0141033576", "9780385676526" ],
+        "notes" : [ "Includes bibliographical references (pages 481-581) and index." ],
+        "abstract" : [ "In this work the author, a recipient of the Nobel Prize in Economic Sciences for his seminal work in psychology that challenged the rational model of judgment and decision making, has brought together his many years of research and thinking in one book. He explains the two systems that drive the way we think. System 1 is fast, intuitive, and emotional; System 2 is slower, more deliberative, and more logical. He exposes the extraordinary capabilities, and also the faults and biases, of fast thinking, and reveals the pervasive influence of intuitive impressions on our thoughts and behavior. He reveals where we can and cannot trust our intuitions and how we can tap into the benefits of slow thinking. He offers practical and enlightening insights into how choices are made in both our business and our personal lives, and how we can use different techniques to guard against the mental glitches that often get us into trouble. This author's work has transformed cognitive psychology and launched the new fields of behavioral economics and happiness studies. In this book, he takes us on a tour of the mind and explains the two systems that drive the way we think and the way we make choices." ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Farrar, Straus and Giroux" ],
+        "oclcid" : [ "(ocolc)706020998" ],
+        "lccn" : [ "2011027143" ],
+        "edition" : [ "First edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Thinking, fast and slow" ]
+      },
+      "sort" : {
+        "title" : [ "Thinking, fast and slow /" ],
+        "author" : [ "Kahneman, Daniel, 1934-2024, author." ],
+        "creationdate" : [ "2011" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9051494722139174671" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "unavailable",
+        "subLocation" : "Lending Circuit Requests",
+        "subLocationCode" : "IN_CT_REQ",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF441 .K238 2011",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991008760319706535",
+        "holdId" : "22143529790006535",
+        "holKey" : "HoldingResultKey [mid=null, libraryId=124157410006535, locationCode=IN_CT_REQ, callNumber=BF441 .K238 2011]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "unavailable",
+        "subLocation" : "Lending Circuit Requests",
+        "subLocationCode" : "IN_CT_REQ",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF441 .K238 2011",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991008760319706535",
+        "holdId" : "22143529790006535",
+        "holKey" : "HoldingResultKey [mid=null, libraryId=124157410006535, locationCode=IN_CT_REQ, callNumber=BF441 .K238 2011]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      }, {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "unavailable",
+        "subLocation" : "Geisel Floor5, Books",
+        "subLocationCode" : "bks_fl5",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF441 .K238 2011",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991008760319706535",
+        "holdId" : "22143529790006535",
+        "holKey" : "HoldingResultKey [mid=22143529790006535, libraryId=124157410006535, locationCode=bks_fl5, callNumber=BF441 .K238 2011]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:1"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "unavailable" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : true,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : true,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913437507406531"
+        } ],
+        "instCode" : "01UCS_UCM",
+        "instName" : "University of California Merced",
+        "instId" : "6534",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01CDL_RIV_INST",
+        "instName" : "University of California Riverside",
+        "instId" : "4706",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01CDL_SCR_INST",
+        "instName" : "University of California Santa Cruz",
+        "instId" : "4876",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991008760319706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        }, {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991008760319706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:1"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0374275637,OCLC:,LCCN:2011027143&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "BF441 .K238 2011",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "bf\"441ǂ k238 2011",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991078748423102901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Thinking, fast and slow " ],
+        "format" : [ "499 p. : ill. ; 24 cm." ],
+        "identifier" : [ "$$CLC$$V  2012533187;$$CISBN$$V0-374-53355-5" ],
+        "creator" : [ "Kahneman, Daniel, 1934-$$QKahneman, Daniel" ],
+        "publisher" : [ "Soundview Executive Summaries" ],
+        "description" : [ "In this work the author, a recipient of the Nobel Prize in Economic Sciences for his seminal work in psychology that challenged the rational model of judgment and decision making, has brought together his many years of research and thinking in one book. He explains the two systems that drive the way we think. System 1 is fast, intuitive, and emotional; System 2 is slower, more deliberative, and more logical. He exposes the extraordinary capabilities, and also the faults and biases, of fast thinking, and reveals the pervasive influence of intuitive impressions on our thoughts and behavior. He reveals where we can and cannot trust our intuitions and how we can tap into the benefits of slow thinking. He offers practical and enlightening insights into how choices are made in both our business and our personal lives, and how we can use different techniques to guard against the mental glitches that often get us into trouble. This author's work has transformed cognitive psychology and launched the new fields of behavioral economics and happiness studies. In this book, he takes us on a tour of the mind and explains the two systems that drive the way we think and the way we make choices." ],
+        "mms" : [ "991078748423102901" ],
+        "addtitle" : [ "Featured book review " ],
+        "edition" : [ "1st pbk. ed." ],
+        "contents" : [ "Two Systems.  The characters of the story ; Attention and effort ; The lazy controller ; The associative machine ; Cognitive ease ; Norms, surprises, and causes ; A machine for jumping to conclusions ; How judgments happen ; Answering an easier question -- Heuristics and Biases.  The law of small numbers ; Anchors ; The science of availability ; Availability, emotion, and risk ; Tom W's specialty ; Linda: less is more ; Causes trump statistics ; Regression to the mean ; Taming intuitive predictions -- Overconfidence.  The illusion of understanding ; The illusion of validity ; Intuitions vs. formulas ; Expert intuition: when can we trust it? ; The outside view ; The engine of capitalism -- Choices.  Bernoulli's errors ; Prospect theory ; The endowment effect ; Bad events ; The fourfold pattern ; Rare events ; Risk policies ; Keeping score ; Reversals ; Frames and reality -- Two Selves.  Two selves ; Life as a story ; Experienced well-being ; Thinking about life -- Judgment under uncertainty -- Choices, values, and frames." ],
+        "version" : [ "4" ],
+        "lds19" : [ "Thought and thinking", "Decision making", "Intuition", "Reasoning" ],
+        "lds56" : [ "Featured book review " ],
+        "lds63" : [ "Includes bibliographical references (p. 447-482) and index." ],
+        "subject" : [ "Thought and thinking", "Decision making", "Intuition", "Reasoning" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991078748423102901" ],
+        "recordid" : [ "alma991078748423102901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "993710000000490554" ],
+        "sourcesystem" : [ "CKB" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "9.637279" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n81055169" ],
+        "aulast" : [ "Kahneman" ],
+        "aufirst" : [ "Daniel" ],
+        "auinit" : [ "D" ],
+        "au" : [ "Kahneman, Daniel" ],
+        "creatorfull" : [ "$$NKahneman, Daniel$$LKahneman$$FDaniel$$Rauthor" ],
+        "addtitle" : [ "Featured book review" ],
+        "isbn" : [ "0-374-53355-5" ],
+        "notes" : [ "Includes bibliographical references (p. 447-482) and index." ],
+        "abstract" : [ "In this work the author, a recipient of the Nobel Prize in Economic Sciences for his seminal work in psychology that challenged the rational model of judgment and decision making, has brought together his many years of research and thinking in one book. He explains the two systems that drive the way we think. System 1 is fast, intuitive, and emotional; System 2 is slower, more deliberative, and more logical. He exposes the extraordinary capabilities, and also the faults and biases, of fast thinking, and reveals the pervasive influence of intuitive impressions on our thoughts and behavior. He reveals where we can and cannot trust our intuitions and how we can tap into the benefits of slow thinking. He offers practical and enlightening insights into how choices are made in both our business and our personal lives, and how we can use different techniques to guard against the mental glitches that often get us into trouble. This author's work has transformed cognitive psychology and launched the new fields of behavioral economics and happiness studies. In this book, he takes us on a tour of the mind and explains the two systems that drive the way we think and the way we make choices." ],
+        "pub" : [ "Soundview Executive Summaries" ],
+        "oclcid" : [ "(ckb)3710000000490554" ],
+        "lccn" : [ "2012533187" ],
+        "edition" : [ "1st pbk. ed." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Thinking, fast and slow" ]
+      },
+      "sort" : {
+        "title" : [ "Thinking, fast and slow /" ],
+        "author" : [ "Kahneman, Daniel, 1934-" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "5" ],
+        "frbrgroupid" : [ "9001565769364767866" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0374533555,OCLC:,LCCN:2012533187&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991012280669702901"
+        } ],
+        "instCode" : "01CALS_ULB",
+        "instName" : "California State University, Long Beach",
+        "instId" : "2910",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_USL",
+        "instName" : "Sacramento State",
+        "instId" : "1671",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_USM",
+        "instName" : "California State University San Marcos",
+        "instId" : "1672",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_ULA",
+        "instName" : "California State University, Los Angeles",
+        "instId" : "2911",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_SOL",
+        "instName" : "Sonoma State University",
+        "instId" : "2921",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_PSU",
+        "instName" : "Cal Poly",
+        "instId" : "2920",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_CHI",
+        "instName" : "CSU, Chico",
+        "instId" : "2904",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_PUP",
+        "instName" : "California State Polytechnic University Pomona",
+        "instId" : "2915",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_UNO",
+        "instName" : "California State University, Northridge",
+        "instId" : "2914",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_UCI",
+        "instName" : "California State University, Channel Islands",
+        "instId" : "2903",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_UBA",
+        "instName" : "CSU Bakersfield",
+        "instId" : "2902",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_UMB",
+        "instName" : "California State University, Monterey Bay",
+        "instId" : "2923",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991013542940802908"
+        } ],
+        "instCode" : "01CALS_FUL",
+        "instName" : "California State University, Fullerton",
+        "instId" : "2908",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_SJO",
+        "instName" : "San Jose State University",
+        "instId" : "2919",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_SFR",
+        "instName" : "San Francisco State University",
+        "instId" : "2918",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_UFR",
+        "instName" : "Fresno State",
+        "instId" : "2907",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_UHL",
+        "instName" : "California State University, East Bay",
+        "instId" : "2906",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_USB",
+        "instName" : "California State University, San Bernardino",
+        "instId" : "2916",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067303829702901"
+        } ],
+        "instCode" : "01CALS_UDH",
+        "instName" : "California State University, Dominguez Hills",
+        "instId" : "2905",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0374533555,OCLC:,LCCN:2012533187&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Featured book review: thinking, fast and slow" ],
+        "creator" : [ "Kahneman, Daniel, 1934" ],
+        "creatorcontrib" : [ "Kahneman, Daniel, 1934" ],
+        "isbn" : [ "0374533555", "9780374533557" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Soundview Executive Book Summaries" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2015", "2015" ],
+        "enddate" : [ "2015", "2015" ],
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "" ],
+        "recordid" : [ "eNpjZuAyMDY3MTU2NjU15WDgLS7OMjAwMDQ1Mzc3NeBkEHFLTSwpLUpNUUjKz89WKEoty0wt52FgTUvMKU7lhdLcDGpuriHOHrrF2Zk5OcX5aSXxINXFRiYV5vFJ2RVAAy2NDQ3MDYhWCADArSq3" ],
+        "scope" : [ "" ],
+        "creationdate" : [ "2015" ],
+        "subject" : [ "Decision making", "Intuition", "Reasoning", "Thought and thinking" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "format" : [ "1 online resource" ],
+        "type" : [ "book" ],
+        "title" : [ "Featured book review: thinking, fast and slow" ],
+        "creator" : [ "Kahneman, Daniel, 1934" ],
+        "publisher" : [ "Kennett Square, PA: Soundview Executive Book Summaries" ],
+        "creationdate" : [ "2015" ],
+        "identifier" : [ "ISBN: 0374533555", "ISBN: 9780374533557", "LCCallNum: BF441 .K238 2011ebb" ],
+        "language" : [ "eng" ],
+        "subject" : [ "Decision making ;  Intuition ;  Reasoning ;  Thought and thinking" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "0374533555", "9780374533557" ],
+        "au" : [ "Kahneman, Daniel, 1934" ],
+        "btitle" : [ "Featured book review: thinking, fast and slow" ],
+        "date" : [ "2015", "2015" ],
+        "risdate" : [ "2015", "2015" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "Kennett Square, PA" ],
+        "pub" : [ "Soundview Executive Book Summaries" ],
+        "tpages" : [ "1 online resource" ]
+      },
+      "facets" : {
+        "topic" : [ "Decision making", "Intuition", "Reasoning", "Thought and thinking" ],
+        "prefilter" : [ "books" ],
+        "frbrgroupid" : [ "cdi_FETCH-skillsoft_books24x7_bkx000931070" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kahneman, Daniel, 1934" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2015" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Featured book review" ],
+        "author" : [ "Kahneman, Daniel, 1934" ],
+        "creationdate" : [ "2015" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "skillsoft" ],
+        "recordid" : [ "cdi_skillsoft_books24x7_bkx00093107" ],
+        "addsrcrecordid" : [ "eNpjZuAyMDY3MTU2NjU15WDgLS7OMjAwMDQ1Mzc3NeBkEHFLTSwpLUpNUUjKz89WKEoty0wt52FgTUvMKU7lhdLcDGpuriHOHrrF2Zk5OcX5aSXxINXFRiYV5vFJ2RVAAy2NDQ3MDYhWCADArSq3" ],
+        "sourcerecordid" : [ "bkx00093107" ],
+        "originalsourceid" : [ "FETCH-skillsoft_books24x7_bkx000931070" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0024093299" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:01&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-skillsoft&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Featured+book+review%3A+thinking%2C+fast+and+slow&rft.au=Kahneman%2C+Daniel%2C+1934&rft.date=2015&rft.isbn=0374533555&rft.pub=Soundview+Executive+Book+Summaries&rft.place=Kennett+Square%2C+PA&rft_dat=<skillsoft>bkx00093107</skillsoft>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_skillsoft_books24x7_bkx00093107"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Thinking, fast and slow" ],
+        "creator" : [ "Kahneman, Daniel" ],
+        "creatorcontrib" : [ "Kahneman, Daniel" ],
+        "isbn" : [ "0374275637", "9780374275631" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Farrar, Straus and Giroux" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2011" ],
+        "enddate" : [ "2011" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNotjbFqwzAQQAUlkCb1nNVDxhrudDqfNZbQpoVAlmQuJ1lO1Bp3UCC_n5ZmeW9778EsgMRZ4ZZkZhYWEMEKOpqbqpQvAEBuRRgezepwztN3nk7P9aDlUuvU12X8uT6Z2aBjSdXdS3N8ez1s3pvdfvuxedk1EVGocUTAqhh86qJNBOB7G5L2LlpC7oL3GphS0B6D-10OEcQii-MoSRWWZv3fnXL-jPmP6AUFLZHrgB111BLcAD_HNZw" ],
+        "scope" : [ "RYH" ],
+        "creationdate" : [ "2011" ],
+        "subject" : [ "Decision making", "Intuition", "Reasoning", "Thought and thinking" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1971712334805438363$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book" ],
+        "title" : [ "Thinking, fast and slow" ],
+        "creator" : [ "Kahneman, Daniel" ],
+        "publisher" : [ "New York: Farrar, Straus and Giroux" ],
+        "creationdate" : [ "2011" ],
+        "identifier" : [ "ISBN: 0374275637", "ISBN: 9780374275631", "LCCN: 2011027143" ],
+        "language" : [ "eng" ],
+        "subject" : [ "Decision making ;  Intuition ;  Reasoning ;  Thought and thinking" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "0374275637", "9780374275631" ],
+        "au" : [ "Kahneman, Daniel" ],
+        "btitle" : [ "Thinking, fast and slow" ],
+        "date" : [ "2011" ],
+        "risdate" : [ "2011" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Farrar, Straus and Giroux" ]
+      },
+      "facets" : {
+        "topic" : [ "Decision making", "Intuition", "Reasoning", "Thought and thinking" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "CiNii Complete" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-c1173-43305aa1b9e8c2e3009d2bead4c23158b99ab53ebad1b4775fc07215745c7eaa0" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kahneman, Daniel" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2011" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Thinking, fast and slow" ],
+        "author" : [ "Kahneman, Daniel" ],
+        "creationdate" : [ "2011" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "nii" ],
+        "recordid" : [ "cdi_nii_cinii_1971712334805438363" ],
+        "addsrcrecordid" : [ "eNotjbFqwzAQQAUlkCb1nNVDxhrudDqfNZbQpoVAlmQuJ1lO1Bp3UCC_n5ZmeW9778EsgMRZ4ZZkZhYWEMEKOpqbqpQvAEBuRRgezepwztN3nk7P9aDlUuvU12X8uT6Z2aBjSdXdS3N8ez1s3pvdfvuxedk1EVGocUTAqhh86qJNBOB7G5L2LlpC7oL3GphS0B6D-10OEcQii-MoSRWWZv3fnXL-jPmP6AUFLZHrgB111BLcAD_HNZw" ],
+        "sourcerecordid" : [ "BB07776182" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-c1173-43305aa1b9e8c2e3009d2bead4c23158b99ab53ebad1b4775fc07215745c7eaa0" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.002358585" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:01&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-nii&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Thinking%2C+fast+and+slow&rft.au=Kahneman%2C+Daniel&rft.date=2011&rft.isbn=0374275637&rft.pub=Farrar%2C+Straus+and+Giroux&rft.place=New+York&rft_dat=<nii>BB07776182</nii>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_nii_cinii_1971712334805438363"
+  }, {
+    "pnx" : {
+      "search" : {
+        "description" : [ "In this work the author, a recipient of the Nobel Prize in Economic Sciences for his seminal work in psychology that challenged the rational model of judgment and decision making, has brought together his many years of research and thinking in one book. He explains the two systems that drive the way we think. System 1 is fast, intuitive, and emotional; System 2 is slower, more deliberative, and more logical. He exposes the extraordinary capabilities, and also the faults and biases, of fast thinking, and reveals the pervasive influence of intuitive impressions on our thoughts and behavior. He reveals where we can and cannot trust our intuitions and how we can tap into the benefits of slow thinking. He offers practical and enlightening insights into how choices are made in both our business and our personal lives, and how we can use different techniques to guard against the mental glitches that often get us into trouble. This author's work has transformed cognitive psychology and launched the new fields of behavioral economics and happiness studies. In this book, he takes us on a tour of the mind and explains the two systems that drive the way we think and the way we make choices." ],
+        "title" : [ "Thinking, Fast and Slow" ],
+        "creator" : [ "Kahneman, Daniel" ],
+        "creatorcontrib" : [ "Kahneman, Daniel" ],
+        "isbn" : [ "1846140552", "9781846140556", "0374275637", "9780374275631", "9780374533557", "0374533555", "1846146062", "9781846146060", "9780606275644", "0606275649", "9780141033570", "0141033576", "9781429969352", "1429969350", "9781429969352", "1429969350", "1846146704", "9781846146701" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Penguin Books Ltd", "Farrar, Straus and Giroux", "Farrar Straus and Giroux", "Allen Lane", "Penguin", "Straus and Giroux", "Farrar" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "20111103" ],
+        "enddate" : [ "20111103" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNqNkk1v1DAQhoNQEW3ZM0f2gARIXcnfHyeESguVKiqgEseRYztZd904xNkt_fc4m5UqbszB9sjPvDOe8bNqoaXCjGgtNOXkeXWCFROYIc7JUXVCEMaISMzoi-pYIoEI0lq9rBY5hxphvr-lx9Xr23XoNqFrz5aXJo9L07nlz5geXlVHjYnZLw77afXr8uL2_Ovq-ubL1fmn65UhjJcKVjXVjTKucZZLK6l0whiLPWLEWKusFs4jWXxEaisawoWTteOS0cZp0RiLTquPs_Jd5yL0aRgNJBOgeNmbwa6nE7QJ7nr4gdFsBK4QoUpprEhROJsVtp3PNsG0uWTBDBtgihAKfbMPKt2gE_52xrsQwIZpxVoirgSjTGpCsOREFWw5Y7mLUIc6htQOpl8_AmZCSixlQd7NiOlNHaBOaZNh6nwxBN8vQCkFqIyokB8OZN74h7xOccywi34O-WeST_WlnR_cEHb-oHzz-dv0DK6RIuxJso2pNnEMY_Shc_4PWDOamFqgSHHOEeP_kX7_d4REuLBvZtbb1IUM_RDuzfAIQmqBERNT5vcz0Q_p99bnEe5Dtj5G0_m0zYCJ4oIwWtC_ny7BLA" ],
+        "scope" : [ "3CS", "JQU", "RYH", "FDP", "OQ6", "GKADR", "AHRNR", "8BJ", "FQK", "JBE", "AEWAE" ],
+        "contributor" : [ "Kahneman, Daniel" ],
+        "creationdate" : [ "2011" ],
+        "subject" : [ "Business", "Cognition", "Decision making", "Intuition", "Judgment", "Psychology", "Reasoning", "Thought and thinking" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1970586434792217528$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_false", "$$Uhttp://www.econis.eu/PPNSET?PPN=679610464$$DView this record in ZBW - Deutsche Zentralbibliothek für Wirtschaftswissenschaften$$Hfree_for_read$$Pomit_proxy_false", "$$Uhttps://unesdoc.unesco.org/ark:/48223/pf0000214332$$DView record in UNESCO$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "In this work the author, a recipient of the Nobel Prize in Economic Sciences for his seminal work in psychology that challenged the rational model of judgment and decision making, has brought together his many years of research and thinking in one book. He explains the two systems that drive the way we think. System 1 is fast, intuitive, and emotional; System 2 is slower, more deliberative, and more logical. He exposes the extraordinary capabilities, and also the faults and biases, of fast thinking, and reveals the pervasive influence of intuitive impressions on our thoughts and behavior. He reveals where we can and cannot trust our intuitions and how we can tap into the benefits of slow thinking. He offers practical and enlightening insights into how choices are made in both our business and our personal lives, and how we can use different techniques to guard against the mental glitches that often get us into trouble. This author's work has transformed cognitive psychology and launched the new fields of behavioral economics and happiness studies. In this book, he takes us on a tour of the mind and explains the two systems that drive the way we think and the way we make choices." ],
+        "format" : [ "499 p. : ill. ; 24 cm." ],
+        "type" : [ "book" ],
+        "title" : [ "Thinking, Fast and Slow" ],
+        "creator" : [ "Kahneman, Daniel" ],
+        "contributor" : [ "Kahneman, Daniel" ],
+        "edition" : [ "1st pbk. ed." ],
+        "publisher" : [ "New York: Penguin Books Ltd" ],
+        "creationdate" : [ "2011" ],
+        "identifier" : [ "ISBN: 1846140552", "ISBN: 9781846140556", "ISBN: 0374275637", "ISBN: 9780374275631", "ISBN: 9780374533557", "ISBN: 0374533555", "ISBN: 1846146062", "ISBN: 9781846146060", "ISBN: 9780606275644", "ISBN: 0606275649", "ISBN: 9780141033570", "ISBN: 0141033576", "ISBN: 9781429969352", "ISBN: 1429969350", "EISBN: 9781429969352", "EISBN: 1429969350", "EISBN: 1846146704", "EISBN: 9781846146701", "OCLC: 706020998", "LCCN: 2011027143", "EAN: 9781846140556", "LCCallNum: BF441 .K238 2011" ],
+        "language" : [ "eng" ],
+        "subject" : [ "Business ;  Cognition ;  Decision making ;  Intuition ;  Judgment ;  Psychology ;  Reasoning ;  Thought and thinking" ],
+        "keyword" : [ "Beslutsfattande ;  Entscheidung ;  Entscheidung unter Unsicherheit ;  Kognition ;  Nonfiction ;  Psychologie ;  psykologiska aspekter ;  Resonerande ;  Social behaviour ;  Thinking ;  Tänkande ;  Verhaltensökonomik" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "1846140552", "9781846140556", "0374275637", "9780374275631", "9780374533557", "0374533555", "1846146062", "9781846146060", "9780606275644", "0606275649", "9780141033570", "0141033576", "9781429969352", "1429969350" ],
+        "abstract" : [ "In this work the author, a recipient of the Nobel Prize in Economic Sciences for his seminal work in psychology that challenged the rational model of judgment and decision making, has brought together his many years of research and thinking in one book. He explains the two systems that drive the way we think. System 1 is fast, intuitive, and emotional; System 2 is slower, more deliberative, and more logical. He exposes the extraordinary capabilities, and also the faults and biases, of fast thinking, and reveals the pervasive influence of intuitive impressions on our thoughts and behavior. He reveals where we can and cannot trust our intuitions and how we can tap into the benefits of slow thinking. He offers practical and enlightening insights into how choices are made in both our business and our personal lives, and how we can use different techniques to guard against the mental glitches that often get us into trouble. This author's work has transformed cognitive psychology and launched the new fields of behavioral economics and happiness studies. In this book, he takes us on a tour of the mind and explains the two systems that drive the way we think and the way we make choices." ],
+        "edition" : [ "1st pbk. ed." ],
+        "au" : [ "Kahneman, Daniel" ],
+        "addau" : [ "Kahneman, Daniel" ],
+        "btitle" : [ "Thinking, Fast and Slow" ],
+        "date" : [ "2011-11-03" ],
+        "risdate" : [ "2011" ],
+        "eisbn" : [ "9781429969352", "1429969350", "1846146704", "9781846146701" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Penguin Books Ltd" ],
+        "oclcid" : [ "706020998" ],
+        "tpages" : [ "499 p. : ill. ; 24 cm." ]
+      },
+      "facets" : {
+        "topic" : [ "Business", "Cognition", "Decision making", "Intuition", "Judgment", "Psychology", "Reasoning", "Thought and thinking" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "NDL Search", "NDL ONLINE", "CiNii Complete", "LIBRIS", "ECONIS", "Global Title Index", "OverDrive Ebooks", "International Bibliography of the Social Sciences (IBSS)", "International Bibliography of the Social Sciences", "International Bibliography of the Social Sciences", "UNESDOC – UNESCO Digital Library" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-a245978-b39f8adfdc57c737d6aac1e042acc8c96de071e002bc6f256d7bd5743fd96fac0" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kahneman, Daniel" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2011" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Thinking, Fast and Slow" ],
+        "author" : [ "Kahneman, Daniel" ],
+        "creationdate" : [ "20111103" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "proquest_jndl_" ],
+        "recordid" : [ "cdi_jndl_porta_oai_ndlsearch_ndl_go_jp_R100000002_I023889182" ],
+        "addsrcrecordid" : [ "eNqNkk1v1DAQhoNQEW3ZM0f2gARIXcnfHyeESguVKiqgEseRYztZd904xNkt_fc4m5UqbszB9sjPvDOe8bNqoaXCjGgtNOXkeXWCFROYIc7JUXVCEMaISMzoi-pYIoEI0lq9rBY5hxphvr-lx9Xr23XoNqFrz5aXJo9L07nlz5geXlVHjYnZLw77afXr8uL2_Ovq-ubL1fmn65UhjJcKVjXVjTKucZZLK6l0whiLPWLEWKusFs4jWXxEaisawoWTteOS0cZp0RiLTquPs_Jd5yL0aRgNJBOgeNmbwa6nE7QJ7nr4gdFsBK4QoUpprEhROJsVtp3PNsG0uWTBDBtgihAKfbMPKt2gE_52xrsQwIZpxVoirgSjTGpCsOREFWw5Y7mLUIc6htQOpl8_AmZCSixlQd7NiOlNHaBOaZNh6nwxBN8vQCkFqIyokB8OZN74h7xOccywi34O-WeST_WlnR_cEHb-oHzz-dv0DK6RIuxJso2pNnEMY_Shc_4PWDOamFqgSHHOEeP_kX7_d4REuLBvZtbb1IUM_RDuzfAIQmqBERNT5vcz0Q_p99bnEe5Dtj5G0_m0zYCJ4oIwWtC_ny7BLA" ],
+        "sourcerecordid" : [ "1285624364" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-a245978-b39f8adfdc57c737d6aac1e042acc8c96de071e002bc6f256d7bd5743fd96fac0" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "1285624364" ],
+        "gtiid" : [ "globaltitleindex_catalog_308555045" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.002190299" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:01&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest_jndl_&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Thinking%2C+Fast+and+Slow&rft.au=Kahneman%2C+Daniel&rft.date=2011-11-03&rft.isbn=1846140552&rft.eisbn=9781429969352&rft.edition=1st+pbk.+ed.&rft.pub=Penguin+Books+Ltd&rft.place=New+York&rft_id=info:oclcnum/706020998&rft_dat=<proquest_jndl_>1285624364</proquest_jndl_>&svc_dat=viewit&rft_pqid=1285624364"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_jndl_porta_oai_ndlsearch_ndl_go_jp_R100000002_I023889182"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Thinking, fast and slow" ],
+        "creator" : [ "Kahneman, Daniel" ],
+        "creatorcontrib" : [ "Kahneman, Daniel" ],
+        "isbn" : [ "1846146062", "1846140552", "9781846146060", "9781846140556" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Allen Lane" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2011" ],
+        "enddate" : [ "2011" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNotjD0LwjAURQMiqNXZtYOjhSQveXkZpfgFBRedJU2iBqUOEfz7VnS59wz33AGbCFIoFHKUIzbLObVcc0MalByz-fGWunvqrsvy4vKrdF0o8-P5nrLhxT1ynP27YKfN-ljvquaw3derpvIaUFQCBBFHkMFH46IOwcZIFntSrfVEWhqF0GJsJXdaSVAYwPWygeAC8YItfr9dSmefvimsEUZI6KeWJLdaAf8AqvMzaA" ],
+        "scope" : [ "RYH" ],
+        "creationdate" : [ "2011" ],
+        "subject" : [ "Cognition", "Decision making", "Self-actualization (Psychology)" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1971712334698209543$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book" ],
+        "title" : [ "Thinking, fast and slow" ],
+        "creator" : [ "Kahneman, Daniel" ],
+        "publisher" : [ "London: Allen Lane" ],
+        "creationdate" : [ "2011" ],
+        "identifier" : [ "ISBN: 1846146062", "ISBN: 1846140552", "ISBN: 9781846146060", "ISBN: 9781846140556" ],
+        "language" : [ "eng" ],
+        "subject" : [ "Cognition ;  Decision making ;  Self-actualization (Psychology)" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "1846146062", "1846140552", "9781846146060", "9781846140556" ],
+        "au" : [ "Kahneman, Daniel" ],
+        "btitle" : [ "Thinking, fast and slow" ],
+        "date" : [ "2011" ],
+        "risdate" : [ "2011" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "London" ],
+        "pub" : [ "Allen Lane" ]
+      },
+      "facets" : {
+        "topic" : [ "Cognition", "Decision making", "Self-actualization (Psychology)" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "CiNii Complete" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-c5361-131880632dce7ae5dd9ee896e5d4b9c88527463b6eb20a542346d3ac5373dad80" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kahneman, Daniel" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2011" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Thinking, fast and slow" ],
+        "author" : [ "Kahneman, Daniel" ],
+        "creationdate" : [ "2011" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "nii" ],
+        "recordid" : [ "cdi_nii_cinii_1971712334698209543" ],
+        "addsrcrecordid" : [ "eNotjD0LwjAURQMiqNXZtYOjhSQveXkZpfgFBRedJU2iBqUOEfz7VnS59wz33AGbCFIoFHKUIzbLObVcc0MalByz-fGWunvqrsvy4vKrdF0o8-P5nrLhxT1ynP27YKfN-ljvquaw3derpvIaUFQCBBFHkMFH46IOwcZIFntSrfVEWhqF0GJsJXdaSVAYwPWygeAC8YItfr9dSmefvimsEUZI6KeWJLdaAf8AqvMzaA" ],
+        "sourcerecordid" : [ "BB07174645" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-c5361-131880632dce7ae5dd9ee896e5d4b9c88527463b6eb20a542346d3ac5373dad80" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0021441677" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:01&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-nii&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Thinking%2C+fast+and+slow&rft.au=Kahneman%2C+Daniel&rft.date=2011&rft.isbn=1846146062&rft.pub=Allen+Lane&rft.place=London&rft_dat=<nii>BB07174645</nii>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_nii_cinii_1971712334698209543"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Thinking, Fast and Slow" ],
+        "creator" : [ "Kahneman, Daniel" ],
+        "creatorcontrib" : [ "Kahneman, Daniel" ],
+        "isbn" : [ "9780141033570", "0141033576" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Penguin Books Ltd", "Penguin Books" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "20111103" ],
+        "enddate" : [ "20111103" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNotjUFLAzEQhQNFUOqeve7Bi-DCTLJJZo5SWhUKItZzyOxuNLTdFSL497ulXt47vI_vLVTFngBbBGOsh2tVlZIFDHpvvcUbdbf7zuM-j1-P9SaW3zqOff1xmP5u1VWKhzJU_71Un5v1bvXSbN-eX1dP2yaydtiQtcIUfRJtNUR0HaMG7NgRGjJJkhZpE7oerBkiCwy9bUmMA7IkHSzV_cU75hy6fE5kj62ZdybgWecRZuzhgsWfKDnINO1LOIb5SgMjhPd1IPABAAhO3dY_zg" ],
+        "scope" : [ "RYH" ],
+        "creationdate" : [ "2011" ],
+        "subject" : [ "Cognition", "Decision making", "Judgment" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1971430859809912710$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book" ],
+        "title" : [ "Thinking, Fast and Slow" ],
+        "creator" : [ "Kahneman, Daniel" ],
+        "edition" : [ "1" ],
+        "publisher" : [ "GB: Penguin Books Ltd" ],
+        "creationdate" : [ "2011" ],
+        "identifier" : [ "ISBN: 9780141033570", "ISBN: 0141033576" ],
+        "language" : [ "eng" ],
+        "subject" : [ "Cognition ;  Decision making ;  Judgment" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9780141033570", "0141033576" ],
+        "edition" : [ "1" ],
+        "au" : [ "Kahneman, Daniel" ],
+        "btitle" : [ "Thinking, Fast and Slow" ],
+        "date" : [ "2011-11-03" ],
+        "risdate" : [ "2011" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "GB" ],
+        "pub" : [ "Penguin Books Ltd" ]
+      },
+      "facets" : {
+        "topic" : [ "Cognition", "Decision making", "Judgment" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "CiNii Complete" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-a9261-855b98a7fb2520a16c91201c9681383fbf2bb4f16d053ea9b0ed548b360858bc0" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kahneman, Daniel" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2011" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Thinking, Fast and Slow" ],
+        "author" : [ "Kahneman, Daniel" ],
+        "creationdate" : [ "20111103" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "apabi_nii_c" ],
+        "recordid" : [ "cdi_apabi_books_m_20120910_QE_807_0008" ],
+        "addsrcrecordid" : [ "eNotjUFLAzEQhQNFUOqeve7Bi-DCTLJJZo5SWhUKItZzyOxuNLTdFSL497ulXt47vI_vLVTFngBbBGOsh2tVlZIFDHpvvcUbdbf7zuM-j1-P9SaW3zqOff1xmP5u1VWKhzJU_71Un5v1bvXSbN-eX1dP2yaydtiQtcIUfRJtNUR0HaMG7NgRGjJJkhZpE7oerBkiCwy9bUmMA7IkHSzV_cU75hy6fE5kj62ZdybgWecRZuzhgsWfKDnINO1LOIb5SgMjhPd1IPABAAhO3dY_zg" ],
+        "sourcerecordid" : [ "m_20120910_QE_807_0008" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-a9261-855b98a7fb2520a16c91201c9681383fbf2bb4f16d053ea9b0ed548b360858bc0" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0021441677" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:01&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-apabi_nii_c&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Thinking%2C+Fast+and+Slow&rft.au=Kahneman%2C+Daniel&rft.date=2011-11-03&rft.isbn=9780141033570&rft.edition=1&rft.pub=Penguin+Books+Ltd&rft.place=GB&rft_dat=<apabi_nii_c>m_20120910_QE_807_0008</apabi_nii_c>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_apabi_books_m_20120910_QE_807_0008"
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "241",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "472",
+    "PC_SEARCH_TIME_TOTAL" : "713",
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "19",
+    "CALL_SOLR_GET_IDS_LIST" : "173",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "35",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "1",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "1",
+    "RETRIVE_FROM_DB_RECORDS" : "6",
+    "RETRIVE_FROM_DB_RELATIONS" : "8",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "32",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "3",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "39",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "267",
+    "REMOTEVE_CALL_SEARCH" : "394",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "2",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "396",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 1,
+    "BUILD_COMBINED_RESULTS_MAP" : 714,
+    "COMBINED_SEARCH_TIME" : 801,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ {
+    "name" : "institution",
+    "values" : [ {
+      "value" : "4876",
+      "count" : "1"
+    }, {
+      "value" : "6535",
+      "count" : "1"
+    }, {
+      "value" : "6534",
+      "count" : "1"
+    }, {
+      "value" : "6533",
+      "count" : "1"
+    }, {
+      "value" : "6532",
+      "count" : "1"
+    }, {
+      "value" : "3126",
+      "count" : "1"
+    }, {
+      "value" : "3776",
+      "count" : "1"
+    }, {
+      "value" : "4701",
+      "count" : "1"
+    }, {
+      "value" : "4706",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "books",
+      "count" : "6"
+    } ]
+  }, {
+    "name" : "creator",
+    "values" : [ {
+      "value" : "Kahneman Daniel",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "2011",
+      "count" : "6"
+    }, {
+      "value" : "2012",
+      "count" : "3"
+    }, {
+      "value" : "2013",
+      "count" : "5"
+    }, {
+      "value" : "2015",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "library",
+    "values" : [ {
+      "value" : "6535–124157410006535",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "available_p",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "location_code",
+    "values" : [ {
+      "value" : "6535–124157410006535–bks fl5",
+      "count" : "1"
+    }, {
+      "value" : "6535–124157410006535–in ct req",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "EBSCO Japanese DDA Purchased",
+      "count" : "1"
+    }, {
+      "value" : "YBP/eBrary DDA Purchased",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "genre",
+    "values" : [ {
+      "value" : "Self Help Publications",
+      "count" : "1"
+    }, {
+      "value" : "Livres De Croissance Personnelle",
+      "count" : "1"
+    }, {
+      "value" : "Profs Picks 2012 05 May Ferlo",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Creative Ability in Business",
+      "count" : "1"
+    }, {
+      "value" : "Business",
+      "count" : "2"
+    }, {
+      "value" : "Cognitive Psychology",
+      "count" : "1"
+    }, {
+      "value" : "Argumentation",
+      "count" : "1"
+    }, {
+      "value" : "Emotions and Cognition",
+      "count" : "2"
+    }, {
+      "value" : "Cognitive Styles",
+      "count" : "1"
+    }, {
+      "value" : "Tänkande",
+      "count" : "1"
+    }, {
+      "value" : "77 32 Intelligence Creativity",
+      "count" : "1"
+    }, {
+      "value" : "Kognition",
+      "count" : "1"
+    }, {
+      "value" : "Pensée",
+      "count" : "1"
+    }, {
+      "value" : "Judgment",
+      "count" : "3"
+    }, {
+      "value" : "Schlussfolgern",
+      "count" : "1"
+    }, {
+      "value" : "Prise De Décision",
+      "count" : "1"
+    }, {
+      "value" : "Resonerande",
+      "count" : "1"
+    }, {
+      "value" : "Beslutsfattande Psykologiska Aspekter",
+      "count" : "1"
+    }, {
+      "value" : "Reason",
+      "count" : "2"
+    }, {
+      "value" : "Audiobooks",
+      "count" : "1"
+    }, {
+      "value" : "Cognition",
+      "count" : "3"
+    }, {
+      "value" : "Critical Thinking",
+      "count" : "1"
+    }, {
+      "value" : "Thought and Thinking",
+      "count" : "6"
+    }, {
+      "value" : "Consumer Behavior",
+      "count" : "1"
+    }, {
+      "value" : "Intuition",
+      "count" : "6"
+    }, {
+      "value" : "Psychology",
+      "count" : "4"
+    }, {
+      "value" : "Besliskunde",
+      "count" : "1"
+    }, {
+      "value" : "Reasoning",
+      "count" : "6"
+    }, {
+      "value" : "Entscheidungsfindung",
+      "count" : "1"
+    }, {
+      "value" : "Thinking",
+      "count" : "1"
+    }, {
+      "value" : "Decision Making",
+      "count" : "6"
+    }, {
+      "value" : "Self-Actualization (psychology)",
+      "count" : "3"
+    }, {
+      "value" : "Adaptability (psychology)",
+      "count" : "1"
+    }, {
+      "value" : "Choice (psychology)",
+      "count" : "1"
+    }, {
+      "value" : "Data Interpretation, Statistical",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "eng",
+      "count" : "6"
+    } ]
+  } ],
+  "facetsCacheKey" : 225739702
+}

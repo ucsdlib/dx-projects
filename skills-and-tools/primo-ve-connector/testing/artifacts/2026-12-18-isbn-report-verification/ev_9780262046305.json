@@ -1,0 +1,1681 @@
+{
+  "info" : {
+    "totalResultsLocal" : 1,
+    "totalResultsPC" : 11,
+    "total" : 13,
+    "first" : 1,
+    "last" : 13
+  },
+  "highlights" : {
+    "termsUnion" : [ ]
+  },
+  "docs" : [ {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991076196712502901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Introduction to algorithms " ],
+        "format" : [ "xx, 1291 pages : illustrations (some color) ; 24 cm", "illustration", "polychrome" ],
+        "identifier" : [ "$$CLC$$V  2021037260;$$CISBN$$V9780262046305;$$CISBN$$V026204630X;$$COCLC$$V(OCoLC)1264174621;$$COCLC$$V(OCoLC)on1264174621;$$CISBN$$V9780262367509" ],
+        "creationdate" : [ "2022" ],
+        "creator" : [ "Cormen, Thomas H., author.$$QCormen, Thomas H." ],
+        "publisher" : [ "Cambridge, Massachusetts : The MIT Press" ],
+        "description" : [ "\"A comprehensive update of the leading algorithms text, with new material on matchings in bipartite graphs, online algorithms, machine learning, and other topics.Some books on algorithms are rigorous but incomplete; others cover masses of material but lack rigor. Introduction to Algorithms uniquely combines rigor and comprehensiveness. It covers a broad range of algorithms in depth, yet makes their design and analysis accessible to all levels of readers, with self-contained chapters and algorithms in pseudocode. Since the publication of the first edition, Introduction to Algorithms has become the leading algorithms text in universities worldwide as well as the standard reference for professionals. This fourth edition has been updated throughout, with new chapters on matchings in bipartite graphs, online algorithms, and machine learning, and new material on such topics as solving recurrence equations, hash tables, potential functions, and suffix arrays.Each chapter is relatively self-contained, presenting an algorithm, a design technique, an application area, or a related topic, and can be used as a unit of study. The algorithms are described in English and in a pseudocode designed to be readable by anyone who has done a little programming. The explanations have been kept elementary without sacrificing depth of coverage or mathematical rigor. The fourth edition has 140 new exercises and 22 new problems, and color has been added to improve visual presentations. The writing has been revised throughout, and made clearer, more personal, and gender neutral. The book's website offers supplemental material.\"-- Provided by publisher." ],
+        "mms" : [ "991076196712502901" ],
+        "dedupmemberids" : [ "991074974912702901", "991075303510802901" ],
+        "contributor" : [ "Leiserson, Charles Eric, author.$$QLeiserson, Charles Eric", "Rivest, Ronald L., author.$$QRivest, Ronald L.", "Stein, Clifford, 1965- author.$$QStein, Clifford" ],
+        "edition" : [ "Fourth edition." ],
+        "contents" : [ "Foundations -- Sorting and order statistics -- Data structures -- Advanced design and analysis techniques -- Advanced data structures -- Graph algorithms -- Selected topics -- Appendix. Mathematical background." ],
+        "genre" : [ "Textbooks" ],
+        "relation" : [ "$$Cform$$VOnline version: Cormen, Thomas H. Introduction to algorithms. Fourth edition. Cambridge, Massachusetts : The MIT Press, [2022]$$QIntroduction to algorithms.$$Z991075303510802901" ],
+        "place" : [ "Cambridge, Massachusetts :" ],
+        "version" : [ "3" ],
+        "lds19" : [ "Computer programming", "Computer algorithms", "BCS 206" ],
+        "lds51" : [ "1264174621" ],
+        "lds52" : [ "991076196712502901" ],
+        "lds58" : [ "Textbooks." ],
+        "lds63" : [ "Includes bibliographical references (pages 1227-1250) and index." ],
+        "lds64" : [ "2022" ],
+        "subject" : [ "Computer programming", "Computer algorithms" ],
+        "mesh" : [ "Algorithms" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991076196712502901" ],
+        "recordid" : [ "alma991076196712502901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1264174621" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "7.7767735" ],
+        "isDedup" : true,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n88298355" ],
+        "originatingSystemIDContributor" : [ "n2002153222", "n82220907", "n82163319" ],
+        "aulast" : [ "Cormen" ],
+        "aufirst" : [ "Thomas H." ],
+        "auinit" : [ "T" ],
+        "au" : [ "Cormen, Thomas H." ],
+        "addau" : [ "Leiserson, Charles Eric", "Rivest, Ronald L.", "Stein, Clifford" ],
+        "creatorfull" : [ "$$NCormen, Thomas H.$$LCormen$$FThomas H.$$Rauthor" ],
+        "contributorfull" : [ "$$NLeiserson, Charles Eric$$LLeiserson$$FCharles Eric$$Rcontributor", "$$NRivest, Ronald L.$$Rcontributor", "$$NStein, Clifford$$Rcontributor" ],
+        "date" : [ "2022 - 2022", "2022" ],
+        "isbn" : [ "9780262046305", "026204630X", "9780262367509" ],
+        "notes" : [ "Includes bibliographical references (pages 1227-1250) and index." ],
+        "abstract" : [ "\"A comprehensive update of the leading algorithms text, with new material on matchings in bipartite graphs, online algorithms, machine learning, and other topics.Some books on algorithms are rigorous but incomplete; others cover masses of material but lack rigor. Introduction to Algorithms uniquely combines rigor and comprehensiveness. It covers a broad range of algorithms in depth, yet makes their design and analysis accessible to all levels of readers, with self-contained chapters and algorithms in pseudocode. Since the publication of the first edition, Introduction to Algorithms has become the leading algorithms text in universities worldwide as well as the standard reference for professionals. This fourth edition has been updated throughout, with new chapters on matchings in bipartite graphs, online algorithms, and machine learning, and new material on such topics as solving recurrence equations, hash tables, potential functions, and suffix arrays.Each chapter is relatively self-contained, presenting an algorithm, a design technique, an application area, or a related topic, and can be used as a unit of study. The algorithms are described in English and in a pseudocode designed to be readable by anyone who has done a little programming. The explanations have been kept elementary without sacrificing depth of coverage or mathematical rigor. The fourth edition has 140 new exercises and 22 new problems, and color has been added to improve visual presentations. The writing has been revised throughout, and made clearer, more personal, and gender neutral. The book's website offers supplemental material.\"-- Provided by publisher." ],
+        "cop" : [ "Cambridge, Massachusetts" ],
+        "pub" : [ "The MIT Press" ],
+        "oclcid" : [ "(ocolc)1264174621", "(ocolc)on1264174621" ],
+        "lccn" : [ "2021037260" ],
+        "edition" : [ "Fourth edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Introduction to algorithms" ]
+      },
+      "sort" : {
+        "title" : [ "Introduction to algorithms /" ],
+        "author" : [ "Cormen, Thomas H., author." ],
+        "creationdate" : [ "2022" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "5" ],
+        "frbrgroupid" : [ "9020020954352634216" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:026204630X,OCLC:,LCCN:2021037260&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991076196712502901"
+        } ],
+        "instCode" : "01CALS_HUL",
+        "instName" : "Cal Poly Humboldt",
+        "instId" : "2909",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991076196712502901"
+        } ],
+        "instCode" : "01CALS_SJO",
+        "instName" : "San Jose State University",
+        "instId" : "2919",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991076196712502901"
+        } ],
+        "instCode" : "01CALS_UNO",
+        "instName" : "California State University, Northridge",
+        "instId" : "2914",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:026204630X,OCLC:,LCCN:2021037260&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9917551171106531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Introduction to algorithms  / Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein." ],
+        "identifier" : [ "$$CISBN$$V9780262367509;$$CISBN$$V0262367505;$$CISBN$$V9780262367516;$$CISBN$$V0262367513;$$COCLC$$V(OCoLC)1305060400;$$COCLC$$V(OCoLC)on1305060400;$$CISBN$$V9780262046305" ],
+        "creationdate" : [ "2022" ],
+        "lds09" : [ "Includes bibliographical references (pages1227-1250) and index." ],
+        "creator" : [ "Cormen, Thomas H., author.$$QCormen, Thomas H." ],
+        "publisher" : [ "Cambridge, Massachusetts : The MIT Press" ],
+        "description" : [ "\"The leading introductory textbook and reference on algorithms\" -- Provided by publisher." ],
+        "mms" : [ "9917551171106531" ],
+        "dedupmemberids" : [ "991035409264704701" ],
+        "contributor" : [ "Leiserson, Charles Eric, author.$$QLeiserson, Charles Eric", "Rivest, Ronald L., author.$$QRivest, Ronald L.", "Stein, Clifford, 1965- author.$$QStein, Clifford" ],
+        "edition" : [ "Fourth edition." ],
+        "series" : [ "The MIT Press Series$$QThe MIT Press Series", "The MIT Press Series.$$QThe MIT Press Series." ],
+        "contents" : [ "Foundations -- Sorting and order statistics -- Data structures -- Advanced design and analysis techniques -- Advanced data structures -- Graph algorithms -- Selected topics -- Appendix: Mathematical background." ],
+        "genre" : [ "Textbooks" ],
+        "relation" : [ "$$Cform$$VPrint version: Cormen, Thomas H. Introduction to algorithms. Fourth edition. Cambridge, Massachusetts : The MIT Press, [2022]$$QIntroduction to algorithms.$$Z9917986448506531" ],
+        "place" : [ "Cambridge, Massachusetts :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©2022" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds33" : [ "illustration", "polychrome" ],
+        "lds39" : [ "1 online resource (xx, 1291 pages) : illustrations (some color)" ],
+        "subject" : [ "Computer programming.", "Computer algorithms.", "Algorithms", "computer programming.", "algorithms.", "Computer algorithms", "Computer programming" ],
+        "mesh" : [ "Algorithms" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9917551171106531" ],
+        "recordid" : [ "alma9917551171106531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "991085955262406532" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "6.1494813" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n88298355" ],
+        "originatingSystemIDContributor" : [ "n2002153222", "n82220907", "n82163319" ],
+        "aulast" : [ "Cormen" ],
+        "aufirst" : [ "Thomas H." ],
+        "auinit" : [ "T" ],
+        "au" : [ "Cormen, Thomas H." ],
+        "addau" : [ "Leiserson, Charles Eric", "Rivest, Ronald L.", "Stein, Clifford" ],
+        "creatorfull" : [ "$$NCormen, Thomas H.$$LCormen$$FThomas H.$$Rauthor" ],
+        "contributorfull" : [ "$$NLeiserson, Charles Eric$$LLeiserson$$FCharles Eric$$Rcontributor", "$$NRivest, Ronald L.$$Rcontributor", "$$NStein, Clifford$$Rcontributor" ],
+        "date" : [ "2022 - 2022", "2022" ],
+        "isbn" : [ "9780262367509", "0262367505", "9780262367516", "0262367513", "9780262046305" ],
+        "notes" : [ "Includes bibliographical references (pages1227-1250) and index." ],
+        "abstract" : [ "\"The leading introductory textbook and reference on algorithms\" -- Provided by publisher." ],
+        "cop" : [ "Cambridge, Massachusetts" ],
+        "pub" : [ "The MIT Press" ],
+        "oclcid" : [ "(ocolc)1305060400", "(ocolc)on1305060400" ],
+        "edition" : [ "Fourth edition." ],
+        "seriestitle" : [ "The MIT Press Series" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Introduction to algorithms" ],
+        "url" : [ "https://samples.overdrive.com/?crid=f4d11f57-26ed-422b-b072-9e89dee7dd9a&.epub-sample.overdrive.com" ]
+      },
+      "sort" : {
+        "title" : [ "Introduction to algorithms /" ],
+        "author" : [ "Cormen, Thomas H., author." ],
+        "creationdate" : [ "2022" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9047039588943774086" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9917986448506531"
+        } ],
+        "instCode" : "01CDL_RIV_INST",
+        "instName" : "University of California Riverside",
+        "instId" : "4706",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9917986448506531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9917986448506531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0262367505,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://samples.overdrive.com/?crid=f4d11f57-26ed-422b-b072-9e89dee7dd9a&.epub-sample.overdrive.com",
+        "displayLabel" : "Excerpt"
+      }, {
+        "@id" : ":_2",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://img1.od-cdn.com/ImageType-100/0111-1/{F4D11F57-26ED-422B-B072-9E89DEE7DD9A}Img100.jpg",
+        "displayLabel" : "Image"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "description" : [ "A comprehensive update of the leading algorithms text, with new material on matchings in bipartite graphs, online algorithms, machine learning, and other topics.Some books on algorithms are rigorous but incomplete; others cover masses of material but lack rigor.Introduction to Algorithms uniquely combines rigor and comprehensiveness." ],
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "rsrctype" : [ "book" ],
+        "creator" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "contributor" : [ "Cormen, Thomas H" ],
+        "title" : [ "Introduction to Algorithms, Fourth Edition" ],
+        "subject" : [ "Computer algorithms", "Computer programming" ],
+        "isbn" : [ "9780262046305", "026204630X", "9780262367509", "0262367505", "0262367513", "9780262367516" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "MIT Press", "The MIT Press" ],
+        "startdate" : [ "2022" ],
+        "enddate" : [ "2022" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNotjk1Lw0AURUdE0db8h-xEMfAy37Osoa2Fgpvuw7zJJI2OGU0m4M-3pa4uh3u43CuyACopk0qU7JpkRukzA5cMxC1ZlAwkCCahvCPZNH0AABVKaaruyfNuSGNsZpf6OOQp5qvQxbFPx6_pJd_EeUzHfN305_aB3LQ2TD77zyU5bNaH6q3Yv2931WpfdFqJwmlHBbQMG4-OoURrjOYtLw0CF163AKUBq1AaxZChk40FK6niaLRChCV5vMx-j_Fn9lOqPcb46fzpqA31-rWShgpZipP5dDG7ENGG1Kfg-6Hxv7WzyYbY1YxzEIJyBX8xLlF4" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "A comprehensive update of the leading algorithms text, with new material on matchings in bipartite graphs, online algorithms, machine learning, and other topics.Some books on algorithms are rigorous but incomplete; others cover masses of material but lack rigor.Introduction to Algorithms uniquely combines rigor and comprehensiveness." ],
+        "format" : [ "1313" ],
+        "language" : [ "eng" ],
+        "creationdate" : [ "2022" ],
+        "creator" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ],
+        "contributor" : [ "Cormen, Thomas H" ],
+        "title" : [ "Introduction to Algorithms, Fourth Edition" ],
+        "type" : [ "book" ],
+        "edition" : [ "Fourth edition." ],
+        "publisher" : [ "Cambridge: MIT Press" ],
+        "identifier" : [ "ISBN: 9780262046305", "ISBN: 026204630X", "ISBN: 9780262367509", "ISBN: 0262367505", "EISBN: 0262367513", "EISBN: 9780262367516", "OCLC: 1306053601", "LCCallNum: QA76.6 .C662 2022eb" ],
+        "subject" : [ "Computer algorithms ;  Computer programming" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9780262046305", "026204630X", "9780262367509", "0262367505" ],
+        "abstract" : [ "A comprehensive update of the leading algorithms text, with new material on matchings in bipartite graphs, online algorithms, machine learning, and other topics.Some books on algorithms are rigorous but incomplete; others cover masses of material but lack rigor.Introduction to Algorithms uniquely combines rigor and comprehensiveness." ],
+        "edition" : [ "Fourth edition." ],
+        "au" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "addau" : [ "Cormen, Thomas H" ],
+        "btitle" : [ "Introduction to Algorithms, Fourth Edition" ],
+        "date" : [ "2022" ],
+        "risdate" : [ "2022" ],
+        "eisbn" : [ "0262367513", "9780262367516" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "Cambridge" ],
+        "pub" : [ "MIT Press" ],
+        "oclcid" : [ "1306053601" ],
+        "tpages" : [ "1313" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "topic" : [ "Computer algorithms", "Computer programming" ],
+        "prefilter" : [ "books" ],
+        "rsrctype" : [ "books" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-g875-c8c250f3bdebc3b6ba9984f419b045e8f00190a7b6973b3bc6da0a6274b987bb0" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2022" ],
+        "title" : [ "Introduction to Algorithms, Fourth Edition" ],
+        "author" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "proquest_globa" ],
+        "recordid" : [ "cdi_proquest_ebookcentral_EBC6925615" ],
+        "addsrcrecordid" : [ "eNotjk1Lw0AURUdE0db8h-xEMfAy37Osoa2Fgpvuw7zJJI2OGU0m4M-3pa4uh3u43CuyACopk0qU7JpkRukzA5cMxC1ZlAwkCCahvCPZNH0AABVKaaruyfNuSGNsZpf6OOQp5qvQxbFPx6_pJd_EeUzHfN305_aB3LQ2TD77zyU5bNaH6q3Yv2931WpfdFqJwmlHBbQMG4-OoURrjOYtLw0CF163AKUBq1AaxZChk40FK6niaLRChCV5vMx-j_Fn9lOqPcb46fzpqA31-rWShgpZipP5dDG7ENGG1Kfg-6Hxv7WzyYbY1YxzEIJyBX8xLlF4" ],
+        "sourcerecordid" : [ "EBC6925615" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-g875-c8c250f3bdebc3b6ba9984f419b045e8f00190a7b6973b3bc6da0a6274b987bb0" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC6925615" ],
+        "gtiid" : [ "globaltitleindex_catalog_344055247" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.002777282" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:47:55&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest_globa&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Introduction+to+Algorithms%2C+Fourth+Edition&rft.au=Cormen%2C+Thomas+H&rft.date=2022&rft.isbn=9780262046305&rft.eisbn=0262367513&rft.edition=Fourth+edition.&rft.pub=MIT+Press&rft.place=Cambridge&rft_id=info:oclcnum/1306053601&rft_dat=<proquest_globa>EBC6925615</proquest_globa>&svc_dat=viewit&rft_pqid=EBC6925615"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentral_EBC6925615"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1970867909860563721$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "description" : [ "A comprehensive update of a widely used textbook, with new material on matchings in bipartite graphs, online algorithms, machine learning, and other topics." ],
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H.", "Leiserson, Charles Eric", "Rivest, Ronald L.", "Stein, Clifford" ],
+        "rsrctype" : [ "book" ],
+        "creator" : [ "Cormen, Thomas H.", "Leiserson, Charles Eric", "Rivest, Ronald L.", "Stein, Clifford" ],
+        "title" : [ "Introduction to algorithms" ],
+        "subject" : [ "Computer algorithms", "Computer programming" ],
+        "isbn" : [ "9780262046305", "026204630X", "9780262367509", "0262367505" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "MIT Press", "The MIT Press" ],
+        "startdate" : [ "2022" ],
+        "enddate" : [ "2022" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNpVj09Lw0AUxFekoLb5Ap568OIh8Pa97Hu7Ryn-KRS8SK9hm-za2JiFbtSvb6QieJlh4DcDc6YKJxaQkVgMuPO_DBUTmJm6QkANJMhwoYqc3wAAjYhFuVTX62E8pvajGbs0LMe09P1rOnbj_j0v1Cz6Pofi1-dq-3D_snoqN8-P69XdpvQIlrisvIstMzpNAU1kLTq26IPEWBkTfButIDqK1BJrLb7iHVOFppmaBoHm6vY07PMhfOV96sdcf_Zhl9Ih1__eTezNiR26rm66H9VOwLI4cJbB8HRU0zc1n0f7" ],
+        "scope" : [ "RYH" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "A comprehensive update of a widely used textbook, with new material on matchings in bipartite graphs, online algorithms, machine learning, and other topics." ],
+        "format" : [ "1" ],
+        "language" : [ "eng" ],
+        "creationdate" : [ "2022" ],
+        "creator" : [ "Cormen, Thomas H. ; Leiserson, Charles Eric ; Rivest, Ronald L. ; Stein, Clifford" ],
+        "title" : [ "Introduction to algorithms" ],
+        "type" : [ "book" ],
+        "source" : [ "Alma/SFX Local Collection" ],
+        "edition" : [ "Fourth edition" ],
+        "publisher" : [ "Cambridge, Mass: MIT Press" ],
+        "identifier" : [ "ISBN: 9780262046305", "ISBN: 026204630X", "EISBN: 9780262367509", "EISBN: 0262367505", "LCCN: 2021037260" ],
+        "subject" : [ "Computer algorithms ;  Computer programming" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9780262046305", "026204630X" ],
+        "abstract" : [ "A comprehensive update of a widely used textbook, with new material on matchings in bipartite graphs, online algorithms, machine learning, and other topics." ],
+        "edition" : [ "Fourth edition" ],
+        "au" : [ "Cormen, Thomas H.", "Leiserson, Charles Eric", "Rivest, Ronald L.", "Stein, Clifford" ],
+        "btitle" : [ "Introduction to algorithms" ],
+        "date" : [ "2022" ],
+        "risdate" : [ "2022" ],
+        "eisbn" : [ "9780262367509", "0262367505" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "Cambridge, Mass" ],
+        "pub" : [ "MIT Press" ],
+        "tpages" : [ "1" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H.", "Leiserson, Charles Eric", "Rivest, Ronald L.", "Stein, Clifford" ],
+        "topic" : [ "Computer algorithms", "Computer programming" ],
+        "prefilter" : [ "books" ],
+        "rsrctype" : [ "books" ],
+        "collection" : [ "CiNii Complete" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-a20836-4a9fd662913e25f6171fd2ae7ff455eadf872293f3d36117a46b63425c4a95203" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2022" ],
+        "title" : [ "Introduction to algorithms" ],
+        "author" : [ "Cormen, Thomas H. ; Leiserson, Charles Eric ; Rivest, Ronald L. ; Stein, Clifford" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "askewsholts_nii_c" ],
+        "recordid" : [ "cdi_askewsholts_vlebooks_9780262367509" ],
+        "addsrcrecordid" : [ "eNpVj09Lw0AUxFekoLb5Ap568OIh8Pa97Hu7Ryn-KRS8SK9hm-za2JiFbtSvb6QieJlh4DcDc6YKJxaQkVgMuPO_DBUTmJm6QkANJMhwoYqc3wAAjYhFuVTX62E8pvajGbs0LMe09P1rOnbj_j0v1Cz6Pofi1-dq-3D_snoqN8-P69XdpvQIlrisvIstMzpNAU1kLTq26IPEWBkTfButIDqK1BJrLb7iHVOFppmaBoHm6vY07PMhfOV96sdcf_Zhl9Ih1__eTezNiR26rm66H9VOwLI4cJbB8HRU0zc1n0f7" ],
+        "sourcerecordid" : [ "9780262367509" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-a20836-4a9fd662913e25f6171fd2ae7ff455eadf872293f3d36117a46b63425c4a95203" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.002539837" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:47:55&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-askewsholts_nii_c&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Introduction+to+algorithms&rft.au=Cormen%2C+Thomas+H.&rft.date=2022&rft.isbn=9780262046305&rft.eisbn=9780262367509&rft.edition=Fourth+edition&rft.pub=MIT+Press&rft.place=Cambridge%2C+Mass&rft_dat=<askewsholts_nii_c>9780262367509</askewsholts_nii_c>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_askewsholts_vlebooks_9780262367509"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creatorcontrib" : [ "Cormen, Thomas H" ],
+        "rsrctype" : [ "book" ],
+        "creator" : [ "Cormen, Thomas H" ],
+        "contributor" : [ "Cormen, Thomas H" ],
+        "title" : [ "Introduction to Algorithms 4th Ed" ],
+        "isbn" : [ "9780262046305", "026204630X" ],
+        "fulltext" : [ "false" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNpjZuC1NLcwMDIzMjAxMzYw5WRQ9MwrKcpPKU0uyczPUyjJV3DMSc8vyizJyC1WMCnJUHBN4WFgTUvMKU7lhdLcDJpuriHOHrrpOflJiTklmSU5qZl5KakV8cmJJYk5-enxJpbGRiaW5iaWBqSoBQDyFC-U" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "Cormen, Thomas H" ],
+        "contributor" : [ "Cormen, Thomas H" ],
+        "title" : [ "Introduction to Algorithms 4th Ed" ],
+        "type" : [ "book" ],
+        "identifier" : [ "ISBN: 9780262046305", "ISBN: 026204630X" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9780262046305", "026204630X" ],
+        "au" : [ "Cormen, Thomas H" ],
+        "addau" : [ "Cormen, Thomas H" ],
+        "btitle" : [ "Introduction to Algorithms 4th Ed" ],
+        "ristype" : [ "BOOK" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creatorcontrib" : [ "Cormen, Thomas H" ],
+        "prefilter" : [ "books" ],
+        "rsrctype" : [ "books" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_4932497490" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "title" : [ "Introduction to Algorithms 4th Ed" ],
+        "author" : [ "Cormen, Thomas H" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_493249749" ],
+        "addsrcrecordid" : [ "eNpjZuC1NLcwMDIzMjAxMzYw5WRQ9MwrKcpPKU0uyczPUyjJV3DMSc8vyizJyC1WMCnJUHBN4WFgTUvMKU7lhdLcDJpuriHOHrrpOflJiTklmSU5qZl5KakV8cmJJYk5-enxJpbGRiaW5iaWBqSoBQDyFC-U" ],
+        "sourcerecordid" : [ "493249749" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_4932497490" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_493249749" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0022827128" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:47:56&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Introduction+to+Algorithms+4th+Ed&rft.au=Cormen%2C+Thomas+H&rft.isbn=9780262046305&rft_dat=<globaltitleindex>493249749</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_493249749"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/6925615-l.jpg" ]
+      },
+      "search" : {
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "rsrctype" : [ "book_chapter" ],
+        "creator" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "title" : [ "Part III Data Structures", "Introduction to Algorithms, Fourth Edition" ],
+        "isbn" : [ "9780262046305", "026204630X", "0262367513", "9780262367516" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "MIT Press" ],
+        "startdate" : [ "2022" ],
+        "enddate" : [ "2022" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy00KwjAQQOERUbTavcteQJgkzqRd-4PdCboPsUREi63J9P4ieAJXj2_xRpChZm3YkjJjyCtbfo0bNkhTyJRBRjKMagZ5Sg9E1GRtqe0cVicfpajruth58cVZ4tDIEENawuTm2xTyXxdgDvvL9rjuY_ceQhIXrl33bMJLom-bu-8lxOS40sSKHJHTXOF_1wdLpDrJ" ],
+        "scope" : [ "FFUUA" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ],
+        "title" : [ "Part III Data Structures" ],
+        "type" : [ "book_chapter" ],
+        "publisher" : [ "United States: MIT Press" ],
+        "ispartof" : [ "Introduction to Algorithms, Fourth Edition, 2022" ],
+        "identifier" : [ "ISBN: 9780262046305", "ISBN: 026204630X", "EISBN: 0262367513", "EISBN: 9780262367516", "OCLC: 1306053601", "LCCallNum: QA76.6.C662 2022" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "9780262046305", "026204630X" ],
+        "au" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "btitle" : [ "Introduction to Algorithms, Fourth Edition" ],
+        "atitle" : [ "Part III Data Structures" ],
+        "date" : [ "2022" ],
+        "risdate" : [ "2022" ],
+        "eisbn" : [ "0262367513", "9780262367516" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "MIT Press" ],
+        "oclcid" : [ "1306053601" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "prefilter" : [ "book_chapters" ],
+        "rsrctype" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_6925615_55_2690" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2022" ],
+        "title" : [ "Part III Data Structures" ],
+        "author" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_6925615_55_269" ],
+        "addsrcrecordid" : [ "eNqdy00KwjAQQOERUbTavcteQJgkzqRd-4PdCboPsUREi63J9P4ieAJXj2_xRpChZm3YkjJjyCtbfo0bNkhTyJRBRjKMagZ5Sg9E1GRtqe0cVicfpajruth58cVZ4tDIEENawuTm2xTyXxdgDvvL9rjuY_ceQhIXrl33bMJLom-bu-8lxOS40sSKHJHTXOF_1wdLpDrJ" ],
+        "sourcerecordid" : [ "EBC6925615_55_269" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_6925615_55_2690" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC6925615_55_269" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0020363384" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/6925615-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:47:56&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Part+III+Data+Structures&rft.btitle=Introduction+to+Algorithms%2C+Fourth+Edition&rft.au=Cormen%2C+Thomas+H&rft.date=2022&rft.isbn=9780262046305&rft.eisbn=0262367513&rft.pub=MIT+Press&rft.place=United+States&rft_id=info:oclcnum/1306053601&rft_dat=<proquest>EBC6925615_55_269</proquest>&svc_dat=viewit&rft_pqid=EBC6925615_55_269"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_6925615_55_269"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/6925615-l.jpg" ]
+      },
+      "search" : {
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "rsrctype" : [ "book_chapter" ],
+        "creator" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "title" : [ "Part II Sorting and Order Statistics", "Introduction to Algorithms, Fourth Edition" ],
+        "isbn" : [ "9780262046305", "026204630X", "0262367513", "9780262367516" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "MIT Press" ],
+        "startdate" : [ "2022" ],
+        "enddate" : [ "2022" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy7EKwjAUQNGIKFrtP2RwFV7yTNLOothJoe4htlGrpa3J8_9F8AucLme4I5aA1BK1UQLHLM1N9jVsNIKaskQgaFCoQcxYGuMDAKQyJpNmzlYnF4gXBS_7QE13466r-THUPvCSHDWRmiou2eTq2ujTXxcM97vz9rAeQv96-0jWX_r-WfmOgmuruxvIh2h1LpUWyiJaYQz8d30Ae9c_Qg" ],
+        "scope" : [ "FFUUA" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ],
+        "title" : [ "Part II Sorting and Order Statistics" ],
+        "type" : [ "book_chapter" ],
+        "publisher" : [ "United States: MIT Press" ],
+        "ispartof" : [ "Introduction to Algorithms, Fourth Edition, 2022" ],
+        "identifier" : [ "ISBN: 9780262046305", "ISBN: 026204630X", "EISBN: 0262367513", "EISBN: 9780262367516", "OCLC: 1306053601", "LCCallNum: QA76.6.C662 2022" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "9780262046305", "026204630X" ],
+        "au" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "btitle" : [ "Introduction to Algorithms, Fourth Edition" ],
+        "atitle" : [ "Part II Sorting and Order Statistics" ],
+        "date" : [ "2022" ],
+        "risdate" : [ "2022" ],
+        "eisbn" : [ "0262367513", "9780262367516" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "MIT Press" ],
+        "oclcid" : [ "1306053601" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "prefilter" : [ "book_chapters" ],
+        "rsrctype" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_6925615_33_1770" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2022" ],
+        "title" : [ "Part II Sorting and Order Statistics" ],
+        "author" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_6925615_33_177" ],
+        "addsrcrecordid" : [ "eNqdy7EKwjAUQNGIKFrtP2RwFV7yTNLOothJoe4htlGrpa3J8_9F8AucLme4I5aA1BK1UQLHLM1N9jVsNIKaskQgaFCoQcxYGuMDAKQyJpNmzlYnF4gXBS_7QE13466r-THUPvCSHDWRmiou2eTq2ujTXxcM97vz9rAeQv96-0jWX_r-WfmOgmuruxvIh2h1LpUWyiJaYQz8d30Ae9c_Qg" ],
+        "sourcerecordid" : [ "EBC6925615_33_177" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_6925615_33_1770" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC6925615_33_177" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0020363384" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/6925615-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:47:56&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Part+II+Sorting+and+Order+Statistics&rft.btitle=Introduction+to+Algorithms%2C+Fourth+Edition&rft.au=Cormen%2C+Thomas+H&rft.date=2022&rft.isbn=9780262046305&rft.eisbn=0262367513&rft.pub=MIT+Press&rft.place=United+States&rft_id=info:oclcnum/1306053601&rft_dat=<proquest>EBC6925615_33_177</proquest>&svc_dat=viewit&rft_pqid=EBC6925615_33_177"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_6925615_33_177"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/6925615-l.jpg" ]
+      },
+      "search" : {
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "rsrctype" : [ "book_chapter" ],
+        "creator" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "title" : [ "Part V Advanced Data Structures", "Introduction to Algorithms, Fourth Edition" ],
+        "isbn" : [ "9780262046305", "026204630X", "0262367513", "9780262367516" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "MIT Press" ],
+        "startdate" : [ "2022" ],
+        "enddate" : [ "2022" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy0sKwjAUQNEnomi1azAbEF6SJmmG4geHQsVpiGlEtLQ1SV2_CK7A0eUM7ggyZJJxqQTlY8i1Kr_GQnIUU8goR4mCS6QzyGN8ICITSpVMzWF1siGRC9nUb9s6X5OdTZZUKQwuDcHHJUxutok-_3UB_LA_b4_rPnSvwcdk_LXrns63KdjG3W2ffIhGaiYkFUYXptAK_7s-Lwc9jQ" ],
+        "scope" : [ "FFUUA" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ],
+        "title" : [ "Part V Advanced Data Structures" ],
+        "type" : [ "book_chapter" ],
+        "publisher" : [ "United States: MIT Press" ],
+        "ispartof" : [ "Introduction to Algorithms, Fourth Edition, 2022" ],
+        "identifier" : [ "ISBN: 9780262046305", "ISBN: 026204630X", "EISBN: 0262367513", "EISBN: 9780262367516", "OCLC: 1306053601", "LCCallNum: QA76.6.C662 2022" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "9780262046305", "026204630X" ],
+        "au" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "btitle" : [ "Introduction to Algorithms, Fourth Edition" ],
+        "atitle" : [ "Part V Advanced Data Structures" ],
+        "date" : [ "2022" ],
+        "risdate" : [ "2022" ],
+        "eisbn" : [ "0262367513", "9780262367516" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "MIT Press" ],
+        "oclcid" : [ "1306053601" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "prefilter" : [ "book_chapters" ],
+        "rsrctype" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_6925615_94_4970" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2022" ],
+        "title" : [ "Part V Advanced Data Structures" ],
+        "author" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_6925615_94_497" ],
+        "addsrcrecordid" : [ "eNqdy0sKwjAUQNEnomi1azAbEF6SJmmG4geHQsVpiGlEtLQ1SV2_CK7A0eUM7ggyZJJxqQTlY8i1Kr_GQnIUU8goR4mCS6QzyGN8ICITSpVMzWF1siGRC9nUb9s6X5OdTZZUKQwuDcHHJUxutok-_3UB_LA_b4_rPnSvwcdk_LXrns63KdjG3W2ffIhGaiYkFUYXptAK_7s-Lwc9jQ" ],
+        "sourcerecordid" : [ "EBC6925615_94_497" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_6925615_94_4970" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC6925615_94_497" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.002036338" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/6925615-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:47:56&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Part+V+Advanced+Data+Structures&rft.btitle=Introduction+to+Algorithms%2C+Fourth+Edition&rft.au=Cormen%2C+Thomas+H&rft.date=2022&rft.isbn=9780262046305&rft.eisbn=0262367513&rft.pub=MIT+Press&rft.place=United+States&rft_id=info:oclcnum/1306053601&rft_dat=<proquest>EBC6925615_94_497</proquest>&svc_dat=viewit&rft_pqid=EBC6925615_94_497"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_6925615_94_497"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/6925615-l.jpg" ]
+      },
+      "search" : {
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "rsrctype" : [ "book_chapter" ],
+        "creator" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "title" : [ "Part VII Selected Topics", "Introduction to Algorithms, Fourth Edition" ],
+        "isbn" : [ "9780262046305", "026204630X", "0262367513", "9780262367516" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "MIT Press" ],
+        "startdate" : [ "2022" ],
+        "enddate" : [ "2022" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy70KwjAUQOGIKFrt7tgXEG6S5qadRbGbYOkaYrziTzE1ie8vgk_gdPiGM2IZCBQSteJyzPJaV19DiRLUlGVcAoKSCHzG8hjvACCU1pXQc7Y62JCKrmmKI_XkEp2L1g83F5dscrF9pPzXBSt323azXw_Bv94Uk6GT9w9HzxRs7652SBSiwVoo5MpwWRmNCv7cPrIzOxs" ],
+        "scope" : [ "FFUUA" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ],
+        "title" : [ "Part VII Selected Topics" ],
+        "type" : [ "book_chapter" ],
+        "publisher" : [ "United States: MIT Press" ],
+        "ispartof" : [ "Introduction to Algorithms, Fourth Edition, 2022" ],
+        "identifier" : [ "ISBN: 9780262046305", "ISBN: 026204630X", "EISBN: 0262367513", "EISBN: 9780262367516", "OCLC: 1306053601", "LCCallNum: QA76.6.C662 2022" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "9780262046305", "026204630X" ],
+        "au" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "btitle" : [ "Introduction to Algorithms, Fourth Edition" ],
+        "atitle" : [ "Part VII Selected Topics" ],
+        "date" : [ "2022" ],
+        "risdate" : [ "2022" ],
+        "eisbn" : [ "0262367513", "9780262367516" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "MIT Press" ],
+        "oclcid" : [ "1306053601" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "prefilter" : [ "book_chapters" ],
+        "rsrctype" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_6925615_138_7650" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2022" ],
+        "title" : [ "Part VII Selected Topics" ],
+        "author" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_6925615_138_765" ],
+        "addsrcrecordid" : [ "eNqdy70KwjAUQOGIKFrt7tgXEG6S5qadRbGbYOkaYrziTzE1ie8vgk_gdPiGM2IZCBQSteJyzPJaV19DiRLUlGVcAoKSCHzG8hjvACCU1pXQc7Y62JCKrmmKI_XkEp2L1g83F5dscrF9pPzXBSt323azXw_Bv94Uk6GT9w9HzxRs7652SBSiwVoo5MpwWRmNCv7cPrIzOxs" ],
+        "sourcerecordid" : [ "EBC6925615_138_765" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_6925615_138_7650" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC6925615_138_765" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.002036338" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/6925615-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:47:56&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Part+VII+Selected+Topics&rft.btitle=Introduction+to+Algorithms%2C+Fourth+Edition&rft.au=Cormen%2C+Thomas+H&rft.date=2022&rft.isbn=9780262046305&rft.eisbn=0262367513&rft.pub=MIT+Press&rft.place=United+States&rft_id=info:oclcnum/1306053601&rft_dat=<proquest>EBC6925615_138_765</proquest>&svc_dat=viewit&rft_pqid=EBC6925615_138_765"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_6925615_138_765"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/6925615-l.jpg" ]
+      },
+      "search" : {
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "rsrctype" : [ "book_chapter" ],
+        "creator" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "title" : [ "Part IV Advanced Design and Analysis Techniques", "Introduction to Algorithms, Fourth Edition" ],
+        "isbn" : [ "9780262046305", "026204630X", "0262367513", "9780262367516" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "MIT Press" ],
+        "startdate" : [ "2022" ],
+        "enddate" : [ "2022" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdi90KwiAYQI0oarV38AWiT03dLkc_1F0Xo1sxZ2013FILevsIeoKuDofDGaAEqKBMSE7YEKW5zL4OK8GAj1FCGAjgTACZoDSEGwBQLmVG5RQtj9pHfDjhonppZ2yFNzY0V4e1q3DhdPsOTcClNbVrHk8b5mh00W2w6Y8zxHbbcr1f9L779qjsuevuxrrodWtq3UfrgxI55YJwJYViGYH_rg99OkNC" ],
+        "scope" : [ "FFUUA" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ],
+        "title" : [ "Part IV Advanced Design and Analysis Techniques" ],
+        "type" : [ "book_chapter" ],
+        "publisher" : [ "United States: MIT Press" ],
+        "ispartof" : [ "Introduction to Algorithms, Fourth Edition, 2022" ],
+        "identifier" : [ "ISBN: 9780262046305", "ISBN: 026204630X", "EISBN: 0262367513", "EISBN: 9780262367516", "OCLC: 1306053601", "LCCallNum: QA76.6.C662 2022" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "9780262046305", "026204630X" ],
+        "au" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "btitle" : [ "Introduction to Algorithms, Fourth Edition" ],
+        "atitle" : [ "Part IV Advanced Design and Analysis Techniques" ],
+        "date" : [ "2022" ],
+        "risdate" : [ "2022" ],
+        "eisbn" : [ "0262367513", "9780262367516" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "MIT Press" ],
+        "oclcid" : [ "1306053601" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "prefilter" : [ "book_chapters" ],
+        "rsrctype" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_6925615_76_3810" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2022" ],
+        "title" : [ "Part IV Advanced Design and Analysis Techniques" ],
+        "author" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_6925615_76_381" ],
+        "addsrcrecordid" : [ "eNqdi90KwiAYQI0oarV38AWiT03dLkc_1F0Xo1sxZ2013FILevsIeoKuDofDGaAEqKBMSE7YEKW5zL4OK8GAj1FCGAjgTACZoDSEGwBQLmVG5RQtj9pHfDjhonppZ2yFNzY0V4e1q3DhdPsOTcClNbVrHk8b5mh00W2w6Y8zxHbbcr1f9L779qjsuevuxrrodWtq3UfrgxI55YJwJYViGYH_rg99OkNC" ],
+        "sourcerecordid" : [ "EBC6925615_76_381" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_6925615_76_3810" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC6925615_76_381" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.002036338" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/6925615-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:47:56&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Part+IV+Advanced+Design+and+Analysis+Techniques&rft.btitle=Introduction+to+Algorithms%2C+Fourth+Edition&rft.au=Cormen%2C+Thomas+H&rft.date=2022&rft.isbn=9780262046305&rft.eisbn=0262367513&rft.pub=MIT+Press&rft.place=United+States&rft_id=info:oclcnum/1306053601&rft_dat=<proquest>EBC6925615_76_381</proquest>&svc_dat=viewit&rft_pqid=EBC6925615_76_381"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_6925615_76_381"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/6925615-l.jpg" ]
+      },
+      "search" : {
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "rsrctype" : [ "book_chapter" ],
+        "creator" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "title" : [ "Part I Foundations", "Introduction to Algorithms, Fourth Edition" ],
+        "isbn" : [ "9780262046305", "026204630X", "0262367513", "9780262367516" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "MIT Press" ],
+        "startdate" : [ "2022" ],
+        "enddate" : [ "2022" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy00KwjAQQOERUbSajSfoBYRJYibtWiy6c-E-pDXiT0lqkt5fBE_g6vEt3gQKFCQkacXlFFitq69xRxLVHAoukVBJQr4AltITEYXSuhJ6CZuzjbk8lU0Y_dXmR_BpDbOb7ZNjv66AN4fL_rgdYniPLmXj2hBenfM52r672yG7mAzVQhFXRhsh8Z_nAx-eN_s" ],
+        "scope" : [ "FFUUA" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ],
+        "title" : [ "Part I Foundations" ],
+        "type" : [ "book_chapter" ],
+        "publisher" : [ "United States: MIT Press" ],
+        "ispartof" : [ "Introduction to Algorithms, Fourth Edition, 2022" ],
+        "identifier" : [ "ISBN: 9780262046305", "ISBN: 026204630X", "EISBN: 0262367513", "EISBN: 9780262367516", "OCLC: 1306053601", "LCCallNum: QA76.6.C662 2022" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "9780262046305", "026204630X" ],
+        "au" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "btitle" : [ "Introduction to Algorithms, Fourth Edition" ],
+        "atitle" : [ "Part I Foundations" ],
+        "date" : [ "2022" ],
+        "risdate" : [ "2022" ],
+        "eisbn" : [ "0262367513", "9780262367516" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "MIT Press" ],
+        "oclcid" : [ "1306053601" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "prefilter" : [ "book_chapters" ],
+        "rsrctype" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_6925615_7_230" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2022" ],
+        "title" : [ "Part I Foundations" ],
+        "author" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_6925615_7_23" ],
+        "addsrcrecordid" : [ "eNqdy00KwjAQQOERUbSajSfoBYRJYibtWiy6c-E-pDXiT0lqkt5fBE_g6vEt3gQKFCQkacXlFFitq69xRxLVHAoukVBJQr4AltITEYXSuhJ6CZuzjbk8lU0Y_dXmR_BpDbOb7ZNjv66AN4fL_rgdYniPLmXj2hBenfM52r672yG7mAzVQhFXRhsh8Z_nAx-eN_s" ],
+        "sourcerecordid" : [ "EBC6925615_7_23" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_6925615_7_230" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC6925615_7_23" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.002036338" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/6925615-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:47:56&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Part+I+Foundations&rft.btitle=Introduction+to+Algorithms%2C+Fourth+Edition&rft.au=Cormen%2C+Thomas+H&rft.date=2022&rft.isbn=9780262046305&rft.eisbn=0262367513&rft.pub=MIT+Press&rft.place=United+States&rft_id=info:oclcnum/1306053601&rft_dat=<proquest>EBC6925615_7_23</proquest>&svc_dat=viewit&rft_pqid=EBC6925615_7_23"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_6925615_7_23"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/6925615-l.jpg" ]
+      },
+      "search" : {
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "rsrctype" : [ "book_chapter" ],
+        "creator" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "title" : [ "Part VI Graph Algorithms", "Introduction to Algorithms, Fourth Edition" ],
+        "isbn" : [ "9780262046305", "026204630X", "0262367513", "9780262367516" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "MIT Press" ],
+        "startdate" : [ "2022" ],
+        "enddate" : [ "2022" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy70KwjAUQOEromi1u2NfQLhJmpt2FPFvcxDXEEu0ajUxie8vgk_gdPiG04MMOXFBSjLRh7xW1ddYkkA5hIwJJJSCkI0gj_GGiFwqVXE1htnehFQcd8UmGN8Wi-7iwjW1jziFwdl00ea_TqBcrw7L7dwH93rbmLQ9OXdv7DMF0zWt8cmGqKnmkpjUDGstSeGf2wfFTzs_" ],
+        "scope" : [ "FFUUA" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ],
+        "title" : [ "Part VI Graph Algorithms" ],
+        "type" : [ "book_chapter" ],
+        "publisher" : [ "United States: MIT Press" ],
+        "ispartof" : [ "Introduction to Algorithms, Fourth Edition, 2022" ],
+        "identifier" : [ "ISBN: 9780262046305", "ISBN: 026204630X", "EISBN: 0262367513", "EISBN: 9780262367516", "OCLC: 1306053601", "LCCallNum: QA76.6.C662 2022" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "9780262046305", "026204630X" ],
+        "au" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "btitle" : [ "Introduction to Algorithms, Fourth Edition" ],
+        "atitle" : [ "Part VI Graph Algorithms" ],
+        "date" : [ "2022" ],
+        "risdate" : [ "2022" ],
+        "eisbn" : [ "0262367513", "9780262367516" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "MIT Press" ],
+        "oclcid" : [ "1306053601" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "prefilter" : [ "book_chapters" ],
+        "rsrctype" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_6925615_109_5670" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2022" ],
+        "title" : [ "Part VI Graph Algorithms" ],
+        "author" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_6925615_109_567" ],
+        "addsrcrecordid" : [ "eNqdy70KwjAUQOEromi1u2NfQLhJmpt2FPFvcxDXEEu0ajUxie8vgk_gdPiG04MMOXFBSjLRh7xW1ddYkkA5hIwJJJSCkI0gj_GGiFwqVXE1htnehFQcd8UmGN8Wi-7iwjW1jziFwdl00ea_TqBcrw7L7dwH93rbmLQ9OXdv7DMF0zWt8cmGqKnmkpjUDGstSeGf2wfFTzs_" ],
+        "sourcerecordid" : [ "EBC6925615_109_567" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_6925615_109_5670" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC6925615_109_567" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0020363377" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/6925615-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:47:56&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Part+VI+Graph+Algorithms&rft.btitle=Introduction+to+Algorithms%2C+Fourth+Edition&rft.au=Cormen%2C+Thomas+H&rft.date=2022&rft.isbn=9780262046305&rft.eisbn=0262367513&rft.pub=MIT+Press&rft.place=United+States&rft_id=info:oclcnum/1306053601&rft_dat=<proquest>EBC6925615_109_567</proquest>&svc_dat=viewit&rft_pqid=EBC6925615_109_567"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_6925615_109_567"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/6925615-l.jpg" ]
+      },
+      "search" : {
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "rsrctype" : [ "book_chapter" ],
+        "creator" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "title" : [ "Part VIII Appendix: Mathematical Background", "Introduction to Algorithms, Fourth Edition" ],
+        "isbn" : [ "9780262046305", "026204630X", "0262367513", "9780262367516" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "MIT Press" ],
+        "startdate" : [ "2022" ],
+        "enddate" : [ "2022" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy8EOwTAcgPGKEMbeYXeR_Ntqu7ohxA4SB3FdqiubzTptJR5fJJ7A6cvv8PVQBIQTygXDtI9iKdKvYcEpsCGKMAUOjHLAIxR7fwcAwoRIiRij2VG5kJyzLEtWXWfaonovk4MKpXmoUGnVJGul65uzr7aYosFVNd7Ev04Q221Pm_28c_b5Mj7k5mJtrU0bnGp0qbpgnM-5JIxjlmOJc4yZhH-_D1mpQpU" ],
+        "scope" : [ "FFUUA" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ],
+        "title" : [ "Part VIII Appendix: Mathematical Background" ],
+        "type" : [ "book_chapter" ],
+        "publisher" : [ "United States: MIT Press" ],
+        "ispartof" : [ "Introduction to Algorithms, Fourth Edition, 2022" ],
+        "identifier" : [ "ISBN: 9780262046305", "ISBN: 026204630X", "EISBN: 0262367513", "EISBN: 9780262367516", "OCLC: 1306053601", "LCCallNum: QA76.6.C662 2022" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "9780262046305", "026204630X" ],
+        "au" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "btitle" : [ "Introduction to Algorithms, Fourth Edition" ],
+        "atitle" : [ "Part VIII Appendix: Mathematical Background" ],
+        "date" : [ "2022" ],
+        "risdate" : [ "2022" ],
+        "eisbn" : [ "0262367513", "9780262367516" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "MIT Press" ],
+        "oclcid" : [ "1306053601" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2022" ],
+        "creatorcontrib" : [ "Cormen, Thomas H", "Leiserson, Charles E", "Rivest, Ronald L", "Stein, Clifford" ],
+        "prefilter" : [ "book_chapters" ],
+        "rsrctype" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_6925615_191_11590" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2022" ],
+        "title" : [ "Part VIII Appendix: Mathematical Background" ],
+        "author" : [ "Cormen, Thomas H ; Leiserson, Charles E ; Rivest, Ronald L ; Stein, Clifford" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_6925615_191_1159" ],
+        "addsrcrecordid" : [ "eNqdy8EOwTAcgPGKEMbeYXeR_Ntqu7ohxA4SB3FdqiubzTptJR5fJJ7A6cvv8PVQBIQTygXDtI9iKdKvYcEpsCGKMAUOjHLAIxR7fwcAwoRIiRij2VG5kJyzLEtWXWfaonovk4MKpXmoUGnVJGul65uzr7aYosFVNd7Ev04Q221Pm_28c_b5Mj7k5mJtrU0bnGp0qbpgnM-5JIxjlmOJc4yZhH-_D1mpQpU" ],
+        "sourcerecordid" : [ "EBC6925615_191_1159" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_6925615_191_11590" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC6925615_191_1159" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0020363377" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/6925615-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:47:56&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Part+VIII+Appendix%3A+Mathematical+Background&rft.btitle=Introduction+to+Algorithms%2C+Fourth+Edition&rft.au=Cormen%2C+Thomas+H&rft.date=2022&rft.isbn=9780262046305&rft.eisbn=0262367513&rft.pub=MIT+Press&rft.place=United+States&rft_id=info:oclcnum/1306053601&rft_dat=<proquest>EBC6925615_191_1159</proquest>&svc_dat=viewit&rft_pqid=EBC6925615_191_1159"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_6925615_191_1159"
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "330",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "453",
+    "PC_SEARCH_TIME_TOTAL" : "783",
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "36",
+    "CALL_SOLR_GET_IDS_LIST" : "3155",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "51",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "0",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "1",
+    "RETRIVE_FROM_DB_RECORDS" : "19",
+    "RETRIVE_FROM_DB_RELATIONS" : "10",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "50",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "1",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "48",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "3293",
+    "REMOTEVE_CALL_SEARCH" : "259",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "0",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "259",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 1,
+    "BUILD_COMBINED_RESULTS_MAP" : 3307,
+    "COMBINED_SEARCH_TIME" : 3402,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "books",
+      "count" : "4"
+    }, {
+      "value" : "book_chapters",
+      "count" : "8"
+    } ]
+  }, {
+    "name" : "institution",
+    "values" : [ {
+      "value" : "6532",
+      "count" : "1"
+    }, {
+      "value" : "4701",
+      "count" : "1"
+    }, {
+      "value" : "4706",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "creator",
+    "values" : [ {
+      "value" : "Leiserson Charles E",
+      "count" : "1"
+    }, {
+      "value" : "Proquest Firm",
+      "count" : "1"
+    }, {
+      "value" : "Leiserson Charles Eric",
+      "count" : "1"
+    }, {
+      "value" : "Rivest Ronald L",
+      "count" : "1"
+    }, {
+      "value" : "Cormen Thomas H",
+      "count" : "1"
+    }, {
+      "value" : "Stein Clifford",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "2021",
+      "count" : "1"
+    }, {
+      "value" : "2022",
+      "count" : "14"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "online_resources",
+      "count" : "1"
+    }, {
+      "value" : "available_p",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "EBSCO Japanese DDA Purchased",
+      "count" : "10"
+    }, {
+      "value" : "YBP/eBrary DDA Purchased",
+      "count" : "10"
+    } ]
+  }, {
+    "name" : "genre",
+    "values" : [ {
+      "value" : "Textbooks",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Computer Science",
+      "count" : "1"
+    }, {
+      "value" : "Computers",
+      "count" : "1"
+    }, {
+      "value" : "Programming",
+      "count" : "1"
+    }, {
+      "value" : "Algorithmes",
+      "count" : "1"
+    }, {
+      "value" : "Computer Programming",
+      "count" : "3"
+    }, {
+      "value" : "Coding Theory",
+      "count" : "1"
+    }, {
+      "value" : "Electronic Data Processing",
+      "count" : "1"
+    }, {
+      "value" : "Bcs 206",
+      "count" : "1"
+    }, {
+      "value" : "Electronic Digital Computers",
+      "count" : "1"
+    }, {
+      "value" : "Programmation Informatique",
+      "count" : "1"
+    }, {
+      "value" : "Algorithms",
+      "count" : "2"
+    }, {
+      "value" : "Electronic Books",
+      "count" : "1"
+    }, {
+      "value" : "Computer Algorithms",
+      "count" : "3"
+    }, {
+      "value" : "Data Structures (computer Science)",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "eng",
+      "count" : "12"
+    } ]
+  } ],
+  "facetsCacheKey" : 138370744
+}

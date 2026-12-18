@@ -1,0 +1,331 @@
+{
+  "info" : {
+    "totalResultsLocal" : 0,
+    "totalResultsPC" : 2,
+    "total" : 2,
+    "first" : 1,
+    "last" : 2
+  },
+  "highlights" : {
+    "termsUnion" : [ ]
+  },
+  "docs" : [ {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1971993809766199072$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_true" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "2020" ],
+        "creatorcontrib" : [ "Alexander, Michelle" ],
+        "rsrctype" : [ "book" ],
+        "creator" : [ "Alexander, Michelle" ],
+        "title" : [ "The new Jim Crow : mass incarceration in the age of colorblindness" ],
+        "subject" : [ "African American prisoners" ],
+        "isbn" : [ "9781620971932", "1620971933" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "New Press" ],
+        "startdate" : [ "2020" ],
+        "enddate" : [ "2020" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNotj0tLxDAUhQMiKGP_QxazLeTmtrmJOy0-GXAzriW9TcZIJ4FmYP6-HXRzHnA48F2JxpEFo5UjcKhvRFPrj1JKd2iA4FY87r-DzOEs39NRDks5y3t59LXKlNkvHBZ_SiWvTZ7WoT8EWaLkMpdlnFOecqj1TlxHP9fQ_PtGfD4_7YfXdvfx8jY87FrWtqM29szgIhFYz972RmHw2jGhMv3kYug0AkA_BRVHw0AWaZxQhdF0U6SIG7H9-80pfXG6KFywHNoVz5g1KdL4C4dWQ94" ],
+        "scope" : [ "RYH" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2020" ],
+        "creator" : [ "Alexander, Michelle" ],
+        "title" : [ "The new Jim Crow : mass incarceration in the age of colorblindness" ],
+        "type" : [ "book" ],
+        "source" : [ "Ebook Central Perpetual and DDA", "JSTOR eBooks" ],
+        "publisher" : [ "New York: New Press" ],
+        "identifier" : [ "ISBN: 9781620971932", "ISBN: 1620971933" ],
+        "subject" : [ "African American prisoners" ],
+        "keyword" : [ "Criminal justice, Administration of -- United States ;  Race discrimination -- United States ;  United States -- Race relations" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9781620971932", "1620971933" ],
+        "au" : [ "Alexander, Michelle" ],
+        "btitle" : [ "The new Jim Crow : mass incarceration in the age of colorblindness" ],
+        "date" : [ "2020" ],
+        "risdate" : [ "2020" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "New Press" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2020" ],
+        "creatorcontrib" : [ "Alexander, Michelle" ],
+        "topic" : [ "African American prisoners" ],
+        "prefilter" : [ "books" ],
+        "rsrctype" : [ "books" ],
+        "collection" : [ "CiNii Complete" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-c2847-f5cc19f7718aca85603ea29c73065d9fe4231115de0fb6c17837bd30eb64df7f3" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2020" ],
+        "title" : [ "The new Jim Crow : mass incarceration in the age of colorblindness" ],
+        "author" : [ "Alexander, Michelle" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "nii" ],
+        "recordid" : [ "cdi_nii_cinii_1971993809766199072" ],
+        "addsrcrecordid" : [ "eNotj0tLxDAUhQMiKGP_QxazLeTmtrmJOy0-GXAzriW9TcZIJ4FmYP6-HXRzHnA48F2JxpEFo5UjcKhvRFPrj1JKd2iA4FY87r-DzOEs39NRDks5y3t59LXKlNkvHBZ_SiWvTZ7WoT8EWaLkMpdlnFOecqj1TlxHP9fQ_PtGfD4_7YfXdvfx8jY87FrWtqM29szgIhFYz972RmHw2jGhMv3kYug0AkA_BRVHw0AWaZxQhdF0U6SIG7H9-80pfXG6KFywHNoVz5g1KdL4C4dWQ94" ],
+        "sourcerecordid" : [ "BC0322637X" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-c2847-f5cc19f7718aca85603ea29c73065d9fe4231115de0fb6c17837bd30eb64df7f3" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.002638269" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 10:18:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-nii&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=The+new+Jim+Crow+%3A+mass+incarceration+in+the+age+of+colorblindness&rft.au=Alexander%2C+Michelle&rft.date=2020&rft.isbn=9781620971932&rft.pub=New+Press&rft.place=New+York&rft_dat=<nii>BC0322637X</nii>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_nii_cinii_1971993809766199072"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1971430859780808366$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_true" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "2010" ],
+        "creatorcontrib" : [ "Alexander, Michelle" ],
+        "rsrctype" : [ "book" ],
+        "creator" : [ "Alexander, Michelle" ],
+        "title" : [ "The new Jim Crow : mass incarceration in the age of colorblindness" ],
+        "isbn" : [ "1595581030", "9781595581037" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "New Press" ],
+        "startdate" : [ "2010" ],
+        "enddate" : [ "2010" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNotTktLAzEYDEihtvY_5OB14cs78aaLTwpeitfybR4a2SawKfTvG9E5zAOGYa7IhimnlGUgYEU2HMAB54q5Ndm19g0dshe4uiYPh69IS7zQt3yi41Iv9I6esDWai8fFxwXPuZae6LkX8TPSmqivc12mOZdQYms3ZJVwbnH3r1vy8fR4GF-G_fvz63i_HzwzWsvBaHA8WLBotQGNOiFKBDbF_sSIJJJMKSnNk7ZdfZhScMw50a33QYotuf0bLjkfff5l5gyTAqxypg-DFVqLHypmReA" ],
+        "scope" : [ "RYH" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2010" ],
+        "creator" : [ "Alexander, Michelle" ],
+        "title" : [ "The new Jim Crow : mass incarceration in the age of colorblindness" ],
+        "type" : [ "book" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "publisher" : [ "New York: New Press" ],
+        "identifier" : [ "ISBN: 1595581030", "ISBN: 9781595581037", "LCCN: 2009022519" ],
+        "keyword" : [ "African American prisoners -- United States ;  Criminal justice, Administration of -- United States ;  Race discrimination -- United States ;  United States -- Race relations" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "1595581030", "9781595581037" ],
+        "au" : [ "Alexander, Michelle" ],
+        "btitle" : [ "The new Jim Crow : mass incarceration in the age of colorblindness" ],
+        "date" : [ "2010" ],
+        "risdate" : [ "2010" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "New Press" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2010" ],
+        "creatorcontrib" : [ "Alexander, Michelle" ],
+        "prefilter" : [ "books" ],
+        "rsrctype" : [ "books" ],
+        "collection" : [ "CiNii Complete" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-c17664-76092d808a86706a6faa4a01be52573f3f4fff562f68ff5cdbfd919935cdccd43" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2010" ],
+        "title" : [ "The new Jim Crow : mass incarceration in the age of colorblindness" ],
+        "author" : [ "Alexander, Michelle" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "nii" ],
+        "recordid" : [ "cdi_nii_cinii_1971430859780808366" ],
+        "addsrcrecordid" : [ "eNotTktLAzEYDEihtvY_5OB14cs78aaLTwpeitfybR4a2SawKfTvG9E5zAOGYa7IhimnlGUgYEU2HMAB54q5Ndm19g0dshe4uiYPh69IS7zQt3yi41Iv9I6esDWai8fFxwXPuZae6LkX8TPSmqivc12mOZdQYms3ZJVwbnH3r1vy8fR4GF-G_fvz63i_HzwzWsvBaHA8WLBotQGNOiFKBDbF_sSIJJJMKSnNk7ZdfZhScMw50a33QYotuf0bLjkfff5l5gyTAqxypg-DFVqLHypmReA" ],
+        "sourcerecordid" : [ "BB02496611" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-c17664-76092d808a86706a6faa4a01be52573f3f4fff562f68ff5cdbfd919935cdccd43" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0023984262" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 10:18:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-nii&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=The+new+Jim+Crow+%3A+mass+incarceration+in+the+age+of+colorblindness&rft.au=Alexander%2C+Michelle&rft.date=2010&rft.isbn=1595581030&rft.pub=New+Press&rft.place=New+York&rft_dat=<nii>BB02496611</nii>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_nii_cinii_1971430859780808366"
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "320",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "22",
+    "PC_SEARCH_TIME_TOTAL" : "342",
+    "CALL_SOLR_GET_IDS_LIST" : "13",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "0",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "14",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 343,
+    "COMBINED_SEARCH_TIME" : 557,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "books",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "2001",
+      "count" : "1"
+    }, {
+      "value" : "2010",
+      "count" : "2"
+    }, {
+      "value" : "2011",
+      "count" : "1"
+    }, {
+      "value" : "2012",
+      "count" : "2"
+    }, {
+      "value" : "2020",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "online_resources",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "YBP/eBrary DDA Purchased",
+      "count" : "2"
+    }, {
+      "value" : "JSTOR Books DDA",
+      "count" : "2"
+    }, {
+      "value" : "de Gruyter eBooks Complete",
+      "count" : "2"
+    }, {
+      "value" : "EBSCO Japanese DDA Purchased",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Discrimination in Criminal Justice Administration",
+      "count" : "2"
+    }, {
+      "value" : "Sociology",
+      "count" : "1"
+    }, {
+      "value" : "African Americans",
+      "count" : "1"
+    }, {
+      "value" : "United States",
+      "count" : "1"
+    }, {
+      "value" : "Law",
+      "count" : "1"
+    }, {
+      "value" : "Social History",
+      "count" : "2"
+    }, {
+      "value" : "Criminal Law",
+      "count" : "1"
+    }, {
+      "value" : "Social Conditions",
+      "count" : "2"
+    }, {
+      "value" : "Prisoners",
+      "count" : "1"
+    }, {
+      "value" : "African American Prisoners",
+      "count" : "2"
+    }, {
+      "value" : "African American Men",
+      "count" : "2"
+    }, {
+      "value" : "Race Relations",
+      "count" : "2"
+    }, {
+      "value" : "Race Discrimination",
+      "count" : "2"
+    }, {
+      "value" : "Criminal Justice, Administration of",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "eng",
+      "count" : "2"
+    } ]
+  } ],
+  "facetsCacheKey" : 1616786016
+}

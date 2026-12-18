@@ -1,0 +1,2467 @@
+{
+  "info" : {
+    "totalResultsLocal" : 2,
+    "totalResultsPC" : 9,
+    "total" : 15,
+    "first" : 1,
+    "last" : 15
+  },
+  "highlights" : {
+    "termsUnion" : [ ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023412205506535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Between the world and me  / Ta-Nehisi Coates." ],
+        "identifier" : [ "$$CISBN$$V0-679-64598-5;$$CISBN$$V0-8129-9354-3" ],
+        "creationdate" : [ "2015" ],
+        "creator" : [ "Coates, Ta-Nehisi, author.$$QCoates, Ta-Nehisi" ],
+        "publisher" : [ "New York, New York : Random House Publishing Group" ],
+        "description" : [ "\"In a profound work that pivots from the biggest questions about American history and ideals to the most intimate concerns of a father for his son, Ta-Nehisi Coates offers a powerful new framework for understanding our nation's history and current crisis. Americans have built an empire on the idea of \"race,\" a falsehood that damages us all but falls most heavily on the bodies of black women and men--bodies exploited through slavery and segregation, and, today, threatened, locked up, and murdered out of all proportion. What is it like to inhabit a black body and find a way to live within it? And how can we all honestly reckon with this fraught history and free ourselves from its burden? Between the World and Me is Ta-Nehisi Coates's attempt to answer these questions in a letter to his adolescent son. Coates shares with his son--and readers--the story of his awakening to the truth about his place in the world through a series of revelatory experiences, from Howard University to Civil War battlefields, from the South Side of Chicago to Paris, from his childhood home to the living rooms of mothers whose children's lives were taken as American plunder. Beautifully woven from personal narrative, reimagined history, and fresh, emotionally charged reportage, Between the World and Me clearly illuminates the past, bracingly confronts our present, and offers a transcendent vision for a way forward.\"--Publisher's description." ],
+        "mms" : [ "991023412205506535" ],
+        "addtitle" : [ "Ebook Central firm order." ],
+        "contents" : [ "Prologue : the talk -- Part 1. Between the world and me -- The changes -- The second change : Malcolm and the body -- The third change : Mecca and the death of mythology -- Part 2. The sooty details of the scene -- The fourth change : New York and the death of mercy -- The fifth change : Gettysburg and the long war -- The sixth change : Chicago and the streets -- Part 3. A grassy clearing -- The seventh change : eyes open to the world -- The eighth change : the blast -- Epilogue : into the world." ],
+        "genre" : [ "Autobiographies" ],
+        "relation" : [ "$$Cform$$VLink to related record$$Z991015988229706535" ],
+        "place" : [ "New York, New York :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "2015" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (155 pages) : illustrations" ],
+        "subject" : [ "Coates, Ta-Nehisi -- Childhood and youth", "Howard University -- Students -- Biography", "Race relations.", "United States -- Race relations" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023412205506535" ],
+        "recordid" : [ "alma991023412205506535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)3710000001085790" ],
+        "sourcesystem" : [ "EBC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "281.08755" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2008001084" ],
+        "originatingSystemIDSubject" : [ "sh85140494", "n79064543", "n2008001084" ],
+        "aulast" : [ "Coates" ],
+        "aufirst" : [ "Ta-Nehisi" ],
+        "auinit" : [ "T" ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "creatorfull" : [ "$$NCoates, Ta-Nehisi$$LCoates$$FTa-Nehisi$$Rauthor" ],
+        "date" : [ "2015" ],
+        "isbn" : [ "0-679-64598-5", "0-8129-9354-3" ],
+        "abstract" : [ "\"In a profound work that pivots from the biggest questions about American history and ideals to the most intimate concerns of a father for his son, Ta-Nehisi Coates offers a powerful new framework for understanding our nation's history and current crisis. Americans have built an empire on the idea of \"race,\" a falsehood that damages us all but falls most heavily on the bodies of black women and men--bodies exploited through slavery and segregation, and, today, threatened, locked up, and murdered out of all proportion. What is it like to inhabit a black body and find a way to live within it? And how can we all honestly reckon with this fraught history and free ourselves from its burden? Between the World and Me is Ta-Nehisi Coates's attempt to answer these questions in a letter to his adolescent son. Coates shares with his son--and readers--the story of his awakening to the truth about his place in the world through a series of revelatory experiences, from Howard University to Civil War battlefields, from the South Side of Chicago to Paris, from his childhood home to the living rooms of mothers whose children's lives were taken as American plunder. Beautifully woven from personal narrative, reimagined history, and fresh, emotionally charged reportage, Between the World and Me clearly illuminates the past, bracingly confronts our present, and offers a transcendent vision for a way forward.\"--Publisher's description." ],
+        "cop" : [ "New York, New York" ],
+        "pub" : [ "Random House Publishing Group" ],
+        "oclcid" : [ "(ckb)3710000001085790", "(miaapq)ebc5337485", "(odn)odn2184718" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Between the world and me" ]
+      },
+      "sort" : {
+        "title" : [ "Between the world and me /" ],
+        "author" : [ "Coates, Ta-Nehisi, author." ],
+        "creationdate" : [ "2015" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9033994348154138388" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9914512112806531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9914512112806531"
+        } ],
+        "instCode" : "01CDL_RIV_INST",
+        "instName" : "University of California Riverside",
+        "instId" : "4706",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0679645985,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "ht#1521ǂ c638 2015",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991015988229706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Between the world and me  / Ta-Nehisi Coates." ],
+        "identifier" : [ "$$CLC$$V  2015008120;$$CISBN$$V9780812993547;$$CISBN$$V0812993543;$$CISBN$$V1925240703;$$CISBN$$V9781925240702;$$COCLC$$V(OCoLC)912045191;$$COCLC$$V(OCoLC)ocn912045191;$$CISBN$$V9780679645986" ],
+        "creationdate" : [ "2015" ],
+        "lds44" : [ "National Book Award for Nonfiction, 2015.", "Pulitzer Prize for General Nonfiction Finalist, 2016", "National Book Critics Circle Award for Criticism Finalist, 2015" ],
+        "lds01" : [ ".b107410217" ],
+        "creator" : [ "Coates, Ta-Nehisi, author.$$QCoates, Ta-Nehisi" ],
+        "publisher" : [ "New York : Spiegel & Grau" ],
+        "description" : [ "\"Ta-Nehisi Coates offers a framework for understanding our nation's history and current crisis. Americans have built an empire on the idea of \"race,\" a falsehood that damages us all but falls most heavily on the bodies of black women and men -- bodies exploited through slavery and segregation, and, today, threatened, locked up, and murdered out of all proportion. What is it like to inhabit a black body and find a way to live within it? And how can we all honestly reckon with this fraught history and free ourselves from its burden? Between the World and Me is Coates's attempt to answer these questions in a letter to his adolescent son. Coates shares with his son -- and readers -- the story of his awakening to the truth about his place in the world through a series of revelatory experiences, from Howard University to Civil War battlefields, from the South Side of Chicago to Paris, from his childhood home to the living rooms of mothers whose children's lives were taken as American plunder.\"-- Adapted from dust jacket.", "Contains police brutality and racial discrimination. Book Trigger Warnings. https://booktriggerwarnings.com/index.php?title=Between_the_World_and_Me_by_Ta-Nehisi_Coates" ],
+        "mms" : [ "991015988229706535" ],
+        "contents" : [ "Prologue : the talk -- The changes -- The second change : Malcolm and the body -- The third change : Mecca and the death of mythology -- The fourth change : New York and the death of mercy -- The fifth change : Gettysburg and the long war -- The sixth change : Chicago and the streets -- The seventh change : eyes open to the world -- The eighth change : the blast -- Epilogue : into the world." ],
+        "genre" : [ "Autobiography", "Biography", "autobiographies (literary works)", "Bildungsromans", "Autobiographies", "Biographies" ],
+        "relation" : [ "$$Cform$$VBetween the world and me$$Z991023412205506535", "$$Cform$$VOnline version: Coates, Ta-Nehisi. Between the world and me. New York : Spiegel & Grau, [2015]$$QBetween the world and me." ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©2015" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration", "portrait" ],
+        "lds39" : [ "152 pages : illustrations, portraits ; 20 cm" ],
+        "subject" : [ "Coates, Ta-Nehisi -- Childhood and youth", "Coates, Ta-Nehisi.", "Coates, Ta-Nehisi", "Howard University -- Students -- Biography", "Howard University.", "Howard University", "Umschulungswerkstätten für Siedler und Auswanderer Bitterfeld", "Racism against Black people -- United States", "Racial justice -- United States", "White people -- United States -- Attitudes", "Fathers and sons.", "African Americans.", "Father and child.", "Racism -- United States", "Race Relations", "Black or African American", "Father-Child Relations", "African American.", "15.85 history of America.", "BIOGRAPHY & AUTOBIOGRAPHY -- Personal Memoirs", "SOCIAL SCIENCE -- Discrimination & Race Relations", "HISTORY -- United States -- General", "African-Americans -- Social conditions. -- United States", "African-Americans -- Public opinion. -- United States", "Whites -- Attitudes. -- United States", "Father and child", "Childhood and youth of a person", "African Americans", "Racial justice", "Racism", "African Americans -- Public opinion", "African Americans -- Social conditions", "Fathers and sons", "Race discrimination", "Race relations", "Students", "White people -- Attitudes", "Afroamerikanismus", "Ethnische Beziehungen", "Erlebnisbericht", "Racial discrimination.", "Race discrimination -- United States", "African-Americans -- United States -- Social conditions", "African-Americans -- United States -- Public opinion", "Whites -- Attitudes", "United States", "United States.", "United States -- Race relations" ],
+        "mesh" : [ "Racism", "Race Relations", "Black or African American", "Father-Child Relations", "United States", "Howard University", "Autobiography", "Biography", "Coates, Ta-Nehisi" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991015988229706535" ],
+        "recordid" : [ "alma991015988229706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "912045191-01ucs_ucm" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "210.81566" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2008001084" ],
+        "originatingSystemIDSubject" : [ "sj2021061712", "sh85140494", "n79064543", "n2008001084", "fst01779045", "D014481", "fst00533680", "fst01204155", "973733500" ],
+        "aulast" : [ "Coates" ],
+        "aufirst" : [ "Ta-Nehisi" ],
+        "auinit" : [ "T" ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "creatorfull" : [ "$$NCoates, Ta-Nehisi$$LCoates$$FTa-Nehisi$$Rauthor" ],
+        "date" : [ "2015 - 2015", "2015" ],
+        "isbn" : [ "9780812993547", "0812993543", "1925240703", "9781925240702", "9780679645986" ],
+        "abstract" : [ "\"Ta-Nehisi Coates offers a framework for understanding our nation's history and current crisis. Americans have built an empire on the idea of \"race,\" a falsehood that damages us all but falls most heavily on the bodies of black women and men -- bodies exploited through slavery and segregation, and, today, threatened, locked up, and murdered out of all proportion. What is it like to inhabit a black body and find a way to live within it? And how can we all honestly reckon with this fraught history and free ourselves from its burden? Between the World and Me is Coates's attempt to answer these questions in a letter to his adolescent son. Coates shares with his son -- and readers -- the story of his awakening to the truth about his place in the world through a series of revelatory experiences, from Howard University to Civil War battlefields, from the South Side of Chicago to Paris, from his childhood home to the living rooms of mothers whose children's lives were taken as American plunder.\"-- Adapted from dust jacket.", "Contains police brutality and racial discrimination. Book Trigger Warnings. https://booktriggerwarnings.com/index.php?title=Between_the_World_and_Me_by_Ta-Nehisi_Coates" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Spiegel & Grau" ],
+        "oclcid" : [ "(ocolc)912045191" ],
+        "lccn" : [ "2015008120" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Between the world and me" ],
+        "url" : [ "http://www.spiegelandgrau.com" ]
+      },
+      "sort" : {
+        "title" : [ "Between the world and me /" ],
+        "author" : [ "Coates, Ta-Nehisi, author." ],
+        "creationdate" : [ "2015" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9033994348154138388" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor5, Books",
+        "subLocationCode" : "bks_fl5",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "E185.615 .C6335 2015",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991015988229706535",
+        "holdId" : "22181587550006535",
+        "holKey" : "HoldingResultKey [mid=22181587550006535, libraryId=124157410006535, locationCode=bks_fl5, callNumber=E185.615 .C6335 2015]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor5, Books",
+        "subLocationCode" : "bks_fl5",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "E185.615 .C6335 2015",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991015988229706535",
+        "holdId" : "22181587550006535",
+        "holKey" : "HoldingResultKey [mid=22181587550006535, libraryId=124157410006535, locationCode=bks_fl5, callNumber=E185.615 .C6335 2015]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912318526906531"
+        } ],
+        "instCode" : "01UCS_UCM",
+        "instName" : "University of California Merced",
+        "instId" : "6534",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912318526906531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912318526906531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912318526906531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912318526906531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912318526906531"
+        } ],
+        "instCode" : "01CDL_SCR_INST",
+        "instName" : "University of California Santa Cruz",
+        "instId" : "4876",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912318526906531"
+        } ],
+        "instCode" : "01CDL_RIV_INST",
+        "instName" : "University of California Riverside",
+        "instId" : "4706",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991015988229706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0812993543,OCLC:,LCCN:2015008120&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "addlink",
+        "linkURL" : "http://hdl.library.upenn.edu/1017.12/366300",
+        "displayLabel" : "The Class of 1897 Book Fund Home Page"
+      }, {
+        "@id" : ":_2",
+        "linkType" : "addlink",
+        "linkURL" : "http://hdl.library.upenn.edu/1017.12/366306",
+        "displayLabel" : "The Sabin W. Colton, Jr., Memorial Fund Home Page"
+      }, {
+        "@id" : ":_3",
+        "linkType" : "addlink",
+        "linkURL" : "http://books.google.com/books?isbn=9780812993547",
+        "displayLabel" : "Additional Information at Google Books"
+      }, {
+        "@id" : ":_4",
+        "linkType" : "linktorsrc",
+        "linkURL" : "http://www.spiegelandgrau.com",
+        "displayLabel" : "$$Elinktorsrc"
+      }, {
+        "@id" : ":_5",
+        "linkType" : "linktorsrc",
+        "linkURL" : "http://www.randomhousebooks.com",
+        "displayLabel" : "$$Elinktorsrc"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "E185.615 .C6335 2015",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "e\"185.615ǂ c6335 2015",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991013836406102908",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Between the World and Me " ],
+        "identifier" : [ "$$CISBN$$V9780812993547" ],
+        "creator" : [ "Ta-Nehisi Coates $$QTa-Nehisi Coates " ],
+        "mms" : [ "991013836406102908" ],
+        "edition" : [ "3rd" ],
+        "relation" : [ "$$Cform$$VBetween the world and me$$Z991013075950902908" ],
+        "version" : [ "1" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991013836406102908" ],
+        "recordid" : [ "alma991013836406102908" ],
+        "sourceid" : "alma",
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "9.0052595" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "aulast" : [ "Ta-Nehisi Coates" ],
+        "au" : [ "Ta-Nehisi Coates" ],
+        "creatorfull" : [ "$$NTa-Nehisi Coates $$LTa-Nehisi Coates $$F$$Rauthor" ],
+        "isbn" : [ "9780812993547" ],
+        "edition" : [ "3rd" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Between the World and Me" ]
+      },
+      "sort" : {
+        "title" : [ "Between the World and Me" ],
+        "author" : [ "Ta-Nehisi Coates" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9079769423727075442" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780812993547,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991013836406102908"
+        } ],
+        "instCode" : "01CALS_FUL",
+        "instName" : "California State University, Fullerton",
+        "instId" : "2908",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_FUL",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780812993547,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991009795891102906",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "BETWEEN THE WORLD AND ME" ],
+        "identifier" : [ "$$CISBN$$V9780812993547" ],
+        "lds02" : [ "CR_RESTRICTED" ],
+        "creator" : [ "COATES,T.$$QCOATES,T." ],
+        "mms" : [ "991009795891102906" ],
+        "relation" : [ "$$Cform$$VBetween the world and me$$Z991006939339702906", "$$Cform$$VBetween the world and me$$Z991009826297302906" ],
+        "version" : [ "1" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991009795891102906" ],
+        "recordid" : [ "alma991009795891102906" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "991009795891102906" ],
+        "sourcesystem" : [ "01CALS_UHL" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "9.0052595" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "aulast" : [ "COATES" ],
+        "aufirst" : [ "T." ],
+        "auinit" : [ "T" ],
+        "au" : [ "COATES,T." ],
+        "creatorfull" : [ "$$NCOATES,T.$$LCOATES$$FT.$$Rauthor" ],
+        "isbn" : [ "9780812993547" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "BETWEEN THE WORLD AND ME" ]
+      },
+      "sort" : {
+        "title" : [ "BETWEEN THE WORLD AND ME" ],
+        "author" : [ "COATES,T." ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9066479085360178225" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780812993547,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991009795891102906"
+        } ],
+        "instCode" : "01CALS_UHL",
+        "instName" : "California State University, East Bay",
+        "instId" : "2906",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_UHL",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780812993547,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991078793242402901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Between the world and me " ],
+        "format" : [ "152 pages : illustrations, portraits ; 20 cm", "illustration" ],
+        "identifier" : [ "$$CISBN$$V9780812993547;$$CISBN$$V0812993543;$$COCLC$$V(OCoLC)1163583293;$$COCLC$$V(OCoLC)on1163583293" ],
+        "creationdate" : [ "2015" ],
+        "creator" : [ "Coates, Ta-Nehisi, author.$$QCoates, Ta-Nehisi" ],
+        "publisher" : [ "New York : One World, an imprint of Random House, a division of Penguin Random House LLC" ],
+        "description" : [ "\"In a profound work that pivots from the biggest questions about American history and ideals to the most intimate concerns of a father for his son, Ta-Nehisi Coates offers a powerful new framework for understanding our nation's history and current crisis. Americans have built an empire on the idea of \"race,\" a falsehood that damages us all but falls most heavily on the bodies of black women and men -- bodies exploited through slavery and segregation, and, today, threatened, locked up, and murdered out of all proportion. What is it like to inhabit a black body and find a way to live within it? And how can we all honestly reckon with this fraught history and free ourselves from its burden? Between the World and Me is Ta-Nehisi Coates's attempt to answer these questions in a letter to his adolescent son. Coates shares the story of his awakening to the truth about his place in the world through a series of revelatory experiences, from Howard University to Civil War battlefields, from the South Side of Chicago to Paris, from his childhood home to the living rooms of mothers whose children's lives were taken as American plunder. Beautifully woven from personal narrative, reimagined history, and fresh, emotionally charged reportage, Between the World and Me clearly illuminates the past, bracingly confronts our present, and offers a transcendent vision for a way forward\"--Jacket" ],
+        "mms" : [ "991078793242402901" ],
+        "dedupmemberids" : [ "991078748078902901", "991070787823802901", "991028190929702901", "991068721239702901", "991006939339702906", "991016133209402910" ],
+        "contents" : [ "Prologue : the talk -- Part 1. Between the world and me -- The changes -- The second change : Malcolm and the body -- The third change : Mecca and the death of mythology -- Part 2. The sooty details of the scene -- The fourth change : New York and the death of mercy -- The fifth change : Gettysburg and the long war -- The sixth change : Chicago and the streets -- Part 3. A grassy clearing -- The seventh change : eyes open to the world -- The eighth change : the blast -- Epilogue : into the world." ],
+        "genre" : [ "Biography", "autobiographies (literary genre)", "Coming-of-age fiction", "Biographies", "Autobiographies" ],
+        "relation" : [ "$$Cform$$VBetween the world and me$$Z991070787823802901" ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Race discrimination -- United States", "African Americans -- Social conditions", "African Americans -- Public opinion", "White people -- United States -- Attitudes", "Fathers and sons", "African Americans", "Father and child", "United States -- Race relations", "Howard University -- Students -- Biography", "Coates, Ta-Nehisi -- Childhood and youth" ],
+        "lds51" : [ "1163583293" ],
+        "lds52" : [ "991078793242402901" ],
+        "lds58" : [ "Coming-of-age fiction.", "Biographies.", "Autobiographies." ],
+        "lds63" : [ "National Book Award for Nonfiction, 2015", "Text in English." ],
+        "lds64" : [ "2015" ],
+        "subject" : [ "Race discrimination -- United States", "African Americans -- Social conditions", "African Americans -- Public opinion", "White people -- United States -- Attitudes", "Fathers and sons", "African Americans", "Father and child", "United States -- Race relations", "Howard University -- Students -- Biography", "Coates, Ta-Nehisi -- Childhood and youth" ],
+        "mesh" : [ "Racism", "Black or African American", "Father-Child Relations", "Race Relations", "Biography", "Autobiography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991078793242402901" ],
+        "recordid" : [ "alma991078793242402901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1163583293" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "7.2042074" ],
+        "isDedup" : true,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2008001084" ],
+        "originatingSystemIDSubject" : [ "sh85140494", "n79064543", "n2008001084", "fst01779045", "fst00533680", "fst01204155" ],
+        "aulast" : [ "Coates" ],
+        "aufirst" : [ "Ta-Nehisi" ],
+        "auinit" : [ "T" ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "creatorfull" : [ "$$NCoates, Ta-Nehisi$$LCoates$$FTa-Nehisi$$Rauthor" ],
+        "date" : [ "2015 - 2015", "2015" ],
+        "isbn" : [ "9780812993547", "0812993543" ],
+        "abstract" : [ "\"In a profound work that pivots from the biggest questions about American history and ideals to the most intimate concerns of a father for his son, Ta-Nehisi Coates offers a powerful new framework for understanding our nation's history and current crisis. Americans have built an empire on the idea of \"race,\" a falsehood that damages us all but falls most heavily on the bodies of black women and men -- bodies exploited through slavery and segregation, and, today, threatened, locked up, and murdered out of all proportion. What is it like to inhabit a black body and find a way to live within it? And how can we all honestly reckon with this fraught history and free ourselves from its burden? Between the World and Me is Ta-Nehisi Coates's attempt to answer these questions in a letter to his adolescent son. Coates shares the story of his awakening to the truth about his place in the world through a series of revelatory experiences, from Howard University to Civil War battlefields, from the South Side of Chicago to Paris, from his childhood home to the living rooms of mothers whose children's lives were taken as American plunder. Beautifully woven from personal narrative, reimagined history, and fresh, emotionally charged reportage, Between the World and Me clearly illuminates the past, bracingly confronts our present, and offers a transcendent vision for a way forward\"--Jacket" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "One World, an imprint of Random House, a division of Penguin Random House LLC" ],
+        "oclcid" : [ "(ocolc)1163583293", "(ocolc)on1163583293" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Between the world and me" ]
+      },
+      "sort" : {
+        "title" : [ "Between the world and me /" ],
+        "author" : [ "Coates, Ta-Nehisi, author." ],
+        "creationdate" : [ "2015" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9009840091769697625" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0812993543,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_ULA",
+        "instName" : "California State University, Los Angeles",
+        "instId" : "2911",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_UST",
+        "instName" : "California State University, Stanislaus",
+        "instId" : "2922",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_SOL",
+        "instName" : "Sonoma State University",
+        "instId" : "2921",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_ULB",
+        "instName" : "California State University, Long Beach",
+        "instId" : "2910",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_PSU",
+        "instName" : "Cal Poly",
+        "instId" : "2920",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_CHI",
+        "instName" : "CSU, Chico",
+        "instId" : "2904",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_PUP",
+        "instName" : "California State Polytechnic University Pomona",
+        "instId" : "2915",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_UNO",
+        "instName" : "California State University, Northridge",
+        "instId" : "2914",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_UCI",
+        "instName" : "California State University, Channel Islands",
+        "instId" : "2903",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_UBA",
+        "instName" : "CSU Bakersfield",
+        "instId" : "2902",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_UMB",
+        "instName" : "California State University, Monterey Bay",
+        "instId" : "2923",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_FUL",
+        "instName" : "California State University, Fullerton",
+        "instId" : "2908",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_SJO",
+        "instName" : "San Jose State University",
+        "instId" : "2919",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_SFR",
+        "instName" : "San Francisco State University",
+        "instId" : "2918",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_UFR",
+        "instName" : "Fresno State",
+        "instId" : "2907",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_SDL",
+        "instName" : "San Diego State University Library",
+        "instId" : "2917",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_UHL",
+        "instName" : "California State University, East Bay",
+        "instId" : "2906",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_USB",
+        "instName" : "California State University, San Bernardino",
+        "instId" : "2916",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_UDH",
+        "instName" : "California State University, Dominguez Hills",
+        "instId" : "2905",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_HUL",
+        "instName" : "Cal Poly Humboldt",
+        "instId" : "2909",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_USL",
+        "instName" : "Sacramento State",
+        "instId" : "1671",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991028190929702901"
+        } ],
+        "instCode" : "01CALS_USM",
+        "instName" : "California State University San Marcos",
+        "instId" : "1672",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0812993543,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99900757574001672",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Book Club in a Bag Between the world and me " ],
+        "format" : [ "4 copies ; in tote bag (24 in. x 24 in. x 7 in.) + 4 instruction documents (4 pages  ; 28 cm)", "152 pages : illustrations, portraits ; 20 cm" ],
+        "identifier" : [ "$$CISBN$$V9780812993547;$$CISBN$$V0812993543;$$CISBN$$V1925240703;$$CISBN$$V9781925240702" ],
+        "creationdate" : [ "2015" ],
+        "creator" : [ "Coates, Ta-Nehisi, author.$$QCoates, Ta-Nehisi" ],
+        "publisher" : [ "New York : Spiegel & Grau" ],
+        "description" : [ "Ta-Nehisi Coates offers a framework for understanding our nation's history and current crisis. Americans have built an empire on the idea of \"race,\" a falsehood that damages us all but falls most heavily on the bodies of black women and men -- bodies exploited through slavery and segregation, and, today, threatened, locked up, and murdered out of all proportion. What is it like to inhabit a black body and find a way to live within it? And how can we all honestly reckon with this fraught history and free ourselves from its burden? Between the World and Me is Coates's attempt to answer these questions in a letter to his adolescent son. Coates shares with his son -- and readers -- the story of his awakening to the truth about his place in the world through a series of revelatory experiences, from Howard University to Civil War battlefields, from the South Side of Chicago to Paris, from his childhood home to the living rooms of mothers whose children's lives were taken as American plunder", "Contains police brutality and racial discrimination. Book Trigger Warnings. https://booktriggerwarnings.com/index.php?title=Between_the_World_and_Me_by_Ta-Nehisi_Coates" ],
+        "mms" : [ "99900757574001672" ],
+        "contents" : [ "Prologue : the talk -- The changes -- The second change : Malcolm and the body -- The third change : Mecca and the death of mythology -- The fourth change : New York and the death of mercy -- The fifth change : Gettysburg and the long war -- The sixth change : Chicago and the streets -- The seventh change : eyes open to the world -- The eighth change : the blast -- Epilogue : into the world." ],
+        "genre" : [ "Biography", "Biographies" ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Race discrimination -- United States", "Racism -- United States", "Racial justice -- United States", "African Americans -- Social conditions", "African Americans -- Public opinion", "White people -- United States -- Attitudes", "Fathers and sons", "African Americans", "Father and child", "United States -- Race relations", "Howard University -- Students -- Biography", "Coates, Ta-Nehisi -- Childhood and youth" ],
+        "lds55" : [ "Book Club in a Bag" ],
+        "lds63" : [ "National Book Award for Nonfiction, 2015." ],
+        "lds64" : [ "2015" ],
+        "subject" : [ "Race discrimination -- United States", "Racism -- United States", "Racial justice -- United States", "African Americans -- Social conditions", "African Americans -- Public opinion", "White people -- United States -- Attitudes", "Fathers and sons", "African Americans", "Father and child", "United States -- Race relations", "Howard University -- Students -- Biography", "Coates, Ta-Nehisi -- Childhood and youth" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "99900757574001672" ],
+        "recordid" : [ "alma99900757574001672" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "99900173910701672" ],
+        "sourcesystem" : [ "01CALS_USM" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "5.4031553" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2008001084" ],
+        "originatingSystemIDSubject" : [ "sh85140494", "n79064543", "n2008001084" ],
+        "aulast" : [ "Coates" ],
+        "aufirst" : [ "Ta-Nehisi" ],
+        "auinit" : [ "T" ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "creatorfull" : [ "$$NCoates, Ta-Nehisi$$LCoates$$FTa-Nehisi$$Rauthor" ],
+        "date" : [ "2015 - 2015", "2015" ],
+        "isbn" : [ "9780812993547", "0812993543", "1925240703", "9781925240702" ],
+        "abstract" : [ "Ta-Nehisi Coates offers a framework for understanding our nation's history and current crisis. Americans have built an empire on the idea of \"race,\" a falsehood that damages us all but falls most heavily on the bodies of black women and men -- bodies exploited through slavery and segregation, and, today, threatened, locked up, and murdered out of all proportion. What is it like to inhabit a black body and find a way to live within it? And how can we all honestly reckon with this fraught history and free ourselves from its burden? Between the World and Me is Coates's attempt to answer these questions in a letter to his adolescent son. Coates shares with his son -- and readers -- the story of his awakening to the truth about his place in the world through a series of revelatory experiences, from Howard University to Civil War battlefields, from the South Side of Chicago to Paris, from his childhood home to the living rooms of mothers whose children's lives were taken as American plunder", "Contains police brutality and racial discrimination. Book Trigger Warnings. https://booktriggerwarnings.com/index.php?title=Between_the_World_and_Me_by_Ta-Nehisi_Coates" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Spiegel & Grau" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Book Club in a Bag Between the world and me" ]
+      },
+      "sort" : {
+        "title" : [ "Book Club in a Bag Between the world and me /" ],
+        "author" : [ "Coates, Ta-Nehisi, author." ],
+        "creationdate" : [ "2015" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "99900757574001672" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0812993543,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "99900757574001672"
+        } ],
+        "instCode" : "01CALS_USM",
+        "instName" : "California State University San Marcos",
+        "instId" : "1672",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_USM",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0812993543,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Between the world and me" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "isbn" : [ "9780525510307", "0525510303" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Spiegel & Grau" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2017" ],
+        "enddate" : [ "2017" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNotjrFqAkEQQBckhRh7yyvSHuzuzOzOlnokUThII7Zy7sySAz1BD-73jZjmve7xZmaZIlvyRM6CjXOz2ug4qQ7V-KvVdL2dpeoGqS76bt5Kd77r8t8Lc_j63Dfbuv353jXrts7e-4S1MqXghdChSNCgSL50xIQW0EPBAJoDlhNItF0SEs0CfHJcJEcGuzAfr_DQ98fcP-lSdA4TMDJg-FtltA_itDEq" ],
+        "scope" : [ "RYH" ],
+        "creationdate" : [ "2017" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1971149384834651084$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book" ],
+        "title" : [ "Between the world and me" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "publisher" : [ "New York: Spiegel & Grau" ],
+        "creationdate" : [ "2017" ],
+        "identifier" : [ "ISBN: 9780525510307", "ISBN: 0525510303" ],
+        "language" : [ "eng" ],
+        "keyword" : [ "African-Americans -- United States -- Public opinion ;  African-Americans -- United States -- Social conditions ;  BIOGRAPHY & AUTOBIOGRAPHY / Personal Memoirs. bisacsh ;  HISTORY / United States / General. bisacsh ;  Race discrimination -- United States ;  SOCIAL SCIENCE / Discrimination & Race Relations. bisacsh ;  United States -- Race relations ;  Whites -- United States -- Attitudes" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9780525510307", "0525510303" ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "btitle" : [ "Between the world and me" ],
+        "date" : [ "2017" ],
+        "risdate" : [ "2017" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Spiegel & Grau" ]
+      },
+      "facets" : {
+        "prefilter" : [ "books" ],
+        "collection" : [ "CiNii Complete" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-c22294-e85962d5414dd6e6e452fa585403423f463ec64fb3d70a9d5decd38b18fdc7830" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2017" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Between the world and me" ],
+        "author" : [ "Coates, Ta-Nehisi" ],
+        "creationdate" : [ "2017" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "nii" ],
+        "recordid" : [ "cdi_nii_cinii_1971149384834651084" ],
+        "addsrcrecordid" : [ "eNotjrFqAkEQQBckhRh7yyvSHuzuzOzOlnokUThII7Zy7sySAz1BD-73jZjmve7xZmaZIlvyRM6CjXOz2ug4qQ7V-KvVdL2dpeoGqS76bt5Kd77r8t8Lc_j63Dfbuv353jXrts7e-4S1MqXghdChSNCgSL50xIQW0EPBAJoDlhNItF0SEs0CfHJcJEcGuzAfr_DQ98fcP-lSdA4TMDJg-FtltA_itDEq" ],
+        "sourcerecordid" : [ "BB25851803" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-c22294-e85962d5414dd6e6e452fa585403423f463ec64fb3d70a9d5decd38b18fdc7830" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0024810776" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:08&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-nii&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Between+the+world+and+me&rft.au=Coates%2C+Ta-Nehisi&rft.date=2017&rft.isbn=9780525510307&rft.pub=Spiegel+%26+Grau&rft.place=New+York&rft_dat=<nii>BB25851803</nii>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_nii_cinii_1971149384834651084"
+  }, {
+    "pnx" : {
+      "search" : {
+        "description" : [ "Ta-Nehisi Coates offers a framework for understanding our nation's history and current crisis. Americans have built an empire on the idea of \"race,\" a falsehood that damages us all but falls most heavily on the bodies of black women and men -- bodies exploited through slavery and segregation, and, today, threatened, locked up, and murdered out of all proportion. What is it like to inhabit a black body and find a way to live within it? And how can we all honestly reckon with this fraught history and free ourselves from its burden? Between the World and Me is Coates's attempt to answer these questions in a letter to his adolescent son. Coates shares with his son -- and readers -- the story of his awakening to the truth about his place in the world through a series of revelatory experiences, from Howard University to Civil War battlefields, from the South Side of Chicago to Paris, from his childhood home to the living rooms of mothers whose children's lives were taken as American plunder\nContains police brutality and racial discrimination." ],
+        "title" : [ "Book Club in a Bag: Between the world and me" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "isbn" : [ "1925240703", "9780812993547", "0812993543", "9781925240702" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Spiegel & Grau" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2015" ],
+        "enddate" : [ "2015" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNpjZuAytDQyNTIxMDcw5mQQcsrPz1ZwzilNUsjMU0hUcEpM52FgTUvMKU7lhdLcDJpuriHOHrrpOflJiTklmSU5qZl5KakV8cmJJYk5-enxxmZm5hYGhkYGBqSoBQAqAChW" ],
+        "scope" : [ "GKADR" ],
+        "contributor" : [ "Coates, Ta-Nehisi" ],
+        "creationdate" : [ "2015" ],
+        "subject" : [ "Attitudes", "Childhood and youth", "Public opinion", "Race relations", "Social conditions", "Social history", "Students" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "Ta-Nehisi Coates offers a framework for understanding our nation's history and current crisis. Americans have built an empire on the idea of \"race,\" a falsehood that damages us all but falls most heavily on the bodies of black women and men -- bodies exploited through slavery and segregation, and, today, threatened, locked up, and murdered out of all proportion. What is it like to inhabit a black body and find a way to live within it? And how can we all honestly reckon with this fraught history and free ourselves from its burden? Between the World and Me is Coates's attempt to answer these questions in a letter to his adolescent son. Coates shares with his son -- and readers -- the story of his awakening to the truth about his place in the world through a series of revelatory experiences, from Howard University to Civil War battlefields, from the South Side of Chicago to Paris, from his childhood home to the living rooms of mothers whose children's lives were taken as American plunder\nContains police brutality and racial discrimination." ],
+        "format" : [ "152 pages" ],
+        "type" : [ "book" ],
+        "title" : [ "Book Club in a Bag: Between the world and me" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "contributor" : [ "Coates, Ta-Nehisi" ],
+        "publisher" : [ "New York: Spiegel & Grau" ],
+        "creationdate" : [ "2015" ],
+        "identifier" : [ "ISBN: 1925240703", "ISBN: 9780812993547", "ISBN: 0812993543", "ISBN: 9781925240702" ],
+        "language" : [ "eng" ],
+        "subject" : [ "Attitudes ;  Childhood and youth ;  Public opinion ;  Race relations ;  Social conditions ;  Social history ;  Students" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "1925240703", "9780812993547", "0812993543", "9781925240702" ],
+        "abstract" : [ "Ta-Nehisi Coates offers a framework for understanding our nation's history and current crisis. Americans have built an empire on the idea of \"race,\" a falsehood that damages us all but falls most heavily on the bodies of black women and men -- bodies exploited through slavery and segregation, and, today, threatened, locked up, and murdered out of all proportion. What is it like to inhabit a black body and find a way to live within it? And how can we all honestly reckon with this fraught history and free ourselves from its burden? Between the World and Me is Coates's attempt to answer these questions in a letter to his adolescent son. Coates shares with his son -- and readers -- the story of his awakening to the truth about his place in the world through a series of revelatory experiences, from Howard University to Civil War battlefields, from the South Side of Chicago to Paris, from his childhood home to the living rooms of mothers whose children's lives were taken as American plunder\nContains police brutality and racial discrimination." ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "addau" : [ "Coates, Ta-Nehisi" ],
+        "btitle" : [ "Book Club in a Bag: Between the world and me" ],
+        "date" : [ "2015" ],
+        "risdate" : [ "2015" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Spiegel & Grau" ],
+        "tpages" : [ "152 pages", "4 copies" ]
+      },
+      "facets" : {
+        "topic" : [ "Attitudes", "Childhood and youth", "Public opinion", "Race relations", "Social conditions", "Social history", "Students" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_3667801200" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2015" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Book Club in a Bag" ],
+        "author" : [ "Coates, Ta-Nehisi" ],
+        "creationdate" : [ "2015" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_366780120" ],
+        "addsrcrecordid" : [ "eNpjZuAytDQyNTIxMDcw5mQQcsrPz1ZwzilNUsjMU0hUcEpM52FgTUvMKU7lhdLcDJpuriHOHrrpOflJiTklmSU5qZl5KakV8cmJJYk5-enxxmZm5hYGhkYGBqSoBQAqAChW" ],
+        "sourcerecordid" : [ "366780120" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_3667801200" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_366780120" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0024093299" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:08&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Book+Club+in+a+Bag%3A+Between+the+world+and+me&rft.au=Coates%2C+Ta-Nehisi&rft.date=2015&rft.isbn=1925240703&rft.pub=Spiegel+%26+Grau&rft.place=New+York&rft_dat=<globaltitleindex>366780120</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_366780120"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Between the world and me" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "isbn" : [ "9781925240702", "1925240703" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Text Pub. Co" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2015" ],
+        "enddate" : [ "2015" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNotjj2LAjEQQANyoHjbW25huzAzSSaZUsX7AMFGa8kms7igK7iCf_9O7pr3usebmEpCRCFPDgLQ1FTj2LdAKAIAbmYWa308VYf6cdb6ebtfSp2GUl_13bx16TJq9e-5OX5sD5uvZrf__N6sdk0mIWmIO8EI7FOG5AISxtilzGTbNgtZWxIhFOycjb7w74sqxxLQMbN6hLlZ_nWHvj_l_kWUgOjERheEbSD2Hn4ALA8zlA" ],
+        "scope" : [ "RYH" ],
+        "creationdate" : [ "2015" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1971149384796372655$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book" ],
+        "title" : [ "Between the world and me" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "publisher" : [ "Melbourne: Text Pub. Co" ],
+        "creationdate" : [ "2015" ],
+        "identifier" : [ "ISBN: 9781925240702", "ISBN: 1925240703" ],
+        "language" : [ "eng" ],
+        "keyword" : [ "African-Americans -- United States -- Public opinion ;  African-Americans -- United States -- Social conditions ;  Race discrimination -- United States ;  United States -- Race relations ;  Whites -- United States -- Attitudes" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9781925240702", "1925240703" ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "btitle" : [ "Between the world and me" ],
+        "date" : [ "2015" ],
+        "risdate" : [ "2015" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "Melbourne" ],
+        "pub" : [ "Text Pub. Co" ]
+      },
+      "facets" : {
+        "prefilter" : [ "books" ],
+        "collection" : [ "CiNii Complete" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-c2929-26f918065ac0a4712188fac623bbc9233da210d1f4385d6819ee68d714666e510" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2015" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Between the world and me" ],
+        "author" : [ "Coates, Ta-Nehisi" ],
+        "creationdate" : [ "2015" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "nii" ],
+        "recordid" : [ "cdi_nii_cinii_1971149384796372655" ],
+        "addsrcrecordid" : [ "eNotjj2LAjEQQANyoHjbW25huzAzSSaZUsX7AMFGa8kms7igK7iCf_9O7pr3usebmEpCRCFPDgLQ1FTj2LdAKAIAbmYWa308VYf6cdb6ebtfSp2GUl_13bx16TJq9e-5OX5sD5uvZrf__N6sdk0mIWmIO8EI7FOG5AISxtilzGTbNgtZWxIhFOycjb7w74sqxxLQMbN6hLlZ_nWHvj_l_kWUgOjERheEbSD2Hn4ALA8zlA" ],
+        "sourcerecordid" : [ "BB20886968" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-c2929-26f918065ac0a4712188fac623bbc9233da210d1f4385d6819ee68d714666e510" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0024093299" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:08&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-nii&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Between+the+world+and+me&rft.au=Coates%2C+Ta-Nehisi&rft.date=2015&rft.isbn=9781925240702&rft.pub=Text+Pub.+Co&rft.place=Melbourne&rft_dat=<nii>BB20886968</nii>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_nii_cinii_1971149384796372655"
+  }, {
+    "pnx" : {
+      "search" : {
+        "description" : [ "Winner, Kirkus Prize for Non-Fiction, 2015 In the 150 years since the end of the Civil War and the ratification of the Thirteenth Amendment, the story of race and America has remained a brutally simple one, written on flesh: it is the story of the black body, exploited to create the country's foundational wealth, violently segregated to unite a nation after a civil war, and, today, still disproportionately threatened, locked up and killed in the streets. What is it like to inhabit a black body and find a way to live within it? And how can America reckon with its fraught racial history? Between the World and Me is Ta-Nehisi Coates' attempt to answer those questions, presented in the form of a letter to his adolescent son. Coates shares with his son the story of his own awakening to the truth about history and race through a series of revelatory experiences: immersion in nationalist mythology as a child; engagement with history, poetry and love at Howard University; travels to Civil War battlefields and the South Side of Chicago; a journey to France that reorients his sense of the world; and pilgrimages to the homes of mothers whose children's lives have been taken as American plunder. Taken together, these stories map a winding path towards a kind of liberation—a journey from fear and confusion, to a full and honest understanding of the world as it is. Masterfully woven from lyrical personal narrative, reimagined history, and fresh, emotionally charged reportage, Between the World and Me offers a powerful new framework for understanding America's history and current crisis, and a transcendent vision for a way forward. Ta-Nehisi Coates is a national correspondent for the Atlantic and the author of the memoir The Beautiful Struggle . Coates has received the National Magazine Award, the Hillman Prize for Opinion and Analysis Journalism, and the George Polk Award for his Atlantic cover story 'The Case for Reparations'. He lives in New York with his wife and son. 'Coates offers this eloquent memoir as a letter to his teenage son, bearing witness to his own experiences and conveying passionate hopes for his son's life...this moving, potent testament might have been titled Black Lives Matter .' Kirkus Reviews 'I've been wondering who might fill the intellectual void that plagued me after James Baldwin died. Clearly it is Ta-Nehisi Coates. The language of Between the World and Me , like Coates' journey, is visceral, eloquent and beautifully redemptive. And its examination of the hazards and hopes of black male life is as profound as it is revelatory. This is required reading.' Toni Morrison 'Extraordinary...Ta-Nehisi Coates...writes an impassioned letter to his teenage son—a letter both loving and full of a parent's dread—counselling him on the history of American violence against the black body, the young African-American's extreme vulnerability to wrongful arrest, police violence, and disproportionate incarceration.' David Remnick, New Yorker 'A searing meditation on what it means to be black in America today...as compelling a portrait of a father–son relationship as Martin Amis's Experience or Geoffrey Wolff's The Duke of Deception .' New York Times 'Coates possesses a profoundly empathetic imagination and a tough intellect...Coates speaks to America, but Australia has reason to listen.' Monthly 'Heartbreaking, confronting, it draws power from understatement in dealing with race in America and the endless wrong-headed concept that whites are somehow entitled to subjugate everyone else.' Capital..." ],
+        "title" : [ "Between the world and me" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "isbn" : [ "9780812993547", "0812993543", "9780525510307", "0525510303", "1922253383", "9781922253385" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Spiegel & Grau" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2015" ],
+        "enddate" : [ "2015" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNpFjs1Lw0AQxRekoNbcPebgNTA7s7O7c9T6CcVe9BzS7ASjNYGktP--WxS8vAc_3nu8M1NIiBAtihC7sDCXCJbhRODcFPP8CZABWu_Chbm-0_1RdSj3H1oex2mXymZI5bdemUXX7GYt_nxp3h8f3lbP1Xrz9LK6XVeto4iVhdgqoVJkiopbh41QYlBxnqT1TYockChjBOlUPLMEC5Q1Nztampvf3fGgU5r6g9bbcfya6839az6KyA7R_8eGvq_b_qRWAkQfBEQsB3JWgH4A6ulAtw" ],
+        "scope" : [ "RYH", "AHRNR" ],
+        "creationdate" : [ "2015" ],
+        "subject" : [ "Sociology" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1970867909915734190$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_true" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "Winner, Kirkus Prize for Non-Fiction, 2015 In the 150 years since the end of the Civil War and the ratification of the Thirteenth Amendment, the story of race and America has remained a brutally simple one, written on flesh: it is the story of the black body, exploited to create the country's foundational wealth, violently segregated to unite a nation after a civil war, and, today, still disproportionately threatened, locked up and killed in the streets. What is it like to inhabit a black body and find a way to live within it? And how can America reckon with its fraught racial history? Between the World and Me is Ta-Nehisi Coates' attempt to answer those questions, presented in the form of a letter to his adolescent son. Coates shares with his son the story of his own awakening to the truth about history and race through a series of revelatory experiences: immersion in nationalist mythology as a child; engagement with history, poetry and love at Howard University; travels to Civil War battlefields and the South Side of Chicago; a journey to France that reorients his sense of the world; and pilgrimages to the homes of mothers whose children's lives have been taken as American plunder. Taken together, these stories map a winding path towards a kind of liberation—a journey from fear and confusion, to a full and honest understanding of the world as it is. Masterfully woven from lyrical personal narrative, reimagined history, and fresh, emotionally charged reportage, Between the World and Me offers a powerful new framework for understanding America's history and current crisis, and a transcendent vision for a way forward. Ta-Nehisi Coates is a national correspondent for the Atlantic and the author of the memoir The Beautiful Struggle . Coates has received the National Magazine Award, the Hillman Prize for Opinion and Analysis Journalism, and the George Polk Award for his Atlantic cover story 'The Case for Reparations'. He lives in New York with his wife and son. 'Coates offers this eloquent memoir as a letter to his teenage son, bearing witness to his own experiences and conveying passionate hopes for his son's life...this moving, potent testament might have been titled Black Lives Matter .' Kirkus Reviews 'I've been wondering who might fill the intellectual void that plagued me after James Baldwin died. Clearly it is Ta-Nehisi Coates. The language of Between the World and Me , like Coates' journey, is visceral, eloquent and beautifully redemptive. And its examination of the hazards and hopes of black male life is as profound as it is revelatory. This is required reading.' Toni Morrison 'Extraordinary...Ta-Nehisi Coates...writes an impassioned letter to his teenage son—a letter both loving and full of a parent's dread—counselling him on the history of American violence against the black body, the young African-American's extreme vulnerability to wrongful arrest, police violence, and disproportionate incarceration.' David Remnick, New Yorker 'A searing meditation on what it means to be black in America today...as compelling a portrait of a father–son relationship as Martin Amis's Experience or Geoffrey Wolff's The Duke of Deception .' New York Times 'Coates possesses a profoundly empathetic imagination and a tough intellect...Coates speaks to America, but Australia has reason to listen.' Monthly 'Heartbreaking, confronting, it draws power from understatement in dealing with race in America and the endless wrong-headed concept that whites are somehow entitled to subjugate everyone else.' Capital..." ],
+        "format" : [ "1 online resource" ],
+        "type" : [ "book" ],
+        "title" : [ "Between the world and me" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "publisher" : [ "New York: Spiegel & Grau" ],
+        "creationdate" : [ "2015" ],
+        "identifier" : [ "ISBN: 9780812993547", "ISBN: 0812993543", "ISBN: 9780525510307", "ISBN: 0525510303", "ISBN: 1922253383", "ISBN: 9781922253385", "LCCN: 2015008120" ],
+        "language" : [ "eng" ],
+        "subject" : [ "Sociology" ],
+        "keyword" : [ "African-Americans -- United States -- Public opinion ;  African-Americans -- United States -- Social conditions ;  Biography & Autobiography ;  BIOGRAPHY & AUTOBIOGRAPHY / Personal Memoirs. bisacsh ;  HISTORY / United States / General. bisacsh ;  Nonfiction ;  Race discrimination -- United States ;  SOCIAL SCIENCE / Discrimination & Race Relations. bisacsh ;  United States -- Race relations ;  Whites -- United States -- Attitudes" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9780812993547", "0812993543", "9780525510307", "0525510303", "1922253383", "9781922253385" ],
+        "abstract" : [ "Winner, Kirkus Prize for Non-Fiction, 2015 In the 150 years since the end of the Civil War and the ratification of the Thirteenth Amendment, the story of race and America has remained a brutally simple one, written on flesh: it is the story of the black body, exploited to create the country's foundational wealth, violently segregated to unite a nation after a civil war, and, today, still disproportionately threatened, locked up and killed in the streets. What is it like to inhabit a black body and find a way to live within it? And how can America reckon with its fraught racial history? Between the World and Me is Ta-Nehisi Coates' attempt to answer those questions, presented in the form of a letter to his adolescent son. Coates shares with his son the story of his own awakening to the truth about history and race through a series of revelatory experiences: immersion in nationalist mythology as a child; engagement with history, poetry and love at Howard University; travels to Civil War battlefields and the South Side of Chicago; a journey to France that reorients his sense of the world; and pilgrimages to the homes of mothers whose children's lives have been taken as American plunder. Taken together, these stories map a winding path towards a kind of liberation—a journey from fear and confusion, to a full and honest understanding of the world as it is. Masterfully woven from lyrical personal narrative, reimagined history, and fresh, emotionally charged reportage, Between the World and Me offers a powerful new framework for understanding America's history and current crisis, and a transcendent vision for a way forward. Ta-Nehisi Coates is a national correspondent for the Atlantic and the author of the memoir The Beautiful Struggle . Coates has received the National Magazine Award, the Hillman Prize for Opinion and Analysis Journalism, and the George Polk Award for his Atlantic cover story 'The Case for Reparations'. He lives in New York with his wife and son. 'Coates offers this eloquent memoir as a letter to his teenage son, bearing witness to his own experiences and conveying passionate hopes for his son's life...this moving, potent testament might have been titled Black Lives Matter .' Kirkus Reviews 'I've been wondering who might fill the intellectual void that plagued me after James Baldwin died. Clearly it is Ta-Nehisi Coates. The language of Between the World and Me , like Coates' journey, is visceral, eloquent and beautifully redemptive. And its examination of the hazards and hopes of black male life is as profound as it is revelatory. This is required reading.' Toni Morrison 'Extraordinary...Ta-Nehisi Coates...writes an impassioned letter to his teenage son—a letter both loving and full of a parent's dread—counselling him on the history of American violence against the black body, the young African-American's extreme vulnerability to wrongful arrest, police violence, and disproportionate incarceration.' David Remnick, New Yorker 'A searing meditation on what it means to be black in America today...as compelling a portrait of a father–son relationship as Martin Amis's Experience or Geoffrey Wolff's The Duke of Deception .' New York Times 'Coates possesses a profoundly empathetic imagination and a tough intellect...Coates speaks to America, but Australia has reason to listen.' Monthly 'Heartbreaking, confronting, it draws power from understatement in dealing with race in America and the endless wrong-headed concept that whites are somehow entitled to subjugate everyone else.' Capital..." ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "btitle" : [ "Between the world and me" ],
+        "date" : [ "2015" ],
+        "risdate" : [ "2015" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Spiegel & Grau" ],
+        "tpages" : [ "1 online resource" ]
+      },
+      "facets" : {
+        "topic" : [ "Sociology" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "CiNii Complete", "OverDrive Ebooks" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-c4382-108ce32e38538e2b42a93d50e94639c6ad8572332a9209fe9655971035978cef3" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2015" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Between the world and me" ],
+        "author" : [ "Coates, Ta-Nehisi" ],
+        "creationdate" : [ "2015" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "overdrive_nii_c" ],
+        "recordid" : [ "cdi_overdrive_books_ODN0002254226" ],
+        "addsrcrecordid" : [ "eNpFjs1Lw0AQxRekoNbcPebgNTA7s7O7c9T6CcVe9BzS7ASjNYGktP--WxS8vAc_3nu8M1NIiBAtihC7sDCXCJbhRODcFPP8CZABWu_Chbm-0_1RdSj3H1oex2mXymZI5bdemUXX7GYt_nxp3h8f3lbP1Xrz9LK6XVeto4iVhdgqoVJkiopbh41QYlBxnqT1TYockChjBOlUPLMEC5Q1Nztampvf3fGgU5r6g9bbcfya6839az6KyA7R_8eGvq_b_qRWAkQfBEQsB3JWgH4A6ulAtw" ],
+        "sourcerecordid" : [ "ODN0002254226" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-c4382-108ce32e38538e2b42a93d50e94639c6ad8572332a9209fe9655971035978cef3" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0024093292" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:08&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-overdrive_nii_c&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Between+the+world+and+me&rft.au=Coates%2C+Ta-Nehisi&rft.date=2015&rft.isbn=9780812993547&rft.pub=Spiegel+%26+Grau&rft.place=New+York&rft_dat=<overdrive_nii_c>ODN0002254226</overdrive_nii_c>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_overdrive_books_ODN0002254226"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Between the world and me" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "isbn" : [ "9780812993547", "0812993543" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "One World" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2015" ],
+        "enddate" : [ "2015" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNotjM9Lw0AQhRekoNbcPebgNTCzs9OdOWrxFxS86FmSnVmM1Aim0H_fFL28Bx_ve2eh0SwgGFWJU16FywjIcCJwHpp5_gRYQMRNyhfh-s4PR_epPXx4e_z-2VvbT9Z--VVY1X4_e_Pf6_D2cP-6fep2L4_P29tdVzCzdOqFmTQbG1VPtFHtbShDLEXAqlXth8ygII5kKCSJWAWJrS4S0zrc_P1O4_hexlOiZsSky1RYOKe4aL8amTaM" ],
+        "scope" : [ "RYH" ],
+        "creationdate" : [ "2015" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1971149384858574218$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_true" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book" ],
+        "title" : [ "Between the world and me" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "publisher" : [ "New York: One World" ],
+        "creationdate" : [ "2015" ],
+        "identifier" : [ "ISBN: 9780812993547", "ISBN: 0812993543", "LCCN: 2015008120" ],
+        "language" : [ "eng" ],
+        "keyword" : [ "African-Americans -- United States -- Public opinion ;  African-Americans -- United States -- Social conditions ;  Race discrimination -- United States ;  United States -- Race relations ;  Whites -- United States -- Attitudes" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9780812993547", "0812993543" ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "btitle" : [ "Between the world and me" ],
+        "date" : [ "2015" ],
+        "risdate" : [ "2015" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "One World" ]
+      },
+      "facets" : {
+        "prefilter" : [ "books" ],
+        "collection" : [ "CiNii Complete" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-c1758-9ec55397d5d3fe43699adbcb2cc80dfdf9ab750908e13d183843598135df7d553" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2015" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Between the world and me" ],
+        "author" : [ "Coates, Ta-Nehisi" ],
+        "creationdate" : [ "2015" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "nii" ],
+        "recordid" : [ "cdi_nii_cinii_1971149384858574218" ],
+        "addsrcrecordid" : [ "eNotjM9Lw0AQhRekoNbcPebgNTCzs9OdOWrxFxS86FmSnVmM1Aim0H_fFL28Bx_ve2eh0SwgGFWJU16FywjIcCJwHpp5_gRYQMRNyhfh-s4PR_epPXx4e_z-2VvbT9Z--VVY1X4_e_Pf6_D2cP-6fep2L4_P29tdVzCzdOqFmTQbG1VPtFHtbShDLEXAqlXth8ygII5kKCSJWAWJrS4S0zrc_P1O4_hexlOiZsSky1RYOKe4aL8amTaM" ],
+        "sourcerecordid" : [ "BC03121928" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-c1758-9ec55397d5d3fe43699adbcb2cc80dfdf9ab750908e13d183843598135df7d553" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0024093292" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:08&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-nii&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Between+the+world+and+me&rft.au=Coates%2C+Ta-Nehisi&rft.date=2015&rft.isbn=9780812993547&rft.pub=One+World&rft.place=New+York&rft_dat=<nii>BC03121928</nii>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_nii_cinii_1971149384858574218"
+  }, {
+    "pnx" : {
+      "search" : {
+        "description" : [ "#1 NEW YORK TIMES BESTSELLER * NATIONAL BOOK AWARD WINNER * NAMED ONE OF TIME 'S TEN BEST NONFICTION BOOKS OF THE DECADE * PULITZER PRIZE FINALIST * NATIONAL BOOK CRITICS CIRCLE AWARD FINALIST * ONE OF OPRAH'S \"BOOKS THAT HELP ME THROUGH\" * NOW AN HBO ORIGINAL SPECIAL EVENT Hailed by Toni Morrison as \"required reading,\" a bold and personal." ],
+        "title" : [ "Between the world and me" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "isbn" : [ "9780812993547", "0812993543", "9781925240702", "1925240703", "0679645985", "9780679645986", "1922253383", "9781922253385", "0679645985", "9780679645986" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "One World", "Text Publishing Company", "Random House Publishing Group", "Text Publishing" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2015" ],
+        "enddate" : [ "2015" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNqFkD1Pw0AMhg8hEKV0Z8yAhBgqne_LdyMt5UOq6ILEGF0SVw0NCeRC8_c5moq1iz340ePXPmGX4IQQWkorT9nEoeUWhHNSKzxnIwdcKA5SXbBJCB-cc9ACjMIRu55R1xPVSbehpG_aqkh8XSSfdMXO1r4KNDn0MXt_XLzNn6fL1dPL_H459aCcVDCF3Cow1iBfK2GcdFqjVj7PfR53UEzhDABmWhXaaut9YQ3PqMg5ZVoTyTG7GczNjtqiLXeUZk2zDenq4TVGFWAVgo3Y3YD5sKU-bJqqC-muooGNJ_-_QB9nuUFnlHbWRPZ2YL_a5vuHQpfusZzqrvVVupjNoxPV3nqMFBwV3zsPJ9VlmeblXwWHcYKOO0QVMwJa-Qu1x3nO" ],
+        "scope" : [ "RYH", "AHRNR" ],
+        "creationdate" : [ "2015" ],
+        "subject" : [ "African Americans", "Race discrimination", "Race relations", "Racism", "Sociology", "White people" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1970867909774385178$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_true" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "#1 NEW YORK TIMES BESTSELLER * NATIONAL BOOK AWARD WINNER * NAMED ONE OF TIME 'S TEN BEST NONFICTION BOOKS OF THE DECADE * PULITZER PRIZE FINALIST * NATIONAL BOOK CRITICS CIRCLE AWARD FINALIST * ONE OF OPRAH'S \"BOOKS THAT HELP ME THROUGH\" * NOW AN HBO ORIGINAL SPECIAL EVENT Hailed by Toni Morrison as \"required reading,\" a bold and personal." ],
+        "format" : [ "134" ],
+        "type" : [ "book" ],
+        "title" : [ "Between the world and me" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "edition" : [ "1" ],
+        "publisher" : [ "New York: One World" ],
+        "creationdate" : [ "2015" ],
+        "identifier" : [ "ISBN: 9780812993547", "ISBN: 0812993543", "ISBN: 9781925240702", "ISBN: 1925240703", "ISBN: 0679645985", "ISBN: 9780679645986", "EISBN: 1922253383", "EISBN: 9781922253385", "EISBN: 0679645985", "EISBN: 9780679645986", "OCLC: 910240134", "OCLC: 1031967206" ],
+        "language" : [ "eng" ],
+        "subject" : [ "African Americans ;  Race discrimination ;  Race relations ;  Racism ;  Sociology ;  White people" ],
+        "keyword" : [ "African American Nonfiction ;  African-Americans -- United States -- Public opinion ;  African-Americans -- United States -- Social conditions ;  Biography & Autobiography ;  Nonfiction ;  Race discrimination -- United States ;  United States -- Race relations ;  Whites -- United States -- Attitudes" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9780812993547", "0812993543", "9781925240702", "1925240703", "0679645985", "9780679645986" ],
+        "abstract" : [ "#1 NEW YORK TIMES BESTSELLER * NATIONAL BOOK AWARD WINNER * NAMED ONE OF TIME 'S TEN BEST NONFICTION BOOKS OF THE DECADE * PULITZER PRIZE FINALIST * NATIONAL BOOK CRITICS CIRCLE AWARD FINALIST * ONE OF OPRAH'S \"BOOKS THAT HELP ME THROUGH\" * NOW AN HBO ORIGINAL SPECIAL EVENT Hailed by Toni Morrison as \"required reading,\" a bold and personal." ],
+        "edition" : [ "1" ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "btitle" : [ "Between the world and me" ],
+        "date" : [ "2015" ],
+        "risdate" : [ "2015" ],
+        "eisbn" : [ "1922253383", "9781922253385", "0679645985", "9780679645986" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "One World" ],
+        "oclcid" : [ "910240134", "1031967206" ],
+        "tpages" : [ "134" ]
+      },
+      "facets" : {
+        "topic" : [ "African Americans", "Race discrimination", "Race relations", "Racism", "Sociology", "White people" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "CiNii Complete", "OverDrive Ebooks" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-a149341-1c84168670f42693955754accac216e29996117b54d5858aad860bedc0eb55ee3" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2015" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Between the world and me" ],
+        "author" : [ "Coates, Ta-Nehisi" ],
+        "creationdate" : [ "2015" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "proquest_overd" ],
+        "recordid" : [ "cdi_proquest_ebookcentral_EBC2074086" ],
+        "addsrcrecordid" : [ "eNqFkD1Pw0AMhg8hEKV0Z8yAhBgqne_LdyMt5UOq6ILEGF0SVw0NCeRC8_c5moq1iz340ePXPmGX4IQQWkorT9nEoeUWhHNSKzxnIwdcKA5SXbBJCB-cc9ACjMIRu55R1xPVSbehpG_aqkh8XSSfdMXO1r4KNDn0MXt_XLzNn6fL1dPL_H459aCcVDCF3Cow1iBfK2GcdFqjVj7PfR53UEzhDABmWhXaaut9YQ3PqMg5ZVoTyTG7GczNjtqiLXeUZk2zDenq4TVGFWAVgo3Y3YD5sKU-bJqqC-muooGNJ_-_QB9nuUFnlHbWRPZ2YL_a5vuHQpfusZzqrvVVupjNoxPV3nqMFBwV3zsPJ9VlmeblXwWHcYKOO0QVMwJa-Qu1x3nO" ],
+        "sourcerecordid" : [ "EBC5337485" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-a149341-1c84168670f42693955754accac216e29996117b54d5858aad860bedc0eb55ee3" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC2074086" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0023984264" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:08&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest_overd&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Between+the+world+and+me&rft.au=Coates%2C+Ta-Nehisi&rft.date=2015&rft.isbn=9780812993547&rft.eisbn=1922253383&rft.edition=1&rft.pub=One+World&rft.place=New+York&rft_id=info:oclcnum/910240134&rft_dat=<proquest_overd>EBC5337485</proquest_overd>&svc_dat=viewit&rft_pqid=EBC2074086"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentral_EBC2074086"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Other Titles", "Between the World and Me" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "isbn" : [ "9780812993547", "0812993543", "9780679645986", "0679645985" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Random House Publishing Group" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2015" ],
+        "enddate" : [ "2015" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy0sKwjAUQNGIKH6aPbgBIXn5vrEozpx0HtrypMVgahL370BX4OhyBnfBODovrEOrDXq7_NpLQFRGuzXbSaEkWgfCbhgvZeoFAEiDYLesudWR8qGdaqTSsNW9i4X4r3sGl3N7uh7nnF5vKjVQn9JjoGfNXRzGbq6USzBKOe1NkCKgVn9NH-vgN1o" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2015" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/5337485-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "Other Titles" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "publisher" : [ "United States: Random House Publishing Group" ],
+        "ispartof" : [ "Between the World and Me, 2015" ],
+        "identifier" : [ "ISBN: 9780812993547", "ISBN: 0812993543", "EISBN: 9780679645986", "EISBN: 0679645985", "OCLC: 1031967206", "LCCallNum: HT1521 .C638 2015" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "9780812993547", "0812993543" ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "btitle" : [ "Between the World and Me" ],
+        "atitle" : [ "Other Titles" ],
+        "date" : [ "2015" ],
+        "risdate" : [ "2015" ],
+        "eisbn" : [ "9780679645986", "0679645985" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Random House Publishing Group" ],
+        "oclcid" : [ "1031967206" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_5337485_10_943" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2015" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Other Titles" ],
+        "author" : [ "Coates, Ta-Nehisi" ],
+        "creationdate" : [ "2015" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_5337485_10_94" ],
+        "addsrcrecordid" : [ "eNqdy0sKwjAUQNGIKH6aPbgBIXn5vrEozpx0HtrypMVgahL370BX4OhyBnfBODovrEOrDXq7_NpLQFRGuzXbSaEkWgfCbhgvZeoFAEiDYLesudWR8qGdaqTSsNW9i4X4r3sGl3N7uh7nnF5vKjVQn9JjoGfNXRzGbq6USzBKOe1NkCKgVn9NH-vgN1o" ],
+        "sourcerecordid" : [ "EBC5337485_10_94" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_5337485_10_943" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC5337485_10_94" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0018058848" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/5337485-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:08&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Other+Titles&rft.btitle=Between+the+World+and+Me&rft.au=Coates%2C+Ta-Nehisi&rft.date=2015&rft.isbn=9780812993547&rft.eisbn=9780679645986&rft.pub=Random+House+Publishing+Group&rft.place=United+States&rft_id=info:oclcnum/1031967206&rft_dat=<proquest>EBC5337485_10_94</proquest>&svc_dat=viewit&rft_pqid=EBC5337485_10_94"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_5337485_10_94"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "About the Author", "Between the World and Me" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "isbn" : [ "9780812993547", "0812993543", "9780679645986", "0679645985" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Random House Publishing Group" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2015" ],
+        "enddate" : [ "2015" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy0EKwjAQQNGIKFoteIReQEgmnSSzLKJ4APchKZGKxdQkvb8LPYGrz1v8BatJG640qRbJqOXXRgCRxFavWSW4FKQ0cLVhdc4PzwFAIIHaskPn41yaMoSmm8sQ056t7m7Mof51x-Byvp2uxynF9xxyscHH-OzDqyQ39oObSkjZopS6NWiFsITyr-kD08g4ug" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2015" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/5337485-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "About the Author" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "publisher" : [ "United States: Random House Publishing Group" ],
+        "ispartof" : [ "Between the World and Me, 2015" ],
+        "identifier" : [ "ISBN: 9780812993547", "ISBN: 0812993543", "EISBN: 9780679645986", "EISBN: 0679645985", "OCLC: 1031967206", "LCCallNum: HT1521 .C638 2015" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "9780812993547", "0812993543" ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "btitle" : [ "Between the World and Me" ],
+        "atitle" : [ "About the Author" ],
+        "date" : [ "2015" ],
+        "risdate" : [ "2015" ],
+        "eisbn" : [ "9780679645986", "0679645985" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Random House Publishing Group" ],
+        "oclcid" : [ "1031967206" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_5337485_11_953" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2015" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "About the Author" ],
+        "author" : [ "Coates, Ta-Nehisi" ],
+        "creationdate" : [ "2015" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_5337485_11_95" ],
+        "addsrcrecordid" : [ "eNqdy0EKwjAQQNGIKFoteIReQEgmnSSzLKJ4APchKZGKxdQkvb8LPYGrz1v8BatJG640qRbJqOXXRgCRxFavWSW4FKQ0cLVhdc4PzwFAIIHaskPn41yaMoSmm8sQ056t7m7Mof51x-Byvp2uxynF9xxyscHH-OzDqyQ39oObSkjZopS6NWiFsITyr-kD08g4ug" ],
+        "sourcerecordid" : [ "EBC5337485_11_95" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_5337485_11_953" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC5337485_11_95" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0018058848" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/5337485-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:08&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=About+the+Author&rft.btitle=Between+the+World+and+Me&rft.au=Coates%2C+Ta-Nehisi&rft.date=2015&rft.isbn=9780812993547&rft.eisbn=9780679645986&rft.pub=Random+House+Publishing+Group&rft.place=United+States&rft_id=info:oclcnum/1031967206&rft_dat=<proquest>EBC5337485_11_95</proquest>&svc_dat=viewit&rft_pqid=EBC5337485_11_95"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_5337485_11_95"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Epigraph", "Between the World and Me" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "isbn" : [ "9780812993547", "0812993543", "9780679645986", "0679645985" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Random House Publishing Group" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2015" ],
+        "enddate" : [ "2015" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy0sOwiAUQNFnjKZ-WIoJn_LgjU2NC3BOaENtYyMIuH8HugJHN2dwV8DIWI6GsNVkcf21FZJI6dZsYS-4EoRGcmyAlTL3XEopNEncQdOl-Z59mo6wGf1SAvv1APzS3c7XU8rx9Q6lutDH-BjCs2a_DJNPNeTitFKmtdpph-qP5QM5rTUl" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2015" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/5337485-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "Epigraph" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Coates, Ta-Nehisi" ],
+        "publisher" : [ "United States: Random House Publishing Group" ],
+        "ispartof" : [ "Between the World and Me, 2015" ],
+        "identifier" : [ "ISBN: 9780812993547", "ISBN: 0812993543", "EISBN: 9780679645986", "EISBN: 0679645985", "OCLC: 1031967206", "LCCallNum: HT1521 .C638 2015" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "9780812993547", "0812993543" ],
+        "au" : [ "Coates, Ta-Nehisi" ],
+        "btitle" : [ "Between the World and Me" ],
+        "atitle" : [ "Epigraph" ],
+        "date" : [ "2015" ],
+        "risdate" : [ "2015" ],
+        "eisbn" : [ "9780679645986", "0679645985" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Random House Publishing Group" ],
+        "oclcid" : [ "1031967206" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_5337485_5_63" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Coates, Ta-Nehisi" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2015" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Epigraph" ],
+        "author" : [ "Coates, Ta-Nehisi" ],
+        "creationdate" : [ "2015" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_5337485_5_6" ],
+        "addsrcrecordid" : [ "eNqdy0sOwiAUQNFnjKZ-WIoJn_LgjU2NC3BOaENtYyMIuH8HugJHN2dwV8DIWI6GsNVkcf21FZJI6dZsYS-4EoRGcmyAlTL3XEopNEncQdOl-Z59mo6wGf1SAvv1APzS3c7XU8rx9Q6lutDH-BjCs2a_DJNPNeTitFKmtdpph-qP5QM5rTUl" ],
+        "sourcerecordid" : [ "EBC5337485_5_6" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_5337485_5_63" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC5337485_5_6" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0018058846" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/5337485-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:08&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Epigraph&rft.btitle=Between+the+World+and+Me&rft.au=Coates%2C+Ta-Nehisi&rft.date=2015&rft.isbn=9780812993547&rft.eisbn=9780679645986&rft.pub=Random+House+Publishing+Group&rft.place=United+States&rft_id=info:oclcnum/1031967206&rft_dat=<proquest>EBC5337485_5_6</proquest>&svc_dat=viewit&rft_pqid=EBC5337485_5_6"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_5337485_5_6"
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "298",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "491",
+    "PC_SEARCH_TIME_TOTAL" : "789",
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "81",
+    "CALL_SOLR_GET_IDS_LIST" : "265",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "49",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "3",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "2",
+    "RETRIVE_FROM_DB_RECORDS" : "32",
+    "RETRIVE_FROM_DB_RELATIONS" : "17",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "45",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "4",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "70",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "468",
+    "REMOTEVE_CALL_SEARCH" : "2134",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "1",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "2136",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 2137,
+    "COMBINED_SEARCH_TIME" : 2215,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ {
+    "name" : "institution",
+    "values" : [ {
+      "value" : "4876",
+      "count" : "1"
+    }, {
+      "value" : "6535",
+      "count" : "1"
+    }, {
+      "value" : "6534",
+      "count" : "1"
+    }, {
+      "value" : "6533",
+      "count" : "1"
+    }, {
+      "value" : "6532",
+      "count" : "1"
+    }, {
+      "value" : "3126",
+      "count" : "1"
+    }, {
+      "value" : "4701",
+      "count" : "1"
+    }, {
+      "value" : "4706",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "books",
+      "count" : "8"
+    }, {
+      "value" : "book_chapters",
+      "count" : "3"
+    } ]
+  }, {
+    "name" : "creator",
+    "values" : [ {
+      "value" : "Coates Ta Nehisi",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "2011",
+      "count" : "1"
+    }, {
+      "value" : "2015",
+      "count" : "13"
+    }, {
+      "value" : "2016",
+      "count" : "1"
+    }, {
+      "value" : "2017",
+      "count" : "2"
+    }, {
+      "value" : "2020",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "online_resources",
+      "count" : "7"
+    }, {
+      "value" : "available_p",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "library",
+    "values" : [ {
+      "value" : "6535–124157410006535",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "location_code",
+    "values" : [ {
+      "value" : "6535–124157410006535–bks fl5",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "EBSCO Japanese DDA Purchased",
+      "count" : "8"
+    }, {
+      "value" : "YBP/eBrary DDA Purchased",
+      "count" : "8"
+    } ]
+  }, {
+    "name" : "genre",
+    "values" : [ {
+      "value" : "Autobiographies",
+      "count" : "2"
+    }, {
+      "value" : "Coming Of Age Fiction",
+      "count" : "1"
+    }, {
+      "value" : "Electronic Books",
+      "count" : "1"
+    }, {
+      "value" : "Biography",
+      "count" : "2"
+    }, {
+      "value" : "Autobiographies Literary Works",
+      "count" : "1"
+    }, {
+      "value" : "History",
+      "count" : "1"
+    }, {
+      "value" : "Bildungsromans",
+      "count" : "2"
+    }, {
+      "value" : "Autobiographies Literary Genre",
+      "count" : "1"
+    }, {
+      "value" : "Biographies",
+      "count" : "2"
+    }, {
+      "value" : "Autobiography",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Erlebnisbericht",
+      "count" : "2"
+    }, {
+      "value" : "Ethnische Beziehungen",
+      "count" : "2"
+    }, {
+      "value" : "Howard University Étudiants Biographies",
+      "count" : "2"
+    }, {
+      "value" : "Childhood And Youth Of A Person",
+      "count" : "2"
+    }, {
+      "value" : "African Americans United States Social Conditions",
+      "count" : "2"
+    }, {
+      "value" : "Coates Ta Nehisi",
+      "count" : "2"
+    }, {
+      "value" : "Social History",
+      "count" : "6"
+    }, {
+      "value" : "Africans",
+      "count" : "1"
+    }, {
+      "value" : "Coates Ta Nehisi Enfance Et Jeunesse",
+      "count" : "2"
+    }, {
+      "value" : "15 85 History Of America",
+      "count" : "2"
+    }, {
+      "value" : "Pères Et Fils",
+      "count" : "2"
+    }, {
+      "value" : "Sociology",
+      "count" : "2"
+    }, {
+      "value" : "Biography Autobiography Personal Memoirs",
+      "count" : "2"
+    }, {
+      "value" : "African Americans Public Opinion",
+      "count" : "2"
+    }, {
+      "value" : "Personnes Blanches États Unis Attitudes",
+      "count" : "2"
+    }, {
+      "value" : "Autobiographies",
+      "count" : "1"
+    }, {
+      "value" : "Civil Rights",
+      "count" : "3"
+    }, {
+      "value" : "Students",
+      "count" : "5"
+    }, {
+      "value" : "Racism",
+      "count" : "4"
+    }, {
+      "value" : "Attitudes",
+      "count" : "6"
+    }, {
+      "value" : "Social Sciences",
+      "count" : "2"
+    }, {
+      "value" : "African Americans Social Conditions United States",
+      "count" : "2"
+    }, {
+      "value" : "Book Group Discussion Kits",
+      "count" : "2"
+    }, {
+      "value" : "African Americans United States Public Opinion",
+      "count" : "2"
+    }, {
+      "value" : "Social Conditions",
+      "count" : "6"
+    }, {
+      "value" : "Fathers and Sons",
+      "count" : "6"
+    }, {
+      "value" : "Justice Raciale États Unis",
+      "count" : "2"
+    }, {
+      "value" : "Race Discrimination",
+      "count" : "7"
+    }, {
+      "value" : "Childhood and Youth",
+      "count" : "5"
+    }, {
+      "value" : "African Americans Social Conditions",
+      "count" : "2"
+    }, {
+      "value" : "Howard University Students Biography",
+      "count" : "2"
+    }, {
+      "value" : "Noirs Américains",
+      "count" : "2"
+    }, {
+      "value" : "Coates Ta Nehisi Childhood And Youth",
+      "count" : "2"
+    }, {
+      "value" : "History",
+      "count" : "4"
+    }, {
+      "value" : "History United States General",
+      "count" : "2"
+    }, {
+      "value" : "Noirs Américains Opinion Publique",
+      "count" : "2"
+    }, {
+      "value" : "Public Opinion",
+      "count" : "6"
+    }, {
+      "value" : "African American",
+      "count" : "2"
+    }, {
+      "value" : "African Americans",
+      "count" : "7"
+    }, {
+      "value" : "Noirs Américains Conditions Sociales",
+      "count" : "2"
+    }, {
+      "value" : "African American Journalists",
+      "count" : "1"
+    }, {
+      "value" : "Afroamerikanismus",
+      "count" : "2"
+    }, {
+      "value" : "Howard University",
+      "count" : "2"
+    }, {
+      "value" : "African Americans Public Opinion United States",
+      "count" : "2"
+    }, {
+      "value" : "White People",
+      "count" : "5"
+    }, {
+      "value" : "Race Discrimination United States",
+      "count" : "2"
+    }, {
+      "value" : "Discrimination Raciale États Unis",
+      "count" : "2"
+    }, {
+      "value" : "Père Et Enfant",
+      "count" : "2"
+    }, {
+      "value" : "Father and Child",
+      "count" : "4"
+    }, {
+      "value" : "Race Relations",
+      "count" : "8"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "eng",
+      "count" : "11"
+    } ]
+  } ],
+  "facetsCacheKey" : -954973598
+}
