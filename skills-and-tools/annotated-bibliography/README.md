@@ -67,6 +67,7 @@ Full change log: [CHANGELOG.md](CHANGELOG.md). Product requirements and the phas
 - **2026-11-24**: Documentation consolidation: merged the phase 2 and naming-migration PRDs into a single [PRD.md](PRD.md), moved change history into [CHANGELOG.md](CHANGELOG.md), and defined phase 3 directions (purpose-adaptive reading lists, guided human inquiry, and effort right-sizing).
 
 - **2026-12-17**: Primo field documentation updated in the keyed Search API reference (record-field inventory, availability vocabulary, electronic-evidence rule); the keyless PNX REST fallback was deprecated and archived (keyed Search API is the only Primo pathway, with documented skips when it cannot activate).
+- **2026-12-18**: Search API reference cross-checked against the official Ex Libris Search Output page and OpenAPI parameter list; response-envelope reference added (`info`, response-level facets, highlights), the cited/citing retrieval contract documented (unverified live), and the institution-facet caveat corrected (numeric facet values are directly usable; full code tables live in `primo-ve-connector`).
 
 ## Testing and Development
 

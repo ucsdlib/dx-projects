@@ -1,0 +1,3634 @@
+{
+  "info" : {
+    "totalResultsLocal" : 25,
+    "totalResultsPC" : 173,
+    "total" : 229,
+    "first" : 201,
+    "last" : 229
+  },
+  "highlights" : {
+    "termsUnion" : [ "California", "Maritime", "Academy", "Academy's", "California Maritime Academy", "(TitleAll:(\"California Maritime Academy\"))", "CALIFORNIA MARITIME ACADEMY", "California Maritime Academy's" ],
+    "title" : [ "California Maritime Academy", "(TitleAll:(\"California Maritime Academy\"))", "CALIFORNIA MARITIME ACADEMY", "California Maritime Academy's", "California", "Maritime", "Academy", "Academy's" ],
+    "creator" : [ "California", "Maritime", "Academy" ],
+    "contributor" : [ "California", "Maritime", "Academy" ],
+    "subject" : [ "California", "Maritime", "Academy" ],
+    "description" : [ "California", "Maritime", "Academy's", "Academy" ],
+    "addtitle" : [ "California", "Maritime", "Academy" ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9915195080706531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Student Fee Policy at the California Maritime Academy. a Report to the Legislature in Response to Supplemental Language to the 1984-85 Budget Act." ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)967662064" ],
+        "creationdate" : [ "1985" ],
+        "lds11" : [ "English." ],
+        "creator" : [ "California State Postsecondary Education Commission, Sacramento.$$QCalifornia State Postsecondary Education Commission, Sacramento." ],
+        "publisher" : [ "California Postsecondary Education Commission" ],
+        "description" : [ "Results of a study of student fee policies at the California Maritime Academy are presented, along with recommendations for setting and adjusting student fees. A description of the academy covers its levels, sources of budgetary and financial aid support, and educational costs. The long-term policy is based on the unique fiscal and academic requirements of the academy. Before examining the fee-setting mechanism, a set of principles and guidelines for setting and adjusting student charges of the academy are stated, based on charges recently adopted for California public higher education in general. The principles cover the establishment of academic policy, the use of fee revenues, the predictability of fees, unusual state fiscal circumstances, the state role in fee determination, student financial aid to offset fee increases, and information and monitoring of the fee policy. One main goal of the fee policy is to keep fees as low as possible and to make changes in fees gradual, moderate, and predictable, with the state bearing primary responsibility for the cost of providing postsecondary education but with students being responsible for a portion of that cost. Student fees subject to the policy should include the student services fee, the education fee, and the medical fee. (Sw)" ],
+        "mms" : [ "9915195080706531" ],
+        "genre" : [ "Reports - Descriptive" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "microfiche" ],
+        "lds39" : [ "25 p." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9915195080706531" ],
+        "recordid" : [ "alma9915195080706531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "UCB-b22732349x-01ucs_ber" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.016179645" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "aucorp" : [ "California State Postsecondary Education Commission, Sacramento." ],
+        "date" : [ "1985" ],
+        "abstract" : [ "Results of a study of student fee policies at the California Maritime Academy are presented, along with recommendations for setting and adjusting student fees. A description of the academy covers its levels, sources of budgetary and financial aid support, and educational costs. The long-term policy is based on the unique fiscal and academic requirements of the academy. Before examining the fee-setting mechanism, a set of principles and guidelines for setting and adjusting student charges of the academy are stated, based on charges recently adopted for California public higher education in general. The principles cover the establishment of academic policy, the use of fee revenues, the predictability of fees, unusual state fiscal circumstances, the state role in fee determination, student financial aid to offset fee increases, and information and monitoring of the fee policy. One main goal of the fee policy is to keep fees as low as possible and to make changes in fees gradual, moderate, and predictable, with the state bearing primary responsibility for the cost of providing postsecondary education but with students being responsible for a portion of that cost. Student fees subject to the policy should include the student services fee, the education fee, and the medical fee. (Sw)" ],
+        "pub" : [ "California Postsecondary Education Commission" ],
+        "oclcid" : [ "(ocolc)967662064" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Student Fee Policy at the California Maritime Academy. a Report to the Legislature in Response to Supplemental Language to the 1984-85 Budget Act." ]
+      },
+      "sort" : {
+        "title" : [ "Student Fee Policy at the California Maritime Academy. a Report to the Legislature in Response to Supplemental Language to the 1984-85 Budget Act." ],
+        "author" : [ "California State Postsecondary Education Commission, Sacramento." ],
+        "creationdate" : [ "1985" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9042606075284535797" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9915195080706531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:967662064,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9913624355406531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The California Maritime Academy and the California State University. a Report to the Legislature and the Department of Finance in Response to Supplemental Report Language of the 1990 Budget Act." ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)967475626" ],
+        "creationdate" : [ "1991" ],
+        "lds11" : [ "English." ],
+        "creator" : [ "California State Postsecondary Education Commission, Sacramento.$$QCalifornia State Postsecondary Education Commission, Sacramento." ],
+        "publisher" : [ "California Postsecondary Education Commission" ],
+        "description" : [ "This report presents results of a study of the administrative and governance structure of the California Maritime Academy and the Academy's relation to the California State University as well as the advantages and disadvantages of the State University's Trustees assuming more responsibility for the governance of the Academy. These responsibilities include incorporating the Academy into the State University as the State University's 21st campus or as a satellite to an existing campus. The report provides background information on the Academy, its current governance, and its distinctive educational mission. It then reviews the Academy's relations with the State University. Following an analysis of the pros and cons to merging the Academy with the State University, the report presents its recommendation that the Academy continue to be governed by a separate independent Board of Governors, but that the Board take action to strengthen its leadership role in establishing policy for the Academy. In addition, the Commission recommends that the Board seek to involve itself in planning and goal setting for the Academy, to insure serving the needs of all Californians seeking a maritime career, and the Commission offers a number of specific suggestions to achieve that goal. (Glr)" ],
+        "mms" : [ "9913624355406531" ],
+        "genre" : [ "Reports - General" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "microfiche" ],
+        "lds39" : [ "14 p." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9913624355406531" ],
+        "recordid" : [ "alma9913624355406531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "UCB-b228133130-01ucs_ber" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.013483039" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "aucorp" : [ "California State Postsecondary Education Commission, Sacramento." ],
+        "date" : [ "1991" ],
+        "abstract" : [ "This report presents results of a study of the administrative and governance structure of the California Maritime Academy and the Academy's relation to the California State University as well as the advantages and disadvantages of the State University's Trustees assuming more responsibility for the governance of the Academy. These responsibilities include incorporating the Academy into the State University as the State University's 21st campus or as a satellite to an existing campus. The report provides background information on the Academy, its current governance, and its distinctive educational mission. It then reviews the Academy's relations with the State University. Following an analysis of the pros and cons to merging the Academy with the State University, the report presents its recommendation that the Academy continue to be governed by a separate independent Board of Governors, but that the Board take action to strengthen its leadership role in establishing policy for the Academy. In addition, the Commission recommends that the Board seek to involve itself in planning and goal setting for the Academy, to insure serving the needs of all Californians seeking a maritime career, and the Commission offers a number of specific suggestions to achieve that goal. (Glr)" ],
+        "pub" : [ "California Postsecondary Education Commission" ],
+        "oclcid" : [ "(ocolc)967475626" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The California Maritime Academy and the California State University. a Report to the Legislature and the Department of Finance in Response to Supplemental Report Language of the 1990 Budget Act." ]
+      },
+      "sort" : {
+        "title" : [ "California Maritime Academy and the California State University. a Report to the Legislature and the Department of Finance in Response to Supplemental Report Language of the 1990 Budget Act." ],
+        "author" : [ "California State Postsecondary Education Commission, Sacramento." ],
+        "creationdate" : [ "1991" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9082436074051836533" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913624355406531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:967475626,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9913582288106531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Financial audit report, California Maritime Academy, year ended June 30, 1978 : report of the Joint Revenue Sharing Task Force to the Joint Legislative Audit Committee and the Department of Finance." ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)21858570;$$COCLC$$V(OCoLC)ocm21858570 " ],
+        "creationdate" : [ "1979" ],
+        "lds09" : [ "On cover: Report F-429." ],
+        "creator" : [ "California. Office of the Auditor General.$$QCalifornia. Office of the Auditor General." ],
+        "publisher" : [ "Sacramento : Joint Legislative Audit Committee, Office of the Auditor General" ],
+        "mms" : [ "9913582288106531" ],
+        "contributor" : [ "California. Department of Finance.$$QCalifornia. Department of Finance." ],
+        "place" : [ "Sacramento :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "27 pages ; 28 cm" ],
+        "subject" : [ "California Maritime Academy -- Auditing", "California Maritime Academy.", "Auditing." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9913582288106531" ],
+        "recordid" : [ "alma9913582288106531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "UCB-b139182937-01ucs_ber" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.013483039" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n80087584" ],
+        "originatingSystemIDSubject" : [ "fst00610383", "n85199080" ],
+        "originatingSystemIDContributor" : [ "n79008209" ],
+        "aucorp" : [ "California. Office of the Auditor General." ],
+        "addau" : [ "California. Department of Finance." ],
+        "date" : [ "1979" ],
+        "cop" : [ "Sacramento" ],
+        "pub" : [ "Joint Legislative Audit Committee, Office of the Auditor General" ],
+        "oclcid" : [ "(ocolc)21858570" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Financial audit report, California Maritime Academy, year ended June 30, 1978 : report of the Joint Revenue Sharing Task Force to the Joint Legislative Audit Committee and the Department of Finance." ]
+      },
+      "sort" : {
+        "title" : [ "Financial audit report, California Maritime Academy, year ended June 30, 1978 : report of the Joint Revenue Sharing Task Force to the Joint Legislative Audit Committee and the Department of Finance." ],
+        "author" : [ "California. Office of the Auditor General." ],
+        "creationdate" : [ "1979" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9074871821262093919" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913582288106531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913582288106531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913582288106531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:21858570,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9913437400306531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The Educational Equity Plan of the California Maritime Academy. a Report to the Legislature in Response to Language in the Supplemental Report of the 1990-91 Budget Act." ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)967362108" ],
+        "creationdate" : [ "1991" ],
+        "lds11" : [ "English." ],
+        "creator" : [ "California State Postsecondary Education Commission, Sacramento.$$QCalifornia State Postsecondary Education Commission, Sacramento." ],
+        "publisher" : [ "California Postsecondary Education Commission" ],
+        "description" : [ "This report responds to the California Maritime Academy's plan to develop a student affirmative action plan to address the needs of underrepresented, women, and low-income students. The report concludes that the final version of the plan (attached as an appendix) provides a good beginning for the changes that must occur at the Academy if educational equity is to be achieved and supports it. However, the Commission encourages the Academy's Board of Governors to improve upon this initial effort by reexamining the Academy's existing admissions policy to more clearly articulate the Academy's entrance requirements. It is felt that the articulation of a clearly defined admissions policy will greatly assist the Academy in its efforts to encourage applications from all interested students, and particularly those from underrepresented backgrounds. The plan itself addresses the goals of making the income and ethnic characteristics of Academy applicants, students, and graduates more closely reflect the general population through increased outreach efforts to secondary schools and community college as well as programs aiming at student retention, financial assistance, and graduate placement. Appendixes include various letters concerning the plan, a tabular analysis of Academy admissions, and a request for proposal concerning the plan. Contains two references. (Glr)" ],
+        "mms" : [ "9913437400306531" ],
+        "genre" : [ "Reports - Evaluative" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "microfiche" ],
+        "lds39" : [ "50 p." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9913437400306531" ],
+        "recordid" : [ "alma9913437400306531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "UCB-b228132897-01ucs_ber" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.013483039" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "aucorp" : [ "California State Postsecondary Education Commission, Sacramento." ],
+        "date" : [ "1991" ],
+        "abstract" : [ "This report responds to the California Maritime Academy's plan to develop a student affirmative action plan to address the needs of underrepresented, women, and low-income students. The report concludes that the final version of the plan (attached as an appendix) provides a good beginning for the changes that must occur at the Academy if educational equity is to be achieved and supports it. However, the Commission encourages the Academy's Board of Governors to improve upon this initial effort by reexamining the Academy's existing admissions policy to more clearly articulate the Academy's entrance requirements. It is felt that the articulation of a clearly defined admissions policy will greatly assist the Academy in its efforts to encourage applications from all interested students, and particularly those from underrepresented backgrounds. The plan itself addresses the goals of making the income and ethnic characteristics of Academy applicants, students, and graduates more closely reflect the general population through increased outreach efforts to secondary schools and community college as well as programs aiming at student retention, financial assistance, and graduate placement. Appendixes include various letters concerning the plan, a tabular analysis of Academy admissions, and a request for proposal concerning the plan. Contains two references. (Glr)" ],
+        "pub" : [ "California Postsecondary Education Commission" ],
+        "oclcid" : [ "(ocolc)967362108" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The Educational Equity Plan of the California Maritime Academy. a Report to the Legislature in Response to Language in the Supplemental Report of the 1990-91 Budget Act." ]
+      },
+      "sort" : {
+        "title" : [ "Educational Equity Plan of the California Maritime Academy. a Report to the Legislature in Response to Language in the Supplemental Report of the 1990-91 Budget Act." ],
+        "author" : [ "California State Postsecondary Education Commission, Sacramento." ],
+        "creationdate" : [ "1991" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9001143776750001797" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913437400306531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:967362108,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991006305381402920",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Master plan " ],
+        "format" : [ "iii, 55 p : ill., maps ; 28 cm." ],
+        "creationdate" : [ "2002" ],
+        "creator" : [ "California Maritime Academy$$QCalifornia Maritime Academy" ],
+        "publisher" : [ "Santa Rosa, Calif. : TLCD Architecture" ],
+        "mms" : [ "991006305381402920" ],
+        "addtitle" : [ "California Maritime Academy a campus of the California State University Master plan.", "Campus master plan" ],
+        "contents" : [ "Executive summary -- Introduction -- Overview of the Campus Master Plan development -- Strategic review -- Academic plan -- Physical analysis -- Functionality analysis -- The Campus Master Plan -- Implementation." ],
+        "place" : [ "Santa Rosa, Calif.] :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "California Maritime Academy", "Campus master plan", "California Maritime Academy -- Campus master plan" ],
+        "lds56" : [ "California Maritime Academy a campus of the California State University Master plan.", "Campus master plan" ],
+        "lds63" : [ "\"May 2002.\"" ],
+        "lds64" : [ "2002" ],
+        "subject" : [ "California Maritime Academy", "Campus master plan", "California Maritime Academy -- Campus master plan" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991006305381402920" ],
+        "recordid" : [ "alma991006305381402920" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "2912-991002787549702912" ],
+        "sourcesystem" : [ "MERGE2912" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.0066439062" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n85199080" ],
+        "originatingSystemIDSubject" : [ "n85199080" ],
+        "aucorp" : [ "California Maritime Academy" ],
+        "addtitle" : [ "California Maritime Academy a campus of the California State University", "Campus master plan" ],
+        "date" : [ "2002" ],
+        "cop" : [ "Santa Rosa, Calif" ],
+        "pub" : [ "TLCD Architecture" ],
+        "oclcid" : [ "(cvm)b28267047-01cals_mal" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Master plan" ]
+      },
+      "sort" : {
+        "title" : [ "Master plan /" ],
+        "author" : [ "California Maritime Academy" ],
+        "creationdate" : [ "2002" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9075976792382728935" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991006305381402920"
+        } ],
+        "instCode" : "01CALS_PSU",
+        "instName" : "Cal Poly",
+        "instId" : "2920",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_PSU",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991082574049706532",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "title" : [ "Host bibliographic record for boundwith item barcode C006964272" ],
+        "mms" : [ "991082574049706532" ],
+        "relation" : [ "$$Cconstituent$$V[Transcript of Proceedings. Hearings]  $$Q[Transcript of Proceedings. Hearings]  $$9ExL$$Z991050054709706532", "$$Cconstituent$$VThe California Maritime Academy; hearing $$QThe California Maritime Academy; hearing $$9ExL$$Z991071134489706532" ],
+        "version" : [ "1" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991082574049706532" ],
+        "recordid" : [ "alma991082574049706532" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "UCB-bw90099879-01ucs_ber" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.006041746" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "oclcid" : [ "bw90099879-01ucs_ber" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Host bibliographic record for boundwith item barcode C006964272" ]
+      },
+      "sort" : {
+        "title" : [ "Host bibliographic record for boundwith item barcode C006964272" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9013283495783678984" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991082574049706532"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_BER",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991083486009706532",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "title" : [ "Host bibliographic record for boundwith item barcode C006964218" ],
+        "mms" : [ "991083486009706532" ],
+        "relation" : [ "$$Cconstituent$$V[Report]  $$Q[Report]  $$9ExL$$Z991055314069706532", "$$Cconstituent$$VActivity of the Committee on Efficiency and Cost Control, 1971 : Report of the Committee on Efficiency and Cost Control. $$QActivity of the Committee on Efficiency and Cost Control, 1971 : Report of the Committee on Efficiency and Cost Control. $$9ExL$$Z991065040429706532", "$$Cconstituent$$VReview of the February 1971 auditor general's report on the children's center program; report $$QReview of the February 1971 auditor general's report on the children's center program; report $$9ExL$$Z991061542829706532", "$$Cconstituent$$VThe California Maritime Academy: report  $$QThe California Maritime Academy: report  $$9ExL$$Z991071135189706532" ],
+        "version" : [ "1" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991083486009706532" ],
+        "recordid" : [ "alma991083486009706532" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "UCB-bw90195506-01ucs_ber" ],
+        "sourcesystem" : [ "ILS" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.0024166985" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "oclcid" : [ "bw90195506-01ucs_ber" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Host bibliographic record for boundwith item barcode C006964218" ]
+      },
+      "sort" : {
+        "title" : [ "Host bibliographic record for boundwith item barcode C006964218" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9070365307085284456" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991083486009706532"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_BER",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "1999" ],
+        "creatorcontrib" : [ "Jaffee, Walter W", "Harrower, Eugene" ],
+        "rsrctype" : [ "review" ],
+        "creator" : [ "Jaffee, Walter W", "Harrower, Eugene" ],
+        "title" : [ "The track of the golden bear: the California Maritime Academy schoolships", "The Northern mariner" ],
+        "subject" : [ "Bears", "Merchant marine", "Sailors", "Training" ],
+        "issn" : [ "1183-112X", "2561-5467" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Maritime Studies Research Unit" ],
+        "startdate" : [ "19990401" ],
+        "enddate" : [ "19990401" ],
+        "recordtype" : [ "review" ],
+        "sourceid" : [ "F1W" ],
+        "recordid" : [ "eNqNirsOgjAYRhujiXh5hz_uTXqhaNwM0ejgxuBGKhQpFoptGXx7ifEBnL6cc74JiphIKBZxsp2iiNIdx5Sy2xwtvG8IESSJRYQuWa0gOFk8wVYQRnhYU6oO7kq6_Vek0ujKuk5LuEqng24VHApZqvYNvqitNb7WvV-hWSWNV-vfLtHmdMzSM-6dfQ3Kh7yxg-vGlDPCqYgZZ_yv0we5Wjym" ],
+        "scope" : [ "7TN", "F1W", "H95", "H96", "L.G" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "Jaffee, Walter W ; Harrower, Eugene" ],
+        "title" : [ "The track of the golden bear: the California Maritime Academy schoolships" ],
+        "type" : [ "review" ],
+        "source" : [ "ASFA: Aquatic Sciences and Fisheries Abstracts", "Alma/SFX Local Collection" ],
+        "publisher" : [ "Maritime Studies Research Unit" ],
+        "ispartof" : [ "The Northern mariner, 1999, Vol.9 (2), p.93" ],
+        "identifier" : [ "ISSN: 1183-112X", "EISSN: 2561-5467" ],
+        "rights" : [ "Copyright Maritime Studies Research Unit Apr 1999" ],
+        "subject" : [ "Bears ;  Merchant marine ;  Sailors ;  Training" ]
+      },
+      "addata" : {
+        "format" : [ "journal" ],
+        "jtitle" : [ "The Northern mariner" ],
+        "genre" : [ "article" ],
+        "issn" : [ "1183-112X" ],
+        "au" : [ "Jaffee, Walter W", "Harrower, Eugene" ],
+        "atitle" : [ "The track of the golden bear: the California Maritime Academy schoolships" ],
+        "date" : [ "1999-04-01" ],
+        "risdate" : [ "1999" ],
+        "volume" : [ "9" ],
+        "issue" : [ "2" ],
+        "spage" : [ "93" ],
+        "pages" : [ "93-" ],
+        "eissn" : [ "2561-5467" ],
+        "ristype" : [ "GEN" ],
+        "pub" : [ "Maritime Studies Research Unit" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1999" ],
+        "creatorcontrib" : [ "Jaffee, Walter W", "Harrower, Eugene" ],
+        "topic" : [ "Bears", "Merchant marine", "Sailors", "Training" ],
+        "prefilter" : [ "reviews" ],
+        "rsrctype" : [ "reviews" ],
+        "collection" : [ "Oceanic Abstracts", "ASFA: Aquatic Sciences and Fisheries Abstracts", "Aquatic Science & Fisheries Abstracts (ASFA) 1: Biological Sciences & Living Resources", "Aquatic Science & Fisheries Abstracts (ASFA) 2: Ocean Technology, Policy & Non-Living Resources", "Aquatic Science & Fisheries Abstracts (ASFA) Professional" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_journals_2031542323" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "19990401" ],
+        "title" : [ "The track of the golden bear: the California Maritime Academy schoolships" ],
+        "author" : [ "Jaffee, Walter W ; Harrower, Eugene" ]
+      },
+      "control" : {
+        "recordtype" : [ "review" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_journals_203154232" ],
+        "addsrcrecordid" : [ "eNqNirsOgjAYRhujiXh5hz_uTXqhaNwM0ejgxuBGKhQpFoptGXx7ifEBnL6cc74JiphIKBZxsp2iiNIdx5Sy2xwtvG8IESSJRYQuWa0gOFk8wVYQRnhYU6oO7kq6_Vek0ujKuk5LuEqng24VHApZqvYNvqitNb7WvV-hWSWNV-vfLtHmdMzSM-6dfQ3Kh7yxg-vGlDPCqYgZZ_yv0we5Wjym" ],
+        "sourcerecordid" : [ "412559331" ],
+        "originalsourceid" : [ "FETCH-proquest_journals_2031542323" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "203154232" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=The+track+of+the+golden+bear%3A+the+California+Maritime+Academy+schoolships&rft.jtitle=The+Northern+mariner&rft.au=Jaffee%2C+Walter+W&rft.date=1999-04-01&rft.volume=9&rft.issue=2&rft.spage=93&rft.pages=93-&rft.issn=1183-112X&rft.eissn=2561-5467&rft.pub=Maritime+Studies+Research+Unit&rft_dat=<proquest>412559331</proquest>&svc_dat=viewit&rft_pqid=203154232"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_journals_203154232"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "backlink" : [ "$$Uhttp://eric.ed.gov/ERICWebPortal/detail?accno=ED338190$$DView record in ERIC$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "description" : [ "This report responds to the California Maritime Academy's plan to develop a student affirmative action plan to address the needs of underrepresented, women, and low-income students. The report concludes that the final version of the plan (attached as an appendix) provides a good beginning for the changes that must occur at the Academy if educational equity is to be achieved and supports it. However, the Commission encourages the Academy's Board of Governors to improve upon this initial effort by reexamining the Academy's existing admissions policy to more clearly articulate the Academy's entrance requirements. It is felt that the articulation of a clearly defined admissions policy will greatly assist the Academy in its efforts to encourage applications from all interested students, and particularly those from underrepresented backgrounds. The plan itself addresses the goals of making the income and ethnic characteristics of Academy applicants, students, and graduates more closely reflect the general population through increased outreach efforts to secondary schools and community college as well as programs aiming at student retention, financial assistance, and graduate placement. Appendixes include various letters concerning the plan, a tabular analysis of Academy admissions, and a request for proposal concerning the plan. Contains two references. (GLR)" ],
+        "creationdate" : [ "1991" ],
+        "creatorcontrib" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "rsrctype" : [ "report" ],
+        "creator" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "title" : [ "The Educational Equity Plan of the California Maritime Academy. A Report to the Legislature in Response to Language in the Supplemental Report of the 1990-91 Budget Act" ],
+        "subject" : [ "Educational equalization", "Minorities", "Postsecondary education" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "California Postsecondary Education Commission" ],
+        "startdate" : [ "199104" ],
+        "enddate" : [ "199104" ],
+        "recordtype" : [ "report" ],
+        "recordid" : [ "eNqFjT0OgkAQhWksjHoDi7kABmIjpT8YC0yM0pMJDDjJsrsuswU38pgCobd6yfte3rcMvvmbIK18icJGo4L041l6eCjUYGqQAZ9RcW2cZoQ7OhZuCY4lVtT2OzjCk6xxAmKmcUYNdwrFOwLWA-ys0R2NOEPdeGymfpy-vLWKWtIyeOeXWRknSRQmMZx81ZAMNlkHixpVR5s5V8H2mubnW0iOy8I6btH1RXrZ7w9xEkV_8A_bN1Ih" ],
+        "scope" : [ "ERI", "GA5" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "This report responds to the California Maritime Academy's plan to develop a student affirmative action plan to address the needs of underrepresented, women, and low-income students. The report concludes that the final version of the plan (attached as an appendix) provides a good beginning for the changes that must occur at the Academy if educational equity is to be achieved and supports it. However, the Commission encourages the Academy's Board of Governors to improve upon this initial effort by reexamining the Academy's existing admissions policy to more clearly articulate the Academy's entrance requirements. It is felt that the articulation of a clearly defined admissions policy will greatly assist the Academy in its efforts to encourage applications from all interested students, and particularly those from underrepresented backgrounds. The plan itself addresses the goals of making the income and ethnic characteristics of Academy applicants, students, and graduates more closely reflect the general population through increased outreach efforts to secondary schools and community college as well as programs aiming at student retention, financial assistance, and graduate placement. Appendixes include various letters concerning the plan, a tabular analysis of Academy admissions, and a request for proposal concerning the plan. Contains two references. (GLR)" ],
+        "format" : [ "50" ],
+        "language" : [ "eng" ],
+        "creationdate" : [ "1991" ],
+        "creator" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "title" : [ "The Educational Equity Plan of the California Maritime Academy. A Report to the Legislature in Response to Language in the Supplemental Report of the 1990-91 Budget Act" ],
+        "type" : [ "report" ],
+        "source" : [ "ERIC" ],
+        "publisher" : [ "California Postsecondary Education Commission" ],
+        "oa" : [ "free_for_read" ],
+        "subject" : [ "Educational equalization ;  Minorities ;  Postsecondary education" ],
+        "keyword" : [ "Admission (School) ;  Admission Criteria ;  Affirmative Action ;  California Maritime Academy ;  California State Postsecondary Education Comm ;  Educational Opportunities ;  Higher Education ;  Policy Formation ;  Selective Admission ;  Student Recruitment" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "unknown" ],
+        "abstract" : [ "This report responds to the California Maritime Academy's plan to develop a student affirmative action plan to address the needs of underrepresented, women, and low-income students. The report concludes that the final version of the plan (attached as an appendix) provides a good beginning for the changes that must occur at the Academy if educational equity is to be achieved and supports it. However, the Commission encourages the Academy's Board of Governors to improve upon this initial effort by reexamining the Academy's existing admissions policy to more clearly articulate the Academy's entrance requirements. It is felt that the articulation of a clearly defined admissions policy will greatly assist the Academy in its efforts to encourage applications from all interested students, and particularly those from underrepresented backgrounds. The plan itself addresses the goals of making the income and ethnic characteristics of Academy applicants, students, and graduates more closely reflect the general population through increased outreach efforts to secondary schools and community college as well as programs aiming at student retention, financial assistance, and graduate placement. Appendixes include various letters concerning the plan, a tabular analysis of Academy admissions, and a request for proposal concerning the plan. Contains two references. (GLR)" ],
+        "aucorp" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "btitle" : [ "The Educational Equity Plan of the California Maritime Academy. A Report to the Legislature in Response to Language in the Supplemental Report of the 1990-91 Budget Act" ],
+        "date" : [ "1991-04" ],
+        "risdate" : [ "1991" ],
+        "ristype" : [ "RPRT" ],
+        "pub" : [ "California Postsecondary Education Commission" ],
+        "ericid" : [ "ED338190" ],
+        "oa" : [ "free_for_read" ],
+        "tpages" : [ "50" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1991" ],
+        "creatorcontrib" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "topic" : [ "Educational equalization", "Minorities", "Postsecondary education" ],
+        "prefilter" : [ "reports" ],
+        "rsrctype" : [ "reports" ],
+        "collection" : [ "ERIC", "ERIC - Full Text Only (Discovery)" ],
+        "frbrgroupid" : [ "cdi_FETCH-eric_primary_ED3381900" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "199104" ],
+        "title" : [ "The Educational Equity Plan of the California Maritime Academy. A Report to the Legislature in Response to Language in the Supplemental Report of the 1990-91 Budget Act" ]
+      },
+      "control" : {
+        "recordtype" : [ "report" ],
+        "sourceid" : [ "eric" ],
+        "recordid" : [ "cdi_eric_primary_ED338190" ],
+        "addsrcrecordid" : [ "eNqFjT0OgkAQhWksjHoDi7kABmIjpT8YC0yM0pMJDDjJsrsuswU38pgCobd6yfte3rcMvvmbIK18icJGo4L041l6eCjUYGqQAZ9RcW2cZoQ7OhZuCY4lVtT2OzjCk6xxAmKmcUYNdwrFOwLWA-ys0R2NOEPdeGymfpy-vLWKWtIyeOeXWRknSRQmMZx81ZAMNlkHixpVR5s5V8H2mubnW0iOy8I6btH1RXrZ7w9xEkV_8A_bN1Ih" ],
+        "sourcerecordid" : [ "ED338190" ],
+        "originalsourceid" : [ "FETCH-eric_primary_ED3381900" ],
+        "sourcetype" : [ "Open Access Repository" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "ericid" : [ "ED338190" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-eric&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=unknown&rft.btitle=The+Educational+Equity+Plan+of+the+California+Maritime+Academy.+A+Report+to+the+Legislature+in+Response+to+Language+in+the+Supplemental+Report+of+the+1990-91+Budget+Act&rft.aucorp=California+State+Postsecondary+Education+Commission%2C+Sacramento&rft.date=1991-04&rft.pub=California+Postsecondary+Education+Commission&rft_dat=<eric>ED338190</eric>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_eric_primary_ED338190"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "1999" ],
+        "creatorcontrib" : [ "Provided by Federal Information & News Dispatch, Inc. (FIND) 202-544- 4800" ],
+        "rsrctype" : [ "newspaper_article" ],
+        "creator" : [ "Provided by Federal Information & News Dispatch, Inc. (FIND) 202-544- 4800" ],
+        "title" : [ "J -- DRY-DOCKING, REPAIRS AND INSPECTIONS OF THE GOLDEN BEAR, A 10,930 TON, 499 FOOT TRAINING SHIP, HOMEPORTED AT THE CALIFORNIA MARITIME ACADEMY, VALLEJO, CA", "Commerce business daily" ],
+        "issn" : [ "0095-3423" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "U.S. Dept. of Commerce, Office of Field Services" ],
+        "startdate" : [ "19991103" ],
+        "enddate" : [ "19991103" ],
+        "recordtype" : [ "newspaper_article" ],
+        "recordid" : [ "eNqNzLFOwzAURuEMMFTAO_wDoy2ZplHxeLFvGpfEN3KsSp2qDumEIDQg3oZnpUI8ANNZPp2rYmGMrXS5WpaL4nsLreHTXntxzyFuFBL3FNIAih4hDj27HCQOkBq5YWyk9RzxxJQUCA9G2dIgS1RYWYtaJCMnCvEyw9CEXqGRjntJmT0o_04ctaGWFAOhoxRy6BjkyHO3V9hR2_JW1EXdFten48s83v31privObtGT-e3989x_ji8jl_zdJzG83xYVo-VXVu7Nv9kP-OdR8A" ],
+        "scope" : [ "3V.", "7XB", "8FK", "8G5", "ABUWG", "AFKRA", "AZQEC", "BENPR", "CCPQU", "DWQXO", "GNUQQ", "GUQSH", "M2O", "MBDVC", "PHGZM", "PHGZT", "PKEHL", "PQEST", "PQQKQ", "PQUKI", "Q9U" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "Provided by Federal Information & News Dispatch, Inc. (FIND) 202-544- 4800" ],
+        "title" : [ "J -- DRY-DOCKING, REPAIRS AND INSPECTIONS OF THE GOLDEN BEAR, A 10,930 TON, 499 FOOT TRAINING SHIP, HOMEPORTED AT THE CALIFORNIA MARITIME ACADEMY, VALLEJO, CA" ],
+        "type" : [ "newspaper_article" ],
+        "publisher" : [ "Washington: U.S. Dept. of Commerce, Office of Field Services" ],
+        "ispartof" : [ "Commerce business daily, 1999-11-03" ],
+        "identifier" : [ "ISSN: 0095-3423" ],
+        "rights" : [ "Copyright U.S. Dept. of Commerce, Office of Field Services Nov 3, 1999" ],
+        "keyword" : [ "Etridge, Patricia" ]
+      },
+      "addata" : {
+        "format" : [ "journal" ],
+        "jtitle" : [ "Commerce business daily" ],
+        "genre" : [ "article" ],
+        "issn" : [ "0095-3423" ],
+        "au" : [ "Provided by Federal Information & News Dispatch, Inc. (FIND) 202-544- 4800" ],
+        "atitle" : [ "J -- DRY-DOCKING, REPAIRS AND INSPECTIONS OF THE GOLDEN BEAR, A 10,930 TON, 499 FOOT TRAINING SHIP, HOMEPORTED AT THE CALIFORNIA MARITIME ACADEMY, VALLEJO, CA" ],
+        "date" : [ "1999-11-03" ],
+        "risdate" : [ "1999" ],
+        "ristype" : [ "JOUR" ],
+        "cop" : [ "Washington" ],
+        "pub" : [ "U.S. Dept. of Commerce, Office of Field Services" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1999" ],
+        "creatorcontrib" : [ "Provided by Federal Information & News Dispatch, Inc. (FIND) 202-544- 4800" ],
+        "prefilter" : [ "newspaper_articles" ],
+        "rsrctype" : [ "newspaper_articles" ],
+        "collection" : [ "ProQuest Central (Corporate)", "ProQuest Central (purchase pre-March 2016)", "ProQuest Central (Alumni) (purchase pre-March 2016)", "Research Library (Alumni)", "ProQuest Central (Alumni)", "ProQuest Central UK/Ireland", "ProQuest Central Essentials", "ProQuest Central", "ProQuest One Community College", "ProQuest Central Korea", "ProQuest Central Student", "ProQuest Research Library", "Research Library", "Research Library (Corporate)", "ProQuest Central Premium", "Proquest One Academic", "ProQuest One Academic Middle East (New)", "ProQuest One Academic Eastern Edition (DO NOT USE)", "ProQuest One Academic (retired)", "ProQuest One Academic UKI Edition", "ProQuest Central Basic" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_newspapers_2585979970" ],
+        "frbrtype" : [ "5" ],
+        "jtitle" : [ "Commerce business daily" ]
+      },
+      "sort" : {
+        "creationdate" : [ "19991103" ],
+        "title" : [ "J -- DRY-DOCKING, REPAIRS AND INSPECTIONS OF THE GOLDEN BEAR, A 10,930 TON, 499 FOOT TRAINING SHIP, HOMEPORTED AT THE CALIFORNIA MARITIME ACADEMY, VALLEJO, CA" ],
+        "author" : [ "Provided by Federal Information & News Dispatch, Inc. (FIND) 202-544- 4800" ]
+      },
+      "control" : {
+        "recordtype" : [ "newspaper_article" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_newspapers_258597997" ],
+        "addsrcrecordid" : [ "eNqNzLFOwzAURuEMMFTAO_wDoy2ZplHxeLFvGpfEN3KsSp2qDumEIDQg3oZnpUI8ANNZPp2rYmGMrXS5WpaL4nsLreHTXntxzyFuFBL3FNIAih4hDj27HCQOkBq5YWyk9RzxxJQUCA9G2dIgS1RYWYtaJCMnCvEyw9CEXqGRjntJmT0o_04ctaGWFAOhoxRy6BjkyHO3V9hR2_JW1EXdFten48s83v31privObtGT-e3989x_ji8jl_zdJzG83xYVo-VXVu7Nv9kP-OdR8A" ],
+        "sourcerecordid" : [ "46055188" ],
+        "originalsourceid" : [ "FETCH-proquest_newspapers_2585979970" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "258597997" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=J+--+DRY-DOCKING%2C+REPAIRS+AND+INSPECTIONS+OF+THE+GOLDEN+BEAR%2C+A+10%2C930+TON%2C+499+FOOT+TRAINING+SHIP%2C+HOMEPORTED+AT+THE+CALIFORNIA+MARITIME+ACADEMY%2C+VALLEJO%2C+CA&rft.jtitle=Commerce+business+daily&rft.au=Provided+by+Federal+Information+%26+News+Dispatch%2C+Inc.+%28FIND%29+202-544-+4800&rft.date=1999-11-03&rft.issn=0095-3423&rft.pub=U.S.+Dept.+of+Commerce%2C+Office+of+Field+Services&rft.place=Washington&rft_dat=<proquest>46055188</proquest>&svc_dat=viewit&rft_pqid=258597997"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_newspapers_258597997"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "backlink" : [ "$$Uhttp://eric.ed.gov/ERICWebPortal/detail?accno=ED258516$$DView record in ERIC$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "description" : [ "Results of a study of student fee policies at the California Maritime Academy are presented, along with recommendations for setting and adjusting student fees. A description of the academy covers its levels, sources of budgetary and financial aid support, and educational costs. The long-term policy is based on the unique fiscal and academic requirements of the academy. Before examining the fee-setting mechanism, a set of principles and guidelines for setting and adjusting student charges of the academy are stated, based on charges recently adopted for California public higher education in general. The principles cover the establishment of academic policy, the use of fee revenues, the predictability of fees, unusual state fiscal circumstances, the state role in fee determination, student financial aid to offset fee increases, and information and monitoring of the fee policy. One main goal of the fee policy is to keep fees as low as possible and to make changes in fees gradual, moderate, and predictable, with the state bearing primary responsibility for the cost of providing postsecondary education but with students being responsible for a portion of that cost. Student fees subject to the policy should include the student services fee, the education fee, and the medical fee. (SW)" ],
+        "creationdate" : [ "1985" ],
+        "creatorcontrib" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "rsrctype" : [ "report" ],
+        "creator" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "title" : [ "Student Fee Policy at the California Maritime Academy. A Report to the Legislature in Response to Supplemental Language to the 1984-85 Budget Act" ],
+        "subject" : [ "College costs", "Fees", "Political planning", "Public policy", "State universities and colleges" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "California Postsecondary Education Commission" ],
+        "startdate" : [ "1985" ],
+        "enddate" : [ "1985" ],
+        "recordtype" : [ "report" ],
+        "recordid" : [ "eNqFjT0OgkAQhWksjHoDi7kARowYLBEhFpgYtScTGHCS_cuyW3AMbywara1e8X3vvWnwvDnfkHJQEMFFC64HQAfuQZCh4FZbxQhntOxYEqQ1NiSHFaRwJaPtaOqPXFLHvUDnLQGrEfZGq57e-OaNESTHExRQouo8dvTrRftkGyYxHHzTkRv33TyYtCh6WnxzFiyL_J6dQrJcV8ayRDtU-XETJ3G0W__BLyZASeE" ],
+        "scope" : [ "ERI", "GA5" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "Results of a study of student fee policies at the California Maritime Academy are presented, along with recommendations for setting and adjusting student fees. A description of the academy covers its levels, sources of budgetary and financial aid support, and educational costs. The long-term policy is based on the unique fiscal and academic requirements of the academy. Before examining the fee-setting mechanism, a set of principles and guidelines for setting and adjusting student charges of the academy are stated, based on charges recently adopted for California public higher education in general. The principles cover the establishment of academic policy, the use of fee revenues, the predictability of fees, unusual state fiscal circumstances, the state role in fee determination, student financial aid to offset fee increases, and information and monitoring of the fee policy. One main goal of the fee policy is to keep fees as low as possible and to make changes in fees gradual, moderate, and predictable, with the state bearing primary responsibility for the cost of providing postsecondary education but with students being responsible for a portion of that cost. Student fees subject to the policy should include the student services fee, the education fee, and the medical fee. (SW)" ],
+        "format" : [ "25" ],
+        "language" : [ "eng" ],
+        "creationdate" : [ "1985" ],
+        "creator" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "title" : [ "Student Fee Policy at the California Maritime Academy. A Report to the Legislature in Response to Supplemental Language to the 1984-85 Budget Act" ],
+        "type" : [ "report" ],
+        "source" : [ "ERIC" ],
+        "publisher" : [ "California Postsecondary Education Commission" ],
+        "oa" : [ "free_for_read" ],
+        "subject" : [ "College costs ;  Fees ;  Political planning ;  Public policy ;  State universities and colleges" ],
+        "keyword" : [ "California Maritime Academy ;  Financial Policy ;  Guidelines ;  Higher Education ;  Policy Formation ;  State Legislation ;  Statewide Planning ;  Student Costs" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "unknown" ],
+        "abstract" : [ "Results of a study of student fee policies at the California Maritime Academy are presented, along with recommendations for setting and adjusting student fees. A description of the academy covers its levels, sources of budgetary and financial aid support, and educational costs. The long-term policy is based on the unique fiscal and academic requirements of the academy. Before examining the fee-setting mechanism, a set of principles and guidelines for setting and adjusting student charges of the academy are stated, based on charges recently adopted for California public higher education in general. The principles cover the establishment of academic policy, the use of fee revenues, the predictability of fees, unusual state fiscal circumstances, the state role in fee determination, student financial aid to offset fee increases, and information and monitoring of the fee policy. One main goal of the fee policy is to keep fees as low as possible and to make changes in fees gradual, moderate, and predictable, with the state bearing primary responsibility for the cost of providing postsecondary education but with students being responsible for a portion of that cost. Student fees subject to the policy should include the student services fee, the education fee, and the medical fee. (SW)" ],
+        "aucorp" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "btitle" : [ "Student Fee Policy at the California Maritime Academy. A Report to the Legislature in Response to Supplemental Language to the 1984-85 Budget Act" ],
+        "date" : [ "1985" ],
+        "risdate" : [ "1985" ],
+        "ristype" : [ "RPRT" ],
+        "pub" : [ "California Postsecondary Education Commission" ],
+        "ericid" : [ "ED258516" ],
+        "oa" : [ "free_for_read" ],
+        "tpages" : [ "25" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1985" ],
+        "creatorcontrib" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "topic" : [ "College costs", "Fees", "Political planning", "Public policy", "State universities and colleges" ],
+        "prefilter" : [ "reports" ],
+        "rsrctype" : [ "reports" ],
+        "collection" : [ "ERIC", "ERIC - Full Text Only (Discovery)" ],
+        "frbrgroupid" : [ "cdi_FETCH-eric_primary_ED2585160" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "1985" ],
+        "title" : [ "Student Fee Policy at the California Maritime Academy. A Report to the Legislature in Response to Supplemental Language to the 1984-85 Budget Act" ]
+      },
+      "control" : {
+        "recordtype" : [ "report" ],
+        "sourceid" : [ "eric" ],
+        "recordid" : [ "cdi_eric_primary_ED258516" ],
+        "addsrcrecordid" : [ "eNqFjT0OgkAQhWksjHoDi7kARowYLBEhFpgYtScTGHCS_cuyW3AMbywara1e8X3vvWnwvDnfkHJQEMFFC64HQAfuQZCh4FZbxQhntOxYEqQ1NiSHFaRwJaPtaOqPXFLHvUDnLQGrEfZGq57e-OaNESTHExRQouo8dvTrRftkGyYxHHzTkRv33TyYtCh6WnxzFiyL_J6dQrJcV8ayRDtU-XETJ3G0W__BLyZASeE" ],
+        "sourcerecordid" : [ "ED258516" ],
+        "originalsourceid" : [ "FETCH-eric_primary_ED2585160" ],
+        "sourcetype" : [ "Open Access Repository" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "ericid" : [ "ED258516" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-eric&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=unknown&rft.btitle=Student+Fee+Policy+at+the+California+Maritime+Academy.+A+Report+to+the+Legislature+in+Response+to+Supplemental+Language+to+the+1984-85+Budget+Act&rft.aucorp=California+State+Postsecondary+Education+Commission%2C+Sacramento&rft.date=1985&rft.pub=California+Postsecondary+Education+Commission&rft_dat=<eric>ED258516</eric>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_eric_primary_ED258516"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "1941" ],
+        "creatorcontrib" : [ "California Maritime Academy" ],
+        "rsrctype" : [ "government_document" ],
+        "creator" : [ "California Maritime Academy" ],
+        "title" : [ "Regulations and information governing the cadet corps of the California Maritime Academy aboard the training ship California State" ],
+        "fulltext" : [ "false" ],
+        "startdate" : [ "1941" ],
+        "enddate" : [ "1941" ],
+        "recordtype" : [ "government_document" ],
+        "recordid" : [ "eNqVzLEKwkAQBNA0FqL-w5Y2QjCIWEpQbGzUPmxym8vC5TbcraKtX64eFrZWA8ObGWfPE9mrQ2XxEdAbYN9K6FMBVm4UPHsL2hE0aEihkTBEkDZVJTp-c88IRwys3BNsP65_ANaCwSSmATndxI6H39FZUWmajVp0kWbfnGTz_e5SHhbWSY1OWR2xN3SvGlR0Yqt1scrXy2KT_0FfhwFQ9A" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1941" ],
+        "creator" : [ "California Maritime Academy" ],
+        "title" : [ "Regulations and information governing the cadet corps of the California Maritime Academy aboard the training ship California State" ],
+        "type" : [ "government_document" ],
+        "publisher" : [ "Sacramento?" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "document" ],
+        "title" : [ "Regulations and information governing the cadet corps of the California Maritime Academy aboard the training ship California State" ],
+        "aucorp" : [ "California Maritime Academy" ],
+        "date" : [ "1941" ],
+        "risdate" : [ "1941" ],
+        "ristype" : [ "GEN" ],
+        "cop" : [ "Sacramento?" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1941" ],
+        "creatorcontrib" : [ "California Maritime Academy" ],
+        "prefilter" : [ "government_documents" ],
+        "rsrctype" : [ "government_documents" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_735072390" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "1941" ],
+        "title" : [ "Regulations and information governing the cadet corps of the California Maritime Academy aboard the training ship California State" ]
+      },
+      "control" : {
+        "recordtype" : [ "government_document" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_73507239" ],
+        "addsrcrecordid" : [ "eNqVzLEKwkAQBNA0FqL-w5Y2QjCIWEpQbGzUPmxym8vC5TbcraKtX64eFrZWA8ObGWfPE9mrQ2XxEdAbYN9K6FMBVm4UPHsL2hE0aEihkTBEkDZVJTp-c88IRwys3BNsP65_ANaCwSSmATndxI6H39FZUWmajVp0kWbfnGTz_e5SHhbWSY1OWR2xN3SvGlR0Yqt1scrXy2KT_0FfhwFQ9A" ],
+        "sourcerecordid" : [ "73507239" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_735072390" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_73507239" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=document&rft.aucorp=California+Maritime+Academy&rft.date=1941&rft.place=Sacramento%3F&rft_dat=<globaltitleindex>73507239</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_73507239"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "backlink" : [ "$$Uhttp://eric.ed.gov/ERICWebPortal/detail?accno=ED338192$$DView record in ERIC$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "description" : [ "This report presents results of a study of the administrative and governance structure of the California Maritime Academy and the Academy's relation to the California State University as well as the advantages and disadvantages of the State University's Trustees assuming more responsibility for the governance of the Academy. These responsibilities include incorporating the Academy into the State University as the State University's 21st campus or as a satellite to an existing campus. The report provides background information on the Academy, its current governance, and its distinctive educational mission. It then reviews the Academy's relations with the State University. Following an analysis of the pros and cons to merging the Academy with the State University, the report presents its recommendation that the Academy continue to be governed by a separate independent Board of Governors, but that the Board take action to strengthen its leadership role in establishing policy for the Academy. In addition, the Commission recommends that the Board seek to involve itself in planning and goal setting for the Academy, to insure serving the needs of all Californians seeking a maritime career, and the Commission offers a number of specific suggestions to achieve that goal. (GLR)" ],
+        "creationdate" : [ "1991" ],
+        "creatorcontrib" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "rsrctype" : [ "report" ],
+        "creator" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "title" : [ "The California Maritime Academy and the California State University. A Report to the Legislature and the Department of Finance in Response to Supplemental Report Language of the 1990 Budget Act" ],
+        "subject" : [ "Criticism", "Curriculum evaluation" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "California Postsecondary Education Commission" ],
+        "startdate" : [ "199104" ],
+        "enddate" : [ "199104" ],
+        "recordtype" : [ "report" ],
+        "recordid" : [ "eNqFjj1Ow0AQRt2kiIAbpJgLgBLS4DLkRxShIaGORvZnZ6T17Gp2HMnH42bECJCoqKb43nuaafFxPIPWHKSJpsL0yiYuHWhVcY1uINaa_C9zcHbQu8oFlsWHB1rRG1I0J49f8B6t5MDeG34DGyQ276BOsaGdKGsFEr2qOUXNGOVDn1LACHH4ae5Z255bjNoYWpTlnJ77uoVfv_TbYtJwyLj7vjfFbLc9rl_uYVKdkknHNpy2m-XyaVE-zv-ZPwGbHFwk" ],
+        "scope" : [ "ERI", "GA5" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "This report presents results of a study of the administrative and governance structure of the California Maritime Academy and the Academy's relation to the California State University as well as the advantages and disadvantages of the State University's Trustees assuming more responsibility for the governance of the Academy. These responsibilities include incorporating the Academy into the State University as the State University's 21st campus or as a satellite to an existing campus. The report provides background information on the Academy, its current governance, and its distinctive educational mission. It then reviews the Academy's relations with the State University. Following an analysis of the pros and cons to merging the Academy with the State University, the report presents its recommendation that the Academy continue to be governed by a separate independent Board of Governors, but that the Board take action to strengthen its leadership role in establishing policy for the Academy. In addition, the Commission recommends that the Board seek to involve itself in planning and goal setting for the Academy, to insure serving the needs of all Californians seeking a maritime career, and the Commission offers a number of specific suggestions to achieve that goal. (GLR)" ],
+        "format" : [ "14" ],
+        "language" : [ "eng" ],
+        "creationdate" : [ "1991" ],
+        "creator" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "title" : [ "The California Maritime Academy and the California State University. A Report to the Legislature and the Department of Finance in Response to Supplemental Report Language of the 1990 Budget Act" ],
+        "type" : [ "report" ],
+        "source" : [ "ERIC" ],
+        "publisher" : [ "California Postsecondary Education Commission" ],
+        "oa" : [ "free_for_read" ],
+        "subject" : [ "Criticism ;  Curriculum evaluation" ],
+        "keyword" : [ "California Maritime Academy ;  California State Postsecondary Education Comm ;  California State University ;  College Administration ;  College Planning ;  Comparative Analysis ;  Consolidated Schools ;  Governance ;  Governing Boards ;  Higher Education ;  Institutional Mission ;  Intercollegiate Cooperation ;  Satellite Facilities ;  State Programs" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "unknown" ],
+        "abstract" : [ "This report presents results of a study of the administrative and governance structure of the California Maritime Academy and the Academy's relation to the California State University as well as the advantages and disadvantages of the State University's Trustees assuming more responsibility for the governance of the Academy. These responsibilities include incorporating the Academy into the State University as the State University's 21st campus or as a satellite to an existing campus. The report provides background information on the Academy, its current governance, and its distinctive educational mission. It then reviews the Academy's relations with the State University. Following an analysis of the pros and cons to merging the Academy with the State University, the report presents its recommendation that the Academy continue to be governed by a separate independent Board of Governors, but that the Board take action to strengthen its leadership role in establishing policy for the Academy. In addition, the Commission recommends that the Board seek to involve itself in planning and goal setting for the Academy, to insure serving the needs of all Californians seeking a maritime career, and the Commission offers a number of specific suggestions to achieve that goal. (GLR)" ],
+        "aucorp" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "btitle" : [ "The California Maritime Academy and the California State University. A Report to the Legislature and the Department of Finance in Response to Supplemental Report Language of the 1990 Budget Act" ],
+        "date" : [ "1991-04" ],
+        "risdate" : [ "1991" ],
+        "ristype" : [ "RPRT" ],
+        "pub" : [ "California Postsecondary Education Commission" ],
+        "ericid" : [ "ED338192" ],
+        "oa" : [ "free_for_read" ],
+        "tpages" : [ "14" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1991" ],
+        "creatorcontrib" : [ "California State Postsecondary Education Commission, Sacramento" ],
+        "topic" : [ "Criticism", "Curriculum evaluation" ],
+        "prefilter" : [ "reports" ],
+        "rsrctype" : [ "reports" ],
+        "collection" : [ "ERIC", "ERIC - Full Text Only (Discovery)" ],
+        "frbrgroupid" : [ "cdi_FETCH-eric_primary_ED3381920" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "199104" ],
+        "title" : [ "The California Maritime Academy and the California State University. A Report to the Legislature and the Department of Finance in Response to Supplemental Report Language of the 1990 Budget Act" ]
+      },
+      "control" : {
+        "recordtype" : [ "report" ],
+        "sourceid" : [ "eric" ],
+        "recordid" : [ "cdi_eric_primary_ED338192" ],
+        "addsrcrecordid" : [ "eNqFjj1Ow0AQRt2kiIAbpJgLgBLS4DLkRxShIaGORvZnZ6T17Gp2HMnH42bECJCoqKb43nuaafFxPIPWHKSJpsL0yiYuHWhVcY1uINaa_C9zcHbQu8oFlsWHB1rRG1I0J49f8B6t5MDeG34DGyQ276BOsaGdKGsFEr2qOUXNGOVDn1LACHH4ae5Z255bjNoYWpTlnJ77uoVfv_TbYtJwyLj7vjfFbLc9rl_uYVKdkknHNpy2m-XyaVE-zv-ZPwGbHFwk" ],
+        "sourcerecordid" : [ "ED338192" ],
+        "originalsourceid" : [ "FETCH-eric_primary_ED3381920" ],
+        "sourcetype" : [ "Open Access Repository" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "ericid" : [ "ED338192" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-eric&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=unknown&rft.btitle=The+California+Maritime+Academy+and+the+California+State+University.+A+Report+to+the+Legislature+and+the+Department+of+Finance+in+Response+to+Supplemental+Report+Language+of+the+1990+Budget+Act&rft.aucorp=California+State+Postsecondary+Education+Commission%2C+Sacramento&rft.date=1991-04&rft.pub=California+Postsecondary+Education+Commission&rft_dat=<eric>ED338192</eric>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_eric_primary_ED338192"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "description" : [ "Forty Wilmington students from Phineas Banning High School's Global Safety & Security (GSS) Academy will have a unique opportunity to receive basic mariners safety training at the California Maritime Academy in Vallejo, Calif., next week. The Port of Los Angeles is America's premier port. As the leading container port in the nation and a critical hub in the international supply chain, the Port generates thousands of stable, well paying jobs. It has also placed a high priority on smart growth initiatives combined with high security, environmental stewardship and community outreach. The Port of Los Angeles is a proprietary, self-supporting department of the City of Los Angeles. The Port of Los Angeles ... Anchoring a bright future." ],
+        "creationdate" : [ "2005" ],
+        "rsrctype" : [ "newspaper_article" ],
+        "title" : [ "Forty Wilmington Students Learn Basic Safety Skills at Northern California Maritime Academy; Port of Los Angeles and Metropolitan Stevedore Co. Co-Sponsor Training Sessions at Cal Maritime Campus in Vallejo", "Business Wire" ],
+        "subject" : [ "Education, Secondary", "Harbors", "High schools", "Occupations", "Public schools", "Students" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Business Wire, Inc", "Business Wire" ],
+        "startdate" : [ "20050810" ],
+        "enddate" : [ "20050810" ],
+        "recordtype" : [ "newspaper_article" ],
+        "recordid" : [ "eNqNzsFu1DAQBuBckIDCO4zUA6cgJ06yiTilUZdW2i0rsrRSL9FsPA4ujr3Y3qK-JM-Eq1aiXNAeLFv298_v18lb7-8Yy3mTZW-S30vrwgPcKD0rMwVroA8HQSZ4WBE6A2fo1Qg9Soqs_6G09oABrmLsO8X3DrWS1hmFsEangpoJ2hEFzQ-fYBMVWAkr66E1E2mKYSNgTcHZvdUq4GMh3ZOwjqCzH-NK-7013jrYOlQm_gp68l7Fu8fi2Pe3qMN5f_CgDFyj1nRn3yWvJGpP75_3k-Tb8nzbXaSrL58vu3aVTnlZl2le57WgZlHFg2RNhjshC15JKmnB8mK34_WiyhpREMmSuKxZMSLnLGt4WYm8ZifJ6dPcvbM_D-TD8Es5kkTCD0VR8jqvWBnVhyc1oabBGpJK06z8OGw268uhzXjJWMFY_V_Znx0rvy6PlduLY-VmfZw8b69u_5XpC6mMtMHhOJEhh_o5-NL_ATp8z24" ],
+        "scope" : [ "IOF", "GJPHO", "IHT", "IMI", "IPC", "IPO", "ISM", "0TT", "0U~", "3V.", "7WY", "7XB", "87Y", "8AO", "8FK", "8FL", "AAFGM", "ABLUL", "ABPUF", "ABSSA", "ABUWG", "ADWXS", "ADZZV", "AFKRA", "AFOLM", "AGAJT", "AIEDA", "AJNOY", "ALPET", "AQTIP", "AZQEC", "BENPR", "BEZIV", "BOUDT", "CBHQV", "CCPQU", "CLPLZ", "DWQXO", "EUPAP", "EVNAE", "EVWYX", "FBPOE", "FJOQK", "FJZMF", "FKKPI", "FRNLG", "GNUQQ", "K60", "K6~", "KB~", "L.-", "M0B", "M2J", "PHGZM", "PHGZT", "PKEHL", "PQBIZ", "PQBZA", "PQCXX", "PQEST", "PQQKQ", "PQUKI", "Q9U", "S0X" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "Forty Wilmington students from Phineas Banning High School's Global Safety & Security (GSS) Academy will have a unique opportunity to receive basic mariners safety training at the California Maritime Academy in Vallejo, Calif., next week. The Port of Los Angeles is America's premier port. As the leading container port in the nation and a critical hub in the international supply chain, the Port generates thousands of stable, well paying jobs. It has also placed a high priority on smart growth initiatives combined with high security, environmental stewardship and community outreach. The Port of Los Angeles is a proprietary, self-supporting department of the City of Los Angeles. The Port of Los Angeles ... Anchoring a bright future." ],
+        "language" : [ "eng" ],
+        "title" : [ "Forty Wilmington Students Learn Basic Safety Skills at Northern California Maritime Academy; Port of Los Angeles and Metropolitan Stevedore Co. Co-Sponsor Training Sessions at Cal Maritime Campus in Vallejo" ],
+        "type" : [ "newspaper_article" ],
+        "publisher" : [ "New York: Business Wire, Inc" ],
+        "ispartof" : [ "Business Wire, 2005-08-10, p.1" ],
+        "rights" : [ "COPYRIGHT 2005 Business Wire, Inc.", "Copyright Business Wire Aug 10, 2005" ],
+        "subject" : [ "Education, Secondary ;  Harbors ;  High schools ;  Occupations ;  Public schools ;  Students" ]
+      },
+      "addata" : {
+        "format" : [ "journal" ],
+        "jtitle" : [ "Business Wire" ],
+        "genre" : [ "article" ],
+        "abstract" : [ "Forty Wilmington students from Phineas Banning High School's Global Safety & Security (GSS) Academy will have a unique opportunity to receive basic mariners safety training at the California Maritime Academy in Vallejo, Calif., next week. The Port of Los Angeles is America's premier port. As the leading container port in the nation and a critical hub in the international supply chain, the Port generates thousands of stable, well paying jobs. It has also placed a high priority on smart growth initiatives combined with high security, environmental stewardship and community outreach. The Port of Los Angeles is a proprietary, self-supporting department of the City of Los Angeles. The Port of Los Angeles ... Anchoring a bright future." ],
+        "atitle" : [ "Forty Wilmington Students Learn Basic Safety Skills at Northern California Maritime Academy; Port of Los Angeles and Metropolitan Stevedore Co. Co-Sponsor Training Sessions at Cal Maritime Campus in Vallejo" ],
+        "date" : [ "2005-08-10" ],
+        "risdate" : [ "2005" ],
+        "spage" : [ "1" ],
+        "pages" : [ "1-" ],
+        "ristype" : [ "JOUR" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Business Wire, Inc" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2005" ],
+        "topic" : [ "Education, Secondary", "Harbors", "High schools", "Occupations", "Public schools", "Students" ],
+        "prefilter" : [ "newspaper_articles" ],
+        "rsrctype" : [ "newspaper_articles" ],
+        "collection" : [ "Gale General OneFile", "Gale OneFile: Australia and New Zealand", "Gale OneFile: Hospitality and Tourism", "Gale OneFile: Military and Intelligence", "Gale OneFile: Leadership and Management", "Gale OneFile: Popular Magazines", "Gale OneFile: Entrepreneurship", "News PRO", "Global News & ABI/Inform Professional", "ProQuest Central (Corporate)", "ABI/INFORM Collection – ProQuest", "ProQuest Central (purchase pre-March 2016)", "ABI/INFORM Dateline (Alumni Edition)", "ProQuest Pharma Collection", "ProQuest Central (Alumni) (purchase pre-March 2016)", "ABI/INFORM Collection (Alumni)", "ProQuest Central (Alumni)", "ProQuest Central UK/Ireland", "U.S. Northeast Newsstream (Alumni)", "ProQuest Central Essentials", "ProQuest Central", "Business Premium Collection", "ProQuest One Community College", "Global Newsstream", "ProQuest Central Korea", "U.S. Midwest Newsstream", "U.S. Newsstream", "U.S. North Central Newsstream", "U.S. Northeast Newsstream", "U.S. South Central Newsstream", "U.S. Southeast Newsstream", "U.S. West Newsstream", "Business Premium Collection (Alumni)", "ProQuest Central Student", "ProQuest Business Collection (Alumni Edition)", "ProQuest Business Collection", "ProQuest Newsstand Professional", "ABI/INFORM Professional Advanced", "ABI/INFORM Dateline", "Business Dateline", "ProQuest Central Premium", "Proquest One Academic", "ProQuest One Academic Middle East (New)", "ProQuest One Business", "ProQuest One Business (Alumni)", "ProQuest One Academic Eastern Edition (DO NOT USE)", "ProQuest One Academic (retired)", "ProQuest One Academic UKI Edition", "ProQuest Central Basic", "SIRS Editorial" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-g2585-2828de976282f091abdf436fe5e7024bb387619d4eef5e3f804ca33019356d280" ],
+        "frbrtype" : [ "5" ],
+        "jtitle" : [ "Business Wire" ]
+      },
+      "sort" : {
+        "creationdate" : [ "20050810" ],
+        "title" : [ "Forty Wilmington Students Learn Basic Safety Skills at Northern California Maritime Academy; Port of Los Angeles and Metropolitan Stevedore Co. Co-Sponsor Training Sessions at Cal Maritime Campus in Vallejo" ]
+      },
+      "control" : {
+        "recordtype" : [ "newspaper_article" ],
+        "sourceid" : [ "gale_proqu" ],
+        "recordid" : [ "cdi_gale_onefilemisc_PPMI_A135004008" ],
+        "addsrcrecordid" : [ "eNqNzsFu1DAQBuBckIDCO4zUA6cgJ06yiTilUZdW2i0rsrRSL9FsPA4ujr3Y3qK-JM-Eq1aiXNAeLFv298_v18lb7-8Yy3mTZW-S30vrwgPcKD0rMwVroA8HQSZ4WBE6A2fo1Qg9Soqs_6G09oABrmLsO8X3DrWS1hmFsEangpoJ2hEFzQ-fYBMVWAkr66E1E2mKYSNgTcHZvdUq4GMh3ZOwjqCzH-NK-7013jrYOlQm_gp68l7Fu8fi2Pe3qMN5f_CgDFyj1nRn3yWvJGpP75_3k-Tb8nzbXaSrL58vu3aVTnlZl2le57WgZlHFg2RNhjshC15JKmnB8mK34_WiyhpREMmSuKxZMSLnLGt4WYm8ZifJ6dPcvbM_D-TD8Es5kkTCD0VR8jqvWBnVhyc1oabBGpJK06z8OGw268uhzXjJWMFY_V_Znx0rvy6PlduLY-VmfZw8b69u_5XpC6mMtMHhOJEhh_o5-NL_ATp8z24" ],
+        "sourcerecordid" : [ "A135004008" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-g2585-2828de976282f091abdf436fe5e7024bb387619d4eef5e3f804ca33019356d280" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "445382605" ],
+        "galeid" : [ "A135004008" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-gale_proqu&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=Forty+Wilmington+Students+Learn+Basic+Safety+Skills+at+Northern+California+Maritime+Academy%3B+Port+of+Los+Angeles+and+Metropolitan+Stevedore+Co.+Co-Sponsor+Training+Sessions+at+Cal+Maritime+Campus+in+Vallejo&rft.jtitle=Business+Wire&rft.date=2005-08-10&rft.spage=1&rft.pages=1-&rft.pub=Business+Wire%2C+Inc&rft.place=New+York&rft_dat=<gale_proqu>A135004008</gale_proqu>&svc_dat=viewit&rft_galeid=A135004008&rft_pqid=445382605"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_gale_onefilemisc_PPMI_A135004008"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "backlink" : [ "$$Uhttps://catalog.gpo.gov/F/?func=direct&doc_number=001209626$$DView record on the Catalog of U.S. Government Publications (CGP)$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "1962" ],
+        "creatorcontrib" : [ "Jones, Lawrence, (Of the United States Maritime Administration)" ],
+        "rsrctype" : [ "government_document" ],
+        "creator" : [ "Jones, Lawrence, (Of the United States Maritime Administration)" ],
+        "title" : [ "Remarks of Lawrence Jones, General Counsel, Maritime Administration, Department of Commerce, before Graduating Class, California Maritime Academy, Vallejo, Calif., July 28, 1962" ],
+        "subject" : [ "Naval education" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "United States Department of Commerce, Maritime Administration" ],
+        "startdate" : [ "1962" ],
+        "enddate" : [ "1962" ],
+        "recordtype" : [ "government_document" ],
+        "recordid" : [ "eNqFj0FOwzAQRbMpUlu4QRdzAFM5KUTNEhkoqmCDENtqSCaViz2Oxo5QjsUNMVIX7Fj9xXt60r8oFuWmrm43N41u5sX3K3mUzwihh2f8EuKWYB-YooIdMQk6MGHkSE7BC4pN1hPcdd6yjUkw2cAK7mlASZ44_XZM8J6kJQUf1Ach2Al2Y1b5CMZhzGmDzmbEFv9EW-zITwre0Tk6hbO1VrAf3QTVVkHZ1NVlMevRRbo677JYPT68mafr4xAOg9h8ZzpoXVY6y7X-B_8AMDZWSg" ],
+        "scope" : [ "2XC", "GTO" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1962" ],
+        "creator" : [ "Jones, Lawrence, (Of the United States Maritime Administration)" ],
+        "title" : [ "Remarks of Lawrence Jones, General Counsel, Maritime Administration, Department of Commerce, before Graduating Class, California Maritime Academy, Vallejo, Calif., July 28, 1962" ],
+        "type" : [ "government_document" ],
+        "publisher" : [ "Washington, D.C.: United States Department of Commerce, Maritime Administration" ],
+        "identifier" : [ "OCLC: 1362534909" ],
+        "subject" : [ "Naval education" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "document" ],
+        "title" : [ "Remarks of Lawrence Jones, General Counsel, Maritime Administration, Department of Commerce, before Graduating Class, California Maritime Academy, Vallejo, Calif., July 28, 1962" ],
+        "au" : [ "Jones, Lawrence, (Of the United States Maritime Administration)" ],
+        "date" : [ "1962" ],
+        "risdate" : [ "1962" ],
+        "volume" : [ "62-20" ],
+        "ristype" : [ "GEN" ],
+        "cop" : [ "Washington, D.C." ],
+        "pub" : [ "United States Department of Commerce, Maritime Administration" ],
+        "oclcid" : [ "1362534909" ],
+        "tpages" : [ "3 pages." ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1962" ],
+        "creatorcontrib" : [ "Jones, Lawrence, (Of the United States Maritime Administration)" ],
+        "topic" : [ "Naval education" ],
+        "prefilter" : [ "government_documents" ],
+        "rsrctype" : [ "government_documents" ],
+        "collection" : [ "Catalog of U.S. Government Publications (CGP)", "Catalog of U.S. Government Publications" ],
+        "frbrgroupid" : [ "cdi_FETCH-gpo_primary_0012096260" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "1962" ],
+        "title" : [ "Remarks of Lawrence Jones, General Counsel, Maritime Administration, Department of Commerce, before Graduating Class, California Maritime Academy, Vallejo, Calif., July 28, 1962" ],
+        "author" : [ "Jones, Lawrence, (Of the United States Maritime Administration)" ]
+      },
+      "control" : {
+        "recordtype" : [ "government_document" ],
+        "sourceid" : [ "gpo" ],
+        "recordid" : [ "cdi_gpo_primary_001209626" ],
+        "addsrcrecordid" : [ "eNqFj0FOwzAQRbMpUlu4QRdzAFM5KUTNEhkoqmCDENtqSCaViz2Oxo5QjsUNMVIX7Fj9xXt60r8oFuWmrm43N41u5sX3K3mUzwihh2f8EuKWYB-YooIdMQk6MGHkSE7BC4pN1hPcdd6yjUkw2cAK7mlASZ44_XZM8J6kJQUf1Ach2Al2Y1b5CMZhzGmDzmbEFv9EW-zITwre0Tk6hbO1VrAf3QTVVkHZ1NVlMevRRbo677JYPT68mafr4xAOg9h8ZzpoXVY6y7X-B_8AMDZWSg" ],
+        "sourcerecordid" : [ "001209626" ],
+        "originalsourceid" : [ "FETCH-gpo_primary_0012096260" ],
+        "sourcetype" : [ "Open Website" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-gpo&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=document&rft.au=Jones%2C+Lawrence%2C+%28Of+the+United+States+Maritime+Administration%29&rft.date=1962&rft.volume=62-20&rft.pub=United+States+Department+of+Commerce%2C+Maritime+Administration&rft.place=Washington%2C+D.C.&rft_id=info:oclcnum/1362534909&rft_dat=<gpo>001209626</gpo>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_gpo_primary_001209626"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "1958" ],
+        "creatorcontrib" : [ "California. Liaison Committee of the Regents of the University of California and the State Board of Education" ],
+        "rsrctype" : [ "government_document" ],
+        "creator" : [ "California. Liaison Committee of the Regents of the University of California and the State Board of Education" ],
+        "title" : [ "A study of the need for an additional state college in the North Bay area and the feasibility of consolidating the California Maritime Academy with a state college" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "State Dept. of Education" ],
+        "startdate" : [ "195811" ],
+        "enddate" : [ "195811" ],
+        "recordtype" : [ "government_document" ],
+        "recordid" : [ "eNqVjTEKwlAQRNNYiHqHLW0EQY1Yqig2WtnLmL-JC-tfSFY05_GifoKNpdXA8GZeP3uvqfFHaMlK8htTZA5UWk2IhBDExSI0MXCmwlS5YpLYsSer_UYbtISakRahq0tGI1dR8e61sNiYSoBLrDpgC5WkiAI6ok6KO9O6QOB7S09Jl_j1DbNeCW149M1BNt7vztvDpFK7Ql1cWWLg16WAQ626LOezVZ7ni-kf6Ac7LFvX" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1958" ],
+        "creator" : [ "California. Liaison Committee of the Regents of the University of California and the State Board of Education" ],
+        "title" : [ "A study of the need for an additional state college in the North Bay area and the feasibility of consolidating the California Maritime Academy with a state college" ],
+        "type" : [ "government_document" ],
+        "publisher" : [ "Sacramento: State Dept. of Education" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "document" ],
+        "title" : [ "A study of the need for an additional state college in the North Bay area and the feasibility of consolidating the California Maritime Academy with a state college" ],
+        "aucorp" : [ "California. Liaison Committee of the Regents of the University of California and the State Board of Education" ],
+        "date" : [ "1958-11" ],
+        "risdate" : [ "1958" ],
+        "ristype" : [ "GEN" ],
+        "cop" : [ "Sacramento", "Berkeley" ],
+        "pub" : [ "State Dept. of Education" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1958" ],
+        "creatorcontrib" : [ "California. Liaison Committee of the Regents of the University of California and the State Board of Education" ],
+        "prefilter" : [ "government_documents" ],
+        "rsrctype" : [ "government_documents" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_743966650" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "195811" ],
+        "title" : [ "A study of the need for an additional state college in the North Bay area and the feasibility of consolidating the California Maritime Academy with a state college" ]
+      },
+      "control" : {
+        "recordtype" : [ "government_document" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_74396665" ],
+        "addsrcrecordid" : [ "eNqVjTEKwlAQRNNYiHqHLW0EQY1Yqig2WtnLmL-JC-tfSFY05_GifoKNpdXA8GZeP3uvqfFHaMlK8htTZA5UWk2IhBDExSI0MXCmwlS5YpLYsSer_UYbtISakRahq0tGI1dR8e61sNiYSoBLrDpgC5WkiAI6ok6KO9O6QOB7S09Jl_j1DbNeCW149M1BNt7vztvDpFK7Ql1cWWLg16WAQ626LOezVZ7ni-kf6Ac7LFvX" ],
+        "sourcerecordid" : [ "74396665" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_743966650" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_74396665" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=document&rft.aucorp=California.+Liaison+Committee+of+the+Regents+of+the+University+of+California+and+the+State+Board+of+Education&rft.date=1958-11&rft.pub=State+Dept.+of+Education&rft.place=Sacramento&rft_dat=<globaltitleindex>74396665</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_74396665"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "linktorsrc" : [ "$$Uhttps://search.proquest.com/docview/281060385?pq-origsite=primo$$EView_record_in_ProQuest$$FView_record_in_$$GProQuest$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ],
+        "linktohtml" : [ "$$Uhttps://go.openathens.net/redirector/ucsd.edu?url=https%3A%2F%2Fwww.proquest.com%2Fdocview%2F281060385%3Fpq-origsite%3Dprimo$$EHTML$$Gproquest$$H$$Pomit_proxy_false" ]
+      },
+      "search" : {
+        "description" : [ "In the latest of a series of events surrounding sexual harassment charges at the California Maritime Academy, the school has agreed to an $83,400 out-of-court settlement with a former female food service employee who charged that she was subjected to verbal and physical sexual abuse. Meanwhile, the Golden Bear has returned from its three-month 1990 training cruise and \"basically, all went well and there were no major problems,\" said Tom Kilpatrick, dean of students at the Maritime Academy. * Require more aggressive recruitment of female and minority students, to change the Maritime Academy from \"an enclave of white males.\" ([John J. Ekelund] said current enrollment is about 13% female and 15% minority.)" ],
+        "creationdate" : [ "1990" ],
+        "creatorcontrib" : [ "Trombley, William" ],
+        "rsrctype" : [ "newspaper_article" ],
+        "creator" : [ "Trombley, William" ],
+        "title" : [ "School Will Pay $83,400 Over Sexual Harassment Settlement: The California Maritime Academy agreed to the payment last month but the president of the facility tried to keep it quiet. Budget hearings led to its disclosure: Home Edition", "The Los Angeles times" ],
+        "issn" : [ "0458-3035" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Los Angeles Times Communications LLC" ],
+        "startdate" : [ "19900402" ],
+        "enddate" : [ "19900402" ],
+        "recordtype" : [ "newspaper_article" ],
+        "sourceid" : [ "EQCNB" ],
+        "recordid" : [ "eNqNjTFOw1AQRF1AEQF32CIlQR8cI4sOIlAaBFIiUUaLvbZXrP2dv_sBn5XL4MQcgGpGM08zJ8nMLbN8kbo0myU_m6LxXuCNReAVB5jn6eXSOXj5pAAb-o4osMaAqi11NiZmQgd7B9uGYIXClQ8dIzxjYOOW4L7AktoBsA5EJZgHG8keh-OCoBq0vrMG3qNNVSDl8lD66hhUWLCwDWCBp4UPoh7YYB-Z7AoeYlmTQUPjZ1cryESxKZSshXiNgc6T0wpF6eJPz5L50-N2tV70we8jqe06-tIeewq6u8mv3a1L8yz9J_YLj2JuKA" ],
+        "scope" : [ "0TT", "0U~", "3V.", "7RT", "7XB", "7XH", "81A", "8FK", "ABUWG", "AFKRA", "AZQEC", "BENPR", "CLPLZ", "DWQXO", "EQCNB", "EVNAE", "GNUQQ", "GUQSH", "K0R", "K0S", "K0U", "K2-", "KB~", "KK-", "KL~", "L.Z", "M.J", "M1S", "M1T", "M2C", "M2J", "M2K", "M4Q", "M7A", "M9H", "PHGZM", "PHGZT", "PKEHL", "PQEST", "PQQKQ", "PQUKI", "Q9U", "S0Q", "S0R", "X9Z" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext_linktorsrc" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "In the latest of a series of events surrounding sexual harassment charges at the California Maritime Academy, the school has agreed to an $83,400 out-of-court settlement with a former female food service employee who charged that she was subjected to verbal and physical sexual abuse. Meanwhile, the Golden Bear has returned from its three-month 1990 training cruise and \"basically, all went well and there were no major problems,\" said Tom Kilpatrick, dean of students at the Maritime Academy. * Require more aggressive recruitment of female and minority students, to change the Maritime Academy from \"an enclave of white males.\" ([John J. Ekelund] said current enrollment is about 13% female and 15% minority.)" ],
+        "language" : [ "eng" ],
+        "creator" : [ "Trombley, William" ],
+        "title" : [ "School Will Pay $83,400 Over Sexual Harassment Settlement: The California Maritime Academy agreed to the payment last month but the president of the facility tried to keep it quiet. Budget hearings led to its disclosure: Home Edition" ],
+        "type" : [ "newspaper_article" ],
+        "source" : [ "U.S. Major Dailies" ],
+        "publisher" : [ "Los Angeles, Calif: Los Angeles Times Communications LLC" ],
+        "ispartof" : [ "The Los Angeles times, 1990-04-02" ],
+        "identifier" : [ "ISSN: 0458-3035" ],
+        "rights" : [ "Copyright, The Times Mirror Company; Los Angeles Times 1990all Rights reserved" ]
+      },
+      "addata" : {
+        "format" : [ "journal" ],
+        "jtitle" : [ "The Los Angeles times" ],
+        "genre" : [ "article" ],
+        "issn" : [ "0458-3035" ],
+        "abstract" : [ "In the latest of a series of events surrounding sexual harassment charges at the California Maritime Academy, the school has agreed to an $83,400 out-of-court settlement with a former female food service employee who charged that she was subjected to verbal and physical sexual abuse. Meanwhile, the Golden Bear has returned from its three-month 1990 training cruise and \"basically, all went well and there were no major problems,\" said Tom Kilpatrick, dean of students at the Maritime Academy. * Require more aggressive recruitment of female and minority students, to change the Maritime Academy from \"an enclave of white males.\" ([John J. Ekelund] said current enrollment is about 13% female and 15% minority.)" ],
+        "au" : [ "Trombley, William" ],
+        "atitle" : [ "School Will Pay $83,400 Over Sexual Harassment Settlement: The California Maritime Academy agreed to the payment last month but the president of the facility tried to keep it quiet. Budget hearings led to its disclosure: Home Edition" ],
+        "date" : [ "1990-04-02" ],
+        "risdate" : [ "1990" ],
+        "ristype" : [ "JOUR" ],
+        "cop" : [ "Los Angeles, Calif" ],
+        "pub" : [ "Los Angeles Times Communications LLC" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1990" ],
+        "creatorcontrib" : [ "Trombley, William" ],
+        "prefilter" : [ "newspaper_articles" ],
+        "rsrctype" : [ "newspaper_articles" ],
+        "collection" : [ "News PRO", "Global News & ABI/Inform Professional", "ProQuest Central (Corporate)", "ProQuest Newspaper Collection", "ProQuest Central (purchase pre-March 2016)", "ProQuest Newsstand", "Los Angeles Times (Alumni Edition)", "ProQuest Central (Alumni) (purchase pre-March 2016)", "ProQuest Central (Alumni)", "ProQuest Central UK/Ireland", "ProQuest Central Essentials", "ProQuest Central", "Global Newsstream", "ProQuest Central Korea", "U.S. Major Dailies", "U.S. Newsstream", "ProQuest Central Student", "ProQuest Research Library", "National Newspapers (8) GA", "National Newspapers Core (Alumni)", "National Newspapers Premier (Alumni)", "Pacific Newsstand", "ProQuest Newsstand Professional", "U.S. National Newspapers", "ProQuest Newsstand (Alumni)", "California Schools Newspapers", "California Newspapers", "National Newspapers Core", "National Newspapers Expanded", "California, South Newsstand", "Business Dateline", "National Newspapers Premier", "U.S. & California Newspapers", "Los Angeles Times", "Regional News - Pacific", "ProQuest Central Premium", "Proquest One Academic", "ProQuest One Academic Middle East (New)", "ProQuest One Academic Eastern Edition (DO NOT USE)", "ProQuest One Academic (retired)", "ProQuest One Academic UKI Edition", "ProQuest Central Basic", "National Newspapers Abstracts 5 with New York Times", "National Newspapers Expanded (Alumni)", "Western Newsstand" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_newspapers_2810603853" ],
+        "frbrtype" : [ "5" ],
+        "jtitle" : [ "The Los Angeles times" ]
+      },
+      "sort" : {
+        "creationdate" : [ "19900402" ],
+        "title" : [ "School Will Pay $83,400 Over Sexual Harassment Settlement: The California Maritime Academy agreed to the payment last month but the president of the facility tried to keep it quiet. Budget hearings led to its disclosure" ],
+        "author" : [ "Trombley, William" ]
+      },
+      "control" : {
+        "recordtype" : [ "newspaper_article" ],
+        "sourceid" : [ "proquest_EQCNB" ],
+        "recordid" : [ "cdi_proquest_newspapers_281060385" ],
+        "addsrcrecordid" : [ "eNqNjTFOw1AQRF1AEQF32CIlQR8cI4sOIlAaBFIiUUaLvbZXrP2dv_sBn5XL4MQcgGpGM08zJ8nMLbN8kbo0myU_m6LxXuCNReAVB5jn6eXSOXj5pAAb-o4osMaAqi11NiZmQgd7B9uGYIXClQ8dIzxjYOOW4L7AktoBsA5EJZgHG8keh-OCoBq0vrMG3qNNVSDl8lD66hhUWLCwDWCBp4UPoh7YYB-Z7AoeYlmTQUPjZ1cryESxKZSshXiNgc6T0wpF6eJPz5L50-N2tV70we8jqe06-tIeewq6u8mv3a1L8yz9J_YLj2JuKA" ],
+        "sourcerecordid" : [ "60028233" ],
+        "originalsourceid" : [ "FETCH-proquest_newspapers_2810603853" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "281060385" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext_linktorsrc" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest_EQCNB&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=School+Will+Pay+%2483%2C400+Over+Sexual+Harassment+Settlement%3A+The+California+Maritime+Academy+agreed+to+the+payment+last+month+but+the+president+of+the+facility+tried+to+keep+it+quiet.+Budget+hearings+led+to+its+disclosure%3A+Home+Edition&rft.jtitle=The+Los+Angeles+times&rft.au=Trombley%2C+William&rft.date=1990-04-02&rft.issn=0458-3035&rft.pub=Los+Angeles+Times+Communications+LLC&rft.place=Los+Angeles%2C+Calif&rft_dat=<proquest_EQCNB>60028233</proquest_EQCNB>&svc_dat=viewit&rft_pqid=281060385"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_newspapers_281060385"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "2011" ],
+        "rsrctype" : [ "newspaper_article" ],
+        "title" : [ "California Maritime Academy's T.S. Golden Bear to Visit Wellington", "Targeted News Service" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Targeted News Service" ],
+        "startdate" : [ "20110520" ],
+        "enddate" : [ "20110520" ],
+        "recordtype" : [ "newspaper_article" ],
+        "recordid" : [ "eNqNyr0KwjAQAOAsgqJ9hwMHJ0sSwXS1xZ_FyaJjifYiB2miuYj49i4-gNO3fGNRMNNVSmm0WqlqIurGenIxBbJwtIkyDQibm-1x-CwY2vJUwj76HgPUaBPkCGdiynBB7ynccwwzMXLWMxY_p2K-27bNYflI8flCzt2bEjrEnrvKSK3lWhn53_oC6rY3BA" ],
+        "scope" : [ "0TT", "0U~", "3V.", "7XB", "8FK", "8G5", "AAFGM", "ABUWG", "ADQNN", "ADZZV", "AFKRA", "AFOLM", "AGAJT", "AQTIP", "ARWWW", "AZQEC", "BENPR", "BGOUP", "CCPQU", "CLPLZ", "DWQXO", "EVNAE", "FJZMF", "GNUQQ", "GUQSH", "KB~", "M2O", "MBDVC", "PHGZM", "PHGZT", "PKEHL", "PQCXX", "PQEST", "PQQKQ", "PQUKI", "PRLXX", "Q9U", "R06", "S0X" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "title" : [ "California Maritime Academy's T.S. Golden Bear to Visit Wellington" ],
+        "type" : [ "newspaper_article" ],
+        "publisher" : [ "Washington, D.C: Targeted News Service" ],
+        "ispartof" : [ "Targeted News Service, 2011-05-20" ],
+        "rights" : [ "Copyright © Targeted News Service. All Rights Reserved." ]
+      },
+      "addata" : {
+        "format" : [ "journal" ],
+        "jtitle" : [ "Targeted News Service" ],
+        "genre" : [ "article" ],
+        "atitle" : [ "California Maritime Academy's T.S. Golden Bear to Visit Wellington" ],
+        "date" : [ "2011-05-20" ],
+        "risdate" : [ "2011" ],
+        "ristype" : [ "JOUR" ],
+        "cop" : [ "Washington, D.C" ],
+        "pub" : [ "Targeted News Service" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2011" ],
+        "prefilter" : [ "newspaper_articles" ],
+        "rsrctype" : [ "newspaper_articles" ],
+        "collection" : [ "News PRO", "Global News & ABI/Inform Professional", "ProQuest Central (Corporate)", "ProQuest Central (purchase pre-March 2016)", "ProQuest Central (Alumni) (purchase pre-March 2016)", "Research Library (Alumni)", "ProQuest Central (Alumni)", "ProQuest Central Premium - Hybrid linking", "ProQuest Central UK/Ireland", "ProQuest One Academic (New) - Hybrid Linking", "ProQuest Central Essentials", "ProQuest Central", "ProQuest One Academic Middle East (New) - Hybrid Linking", "ProQuest One Community College", "Global Newsstream", "ProQuest Central Korea", "U.S. Newsstream", "U.S. Southeast Newsstream", "ProQuest Central Student", "ProQuest Research Library", "ProQuest Newsstand Professional", "Research Library", "Research Library (Corporate)", "ProQuest Central Premium", "Proquest One Academic", "ProQuest One Academic Middle East (New)", "ProQuest One Academic Eastern Edition (DO NOT USE)", "ProQuest One Academic (retired)", "ProQuest One Academic UKI Edition", "ProQuest Central Basic", "HT Media Ltd.", "SIRS Editorial" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_wirefeeds_8702206170" ],
+        "frbrtype" : [ "5" ],
+        "jtitle" : [ "Targeted News Service" ]
+      },
+      "sort" : {
+        "creationdate" : [ "20110520" ],
+        "title" : [ "California Maritime Academy's T.S. Golden Bear to Visit Wellington" ]
+      },
+      "control" : {
+        "recordtype" : [ "newspaper_article" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_wirefeeds_870220617" ],
+        "addsrcrecordid" : [ "eNqNyr0KwjAQAOAsgqJ9hwMHJ0sSwXS1xZ_FyaJjifYiB2miuYj49i4-gNO3fGNRMNNVSmm0WqlqIurGenIxBbJwtIkyDQibm-1x-CwY2vJUwj76HgPUaBPkCGdiynBB7ynccwwzMXLWMxY_p2K-27bNYflI8flCzt2bEjrEnrvKSK3lWhn53_oC6rY3BA" ],
+        "sourcerecordid" : [ "2366297311" ],
+        "originalsourceid" : [ "FETCH-proquest_wirefeeds_8702206170" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "870220617" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=California+Maritime+Academy%27s+T.S.+Golden+Bear+to+Visit+Wellington&rft.jtitle=Targeted+News+Service&rft.date=2011-05-20&rft.pub=Targeted+News+Service&rft.place=Washington%2C+D.C&rft_dat=<proquest>2366297311</proquest>&svc_dat=viewit&rft_pqid=870220617"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_wirefeeds_870220617"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "1986" ],
+        "rsrctype" : [ "newspaper_article" ],
+        "title" : [ "The California Maritime Academy's \"Golden Bear\" will transport California products to Expo '86 in Vancouver", "PR Newswire" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "PR Newswire Association LLC" ],
+        "startdate" : [ "19860724" ],
+        "enddate" : [ "19860724" ],
+        "recordtype" : [ "newspaper_article" ],
+        "recordid" : [ "eNqVjLsOgkAQRWksjPoPExoKYyK-WySojR2xNZNlFjcuM2R38fH3UljYWt3k5Jw7jO7ljSBHa7Q4NghndCaYhiBTWFHzTjzER7EVMewJXQxPYy0Eh-xbceE3bZ1UnQoegkDxagWS3QYMwwVZSfcgN44GGq2nyXdH0fRQlPlpVqOlq2Et_a-qicmhFSZtepytlulivU3n_9kfoKdI_Q" ],
+        "scope" : [ "IOF" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "title" : [ "The California Maritime Academy's \"Golden Bear\" will transport California products to Expo '86 in Vancouver" ],
+        "type" : [ "newspaper_article" ],
+        "publisher" : [ "PR Newswire Association LLC" ],
+        "ispartof" : [ "PR Newswire, 1986-07-24, p.SF8" ],
+        "rights" : [ "COPYRIGHT 1986 PR Newswire Association LLC" ]
+      },
+      "addata" : {
+        "format" : [ "journal" ],
+        "jtitle" : [ "PR Newswire" ],
+        "genre" : [ "article" ],
+        "atitle" : [ "The California Maritime Academy's \"Golden Bear\" will transport California products to Expo '86 in Vancouver" ],
+        "date" : [ "1986-07-24" ],
+        "risdate" : [ "1986" ],
+        "spage" : [ "SF8" ],
+        "pages" : [ "SF8-" ],
+        "ristype" : [ "JOUR" ],
+        "pub" : [ "PR Newswire Association LLC" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1986" ],
+        "prefilter" : [ "newspaper_articles" ],
+        "rsrctype" : [ "newspaper_articles" ],
+        "collection" : [ "Gale General OneFile" ],
+        "frbrgroupid" : [ "cdi_FETCH-gale_infotracgeneralonefile_A43125710" ],
+        "frbrtype" : [ "5" ],
+        "jtitle" : [ "PR Newswire" ]
+      },
+      "sort" : {
+        "creationdate" : [ "19860724" ],
+        "title" : [ "The California Maritime Academy's \"Golden Bear\" will transport California products to Expo '86 in Vancouver" ]
+      },
+      "control" : {
+        "recordtype" : [ "newspaper_article" ],
+        "sourceid" : [ "gale" ],
+        "recordid" : [ "cdi_gale_infotracgeneralonefile_A4312571" ],
+        "addsrcrecordid" : [ "eNqVjLsOgkAQRWksjPoPExoKYyK-WySojR2xNZNlFjcuM2R38fH3UljYWt3k5Jw7jO7ljSBHa7Q4NghndCaYhiBTWFHzTjzER7EVMewJXQxPYy0Eh-xbceE3bZ1UnQoegkDxagWS3QYMwwVZSfcgN44GGq2nyXdH0fRQlPlpVqOlq2Et_a-qicmhFSZtepytlulivU3n_9kfoKdI_Q" ],
+        "sourcerecordid" : [ "A4312571" ],
+        "originalsourceid" : [ "FETCH-gale_infotracgeneralonefile_A43125710" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "galeid" : [ "A4312571" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-gale&rft_val_fmt=info:ofi/fmt:kev:mtx:journal&rft.genre=article&rft.atitle=The+California+Maritime+Academy%27s+%22Golden+Bear%22+will+transport+California+products+to+Expo+%2786+in+Vancouver&rft.jtitle=PR+Newswire&rft.date=1986-07-24&rft.spage=SF8&rft.pages=SF8-&rft.pub=PR+Newswire+Association+LLC&rft_dat=<gale>A4312571</gale>&svc_dat=viewit&rft_galeid=A4312571"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_gale_infotracgeneralonefile_A4312571"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "2004" ],
+        "creatorcontrib" : [ "California Maritime Academy" ],
+        "rsrctype" : [ "journal" ],
+        "creator" : [ "California Maritime Academy" ],
+        "title" : [ "Cal Maritime: the magazine of the California Maritime Academy" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Cal Maritime" ],
+        "startdate" : [ "2004" ],
+        "enddate" : [ "2004" ],
+        "recordtype" : [ "journal" ],
+        "recordid" : [ "eNpjY-AwMza0NDQzM-Zk4HFOzFHwTSzKLMnMTeVhYE1LzClO5YXS3Ayabq4hzh666Tn5SYk5JZklOamZeSmpFfHJiSWJOfnp8cZm5iZmFkZG5gakqAUAPAEmoA" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2004" ],
+        "creator" : [ "California Maritime Academy" ],
+        "title" : [ "Cal Maritime: the magazine of the California Maritime Academy" ],
+        "type" : [ "journal" ],
+        "publisher" : [ "Vallejo, CA: Cal Maritime" ],
+        "identifier" : [ "OCLC: 63191663" ]
+      },
+      "addata" : {
+        "format" : [ "Journal" ],
+        "jtitle" : [ "Cal Maritime: the magazine of the California Maritime Academy" ],
+        "genre" : [ "journal" ],
+        "aucorp" : [ "California Maritime Academy" ],
+        "date" : [ "2004" ],
+        "risdate" : [ "2004" ],
+        "ristype" : [ "JOUR" ],
+        "cop" : [ "Vallejo, CA" ],
+        "pub" : [ "Cal Maritime" ],
+        "oclcid" : [ "63191663" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2004" ],
+        "creatorcontrib" : [ "California Maritime Academy" ],
+        "prefilter" : [ "journals" ],
+        "rsrctype" : [ "journals" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_3674682270" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2004" ],
+        "title" : [ "Cal Maritime" ]
+      },
+      "control" : {
+        "recordtype" : [ "journal" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_367468227" ],
+        "addsrcrecordid" : [ "eNpjY-AwMza0NDQzM-Zk4HFOzFHwTSzKLMnMTeVhYE1LzClO5YXS3Ayabq4hzh666Tn5SYk5JZklOamZeSmpFfHJiSWJOfnp8cZm5iZmFkZG5gakqAUAPAEmoA" ],
+        "sourcerecordid" : [ "367468227" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_3674682270" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_367468227" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:Journal&rft.genre=journal&rft.jtitle=Cal+Maritime%3A+the+magazine+of+the+California+Maritime+Academy&rft.aucorp=California+Maritime+Academy&rft.date=2004&rft.pub=Cal+Maritime&rft.place=Vallejo%2C+CA&rft_id=info:oclcnum/63191663&rft_dat=<globaltitleindex>367468227</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_367468227"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creatorcontrib" : [ "California Maritime Academy" ],
+        "rsrctype" : [ "book" ],
+        "creator" : [ "California Maritime Academy" ],
+        "title" : [ "Alumni directory: California Maritime Academy" ],
+        "subject" : [ "Alumni and alumnae" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Bernard C. Harris Pub. Co" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNrjZBBwzCnNzctUSMksSk0uyS-q5GFgTUvMKU7lhdLcDJpuriHOHrrpOflJiTklmSU5qZl5KakV8cmJJYk5-enxhubmFsamZhZmBqSoBQBSGiby" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "format" : [ "v." ],
+        "language" : [ "eng" ],
+        "creator" : [ "California Maritime Academy" ],
+        "title" : [ "Alumni directory: California Maritime Academy" ],
+        "type" : [ "book" ],
+        "publisher" : [ "Purchase, N.Y: Bernard C. Harris Pub. Co" ],
+        "subject" : [ "Alumni and alumnae" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "aucorp" : [ "California Maritime Academy" ],
+        "btitle" : [ "Alumni directory: California Maritime Academy" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "Purchase, N.Y" ],
+        "pub" : [ "Bernard C. Harris Pub. Co" ],
+        "tpages" : [ "v." ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creatorcontrib" : [ "California Maritime Academy" ],
+        "topic" : [ "Alumni and alumnae" ],
+        "prefilter" : [ "books" ],
+        "rsrctype" : [ "books" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_1778356860" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "title" : [ "Alumni directory" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_177835686" ],
+        "addsrcrecordid" : [ "eNrjZBBwzCnNzctUSMksSk0uyS-q5GFgTUvMKU7lhdLcDJpuriHOHrrpOflJiTklmSU5qZl5KakV8cmJJYk5-enxhubmFsamZhZmBqSoBQBSGiby" ],
+        "sourcerecordid" : [ "177835686" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_1778356860" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_177835686" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Alumni+directory%3A+California+Maritime+Academy&rft.aucorp=California+Maritime+Academy&rft.pub=Bernard+C.+Harris+Pub.+Co&rft.place=Purchase%2C+N.Y&rft_dat=<globaltitleindex>177835686</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_177835686"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "description" : [ "Includes bibliographical references (pages 207-208) and index." ],
+        "creationdate" : [ "1996" ],
+        "creatorcontrib" : [ "Jaffee, Walter W" ],
+        "rsrctype" : [ "book" ],
+        "creator" : [ "Jaffee, Walter W" ],
+        "contributor" : [ "Jaffee, Walter W" ],
+        "title" : [ "The track of the Golden Bear: the California Maritime Academy schoolships" ],
+        "isbn" : [ "0963758683", "9780963758682" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Glencannon Press" ],
+        "startdate" : [ "1996" ],
+        "enddate" : [ "1996" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNpjZuAysDQzNje1MLMwZmXgsDQzMDc3sDRmY-AwNjM2NjA1NeRkkAnJSFUoKUpMzlbIT1MoAXLc83NSUvMUnFITi3gYWNMSc4pTeaE0N4Omm2uIs4duek5-UmJOSWZJTmpmXkpqRXxyYkliTn56vKG5kYm5oZmFoQEpagFWMy_I" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "Includes bibliographical references (pages 207-208) and index." ],
+        "format" : [ "xii, 212 pages" ],
+        "language" : [ "eng" ],
+        "creationdate" : [ "1996" ],
+        "creator" : [ "Jaffee, Walter W" ],
+        "contributor" : [ "Jaffee, Walter W" ],
+        "title" : [ "The track of the Golden Bear: the California Maritime Academy schoolships" ],
+        "type" : [ "book" ],
+        "edition" : [ "1st ed." ],
+        "publisher" : [ "Palo Alto, CA: Glencannon Press" ],
+        "identifier" : [ "ISBN: 0963758683", "ISBN: 9780963758682", "OCLC: 36330551", "LCCN: 96077093", "LCCallNum: VK525.C27 J34 1996" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "0963758683", "9780963758682" ],
+        "abstract" : [ "Includes bibliographical references (pages 207-208) and index." ],
+        "edition" : [ "1st ed." ],
+        "au" : [ "Jaffee, Walter W" ],
+        "addau" : [ "Jaffee, Walter W" ],
+        "btitle" : [ "The track of the Golden Bear: the California Maritime Academy schoolships" ],
+        "date" : [ "1996" ],
+        "risdate" : [ "1996" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "Palo Alto, CA" ],
+        "pub" : [ "Glencannon Press" ],
+        "oclcid" : [ "36330551" ],
+        "tpages" : [ "xii, 212 pages" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1996" ],
+        "creatorcontrib" : [ "Jaffee, Walter W" ],
+        "prefilter" : [ "books" ],
+        "rsrctype" : [ "books" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_1724716810" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "1996" ],
+        "title" : [ "The track of the Golden Bear" ],
+        "author" : [ "Jaffee, Walter W" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_172471681" ],
+        "addsrcrecordid" : [ "eNpjZuAysDQzNje1MLMwZmXgsDQzMDc3sDRmY-AwNjM2NjA1NeRkkAnJSFUoKUpMzlbIT1MoAXLc83NSUvMUnFITi3gYWNMSc4pTeaE0N4Omm2uIs4duek5-UmJOSWZJTmpmXkpqRXxyYkliTn56vKG5kYm5oZmFoQEpagFWMy_I" ],
+        "sourcerecordid" : [ "172471681" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_1724716810" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_172471681" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ],
+        "networklinkedrecordid" : [ "9913633049206531" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=The+track+of+the+Golden+Bear%3A+the+California+Maritime+Academy+schoolships&rft.au=Jaffee%2C+Walter+W&rft.date=1996&rft.isbn=0963758683&rft.edition=1st+ed.&rft.pub=Glencannon+Press&rft.place=Palo+Alto%2C+CA&rft_id=info:oclcnum/36330551&rft_dat=<globaltitleindex>172471681</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_172471681"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "2002" ],
+        "creatorcontrib" : [ "California Maritime Academy" ],
+        "rsrctype" : [ "book" ],
+        "creator" : [ "California Maritime Academy" ],
+        "title" : [ "Master plan" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "TLCD Architecture" ],
+        "startdate" : [ "2002" ],
+        "enddate" : [ "2002" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNrjZOD2TSwuSS1SKMhJzONhYE1LzClO5YXS3Ayabq4hzh666Tn5SYk5JZklOamZeSmpFfHJiSWJOfnp8YbmRhZG5oaWhgakqAUAUwMkrw" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "format" : [ "iii, 55" ],
+        "language" : [ "eng" ],
+        "creationdate" : [ "2002" ],
+        "creator" : [ "California Maritime Academy" ],
+        "title" : [ "Master plan" ],
+        "type" : [ "book" ],
+        "publisher" : [ "Santa Rosa, Calif.: TLCD Architecture" ],
+        "keyword" : [ "Campus master plan" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "aucorp" : [ "California Maritime Academy" ],
+        "btitle" : [ "Master plan" ],
+        "date" : [ "2002" ],
+        "risdate" : [ "2002" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "Santa Rosa, Calif." ],
+        "pub" : [ "TLCD Architecture" ],
+        "tpages" : [ "iii, 55" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "2002" ],
+        "creatorcontrib" : [ "California Maritime Academy" ],
+        "prefilter" : [ "books" ],
+        "rsrctype" : [ "books" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_1728271910" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "2002" ],
+        "title" : [ "Master plan" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_172827191" ],
+        "addsrcrecordid" : [ "eNrjZOD2TSwuSS1SKMhJzONhYE1LzClO5YXS3Ayabq4hzh666Tn5SYk5JZklOamZeSmpFfHJiSWJOfnp8YbmRhZG5oaWhgakqAUAUwMkrw" ],
+        "sourcerecordid" : [ "172827191" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_1728271910" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_172827191" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Master+plan&rft.aucorp=California+Maritime+Academy&rft.date=2002&rft.pub=TLCD+Architecture&rft.place=Santa+Rosa%2C+Calif.&rft_dat=<globaltitleindex>172827191</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_172827191"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creatorcontrib" : [ "California Maritime Academy" ],
+        "rsrctype" : [ "government_document" ],
+        "creator" : [ "California Maritime Academy" ],
+        "title" : [ "General catalog" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "The Academy" ],
+        "recordtype" : [ "government_document" ],
+        "recordid" : [ "eNpjY2CzMDMzN7TkZOB3T81LLUrMUUhOLEnMyU_nYWBNS8wpTuWF0twMmm6uIc4euuk5-UmJOSWZJTmpmXkpqRXxUA3xpuaGFmaGJgbGBqSoBQCq6yeA" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "California Maritime Academy" ],
+        "title" : [ "General catalog" ],
+        "type" : [ "government_document" ],
+        "publisher" : [ "Vallejo: The Academy" ],
+        "identifier" : [ "OCLC: 866719" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "document" ],
+        "title" : [ "General catalog" ],
+        "aucorp" : [ "California Maritime Academy" ],
+        "ristype" : [ "GEN" ],
+        "cop" : [ "Vallejo" ],
+        "pub" : [ "The Academy" ],
+        "oclcid" : [ "866719" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creatorcontrib" : [ "California Maritime Academy" ],
+        "prefilter" : [ "government_documents" ],
+        "rsrctype" : [ "government_documents" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_5718614030" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "title" : [ "General catalog" ]
+      },
+      "control" : {
+        "recordtype" : [ "government_document" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_571861403" ],
+        "addsrcrecordid" : [ "eNpjY2CzMDMzN7TkZOB3T81LLUrMUUhOLEnMyU_nYWBNS8wpTuWF0twMmm6uIc4euuk5-UmJOSWZJTmpmXkpqRXxUA3xpuaGFmaGJgbGBqSoBQCq6yeA" ],
+        "sourcerecordid" : [ "571861403" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_5718614030" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_571861403" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=document&rft.aucorp=California+Maritime+Academy&rft.pub=The+Academy&rft.place=Vallejo&rft_id=info:oclcnum/866719&rft_dat=<globaltitleindex>571861403</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_571861403"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creatorcontrib" : [ "California Maritime Academy" ],
+        "rsrctype" : [ "government_document" ],
+        "creator" : [ "California Maritime Academy" ],
+        "title" : [ "General catalogue" ],
+        "subject" : [ "Curricula" ],
+        "fulltext" : [ "false" ],
+        "recordtype" : [ "government_document" ],
+        "recordid" : [ "eNrjZBB0T81LLUrMUUhOLEnMyU8vTeVhYE1LzClO5YXS3Awabq4hzh666Tn5SYk5JZklOamZeSmpFfFQLfHmJgYGxuamJgYkKAUAIikmnw" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creator" : [ "California Maritime Academy" ],
+        "title" : [ "General catalogue" ],
+        "type" : [ "government_document" ],
+        "publisher" : [ "Vallejo?" ],
+        "subject" : [ "Curricula" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "document" ],
+        "title" : [ "General catalogue" ],
+        "aucorp" : [ "California Maritime Academy" ],
+        "ristype" : [ "GEN" ],
+        "cop" : [ "Vallejo?" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creatorcontrib" : [ "California Maritime Academy" ],
+        "topic" : [ "Curricula" ],
+        "prefilter" : [ "government_documents" ],
+        "rsrctype" : [ "government_documents" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_740037540" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "title" : [ "General catalogue" ]
+      },
+      "control" : {
+        "recordtype" : [ "government_document" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_74003754" ],
+        "addsrcrecordid" : [ "eNrjZBB0T81LLUrMUUhOLEnMyU8vTeVhYE1LzClO5YXS3Awabq4hzh666Tn5SYk5JZklOamZeSmpFfFQLfHmJgYGxuamJgYkKAUAIikmnw" ],
+        "sourcerecordid" : [ "74003754" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_740037540" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_74003754" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=document&rft.aucorp=California+Maritime+Academy&rft.place=Vallejo%3F&rft_dat=<globaltitleindex>74003754</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_74003754"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "1956" ],
+        "creatorcontrib" : [ "Vallejo Chamber of Commerce" ],
+        "rsrctype" : [ "map" ],
+        "creator" : [ "Vallejo Chamber of Commerce" ],
+        "title" : [ "A map of greater Vallejo" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Vallejo Chambers of Commerce" ],
+        "startdate" : [ "1956" ],
+        "enddate" : [ "1956" ],
+        "recordtype" : [ "map" ],
+        "recordid" : [ "eNpjY-AwMzEzMzMxteRkkHBUyE0sUMhPU0gvSk0sSS1SCEvMyUnNyudhYE1LzClO5YXS3Ayabq4hzh666Tn5SYk5JZklOamZeSmpFfHJiSWJOfnp8YaGRpYGFkYmpgakqAUAUnoqwA" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1956" ],
+        "creator" : [ "Vallejo Chamber of Commerce" ],
+        "title" : [ "A map of greater Vallejo" ],
+        "type" : [ "map" ],
+        "publisher" : [ "Vallejo, Calif.: Vallejo Chambers of Commerce" ],
+        "identifier" : [ "OCLC: 64666459" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "unknown" ],
+        "title" : [ "A map of greater Vallejo" ],
+        "aucorp" : [ "Vallejo Chamber of Commerce" ],
+        "date" : [ "1956" ],
+        "risdate" : [ "1956" ],
+        "ristype" : [ "MAP" ],
+        "cop" : [ "Vallejo, Calif." ],
+        "pub" : [ "Vallejo Chambers of Commerce" ],
+        "oclcid" : [ "64666459" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1956" ],
+        "creatorcontrib" : [ "Vallejo Chamber of Commerce" ],
+        "prefilter" : [ "maps" ],
+        "rsrctype" : [ "maps" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_1129082450" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "1956" ],
+        "title" : [ "A map of greater Vallejo" ]
+      },
+      "control" : {
+        "recordtype" : [ "map" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_112908245" ],
+        "addsrcrecordid" : [ "eNpjY-AwMzEzMzMxteRkkHBUyE0sUMhPU0gvSk0sSS1SCEvMyUnNyudhYE1LzClO5YXS3Ayabq4hzh666Tn5SYk5JZklOamZeSmpFfHJiSWJOfnp8YaGRpYGFkYmpgakqAUAUnoqwA" ],
+        "sourcerecordid" : [ "112908245" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_1129082450" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_112908245" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=unknown&rft.aucorp=Vallejo+Chamber+of+Commerce&rft.date=1956&rft.pub=Vallejo+Chambers+of+Commerce&rft.place=Vallejo%2C+Calif.&rft_id=info:oclcnum/64666459&rft_dat=<globaltitleindex>112908245</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_112908245"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "1981" ],
+        "rsrctype" : [ "conference_proceeding" ],
+        "title" : [ "Proceedings: the Institute of Navigation, National Marine Navigation Meeting, hosted by California Maritime Academy, Vallejo, California, 5-7 October 1981" ],
+        "subject" : [ "Instruments" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Institute of Navigation" ],
+        "startdate" : [ "1981" ],
+        "enddate" : [ "1981" ],
+        "recordtype" : [ "conference_proceeding" ],
+        "recordid" : [ "eNpjY-AwNjU2Nzc2MeBk4A4oyk9OTU3JzEsv5mFgTUvMKU7lhdLcDJpuriHOHrrpOflJiTklmSU5qZl5KakV8cmJJYk5-enxJpYm5sZGhsaWBqSoBQA7sCah" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1981" ],
+        "title" : [ "Proceedings: the Institute of Navigation, National Marine Navigation Meeting, hosted by California Maritime Academy, Vallejo, California, 5-7 October 1981" ],
+        "type" : [ "conference_proceeding" ],
+        "publisher" : [ "Washington, D.C: Institute of Navigation" ],
+        "identifier" : [ "OCLC: 35377340" ],
+        "subject" : [ "Instruments" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "proceeding" ],
+        "atitle" : [ "Proceedings: the Institute of Navigation, National Marine Navigation Meeting, hosted by California Maritime Academy, Vallejo, California, 5-7 October 1981" ],
+        "date" : [ "1981" ],
+        "risdate" : [ "1981" ],
+        "ristype" : [ "CONF" ],
+        "cop" : [ "Washington, D.C" ],
+        "pub" : [ "Institute of Navigation" ],
+        "oclcid" : [ "35377340" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1981" ],
+        "topic" : [ "Instruments" ],
+        "prefilter" : [ "conference_proceedings" ],
+        "rsrctype" : [ "conference_proceedings" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_4947321390" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "1981" ],
+        "title" : [ "Proceedings" ]
+      },
+      "control" : {
+        "recordtype" : [ "conference_proceeding" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_494732139" ],
+        "addsrcrecordid" : [ "eNpjY-AwNjU2Nzc2MeBk4A4oyk9OTU3JzEsv5mFgTUvMKU7lhdLcDJpuriHOHrrpOflJiTklmSU5qZl5KakV8cmJJYk5-enxJpYm5sZGhsaWBqSoBQA7sCah" ],
+        "sourcerecordid" : [ "494732139" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_4947321390" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_494732139" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=proceeding&rft.atitle=Proceedings%3A+the+Institute+of+Navigation%2C+National+Marine+Navigation+Meeting%2C+hosted+by+California+Maritime+Academy%2C+Vallejo%2C+California%2C+5-7+October+1981&rft.date=1981&rft.pub=Institute+of+Navigation&rft.place=Washington%2C+D.C&rft_id=info:oclcnum/35377340&rft_dat=<globaltitleindex>494732139</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_494732139"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "1945" ],
+        "creatorcontrib" : [ "Vallejo Chamber of Commerce" ],
+        "rsrctype" : [ "map" ],
+        "creator" : [ "Vallejo Chamber of Commerce" ],
+        "title" : [ "Map of greater Vallejo" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Vallejo Chamber of Commerce" ],
+        "startdate" : [ "1945" ],
+        "enddate" : [ "1945" ],
+        "recordtype" : [ "map" ],
+        "recordid" : [ "eNpjY-AwMzEzMzU1MudkEPNNLFDIT1NIL0pNLEktUghLzMlJzcrnYWBNS8wpTuWF0twMmm6uIc4euuk5-UmJOSWZJTmpmXkpqRXxyYkliTn56fGGhsbGhuaGZsYGpKgFAAnEKiw" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1945" ],
+        "creator" : [ "Vallejo Chamber of Commerce" ],
+        "title" : [ "Map of greater Vallejo" ],
+        "type" : [ "map" ],
+        "publisher" : [ "Vallejo, Calif.: Vallejo Chamber of Commerce" ],
+        "identifier" : [ "OCLC: 64665527" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "unknown" ],
+        "title" : [ "Map of greater Vallejo" ],
+        "aucorp" : [ "Vallejo Chamber of Commerce" ],
+        "date" : [ "1945" ],
+        "risdate" : [ "1945" ],
+        "ristype" : [ "MAP" ],
+        "cop" : [ "Vallejo, Calif." ],
+        "pub" : [ "Vallejo Chamber of Commerce" ],
+        "oclcid" : [ "64665527" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1945" ],
+        "creatorcontrib" : [ "Vallejo Chamber of Commerce" ],
+        "prefilter" : [ "maps" ],
+        "rsrctype" : [ "maps" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_1133171630" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "1945" ],
+        "title" : [ "Map of greater Vallejo" ]
+      },
+      "control" : {
+        "recordtype" : [ "map" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_113317163" ],
+        "addsrcrecordid" : [ "eNpjY-AwMzEzMzU1MudkEPNNLFDIT1NIL0pNLEktUghLzMlJzcrnYWBNS8wpTuWF0twMmm6uIc4euuk5-UmJOSWZJTmpmXkpqRXxyYkliTn56fGGhsbGhuaGZsYGpKgFAAnEKiw" ],
+        "sourcerecordid" : [ "113317163" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_1133171630" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_113317163" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=unknown&rft.aucorp=Vallejo+Chamber+of+Commerce&rft.date=1945&rft.pub=Vallejo+Chamber+of+Commerce&rft.place=Vallejo%2C+Calif.&rft_id=info:oclcnum/64665527&rft_dat=<globaltitleindex>113317163</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_113317163"
+  }, {
+    "pnx" : {
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "search" : {
+        "creationdate" : [ "1949" ],
+        "creatorcontrib" : [ "Vallejo Chamber of Commerce" ],
+        "rsrctype" : [ "map" ],
+        "creator" : [ "Vallejo Chamber of Commerce" ],
+        "title" : [ "Map of greater Vallejo" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Vallejo Chambers of Commerce" ],
+        "startdate" : [ "1949" ],
+        "enddate" : [ "1949" ],
+        "recordtype" : [ "map" ],
+        "recordid" : [ "eNpjY-AwMzEzMzUzMuJkEPNNLFDIT1NIL0pNLEktUghLzMlJzcrnYWBNS8wpTuWF0twMmm6uIc4euuk5-UmJOSWZJTmpmXkpqRXxyYkliTn56fGGhsbGhuaG5hYGpKgFAAjgKjQ" ],
+        "scope" : [ "GKADR" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1949" ],
+        "creator" : [ "Vallejo Chamber of Commerce" ],
+        "title" : [ "Map of greater Vallejo" ],
+        "type" : [ "map" ],
+        "publisher" : [ "Vallejo, Calif.: Vallejo Chambers of Commerce" ],
+        "identifier" : [ "OCLC: 64665622" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "unknown" ],
+        "title" : [ "Map of greater Vallejo" ],
+        "aucorp" : [ "Vallejo Chamber of Commerce" ],
+        "date" : [ "1949" ],
+        "risdate" : [ "1949" ],
+        "ristype" : [ "MAP" ],
+        "cop" : [ "Vallejo, Calif." ],
+        "pub" : [ "Vallejo Chambers of Commerce" ],
+        "oclcid" : [ "64665622" ]
+      },
+      "facets" : {
+        "language" : [ "eng" ],
+        "creationdate" : [ "1949" ],
+        "creatorcontrib" : [ "Vallejo Chamber of Commerce" ],
+        "prefilter" : [ "maps" ],
+        "rsrctype" : [ "maps" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_1133171780" ],
+        "frbrtype" : [ "5" ]
+      },
+      "sort" : {
+        "creationdate" : [ "1949" ],
+        "title" : [ "Map of greater Vallejo" ]
+      },
+      "control" : {
+        "recordtype" : [ "map" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_113317178" ],
+        "addsrcrecordid" : [ "eNpjY-AwMzEzMzUzMuJkEPNNLFDIT1NIL0pNLEktUghLzMlJzcrnYWBNS8wpTuWF0twMmm6uIc4euuk5-UmJOSWZJTmpmXkpqRXxyYkliTn56fGGhsbGhuaG5hYGpKgFAAjgKjQ" ],
+        "sourcerecordid" : [ "113317178" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_1133171780" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_113317178" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "1.7111748E-4" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 08:56:57&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=unknown&rft.aucorp=Vallejo+Chamber+of+Commerce&rft.date=1949&rft.pub=Vallejo+Chambers+of+Commerce&rft.place=Vallejo%2C+Calif.&rft_id=info:oclcnum/64665622&rft_dat=<globaltitleindex>113317178</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_113317178"
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "427",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "745",
+    "PC_SEARCH_TIME_TOTAL" : "1172",
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "170",
+    "CALL_SOLR_GET_IDS_LIST" : "232",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "92",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "1",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "2",
+    "RETRIVE_FROM_DB_RECORDS" : "125",
+    "RETRIVE_FROM_DB_RELATIONS" : "15",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "71",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "21",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "534",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "1031",
+    "REMOTEVE_CALL_SEARCH" : "833",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "5",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "838",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 0,
+    "COMBINED_SEARCH_TIME" : 58,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 1
+  },
+  "facets" : [ {
+    "name" : "creator",
+    "values" : [ {
+      "value" : "Fuentes Michel Diana",
+      "count" : "1"
+    }, {
+      "value" : "California Department Of Finance",
+      "count" : "1"
+    }, {
+      "value" : "California Office Of The Auditor General",
+      "count" : "5"
+    }, {
+      "value" : "California State University",
+      "count" : "1"
+    }, {
+      "value" : "California Legislature Assembly Committee On Efficiency And Cost Control",
+      "count" : "3"
+    }, {
+      "value" : "Jaffee Walter W",
+      "count" : "1"
+    }, {
+      "value" : "California Maritime Academy",
+      "count" : "4"
+    }, {
+      "value" : "California Legislature Senate Select Committee On Maritime Industry",
+      "count" : "1"
+    }, {
+      "value" : "California Postsecondary Education Commission",
+      "count" : "5"
+    }, {
+      "value" : "California Liaison Committee Of The Regents Of The University Of California And The State Board Of Education",
+      "count" : "1"
+    }, {
+      "value" : "California State Postsecondary Education Commission Sacramento",
+      "count" : "3"
+    }, {
+      "value" : "California Legislature Joint Legislative Budget Committee Legislative Analyst",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "1941",
+      "count" : "1"
+    }, {
+      "value" : "1950",
+      "count" : "14"
+    }, {
+      "value" : "1954",
+      "count" : "1"
+    }, {
+      "value" : "1956",
+      "count" : "1"
+    }, {
+      "value" : "1958",
+      "count" : "2"
+    }, {
+      "value" : "1960",
+      "count" : "1"
+    }, {
+      "value" : "1961",
+      "count" : "1"
+    }, {
+      "value" : "1962",
+      "count" : "1"
+    }, {
+      "value" : "1969",
+      "count" : "1"
+    }, {
+      "value" : "1970",
+      "count" : "1"
+    }, {
+      "value" : "1971",
+      "count" : "5"
+    }, {
+      "value" : "1975",
+      "count" : "2"
+    }, {
+      "value" : "1977",
+      "count" : "1"
+    }, {
+      "value" : "1978",
+      "count" : "1"
+    }, {
+      "value" : "1979",
+      "count" : "3"
+    }, {
+      "value" : "1980",
+      "count" : "2"
+    }, {
+      "value" : "1981",
+      "count" : "1"
+    }, {
+      "value" : "1983",
+      "count" : "2"
+    }, {
+      "value" : "1984",
+      "count" : "2"
+    }, {
+      "value" : "1985",
+      "count" : "1"
+    }, {
+      "value" : "1986",
+      "count" : "1"
+    }, {
+      "value" : "1987",
+      "count" : "1"
+    }, {
+      "value" : "1988",
+      "count" : "2"
+    }, {
+      "value" : "1990",
+      "count" : "5"
+    }, {
+      "value" : "1991",
+      "count" : "2"
+    }, {
+      "value" : "1992",
+      "count" : "1"
+    }, {
+      "value" : "1996",
+      "count" : "3"
+    }, {
+      "value" : "1997",
+      "count" : "1"
+    }, {
+      "value" : "1999",
+      "count" : "3"
+    }, {
+      "value" : "2000",
+      "count" : "1"
+    }, {
+      "value" : "2001",
+      "count" : "2"
+    }, {
+      "value" : "2002",
+      "count" : "1"
+    }, {
+      "value" : "2003",
+      "count" : "1"
+    }, {
+      "value" : "2004",
+      "count" : "4"
+    }, {
+      "value" : "2005",
+      "count" : "4"
+    }, {
+      "value" : "2006",
+      "count" : "4"
+    }, {
+      "value" : "2007",
+      "count" : "5"
+    }, {
+      "value" : "2008",
+      "count" : "9"
+    }, {
+      "value" : "2009",
+      "count" : "2"
+    }, {
+      "value" : "2010",
+      "count" : "4"
+    }, {
+      "value" : "2011",
+      "count" : "11"
+    }, {
+      "value" : "2012",
+      "count" : "5"
+    }, {
+      "value" : "2013",
+      "count" : "5"
+    }, {
+      "value" : "2014",
+      "count" : "8"
+    }, {
+      "value" : "2015",
+      "count" : "12"
+    }, {
+      "value" : "2016",
+      "count" : "13"
+    }, {
+      "value" : "2017",
+      "count" : "7"
+    }, {
+      "value" : "2018",
+      "count" : "1"
+    }, {
+      "value" : "2024",
+      "count" : "2"
+    }, {
+      "value" : "1944",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "newrecords",
+    "values" : [ {
+      "value" : "07 days back",
+      "count" : "2"
+    }, {
+      "value" : "30 days back",
+      "count" : "5"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "open_access",
+      "count" : "4"
+    }, {
+      "value" : "online_resources",
+      "count" : "9"
+    }, {
+      "value" : "available_p",
+      "count" : "26"
+    } ]
+  }, {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "text_resources",
+      "count" : "2"
+    }, {
+      "value" : "journals",
+      "count" : "3"
+    }, {
+      "value" : "government_documents",
+      "count" : "31"
+    }, {
+      "value" : "conference_proceedings",
+      "count" : "1"
+    }, {
+      "value" : "reviews",
+      "count" : "1"
+    }, {
+      "value" : "dissertations",
+      "count" : "9"
+    }, {
+      "value" : "articles",
+      "count" : "8"
+    }, {
+      "value" : "reports",
+      "count" : "4"
+    }, {
+      "value" : "newspaper_articles",
+      "count" : "44"
+    }, {
+      "value" : "books",
+      "count" : "47"
+    }, {
+      "value" : "maps",
+      "count" : "3"
+    }, {
+      "value" : "reference_entrys",
+      "count" : "43"
+    }, {
+      "value" : "book_chapters",
+      "count" : "1"
+    }, {
+      "value" : "magazinearticle",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "institution",
+    "values" : [ {
+      "value" : "3126",
+      "count" : "7"
+    }, {
+      "value" : "3776",
+      "count" : "9"
+    }, {
+      "value" : "6535",
+      "count" : "9"
+    }, {
+      "value" : "6533",
+      "count" : "15"
+    }, {
+      "value" : "6532",
+      "count" : "18"
+    }, {
+      "value" : "4701",
+      "count" : "4"
+    }, {
+      "value" : "4706",
+      "count" : "7"
+    } ]
+  }, {
+    "name" : "library",
+    "values" : [ {
+      "value" : "6535–124157410006535",
+      "count" : "9"
+    } ]
+  }, {
+    "name" : "location_code",
+    "values" : [ {
+      "value" : "6535–124157410006535–doc ca",
+      "count" : "9"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "Newsbank Access World News Research Collection 2022 Edition",
+      "count" : "1"
+    }, {
+      "value" : "EBSCOhost MasterFILE Premier",
+      "count" : "1"
+    }, {
+      "value" : "ASFA: Aquatic Sciences and Fisheries Abstracts",
+      "count" : "4"
+    }, {
+      "value" : "Gale OneFile: Business",
+      "count" : "6"
+    }, {
+      "value" : "Gale eBooks",
+      "count" : "33"
+    }, {
+      "value" : "ProQuest Dissertations & Theses A&I",
+      "count" : "2"
+    }, {
+      "value" : "YBP/eBrary DDA Purchased",
+      "count" : "7"
+    }, {
+      "value" : "NewsBank Access Business News",
+      "count" : "2"
+    }, {
+      "value" : "Bloomsbury Collections All Titles",
+      "count" : "1"
+    }, {
+      "value" : "Gale Business: Insights",
+      "count" : "6"
+    }, {
+      "value" : "Nexis Uni",
+      "count" : "5"
+    }, {
+      "value" : "EBSCOhost Business Source Complete",
+      "count" : "1"
+    }, {
+      "value" : "Digital Public Library of America dpla",
+      "count" : "1"
+    }, {
+      "value" : "Earth, Atmospheric & Aquatic Collection",
+      "count" : "5"
+    }, {
+      "value" : "EBSCO Japanese DDA Purchased",
+      "count" : "6"
+    }, {
+      "value" : "EZB-FREE-00999 freely available EZB journals",
+      "count" : "3"
+    }, {
+      "value" : "EBSCOhost Military and Government Collection",
+      "count" : "1"
+    }, {
+      "value" : "PAIS Index",
+      "count" : "1"
+    }, {
+      "value" : "Factiva - Classic",
+      "count" : "2"
+    }, {
+      "value" : "Materials Science & Engineering Collection",
+      "count" : "5"
+    } ]
+  }, {
+    "name" : "genre",
+    "values" : [ {
+      "value" : "Reports Descriptive",
+      "count" : "1"
+    }, {
+      "value" : "Reports General",
+      "count" : "1"
+    }, {
+      "value" : "Reports Evaluative",
+      "count" : "1"
+    }, {
+      "value" : "Catalogs",
+      "count" : "1"
+    }, {
+      "value" : "Course Catalogs",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Governing Boards",
+      "count" : "1"
+    }, {
+      "value" : "Higher Education",
+      "count" : "3"
+    }, {
+      "value" : "Curriculum Evaluation",
+      "count" : "2"
+    }, {
+      "value" : "Alumni and Alumnae",
+      "count" : "2"
+    }, {
+      "value" : "Academic Achievement",
+      "count" : "1"
+    }, {
+      "value" : "Enseignement Universitaire Californie Coût",
+      "count" : "2"
+    }, {
+      "value" : "Criticism",
+      "count" : "2"
+    }, {
+      "value" : "Students",
+      "count" : "6"
+    }, {
+      "value" : "Mechanical Engineering",
+      "count" : "2"
+    }, {
+      "value" : "Training",
+      "count" : "3"
+    }, {
+      "value" : "Collèges Communautaires Californie Coût",
+      "count" : "1"
+    }, {
+      "value" : "Training of",
+      "count" : "2"
+    }, {
+      "value" : "Engineering",
+      "count" : "2"
+    }, {
+      "value" : "California",
+      "count" : "6"
+    }, {
+      "value" : "Education Higher Costs",
+      "count" : "1"
+    }, {
+      "value" : "Harbors",
+      "count" : "2"
+    }, {
+      "value" : "Management",
+      "count" : "2"
+    }, {
+      "value" : "College Costs California",
+      "count" : "2"
+    }, {
+      "value" : "Community Colleges Costs",
+      "count" : "1"
+    }, {
+      "value" : "Enseignement Supérieur Californie San Francisco Région De La Baie De Planification",
+      "count" : "1"
+    }, {
+      "value" : "Marine Engineering",
+      "count" : "2"
+    }, {
+      "value" : "Holding Companies",
+      "count" : "2"
+    }, {
+      "value" : "California Maritime Academy Foundation",
+      "count" : "2"
+    }, {
+      "value" : "Athletes",
+      "count" : "2"
+    }, {
+      "value" : "Transportation",
+      "count" : "2"
+    }, {
+      "value" : "California Maritime Academy Auditing",
+      "count" : "3"
+    }, {
+      "value" : "Finance",
+      "count" : "4"
+    }, {
+      "value" : "California San Francisco Bay Area",
+      "count" : "1"
+    }, {
+      "value" : "College Costs",
+      "count" : "3"
+    }, {
+      "value" : "California Maritime Academy General Catalog",
+      "count" : "1"
+    }, {
+      "value" : "Educational Equalization California",
+      "count" : "1"
+    }, {
+      "value" : "Comparative Analysis",
+      "count" : "1"
+    }, {
+      "value" : "Educational Equalization",
+      "count" : "2"
+    }, {
+      "value" : "Démocratisation De Lenseignement Californie",
+      "count" : "1"
+    }, {
+      "value" : "Education Higher California Costs",
+      "count" : "1"
+    }, {
+      "value" : "California Maritime Academy Management",
+      "count" : "1"
+    }, {
+      "value" : "Education Higher Planning",
+      "count" : "1"
+    }, {
+      "value" : "Study and Teaching",
+      "count" : "2"
+    }, {
+      "value" : "Enseignement Supérieur Californie Coût",
+      "count" : "1"
+    }, {
+      "value" : "Education Higher California San Francisco Bay Area Planning",
+      "count" : "1"
+    }, {
+      "value" : "Ships",
+      "count" : "3"
+    }, {
+      "value" : "Occupations",
+      "count" : "2"
+    }, {
+      "value" : "California Maritime Academy A Review Of The California Maritime Academys Interactions With The California Maritime Academy Foundation",
+      "count" : "1"
+    }, {
+      "value" : "California State University",
+      "count" : "1"
+    }, {
+      "value" : "California Maritime Academy",
+      "count" : "15"
+    }, {
+      "value" : "California Maritime Academy Alumni And Alumnae",
+      "count" : "1"
+    }, {
+      "value" : "Community Colleges California Costs",
+      "count" : "1"
+    }, {
+      "value" : "California Maritime Academy Finance",
+      "count" : "2"
+    }, {
+      "value" : "Auditing",
+      "count" : "6"
+    }, {
+      "value" : "Curricula",
+      "count" : "4"
+    }, {
+      "value" : "Educational Opportunities",
+      "count" : "1"
+    }, {
+      "value" : "Coasts",
+      "count" : "2"
+    }, {
+      "value" : "Golden Bear School Ship",
+      "count" : "1"
+    }, {
+      "value" : "Education, Higher",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "jtitle",
+    "values" : [ {
+      "value" : "University Wire",
+      "count" : "2"
+    }, {
+      "value" : "Knight-Ridder/Tribune Business News",
+      "count" : "2"
+    }, {
+      "value" : "Prweb Newswire",
+      "count" : "3"
+    }, {
+      "value" : "Diesel Fuel News",
+      "count" : "1"
+    }, {
+      "value" : "Targeted News Service",
+      "count" : "10"
+    }, {
+      "value" : "Business Wire",
+      "count" : "2"
+    }, {
+      "value" : "Us Fed News Service, Including Us State News",
+      "count" : "15"
+    }, {
+      "value" : "Commerce Business Daily",
+      "count" : "2"
+    }, {
+      "value" : "The Canadian Press",
+      "count" : "2"
+    }, {
+      "value" : "Pr Newswire",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "eng",
+      "count" : "196"
+    } ]
+  } ],
+  "facetsCacheKey" : -1046902000
+}

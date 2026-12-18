@@ -1,0 +1,2613 @@
+{
+  "info" : {
+    "totalResultsLocal" : 331086,
+    "totalResultsPC" : 24852970,
+    "total" : 25362514,
+    "first" : 1,
+    "last" : 10
+  },
+  "highlights" : {
+    "snippet" : [ "agriculture" ],
+    "title" : [ "Agriculture", "agriculture", "AGRICULTURE" ],
+    "termsUnion" : [ "agriculture", "Agriculture", "AGRICULTURE" ],
+    "subject" : [ "Agriculture" ],
+    "toc" : [ "agriculture", "Agriculture" ],
+    "description" : [ "Agriculture", "agriculture" ],
+    "addtitle" : [ "agriculture", "Agriculture" ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023409423506535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "journal" ],
+        "language" : [ "eng" ],
+        "title" : [ "Agriculture." ],
+        "identifier" : [ "$$CLC$$V  2013247559;$$COCLC$$V(OCoLC)823689324;$$CISSN$$V2077-0472" ],
+        "creationdate" : [ "2011-" ],
+        "lds09" : [ "Refereed/Peer-reviewed" ],
+        "lds02" : [ "Unrestricted online access" ],
+        "publisher" : [ "Basel, Switzerland : MDPI AG" ],
+        "mms" : [ "991023409423506535" ],
+        "contributor" : [ "Multidisciplinary Digital Publishing Institute.$$QMultidisciplinary Digital Publishing Institute." ],
+        "frequency" : [ "Quarterly" ],
+        "genre" : [ "Periodicals" ],
+        "unititle" : [ "Agriculture (Basel, Switzerland)" ],
+        "place" : [ "Basel, Switzerland :" ],
+        "version" : [ "1" ],
+        "lds25" : [ "Began with Volume 1, Issue 1 (December 2011)." ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource" ],
+        "subject" : [ "Agriculture -- Periodicals", "Agriculture." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023409423506535" ],
+        "recordid" : [ "alma991023409423506535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)2670000000312279" ],
+        "sourcesystem" : [ "CKB" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "9.189484" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n2011184307" ],
+        "addau" : [ "Multidisciplinary Digital Publishing Institute." ],
+        "stitle" : [ "Agriculture (Basel)" ],
+        "date" : [ "2011", "2011-" ],
+        "issn" : [ "2077-0472" ],
+        "cop" : [ "Basel, Switzerland" ],
+        "pub" : [ "MDPI AG" ],
+        "oclcid" : [ "(ocolc)823689324" ],
+        "lccn" : [ "2013247559" ],
+        "format" : [ "journal" ],
+        "genre" : [ "journal" ],
+        "ristype" : [ "JOUR" ],
+        "jtitle" : [ "Agriculture (Basel, Switzerland)" ],
+        "peerreview" : [ "true" ],
+        "openaccess" : [ "true" ]
+      },
+      "sort" : {
+        "title" : [ "Agriculture (Basel, Switzerland)" ],
+        "author" : [ "Multidisciplinary Digital Publishing Institute." ],
+        "creationdate" : [ "2011" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9062677727304043667" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:,LCCN:2013247559&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "s 3ǂ a575",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024146120206535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Agriculture  / by John Perritano." ],
+        "identifier" : [ "$$CISBN$$V9781422282892;$$CISBN$$V1422282899;$$CISBN$$V9781422235881;$$CISBN$$V1422235882" ],
+        "creationdate" : [ "2017" ],
+        "lds09" : [ "Includes index." ],
+        "creator" : [ "Perritano, John, author.$$QPerritano, John" ],
+        "publisher" : [ "Broomall, Pennsylvania : Mason Crest" ],
+        "description" : [ "Science, technology, engineering, and math (STEM) have never been more important. Just about every part of our lives is touched by one or more of those fields. In this book, check out many stories from the world of Agriculture, including these breaking headlines:Science: Pond Scum Studies Aid FarmersTechnology: Texting to Track African AgricultureEngineering: Urban Rooftops Convert to Fertile FarmsMath: Calculating Soil Erosion Saves LivesFind out how these stories and many more are making an impact on farmers, farming, and the food we eat.Each title in this series focuses on one important part of our world and provides multiple stories and insights on how STEM is having an impact. STEM skills are changing our world . . . every day. Keep up on the latest development sand find ways to challenge your own skills with STEM IN CURRENT EVENTS. The impact of the popular fields of Science, Technology, Engineering, and Math are being felt throughout academia, as students turn more and more to STEM topics for study. However, those fields are having an even larger impact on the world around us, and that is what this series celebrates. Each book looks at a major area of news or current events and looks into how each part of STEM is making a difference. From around the country and around the world, the headlines call out \"STEM Is the Story!\" Each title in the STEM IN CURRENT EVENTS series includes color photos throughout, and back matter including an index and further reading lists for books and internet resources. Key Icons appear throughout the books in this series in an effort to encourage library readers to build knowledge, gain awareness, explore possibilities, and expand their viewpoints through our content rich nonfiction books. Key Icons in this series are: Words to Understand shown at the front of each chapter with definitions. These words are set in boldfaced color type in that chapter, so that readers are able to reference back to the definitions, building their vocabulary and enhancing their reading comprehension. Sidebars are highlighted graphics with content-rich material within that allows readers to build knowledge and broaden their perspectives by weaving together additional information to provide realistic and holistic perspectives. Text-Dependent Questions are placed at the end of each chapter referring back to subjects covered within. They challenge the readers comprehension of the material they have just read, while sending the reader back to the text for more careful attention to the evidence presented there. Research Projects are provided at the end of each chapter as well and give readers suggestions for projects that encourage deeper research and analysis. Educational Videos are offered in chapters through the use of a QR code, that, when scanned, takes the student to an online video showing a moment in history, a speech, or an instructional video. This gives the readers additional content to supplement the text. A Series Glossary of Key Terms is included in the back matter containing terminology used throughout the series. Words found here broaden the readers knowledge and understanding of terms used in this field." ],
+        "mms" : [ "991024146120206535" ],
+        "series" : [ "Stem in Current Events$$QStem in Current Events", "STEM in current events.$$QSTEM in current events." ],
+        "contents" : [ "Science and agriculture -- Technology and agriculture -- Engineering and agriculture -- Math and agriculture." ],
+        "place" : [ "Broomall, Pennsylvania :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©2017" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (66 pages) : illustrations." ],
+        "subject" : [ "Agriculture -- Juvenile literature", "Agricultural innovations -- Juvenile literature", "Agricultural mathematics -- Juvenile literature" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024146120206535" ],
+        "recordid" : [ "alma991024146120206535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)4100000001038542" ],
+        "sourcesystem" : [ "EBC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "9.173085" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2008010725" ],
+        "aulast" : [ "Perritano" ],
+        "aufirst" : [ "John" ],
+        "auinit" : [ "J" ],
+        "au" : [ "Perritano, John" ],
+        "creatorfull" : [ "$$NPerritano, John$$LPerritano$$FJohn$$Rauthor" ],
+        "date" : [ "2017 - 2017", "2017" ],
+        "isbn" : [ "9781422282892", "1422282899", "9781422235881", "1422235882" ],
+        "abstract" : [ "Science, technology, engineering, and math (STEM) have never been more important. Just about every part of our lives is touched by one or more of those fields. In this book, check out many stories from the world of Agriculture, including these breaking headlines:Science: Pond Scum Studies Aid FarmersTechnology: Texting to Track African AgricultureEngineering: Urban Rooftops Convert to Fertile FarmsMath: Calculating Soil Erosion Saves LivesFind out how these stories and many more are making an impact on farmers, farming, and the food we eat.Each title in this series focuses on one important part of our world and provides multiple stories and insights on how STEM is having an impact. STEM skills are changing our world . . . every day. Keep up on the latest development sand find ways to challenge your own skills with STEM IN CURRENT EVENTS. The impact of the popular fields of Science, Technology, Engineering, and Math are being felt throughout academia, as students turn more and more to STEM topics for study. However, those fields are having an even larger impact on the world around us, and that is what this series celebrates. Each book looks at a major area of news or current events and looks into how each part of STEM is making a difference. From around the country and around the world, the headlines call out \"STEM Is the Story!\" Each title in the STEM IN CURRENT EVENTS series includes color photos throughout, and back matter including an index and further reading lists for books and internet resources. Key Icons appear throughout the books in this series in an effort to encourage library readers to build knowledge, gain awareness, explore possibilities, and expand their viewpoints through our content rich nonfiction books. Key Icons in this series are: Words to Understand shown at the front of each chapter with definitions. These words are set in boldfaced color type in that chapter, so that readers are able to reference back to the definitions, building their vocabulary and enhancing their reading comprehension. Sidebars are highlighted graphics with content-rich material within that allows readers to build knowledge and broaden their perspectives by weaving together additional information to provide realistic and holistic perspectives. Text-Dependent Questions are placed at the end of each chapter referring back to subjects covered within. They challenge the readers comprehension of the material they have just read, while sending the reader back to the text for more careful attention to the evidence presented there. Research Projects are provided at the end of each chapter as well and give readers suggestions for projects that encourage deeper research and analysis. Educational Videos are offered in chapters through the use of a QR code, that, when scanned, takes the student to an online video showing a moment in history, a speech, or an instructional video. This gives the readers additional content to supplement the text. A Series Glossary of Key Terms is included in the back matter containing terminology used throughout the series. Words found here broaden the readers knowledge and understanding of terms used in this field." ],
+        "cop" : [ "Broomall, Pennsylvania" ],
+        "pub" : [ "Mason Crest" ],
+        "oclcid" : [ "(ckb)4100000001038542", "(miaapq)ebc5014791", "(mifhgg)momw204399", "(bip)54714109", "(bip)54714105" ],
+        "seriestitle" : [ "Stem in Current Events" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Agriculture" ]
+      },
+      "sort" : {
+        "title" : [ "Agriculture /" ],
+        "author" : [ "Perritano, John, author." ],
+        "creationdate" : [ "2017" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9033481982312224515" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1422282899,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "s\"493ǂ p467 2017",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023663257806535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "web_resource" ],
+        "language" : [ "eng" ],
+        "title" : [ "Agriculture." ],
+        "identifier" : [ "$$CLC$$V2015230408;$$COCLC$$V(OCoLC)902867747" ],
+        "creationdate" : [ "1992" ],
+        "lds09" : [ "\"Starting with reference year 1997, the agriculture census has been conducted under the auspices of the U.S. Department of Agriculture, National Agricultural Statistics Service (NASS). For 1992 and earlier years, the census was conducted by the U.S. Census Bureau or its predecessors\"--U.S. Census Bureau Agriculture home page.", "\"All documents are in PDF format with a filesize [of less than or equal to] 1 MB unless otherwise stated.\"" ],
+        "creator" : [ "United States. National Agricultural Statistics Service, compiler.$$QUnited States. National Agricultural Statistics Service" ],
+        "publisher" : [ "[Washington, D.C.] : U.S. Census Bureau" ],
+        "mms" : [ "991023663257806535" ],
+        "contributor" : [ "U.S. Census Bureau, compiler.$$QU.S. Census Bureau" ],
+        "addtitle" : [ "Also known as: Census of agriculture" ],
+        "frequency" : [ "Every five years" ],
+        "genre" : [ "Statistics" ],
+        "place" : [ "Washington, D.C.] :" ],
+        "version" : [ "1" ],
+        "lds25" : [ "Began with: 1992." ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource" ],
+        "subject" : [ "Agriculture -- United States -- Statistics", "United States -- Statistics", "United States -- Census" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023663257806535" ],
+        "recordid" : [ "alma991023663257806535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)4910000000397721" ],
+        "sourcesystem" : [ "GPO" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "9.172303" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n85343209" ],
+        "originatingSystemIDSubject" : [ "sh85140551", "sh85139920" ],
+        "originatingSystemIDContributor" : [ "no2003100601" ],
+        "aucorp" : [ "United States. National Agricultural Statistics Service, compiler." ],
+        "addau" : [ "U.S. Census Bureau, compiler." ],
+        "addtitle" : [ "Census of agriculture" ],
+        "date" : [ "1992" ],
+        "cop" : [ "Washington, D.C" ],
+        "pub" : [ "U.S. Census Bureau" ],
+        "oclcid" : [ "(ocolc)902867747" ],
+        "lccn" : [ "2015230408" ],
+        "btitle" : [ "Agriculture." ]
+      },
+      "sort" : {
+        "title" : [ "Agriculture." ],
+        "author" : [ "United States. National Agricultural Statistics Service, compiler." ],
+        "creationdate" : [ "1992" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9010585257137076986" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:,LCCN:2015230408&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023789854006535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "video" ],
+        "language" : [ "eng" ],
+        "title" : [ "Agriculture  / Visual Education Centre." ],
+        "identifier" : [ "$$CISBN$$V(FOD)37651s;$$CISBN$$V(FOD)37664;$$CPUBNUM$$V37651s;$$CPUBNUM$$V37664;$$CISBN$$V9781421388786" ],
+        "creationdate" : [ "2008, c2006" ],
+        "lds09" : [ "Encoded with permission for digital streaming by Infobase on Jan. 23, 2008.", "Films on Demand is distributed by Infobase for Films for the Humanities & Sciences, Cambridge Educational, Meridian Education, and Shopware.", "Mode of access: Internet.", "System requirements: FOD playback platform." ],
+        "lds02" : [ "Access requires authentication through Films on Demand." ],
+        "publisher" : [ "New York, N.Y. : Infobase" ],
+        "description" : [ "In this program, two women with rewarding careers in agriculture describe their work: Deanna Johnson, a marketing representative who assists and makes purchases from grain producers; and Julie Couillard, a production coordinator who manages soil preparation, seeding, watering, and fertilization for an organic vegetable farm. Conversations with co-workers and supervisors add to the descriptions of each job." ],
+        "mms" : [ "991023789854006535" ],
+        "contributor" : [ "Films for the Humanities & Sciences (Firm)$$QFilms for the Humanities & Sciences (Firm)", "Infobase.$$QInfobase.", "Visual Education Centre.$$QVisual Education Centre." ],
+        "series" : [ "Career options for women.$$QCareer options for women.", "Career Options for Women: Emerging Opportunities$$QCareer Options for Women: Emerging Opportunities" ],
+        "contents" : [ "Careers for Women in the Agriculture Industry (0:50) -- Women in Agriculture: Farm Marketing Representative (7:02) -- Women in Agriculture: Organic Vegetable Production Coordinator (7:08) -- Women in Agriculture: Dairy Farmer (7:08)" ],
+        "genre" : [ "Educational films", "Internet videos", "Videorecording" ],
+        "relation" : [ "$$Cform$$VOriginally produced:  Visual Education Centre, 2008" ],
+        "place" : [ "New York, N.Y. :" ],
+        "version" : [ "1" ],
+        "lds04" : [ "Films on Demand online videos (UCSD)" ],
+        "lds39" : [ "1 streaming video file (24 min.) : sd., col., digital file." ],
+        "subject" : [ "Agriculture -- Vocational guidance", "Conservation of natural resources -- Vocational guidance", "Food handling.", "Food industry and trade -- Vocational guidance", "Women -- Employment", "Women-owned business enterprises.", "Businesswomen." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023789854006535" ],
+        "recordid" : [ "alma991023789854006535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "100037664" ],
+        "sourcesystem" : [ "OTHER" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "9.170308" ],
+        "colldiscovery" : [ "$$Titem$$D81277046500006535$$I01UCS_SDI" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "no2003057097", "no2016051772", "no96007563" ],
+        "addau" : [ "Films for the Humanities & Sciences (Firm)", "Infobase.", "Visual Education Centre." ],
+        "date" : [ "2008", "2008, c2006" ],
+        "isbn" : [ "FOD", "9781421388786" ],
+        "abstract" : [ "In this program, two women with rewarding careers in agriculture describe their work: Deanna Johnson, a marketing representative who assists and makes purchases from grain producers; and Julie Couillard, a production coordinator who manages soil preparation, seeding, watering, and fertilization for an organic vegetable farm. Conversations with co-workers and supervisors add to the descriptions of each job." ],
+        "cop" : [ "New York, N.Y" ],
+        "pub" : [ "Infobase" ],
+        "oclcid" : [ "100037664", "(fod)100037664" ],
+        "seriestitle" : [ "Career Options for Women: Emerging Opportunities" ],
+        "format" : [ "book" ],
+        "genre" : [ "video" ],
+        "ristype" : [ "VIDEO" ],
+        "btitle" : [ "Agriculture" ]
+      },
+      "sort" : {
+        "title" : [ "Agriculture /" ],
+        "author" : [ "Films for the Humanities & Sciences (Firm)" ],
+        "creationdate" : [ "2008" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9030912837717791667" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_SDI",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:(FOD)37651s,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://cdnsecakmi.kaltura.com/p/1067292/sp/106729200/thumbnail/entry_id/0_vhw6i5ry/version/100001/width/88",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023788813406535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "video" ],
+        "language" : [ "eng" ],
+        "title" : [ "Agriculture  / Cerebellum Corporation." ],
+        "identifier" : [ "$$CISBN$$V(FOD)155063;$$CISBN$$V(FOD)[155062]s;$$CPUBNUM$$V155063;$$CPUBNUM$$V[155062]s" ],
+        "creationdate" : [ "2013" ],
+        "lds09" : [ "Originally released by Cerebellum Corporation, 2013.", "Streaming video file encoded with permission for digital streaming by Infobase on July 10, 2018.", "Streaming video file.", "System requirements: FOD playback platform." ],
+        "lds11" : [ "Closed-captioned." ],
+        "lds02" : [ "Access requires authentication through Films on Demand." ],
+        "publisher" : [ "[Place of publication not identified] : Cerebellum Corporation" ],
+        "description" : [ "Before agriculture, early humans were hunter-gatherers, moving from place to place to follow herds of animals. The development of agriculture gave rise to the beginning of civilization and cities. Learn about the origins of agriculture, the science of soil, the needs of plants, farming techniques, and the future of farming." ],
+        "mms" : [ "991023788813406535" ],
+        "contributor" : [ "Infobase, film distributor.$$QInfobase", "Cerebellum Corporation (Firm)$$QCerebellum Corporation (Firm)" ],
+        "series" : [ "Just the Facts Food Facts Series$$QJust the Facts Food Facts Series", "Just the Facts Food Facts Series.$$QJust the Facts Food Facts Series." ],
+        "contents" : [ "Agriculture (1:55);  Soil (3:50);  Development of Agriculture (3:07);  Increase in Productivity (3:38);  Summary (1:59);  Credits: Agriculture (33:57); " ],
+        "genre" : [ "Internet videos" ],
+        "place" : [ "Place of publication not identified] :" ],
+        "version" : [ "1" ],
+        "lds04" : [ "Films on Demand online videos (UCSD)" ],
+        "lds13" : [ "©2013" ],
+        "lds14" : [ "New York, N.Y. : Distributed by Infobase, 2018." ],
+        "lds29" : [ "two-dimensional moving image" ],
+        "lds30" : [ "online resource" ],
+        "lds35" : [ "video file" ],
+        "lds39" : [ "1 online resource (1 video file (16 min., 51 sec)) : sound, color." ],
+        "subject" : [ "Biogeography.", "Earth sciences.", "Geography.", "Physical geography." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023788813406535" ],
+        "recordid" : [ "alma991023788813406535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "1000155063" ],
+        "sourcesystem" : [ "OTHER" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "9.1697235" ],
+        "colldiscovery" : [ "$$Titem$$D81277046500006535$$I01UCS_SDI" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "no2016051772" ],
+        "addau" : [ "Infobase, film distributor.", "Cerebellum Corporation (Firm)" ],
+        "date" : [ "2018 - 2013", "2013" ],
+        "isbn" : [ "FOD" ],
+        "abstract" : [ "Before agriculture, early humans were hunter-gatherers, moving from place to place to follow herds of animals. The development of agriculture gave rise to the beginning of civilization and cities. Learn about the origins of agriculture, the science of soil, the needs of plants, farming techniques, and the future of farming." ],
+        "cop" : [ "Place of publication not identified" ],
+        "pub" : [ "Cerebellum Corporation," ],
+        "oclcid" : [ "1000155063", "(fod)1000155063" ],
+        "seriestitle" : [ "Just the Facts Food Facts Series" ],
+        "format" : [ "book" ],
+        "genre" : [ "video" ],
+        "ristype" : [ "VIDEO" ],
+        "btitle" : [ "Agriculture" ]
+      },
+      "sort" : {
+        "title" : [ "Agriculture /" ],
+        "author" : [ "Infobase, film distributor." ],
+        "creationdate" : [ "2018" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9023140684923343651" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_SDI",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:(FOD)155063,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://cdnsecakmi.kaltura.com/p/1067292/sp/106729200/thumbnail/entry_id/0_kj377waj/version/100021/width/88",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991002536789706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Agriculture." ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)23078401;$$COCLC$$V(OCoLC)ocm23078401 " ],
+        "creationdate" : [ "1968?" ],
+        "lds09" : [ "Cover title.", "\"A preliminary regional general plan, San Diego County, 1990.\"", "Includes bibliographical references (page 13)." ],
+        "lds01" : [ ".b2776204x" ],
+        "publisher" : [ "San Diego, Calif. : Comprehensive Planning Program" ],
+        "mms" : [ "991002536789706535" ],
+        "contributor" : [ "Comprehensive Planning Organization.$$QComprehensive Planning Organization." ],
+        "series" : [ "Technical support documents$$QTechnical support documents", "Technical support documents.$$QTechnical support documents." ],
+        "genre" : [ "Statistics" ],
+        "place" : [ "San Diego, Calif. :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "map" ],
+        "lds39" : [ "33 pages, 6 unnumbered leaves of plates : maps ; 28 cm" ],
+        "subject" : [ "Agriculture -- Economic aspects -- California -- San Diego County", "Land use, Rural -- California -- San Diego County -- Statistics", "Crops -- California -- San Diego County -- Statistics", "Agriculture -- Economic aspects", "Crops", "Land use, Rural", "California -- San Diego County" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991002536789706535" ],
+        "recordid" : [ "alma991002536789706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b2776204x-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "4.5834813" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDSubject" : [ "fst01204290" ],
+        "originatingSystemIDContributor" : [ "n81041668" ],
+        "addau" : [ "Comprehensive Planning Organization." ],
+        "date" : [ "1968", "1968?" ],
+        "notes" : [ "Includes bibliographical references (page 13)." ],
+        "cop" : [ "San Diego, Calif" ],
+        "pub" : [ "Comprehensive Planning Program" ],
+        "oclcid" : [ "(ocolc)23078401" ],
+        "seriestitle" : [ "Technical support documents" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Agriculture." ]
+      },
+      "sort" : {
+        "title" : [ "Agriculture." ],
+        "author" : [ "Comprehensive Planning Organization." ],
+        "creationdate" : [ "1968" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9070795776478666362" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor2 West, Documents SD",
+        "subLocationCode" : "doc_sd",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "C600 P74 A278",
+        "callNumberType" : "8",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991002536789706535",
+        "holdId" : "22122789960006535",
+        "holKey" : "HoldingResultKey [mid=22122789960006535, libraryId=124157410006535, locationCode=doc_sd, callNumber=C600 P74 A278]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor2 West, Documents SD",
+        "subLocationCode" : "doc_sd",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "C600 P74 A278",
+        "callNumberType" : "8",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991002536789706535",
+        "holdId" : "22122789960006535",
+        "holKey" : "HoldingResultKey [mid=22122789960006535, libraryId=124157410006535, locationCode=doc_sd, callNumber=C600 P74 A278]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912395509406531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991002536789706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:23078401,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "C600 P74 A278",
+        "callNumberBrowseField" : "8"
+      }
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023373339702901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Agriculture" ],
+        "format" : [ "64 pages maps 21 cm", "map" ],
+        "identifier" : [ "$$CLC$$V   72190767 ;$$CISBN$$V0333122933;$$CISBN$$V9780333122938;$$COCLC$$V(OCoLC)00496132;$$COCLC$$V(OCoLC)ocm00496132 " ],
+        "creationdate" : [ "1971" ],
+        "creator" : [ "Clout, Hugh D.$$QClout, Hugh D." ],
+        "publisher" : [ "London, Macmillan" ],
+        "mms" : [ "991023373339702901" ],
+        "dedupmemberids" : [ "991070702417702901" ],
+        "series" : [ "Studies in contemporary Europe$$QStudies in contemporary Europe", "Studies in contemporary Europe.$$QStudies in contemporary Europe." ],
+        "relation" : [ "$$Cform$$VAgriculture$$Z991070702417702901", "$$Cform$$VOnline version: Clout, Hugh D. Agriculture. London, Macmillan, 1971$$QAgriculture.", "$$Cform$$VOnline version: Clout, Hugh D. Agriculture. London, Macmillan, 1971$$QAgriculture." ],
+        "place" : [ "London," ],
+        "version" : [ "1" ],
+        "lds19" : [ "Agriculture -- Economic aspects -- Europe", "Agriculture and state -- European Economic Community countries", "Agriculture" ],
+        "lds51" : [ "00496132" ],
+        "lds52" : [ "991023373339702901" ],
+        "lds61" : [ "Studies in contemporary Europe.$$QStudies in contemporary Europe." ],
+        "lds63" : [ "Includes bibliographical references (pages 60-62)." ],
+        "lds64" : [ "1971" ],
+        "subject" : [ "Agriculture -- Economic aspects -- Europe", "Agriculture and state -- European Economic Community countries", "Agriculture" ],
+        "mesh" : [ "Agriculture" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023373339702901" ],
+        "recordid" : [ "alma991023373339702901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "ocm00496132-01cals_network" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.42171007" ],
+        "isDedup" : true,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n50031819" ],
+        "originatingSystemIDSubject" : [ "040157016", "fst01245064", "fst01245089", "1114854468" ],
+        "aulast" : [ "Clout" ],
+        "aufirst" : [ "Hugh D." ],
+        "auinit" : [ "H" ],
+        "au" : [ "Clout, Hugh D." ],
+        "creatorfull" : [ "$$NClout, Hugh D.$$LClout$$FHugh D.$$Rauthor" ],
+        "date" : [ "1971" ],
+        "isbn" : [ "0333122933", "9780333122938" ],
+        "notes" : [ "Includes bibliographical references (pages 60-62)." ],
+        "cop" : [ "London" ],
+        "pub" : [ "Macmillan" ],
+        "oclcid" : [ "(ocolc)496132" ],
+        "lccn" : [ "72190767" ],
+        "seriestitle" : [ "Studies in contemporary Europe" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Agriculture" ]
+      },
+      "sort" : {
+        "title" : [ "Agriculture" ],
+        "author" : [ "Clout, Hugh D." ],
+        "creationdate" : [ "1971" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9001576754570147926" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780333122938,OCLC:,LCCN:72190767&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991023373339702901"
+        } ],
+        "instCode" : "01CALS_FUL",
+        "instName" : "California State University, Fullerton",
+        "instId" : "2908",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780333122938,OCLC:,LCCN:72190767&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991075669263602901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Agriculture " ],
+        "format" : [ "1 online resource (66 pages) : illustrations." ],
+        "identifier" : [ "$$CISBN$$V9781422282892;$$CISBN$$V1422282899;$$CISBN$$V9781422235881;$$CISBN$$V1422235882" ],
+        "creationdate" : [ "2017" ],
+        "creator" : [ "Perritano, John, author.$$QPerritano, John" ],
+        "publisher" : [ "Broomall, Pennsylvania : Mason Crest" ],
+        "description" : [ "Science, technology, engineering, and math (STEM) have never been more important. Just about every part of our lives is touched by one or more of those fields. In this book, check out many stories from the world of Agriculture, including these breaking headlines:Science: Pond Scum Studies Aid FarmersTechnology: Texting to Track African AgricultureEngineering: Urban Rooftops Convert to Fertile FarmsMath: Calculating Soil Erosion Saves LivesFind out how these stories and many more are making an impact on farmers, farming, and the food we eat.Each title in this series focuses on one important part of our world and provides multiple stories and insights on how STEM is having an impact. STEM skills are changing our world . . . every day. Keep up on the latest development sand find ways to challenge your own skills with STEM IN CURRENT EVENTS. The impact of the popular fields of Science, Technology, Engineering, and Math are being felt throughout academia, as students turn more and more to STEM topics for study. However, those fields are having an even larger impact on the world around us, and that is what this series celebrates. Each book looks at a major area of news or current events and looks into how each part of STEM is making a difference. From around the country and around the world, the headlines call out \"STEM Is the Story!\" Each title in the STEM IN CURRENT EVENTS series includes color photos throughout, and back matter including an index and further reading lists for books and internet resources. Key Icons appear throughout the books in this series in an effort to encourage library readers to build knowledge, gain awareness, explore possibilities, and expand their viewpoints through our content rich nonfiction books. Key Icons in this series are: Words to Understand shown at the front of each chapter with definitions. These words are set in boldfaced color type in that chapter, so that readers are able to reference back to the definitions, building their vocabulary and enhancing their reading comprehension. Sidebars are highlighted graphics with content-rich material within that allows readers to build knowledge and broaden their perspectives by weaving together additional information to provide realistic and holistic perspectives. Text-Dependent Questions are placed at the end of each chapter referring back to subjects covered within. They challenge the readers comprehension of the material they have just read, while sending the reader back to the text for more careful attention to the evidence presented there. Research Projects are provided at the end of each chapter as well and give readers suggestions for projects that encourage deeper research and analysis. Educational Videos are offered in chapters through the use of a QR code, that, when scanned, takes the student to an online video showing a moment in history, a speech, or an instructional video. This gives the readers additional content to supplement the text. A Series Glossary of Key Terms is included in the back matter containing terminology used throughout the series. Words found here broaden the readers knowledge and understanding of terms used in this field." ],
+        "mms" : [ "991075669263602901" ],
+        "series" : [ "Stem in Current Events$$QStem in Current Events", "STEM in current events.$$QSTEM in current events." ],
+        "contents" : [ "Science and agriculture -- Technology and agriculture -- Engineering and agriculture -- Math and agriculture." ],
+        "genre" : [ "Juvenile literature" ],
+        "place" : [ "Broomall, Pennsylvania :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Agriculture -- Juvenile literature", "Agricultural innovations -- Juvenile literature", "Agricultural mathematics -- Juvenile literature" ],
+        "lds61" : [ "STEM in current events.$$QSTEM in current events." ],
+        "lds63" : [ "Includes index." ],
+        "lds64" : [ "2017" ],
+        "subject" : [ "Agriculture -- Juvenile literature", "Agricultural innovations -- Juvenile literature", "Agricultural mathematics -- Juvenile literature" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991075669263602901" ],
+        "recordid" : [ "alma991075669263602901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "994100000001038542" ],
+        "sourcesystem" : [ "EBC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.42145723" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2008010725" ],
+        "aulast" : [ "Perritano" ],
+        "aufirst" : [ "John" ],
+        "auinit" : [ "J" ],
+        "au" : [ "Perritano, John" ],
+        "creatorfull" : [ "$$NPerritano, John$$LPerritano$$FJohn$$Rauthor" ],
+        "date" : [ "2017 - 2017", "2017" ],
+        "isbn" : [ "9781422282892", "1422282899", "9781422235881", "1422235882" ],
+        "abstract" : [ "Science, technology, engineering, and math (STEM) have never been more important. Just about every part of our lives is touched by one or more of those fields. In this book, check out many stories from the world of Agriculture, including these breaking headlines:Science: Pond Scum Studies Aid FarmersTechnology: Texting to Track African AgricultureEngineering: Urban Rooftops Convert to Fertile FarmsMath: Calculating Soil Erosion Saves LivesFind out how these stories and many more are making an impact on farmers, farming, and the food we eat.Each title in this series focuses on one important part of our world and provides multiple stories and insights on how STEM is having an impact. STEM skills are changing our world . . . every day. Keep up on the latest development sand find ways to challenge your own skills with STEM IN CURRENT EVENTS. The impact of the popular fields of Science, Technology, Engineering, and Math are being felt throughout academia, as students turn more and more to STEM topics for study. However, those fields are having an even larger impact on the world around us, and that is what this series celebrates. Each book looks at a major area of news or current events and looks into how each part of STEM is making a difference. From around the country and around the world, the headlines call out \"STEM Is the Story!\" Each title in the STEM IN CURRENT EVENTS series includes color photos throughout, and back matter including an index and further reading lists for books and internet resources. Key Icons appear throughout the books in this series in an effort to encourage library readers to build knowledge, gain awareness, explore possibilities, and expand their viewpoints through our content rich nonfiction books. Key Icons in this series are: Words to Understand shown at the front of each chapter with definitions. These words are set in boldfaced color type in that chapter, so that readers are able to reference back to the definitions, building their vocabulary and enhancing their reading comprehension. Sidebars are highlighted graphics with content-rich material within that allows readers to build knowledge and broaden their perspectives by weaving together additional information to provide realistic and holistic perspectives. Text-Dependent Questions are placed at the end of each chapter referring back to subjects covered within. They challenge the readers comprehension of the material they have just read, while sending the reader back to the text for more careful attention to the evidence presented there. Research Projects are provided at the end of each chapter as well and give readers suggestions for projects that encourage deeper research and analysis. Educational Videos are offered in chapters through the use of a QR code, that, when scanned, takes the student to an online video showing a moment in history, a speech, or an instructional video. This gives the readers additional content to supplement the text. A Series Glossary of Key Terms is included in the back matter containing terminology used throughout the series. Words found here broaden the readers knowledge and understanding of terms used in this field." ],
+        "cop" : [ "Broomall, Pennsylvania" ],
+        "pub" : [ "Mason Crest" ],
+        "oclcid" : [ "(ckb)4100000001038542", "(miaapq)ebc5014791", "(mifhgg)momw204399", "(bip)54714109", "(bip)54714105" ],
+        "seriestitle" : [ "Stem in Current Events" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Agriculture" ]
+      },
+      "sort" : {
+        "title" : [ "Agriculture /" ],
+        "author" : [ "Perritano, John, author." ],
+        "creationdate" : [ "2017" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9077308864269352426" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1422282899,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1422282899,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9913756842106531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Agriculture." ],
+        "identifier" : [ "$$CISBN$$V9287011710;$$CISBN$$V9789287011718;$$COCLC$$V(OCoLC)44546409;$$COCLC$$V(OCoLC)ocm44546409 " ],
+        "creationdate" : [ "©2000" ],
+        "lds11" : [ "Also available in Spanish and French." ],
+        "publisher" : [ "Geneva : WTO" ],
+        "description" : [ "Includes text and interpretation of the Agreement on Agriculture (1994)." ],
+        "mms" : [ "9913756842106531" ],
+        "contributor" : [ "World Trade Organization.$$QWorld Trade Organization." ],
+        "series" : [ "WTO agreements series ; 3$$QWTO agreements series ", "WTO agreements series ; 3.$$QWTO agreements series " ],
+        "contents" : [ "The legal framework -- pt. 1. Introduction : the agriculture agreement. Market access -- Domestic support -- Export subsidies -- Other provisions -- Net food-importing developing countries -- pt. 2. The agreement on agriculture : the legal text." ],
+        "relation" : [ "$$Cedition$$VAgriculture.$$Z9913579248206531", "$$Cform$$VOnline version: General Agreement on Tariffs and Trade (1947). Agreement on Agriculture. Agriculture. Geneva : WTO, ©2000$$QAgriculture." ],
+        "unititle" : [ "General Agreement on Tariffs and Trade (1947 October 30). Agreement on Agriculture (1994 April 15)" ],
+        "place" : [ "Geneva :" ],
+        "version" : [ "1" ],
+        "lds12" : [ "I-WTRO 10:3" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "viii, 63 pages ; 21 cm" ],
+        "subject" : [ "General Agreement on Tariffs and Trade (1947 October 30). Agreement on Agriculture (1994 April 15)", "General Agreement on Tariffs and Trade Agreement on Agriculture (1947 October 30)", "World Trade Organization.", "Landbouweconomie.", "Overeenkomsten.", "Subsidies.", "Produce trade -- Law and legislation", "Food law and legislation.", "Agricultural laws and legislation.", "Foreign trade regulation -- Sources" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9913756842106531" ],
+        "recordid" : [ "alma9913756842106531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "UCB-b167075263-01ucs_ber" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.39313215" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "no94018277" ],
+        "addau" : [ "World Trade Organization." ],
+        "date" : [ "2000", "©2000" ],
+        "isbn" : [ "9287011710", "9789287011718" ],
+        "abstract" : [ "Includes text and interpretation of the Agreement on Agriculture (1994)." ],
+        "cop" : [ "Geneva" ],
+        "pub" : [ "WTO" ],
+        "oclcid" : [ "(ocolc)44546409" ],
+        "seriestitle" : [ "WTO agreements series ; 3" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Agriculture." ]
+      },
+      "sort" : {
+        "title" : [ "Agriculture." ],
+        "author" : [ "World Trade Organization." ],
+        "creationdate" : [ "2000" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9060321487004791380" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913756842106531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913756842106531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9789287011718,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023353424002917",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Agriculture." ],
+        "format" : [ "1 online resource (96 pages)" ],
+        "creationdate" : [ "1848" ],
+        "creator" : [ "United States. Congress. House. Committee on Agriculture.$$QUnited States. Congress. House. Committee on Agriculture." ],
+        "publisher" : [ "Washington : s.n." ],
+        "mms" : [ "991023353424002917" ],
+        "dedupmemberids" : [ "991023353423902917" ],
+        "addtitle" : [ "Agriculture" ],
+        "series" : [ "H.rp.762$$QH.rp.762" ],
+        "place" : [ "Washington :" ],
+        "version" : [ "2" ],
+        "lds19" : [ "Agriculture", "Farms", "Animal industry" ],
+        "lds55" : [ "ProQuest U.S. Serial Set. Set 1, 1789-1969" ],
+        "lds56" : [ "Agriculture" ],
+        "lds61" : [ "H.rp.762$$QH.rp.762" ],
+        "lds63" : [ "Record is based on bibliographic data in ProQuest U.S. Serial Set Digital Collection (last viewed July 2008). Reuse except for individual research requires license from ProQuest, LLC.", "Electronic resource. [Bethesda, Md.]: ProQuest, 2004." ],
+        "lds64" : [ "1848" ],
+        "subject" : [ "Agriculture", "Farms", "Animal industry" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023353424002917" ],
+        "recordid" : [ "alma991023353424002917" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "cis2004293251" ],
+        "sourcesystem" : [ "OTHER" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.33723408" ],
+        "isDedup" : true,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n81093140" ],
+        "aucorp" : [ "United States. Congress. House. Committee on Agriculture." ],
+        "addtitle" : [ "Agriculture" ],
+        "date" : [ "1848" ],
+        "cop" : [ "Washington" ],
+        "pub" : [ "[s.n.]" ],
+        "seriestitle" : [ "H.rp.762" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Agriculture." ],
+        "url" : [ "http://congressional.proquest.com/congcomp/getdoc?SERIAL-SET-ID=527+H.rp.762" ]
+      },
+      "sort" : {
+        "title" : [ "Agriculture." ],
+        "author" : [ "United States. Congress. House. Committee on Agriculture." ],
+        "creationdate" : [ "1848" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "5" ],
+        "frbrgroupid" : [ "9075122516116206613" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "View this online",
+        "linkURL" : "http://congressional.proquest.com/congcomp/getdoc?SERIAL-SET-ID=527+H.rp.762",
+        "linkType" : "linktorsrc",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_SDL",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "linktorsrc",
+        "linkURL" : "http://congressional.proquest.com/congcomp/getdoc?SERIAL-SET-ID=527+H.rp.762",
+        "displayLabel" : "View this online"
+      } ],
+      "hasD" : null
+    }
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "1263",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "467",
+    "PC_SEARCH_TIME_TOTAL" : "1730",
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "197",
+    "CALL_SOLR_GET_IDS_LIST" : "4481",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "343",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "139",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "2",
+    "RETRIVE_FROM_DB_RECORDS" : "101",
+    "RETRIVE_FROM_DB_RELATIONS" : "15",
+    "RETRIVE_SUPPRESS_COLLECTION_DISCOVERY_INFO" : "0",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "303",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "40",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "9000",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "14042",
+    "REMOTEVE_CALL_SEARCH" : "2022",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "9",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "2031",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 15125,
+    "COMBINED_SEARCH_TIME" : 15916,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 1
+  },
+  "facets" : [ {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "1001",
+      "count" : "1"
+    }, {
+      "value" : "1500",
+      "count" : "564"
+    }, {
+      "value" : "1600",
+      "count" : "2239"
+    }, {
+      "value" : "1700",
+      "count" : "5092"
+    }, {
+      "value" : "1800",
+      "count" : "32275"
+    }, {
+      "value" : "1900",
+      "count" : "629986"
+    }, {
+      "value" : "1910",
+      "count" : "165734"
+    }, {
+      "value" : "1920",
+      "count" : "170367"
+    }, {
+      "value" : "1930",
+      "count" : "201760"
+    }, {
+      "value" : "1940",
+      "count" : "219093"
+    }, {
+      "value" : "1950",
+      "count" : "192249"
+    }, {
+      "value" : "1951",
+      "count" : "26580"
+    }, {
+      "value" : "1952",
+      "count" : "26048"
+    }, {
+      "value" : "1953",
+      "count" : "28400"
+    }, {
+      "value" : "1954",
+      "count" : "27599"
+    }, {
+      "value" : "1955",
+      "count" : "27810"
+    }, {
+      "value" : "1956",
+      "count" : "28630"
+    }, {
+      "value" : "1957",
+      "count" : "26554"
+    }, {
+      "value" : "1958",
+      "count" : "27405"
+    }, {
+      "value" : "1959",
+      "count" : "28665"
+    }, {
+      "value" : "1960",
+      "count" : "31068"
+    }, {
+      "value" : "1961",
+      "count" : "29543"
+    }, {
+      "value" : "1962",
+      "count" : "30763"
+    }, {
+      "value" : "1963",
+      "count" : "30620"
+    }, {
+      "value" : "1964",
+      "count" : "30496"
+    }, {
+      "value" : "1965",
+      "count" : "34285"
+    }, {
+      "value" : "1966",
+      "count" : "33898"
+    }, {
+      "value" : "1967",
+      "count" : "36228"
+    }, {
+      "value" : "1968",
+      "count" : "39230"
+    }, {
+      "value" : "1969",
+      "count" : "69957"
+    }, {
+      "value" : "1970",
+      "count" : "52912"
+    }, {
+      "value" : "1971",
+      "count" : "52972"
+    }, {
+      "value" : "1972",
+      "count" : "54799"
+    }, {
+      "value" : "1973",
+      "count" : "70348"
+    }, {
+      "value" : "1974",
+      "count" : "84303"
+    }, {
+      "value" : "1975",
+      "count" : "94360"
+    }, {
+      "value" : "1976",
+      "count" : "104702"
+    }, {
+      "value" : "1977",
+      "count" : "110869"
+    }, {
+      "value" : "1978",
+      "count" : "112569"
+    }, {
+      "value" : "1979",
+      "count" : "116687"
+    }, {
+      "value" : "1980",
+      "count" : "130832"
+    }, {
+      "value" : "1981",
+      "count" : "124072"
+    }, {
+      "value" : "1982",
+      "count" : "125238"
+    }, {
+      "value" : "1983",
+      "count" : "124609"
+    }, {
+      "value" : "1984",
+      "count" : "126950"
+    }, {
+      "value" : "1985",
+      "count" : "128693"
+    }, {
+      "value" : "1986",
+      "count" : "130601"
+    }, {
+      "value" : "1987",
+      "count" : "132203"
+    }, {
+      "value" : "1988",
+      "count" : "138509"
+    }, {
+      "value" : "1989",
+      "count" : "141637"
+    }, {
+      "value" : "1990",
+      "count" : "150752"
+    }, {
+      "value" : "1991",
+      "count" : "157035"
+    }, {
+      "value" : "1992",
+      "count" : "156115"
+    }, {
+      "value" : "1993",
+      "count" : "153033"
+    }, {
+      "value" : "1994",
+      "count" : "151411"
+    }, {
+      "value" : "1995",
+      "count" : "153060"
+    }, {
+      "value" : "1996",
+      "count" : "149708"
+    }, {
+      "value" : "1997",
+      "count" : "159137"
+    }, {
+      "value" : "1998",
+      "count" : "171181"
+    }, {
+      "value" : "1999",
+      "count" : "199612"
+    }, {
+      "value" : "2000",
+      "count" : "417909"
+    }, {
+      "value" : "2001",
+      "count" : "369288"
+    }, {
+      "value" : "2002",
+      "count" : "384005"
+    }, {
+      "value" : "2003",
+      "count" : "480076"
+    }, {
+      "value" : "2004",
+      "count" : "505352"
+    }, {
+      "value" : "2005",
+      "count" : "525330"
+    }, {
+      "value" : "2006",
+      "count" : "534415"
+    }, {
+      "value" : "2007",
+      "count" : "519588"
+    }, {
+      "value" : "2008",
+      "count" : "525504"
+    }, {
+      "value" : "2009",
+      "count" : "542621"
+    }, {
+      "value" : "2010",
+      "count" : "549221"
+    }, {
+      "value" : "2011",
+      "count" : "547940"
+    }, {
+      "value" : "2012",
+      "count" : "597111"
+    }, {
+      "value" : "2013",
+      "count" : "656243"
+    }, {
+      "value" : "2014",
+      "count" : "683635"
+    }, {
+      "value" : "2015",
+      "count" : "716466"
+    }, {
+      "value" : "2016",
+      "count" : "963528"
+    }, {
+      "value" : "2017",
+      "count" : "763920"
+    }, {
+      "value" : "2018",
+      "count" : "832081"
+    }, {
+      "value" : "2019",
+      "count" : "857753"
+    }, {
+      "value" : "2020",
+      "count" : "887442"
+    }, {
+      "value" : "2021",
+      "count" : "923817"
+    }, {
+      "value" : "2022",
+      "count" : "970571"
+    }, {
+      "value" : "2023",
+      "count" : "865702"
+    }, {
+      "value" : "2024",
+      "count" : "900441"
+    }, {
+      "value" : "2025",
+      "count" : "883599"
+    }, {
+      "value" : "2026",
+      "count" : "789274"
+    }, {
+      "value" : "2027",
+      "count" : "7596"
+    }, {
+      "value" : "2028",
+      "count" : "80"
+    }, {
+      "value" : "0",
+      "count" : "4"
+    } ]
+  }, {
+    "name" : "creator",
+    "values" : [ {
+      "value" : "United Nations Development Programme",
+      "count" : "2280"
+    }, {
+      "value" : "United States Soil Conservation Service",
+      "count" : "4974"
+    }, {
+      "value" : "United States Agricultural Research Service",
+      "count" : "3252"
+    }, {
+      "value" : "California Agricultural Experiment Station",
+      "count" : "1083"
+    }, {
+      "value" : "Pacific Northwest Research Station Portland Or",
+      "count" : "1666"
+    }, {
+      "value" : "Organisation For Economic Co Operation And Development",
+      "count" : "963"
+    }, {
+      "value" : "North Carolina Division Of Archives And History",
+      "count" : "1833"
+    }, {
+      "value" : "United States Bureau Of Public Roads",
+      "count" : "1448"
+    }, {
+      "value" : "United States Bureau Of Agricultural Economics",
+      "count" : "918"
+    }, {
+      "value" : "United States General Accounting Office",
+      "count" : "1425"
+    }, {
+      "value" : "United States Weather Bureau",
+      "count" : "937"
+    }, {
+      "value" : "United States Congress Senate Committee On Agriculture Nutrition And Forestry",
+      "count" : "1395"
+    }, {
+      "value" : "Pacific Northwest Forest And Range Experiment Station Portland Or",
+      "count" : "1306"
+    }, {
+      "value" : "National Agricultural Library U S",
+      "count" : "1424"
+    }, {
+      "value" : "United States Congress House Committee On Agriculture",
+      "count" : "3126"
+    }, {
+      "value" : "Northeastern Forest Experiment Station Radnor Pa",
+      "count" : "1183"
+    }, {
+      "value" : "Library Of Congress Congressional Research Service",
+      "count" : "2118"
+    }, {
+      "value" : "Rocky Mountain Forest And Range Experiment Station Fort Collins Colo",
+      "count" : "1241"
+    }, {
+      "value" : "Food And Agriculture Organization Of The United Nations",
+      "count" : "6088"
+    }, {
+      "value" : "Forest Products Laboratory U S",
+      "count" : "1348"
+    }, {
+      "value" : "Geological Survey U S",
+      "count" : "1099"
+    }, {
+      "value" : "United States Congress Senate Committee On Agriculture And Forestry",
+      "count" : "1627"
+    }, {
+      "value" : "University Of California Davis",
+      "count" : "3050"
+    }, {
+      "value" : "United States Food And Drug Administration",
+      "count" : "1211"
+    }, {
+      "value" : "United States Forest Service",
+      "count" : "10546"
+    }, {
+      "value" : "United States Animal And Plant Health Inspection Service",
+      "count" : "1333"
+    }, {
+      "value" : "Rocky Mountain Research Station Fort Collins Colo",
+      "count" : "948"
+    }, {
+      "value" : "United States Natural Resources Conservation Service",
+      "count" : "1336"
+    }, {
+      "value" : "United States Department Of Agriculture Economic Research Service",
+      "count" : "3944"
+    }, {
+      "value" : "United States Bureau Of The Census",
+      "count" : "863"
+    }, {
+      "value" : "Earl K Long Library",
+      "count" : "1298"
+    }, {
+      "value" : "United States Department Of Agriculture",
+      "count" : "8924"
+    }, {
+      "value" : "Gilder Lehrman Institute Of American History",
+      "count" : "1398"
+    }, {
+      "value" : "International Monetary Fund",
+      "count" : "919"
+    }, {
+      "value" : "National Archives Great Britain",
+      "count" : "1590"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "open_access",
+      "count" : "8586518"
+    }, {
+      "value" : "peer_reviewed",
+      "count" : "3350470"
+    }, {
+      "value" : "online_resources",
+      "count" : "10856060"
+    }, {
+      "value" : "available_p",
+      "count" : "235993"
+    } ]
+  }, {
+    "name" : "newrecords",
+    "values" : [ {
+      "value" : "07 days back",
+      "count" : "107745"
+    }, {
+      "value" : "90 days back",
+      "count" : "729292"
+    }, {
+      "value" : "30 days back",
+      "count" : "487642"
+    } ]
+  }, {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "newspaper_articles",
+      "count" : "6861548"
+    }, {
+      "value" : "articles",
+      "count" : "6542495"
+    }, {
+      "value" : "patents",
+      "count" : "4650057"
+    }, {
+      "value" : "newsletterarticle",
+      "count" : "863168"
+    }, {
+      "value" : "books",
+      "count" : "1127656"
+    }, {
+      "value" : "magazinearticle",
+      "count" : "803846"
+    }, {
+      "value" : "reports",
+      "count" : "643142"
+    }, {
+      "value" : "text_resources",
+      "count" : "611353"
+    }, {
+      "value" : "government_documents",
+      "count" : "527670"
+    }, {
+      "value" : "book_chapters",
+      "count" : "440722"
+    }, {
+      "value" : "images",
+      "count" : "422294"
+    }, {
+      "value" : "web_resources",
+      "count" : "352973"
+    }, {
+      "value" : "conference_proceedings",
+      "count" : "363637"
+    }, {
+      "value" : "dissertations",
+      "count" : "352459"
+    }, {
+      "value" : "datasets",
+      "count" : "128039"
+    }, {
+      "value" : "archival_material_manuscripts",
+      "count" : "114966"
+    }, {
+      "value" : "journals",
+      "count" : "127424"
+    }, {
+      "value" : "reviews",
+      "count" : "70079"
+    }, {
+      "value" : "reference_entrys",
+      "count" : "42579"
+    }, {
+      "value" : "videos",
+      "count" : "33790"
+    }, {
+      "value" : "collection",
+      "count" : "1034"
+    }, {
+      "value" : "manuscripts",
+      "count" : "1394"
+    }, {
+      "value" : "archival_materials",
+      "count" : "37"
+    }, {
+      "value" : "newspapers",
+      "count" : "4829"
+    }, {
+      "value" : "scores",
+      "count" : "47"
+    }, {
+      "value" : "looseleaf",
+      "count" : "1"
+    }, {
+      "value" : "kits",
+      "count" : "19"
+    }, {
+      "value" : "maps",
+      "count" : "23354"
+    }, {
+      "value" : "audios",
+      "count" : "7985"
+    }, {
+      "value" : "microform",
+      "count" : "14346"
+    }, {
+      "value" : "other",
+      "count" : "20659"
+    }, {
+      "value" : "databases",
+      "count" : "154"
+    }, {
+      "value" : "nzlooseleaf",
+      "count" : "221"
+    }, {
+      "value" : "realia",
+      "count" : "18"
+    } ]
+  }, {
+    "name" : "institution",
+    "values" : [ {
+      "value" : "3126",
+      "count" : "70026"
+    }, {
+      "value" : "3776",
+      "count" : "28461"
+    }, {
+      "value" : "4876",
+      "count" : "10428"
+    }, {
+      "value" : "6536",
+      "count" : "519"
+    }, {
+      "value" : "6535",
+      "count" : "20353"
+    }, {
+      "value" : "6534",
+      "count" : "2712"
+    }, {
+      "value" : "6533",
+      "count" : "82493"
+    }, {
+      "value" : "6532",
+      "count" : "130375"
+    }, {
+      "value" : "4701",
+      "count" : "25237"
+    }, {
+      "value" : "4706",
+      "count" : "35710"
+    } ]
+  }, {
+    "name" : "library",
+    "values" : [ {
+      "value" : "6535–124157410006535",
+      "count" : "17814"
+    }, {
+      "value" : "6535–124156770006535",
+      "count" : "2278"
+    }, {
+      "value" : "6535–124157730006535",
+      "count" : "600"
+    }, {
+      "value" : "6535–6849217370006535",
+      "count" : "32"
+    }, {
+      "value" : "6535–12900830000231",
+      "count" : "3"
+    } ]
+  }, {
+    "name" : "location_code",
+    "values" : [ {
+      "value" : "6535–124157410006535–bks fl6",
+      "count" : "4914"
+    }, {
+      "value" : "6535–124157410006535–doc us2",
+      "count" : "2710"
+    }, {
+      "value" : "6535–124157410006535–bks fl1",
+      "count" : "2292"
+    }, {
+      "value" : "6535–124157410006535–doc mfiche",
+      "count" : "2261"
+    }, {
+      "value" : "6535–124157410006535–bks fl5",
+      "count" : "1821"
+    }, {
+      "value" : "6535–124156770006535–jrnl",
+      "count" : "822"
+    }, {
+      "value" : "6535–124156770006535–bks",
+      "count" : "756"
+    }, {
+      "value" : "6535–124157410006535–doc us",
+      "count" : "701"
+    }, {
+      "value" : "6535–124157410006535–ov fl6",
+      "count" : "694"
+    }, {
+      "value" : "6535–124157410006535–doc ca",
+      "count" : "690"
+    }, {
+      "value" : "6535–124156770006535–ea",
+      "count" : "561"
+    }, {
+      "value" : "6535–124157410006535–jrnl fl1",
+      "count" : "471"
+    }, {
+      "value" : "6535–124157410006535–ea",
+      "count" : "417"
+    }, {
+      "value" : "6535–124157730006535–rare",
+      "count" : "260"
+    }, {
+      "value" : "6535–124157410006535–bks fl7",
+      "count" : "218"
+    }, {
+      "value" : "6535–124157410006535–micro",
+      "count" : "179"
+    }, {
+      "value" : "6535–124157410006535–maps cabin",
+      "count" : "168"
+    }, {
+      "value" : "6535–124157410006535–maps cases",
+      "count" : "136"
+    }, {
+      "value" : "6535–124157730006535–aiwf",
+      "count" : "122"
+    }, {
+      "value" : "6535–124157410006535–video",
+      "count" : "63"
+    }, {
+      "value" : "6535–124157410006535–maps atlas",
+      "count" : "62"
+    }, {
+      "value" : "6535–124156770006535–ov",
+      "count" : "60"
+    }, {
+      "value" : "6535–124156770006535–cc",
+      "count" : "42"
+    }, {
+      "value" : "6535–124157730006535–rare mc",
+      "count" : "37"
+    }, {
+      "value" : "6535–124157730006535–good",
+      "count" : "34"
+    }, {
+      "value" : "6535–124157730006535–sth",
+      "count" : "34"
+    }, {
+      "value" : "6535–6849217370006535–bks",
+      "count" : "28"
+    }, {
+      "value" : "6535–124157410006535–doc us pam",
+      "count" : "26"
+    }, {
+      "value" : "6535–124157730006535–sth pam",
+      "count" : "23"
+    }, {
+      "value" : "6535–124157410006535–doc sd",
+      "count" : "21"
+    }, {
+      "value" : "6535–124157410006535–cc rad",
+      "count" : "20"
+    }, {
+      "value" : "6535–124157410006535–doc ca pam",
+      "count" : "19"
+    }, {
+      "value" : "6535–124157410006535–bks fl8",
+      "count" : "18"
+    }, {
+      "value" : "6535–124157730006535–sca slfs",
+      "count" : "16"
+    }, {
+      "value" : "6535–124157410006535–ovx fl6",
+      "count" : "12"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "Factiva - Classic",
+      "count" : "6681650"
+    }, {
+      "value" : "Gale Business: Insights",
+      "count" : "6489157"
+    }, {
+      "value" : "Gale OneFile: Business",
+      "count" : "6361690"
+    }, {
+      "value" : "Nexis Uni",
+      "count" : "5707306"
+    }, {
+      "value" : "NewsBank Access Business News",
+      "count" : "4296905"
+    }, {
+      "value" : "EBSCOhost Regional Business News",
+      "count" : "2781681"
+    }, {
+      "value" : "EZB-FREE-00999 freely available EZB journals",
+      "count" : "1709794"
+    }, {
+      "value" : "DOAJ Directory of Open Access Journals",
+      "count" : "1201312"
+    }, {
+      "value" : "EBSCOhost Academic Search Complete",
+      "count" : "954635"
+    }, {
+      "value" : "Single Journals",
+      "count" : "949484"
+    }, {
+      "value" : "Materials Science & Engineering Collection",
+      "count" : "912045"
+    }, {
+      "value" : "PubMed",
+      "count" : "832312"
+    }, {
+      "value" : "IngentaConnect Journals",
+      "count" : "711504"
+    }, {
+      "value" : "Digital Public Library of America dpla",
+      "count" : "645379"
+    }, {
+      "value" : "Elsevier ScienceDirect Journals",
+      "count" : "635469"
+    }, {
+      "value" : "Gale Health and Wellness",
+      "count" : "619200"
+    }, {
+      "value" : "Publicly Available Content Database",
+      "count" : "609642"
+    }, {
+      "value" : "MEDLINE (Ovid)",
+      "count" : "591019"
+    }, {
+      "value" : "MEDLINE",
+      "count" : "591019"
+    }, {
+      "value" : "EBSCOhost Business Source Complete",
+      "count" : "585070"
+    } ]
+  }, {
+    "name" : "genre",
+    "values" : [ {
+      "value" : "Early Works",
+      "count" : "1881"
+    }, {
+      "value" : "Statistiques",
+      "count" : "6635"
+    }, {
+      "value" : "Actes De Congrès",
+      "count" : "2636"
+    }, {
+      "value" : "Guides Manuels Etc",
+      "count" : "1878"
+    }, {
+      "value" : "Ouvrages Avant 1800",
+      "count" : "1704"
+    }, {
+      "value" : "Dissertations",
+      "count" : "1818"
+    }, {
+      "value" : "Congresses",
+      "count" : "13630"
+    }, {
+      "value" : "Early Works To 1800",
+      "count" : "2530"
+    }, {
+      "value" : "Periodicals",
+      "count" : "18443"
+    }, {
+      "value" : "Electronic Books",
+      "count" : "4386"
+    }, {
+      "value" : "History",
+      "count" : "16128"
+    }, {
+      "value" : "Correspondence",
+      "count" : "1577"
+    }, {
+      "value" : "Cartes Géographiques",
+      "count" : "3223"
+    }, {
+      "value" : "Handbooks",
+      "count" : "1561"
+    }, {
+      "value" : "Proceedings Reports",
+      "count" : "2318"
+    }, {
+      "value" : "Congrès",
+      "count" : "11180"
+    }, {
+      "value" : "Handbooks Manuals Etc",
+      "count" : "3053"
+    }, {
+      "value" : "Bibliography",
+      "count" : "6479"
+    }, {
+      "value" : "Guides Et Manuels",
+      "count" : "1824"
+    }, {
+      "value" : "Academic Dissertation",
+      "count" : "1506"
+    }, {
+      "value" : "Bibliographie",
+      "count" : "5057"
+    }, {
+      "value" : "Bibliographies",
+      "count" : "5029"
+    }, {
+      "value" : "Online Resources",
+      "count" : "2020"
+    }, {
+      "value" : "Statistics",
+      "count" : "14318"
+    }, {
+      "value" : "Conference Papers And Proceedings",
+      "count" : "12908"
+    }, {
+      "value" : "Legislative Hearings",
+      "count" : "7369"
+    }, {
+      "value" : "Government Publications",
+      "count" : "2261"
+    }, {
+      "value" : "Academic Theses",
+      "count" : "4545"
+    }, {
+      "value" : "Congress",
+      "count" : "1516"
+    }, {
+      "value" : "Maps",
+      "count" : "11039"
+    }, {
+      "value" : "Handbooks And Manuals",
+      "count" : "3069"
+    }, {
+      "value" : "Audiences Législatives",
+      "count" : "1791"
+    }, {
+      "value" : "Périodiques",
+      "count" : "7582"
+    }, {
+      "value" : "Thèses Et Écrits Académiques",
+      "count" : "3049"
+    }, {
+      "value" : "Case Studies",
+      "count" : "1692"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Agriculture",
+      "count" : "8432292"
+    }, {
+      "value" : "Livestock",
+      "count" : "4727560"
+    }, {
+      "value" : "Domestic Animals",
+      "count" : "4562852"
+    }, {
+      "value" : "Animal Culture",
+      "count" : "4544450"
+    }, {
+      "value" : "Fishing",
+      "count" : "4520233"
+    }, {
+      "value" : "Hunting",
+      "count" : "4515582"
+    }, {
+      "value" : "Trapping",
+      "count" : "4509378"
+    }, {
+      "value" : "Horticulture",
+      "count" : "1195085"
+    }, {
+      "value" : "Chemistry",
+      "count" : "1173865"
+    }, {
+      "value" : "Plant Regulators",
+      "count" : "1022996"
+    }, {
+      "value" : "Life Sciences",
+      "count" : "956173"
+    }, {
+      "value" : "Metallurgy",
+      "count" : "951477"
+    }, {
+      "value" : "Research",
+      "count" : "683244"
+    }, {
+      "value" : "Chemistry, Organic",
+      "count" : "513713"
+    }, {
+      "value" : "Agronomy",
+      "count" : "510572"
+    }, {
+      "value" : "Harvesting",
+      "count" : "464712"
+    }, {
+      "value" : "Microbiology",
+      "count" : "463796"
+    }, {
+      "value" : "Planting",
+      "count" : "435463"
+    }, {
+      "value" : "Sowing",
+      "count" : "417651"
+    }, {
+      "value" : "Botany",
+      "count" : "406740"
+    }, {
+      "value" : "East Asia",
+      "count" : "7601"
+    }, {
+      "value" : "Economic History",
+      "count" : "90044"
+    }, {
+      "value" : "Court Records",
+      "count" : "4157"
+    }, {
+      "value" : "California",
+      "count" : "53477"
+    }, {
+      "value" : "Forest Management",
+      "count" : "39796"
+    }, {
+      "value" : "Soil Surveys",
+      "count" : "12617"
+    }, {
+      "value" : "United States",
+      "count" : "207132"
+    }, {
+      "value" : "Rural Conditions",
+      "count" : "17197"
+    }, {
+      "value" : "Usa",
+      "count" : "4608"
+    }, {
+      "value" : "Japan",
+      "count" : "48726"
+    }, {
+      "value" : "Soviet Union",
+      "count" : "5693"
+    }, {
+      "value" : "Canada",
+      "count" : "44742"
+    }, {
+      "value" : "Landbouw",
+      "count" : "6295"
+    }, {
+      "value" : "China",
+      "count" : "127571"
+    }, {
+      "value" : "Great Britain",
+      "count" : "16886"
+    }, {
+      "value" : "Slavery And Agriculture",
+      "count" : "3462"
+    }, {
+      "value" : "France",
+      "count" : "45255"
+    }, {
+      "value" : "London",
+      "count" : "12264"
+    }, {
+      "value" : "Germany",
+      "count" : "37922"
+    }, {
+      "value" : "Australia",
+      "count" : "35398"
+    }, {
+      "value" : "Food Supply",
+      "count" : "96982"
+    }, {
+      "value" : "Agriculture And State",
+      "count" : "158032"
+    }, {
+      "value" : "Rural Development",
+      "count" : "112710"
+    }, {
+      "value" : "Forests And Forestry",
+      "count" : "63988"
+    }, {
+      "value" : "Forestry",
+      "count" : "4630"
+    }, {
+      "value" : "India",
+      "count" : "80589"
+    }, {
+      "value" : "Economic Policy",
+      "count" : "39845"
+    }, {
+      "value" : "Bosbouw",
+      "count" : "3515"
+    }, {
+      "value" : "Agriculture Economic Aspects",
+      "count" : "23762"
+    }, {
+      "value" : "Soils",
+      "count" : "124176"
+    }, {
+      "value" : "Agriculture Cooperative",
+      "count" : "3401"
+    }, {
+      "value" : "Africa",
+      "count" : "48469"
+    }, {
+      "value" : "United Kingdom",
+      "count" : "39193"
+    }, {
+      "value" : "Developing Countries",
+      "count" : "80699"
+    } ]
+  }, {
+    "name" : "jtitle",
+    "values" : [ {
+      "value" : "Pr Newswire",
+      "count" : "5249205"
+    }, {
+      "value" : "Pivotal Sources",
+      "count" : "168316"
+    }, {
+      "value" : "U.S. Newswire",
+      "count" : "141670"
+    }, {
+      "value" : "Mena Report",
+      "count" : "139382"
+    }, {
+      "value" : "Massachusetts Ploughman and New England Journal of Agriculture",
+      "count" : "104789"
+    }, {
+      "value" : "Knight-Ridder/Tribune Business News",
+      "count" : "89757"
+    }, {
+      "value" : "Us Fed News Service, Including Us State News",
+      "count" : "86799"
+    }, {
+      "value" : "Targeted News Service",
+      "count" : "83085"
+    }, {
+      "value" : "Journal of Agricultural and Food Chemistry",
+      "count" : "63058"
+    }, {
+      "value" : "Farmers Guardian",
+      "count" : "62639"
+    } ]
+  }, {
+    "name" : "attribute",
+    "values" : [ {
+      "value" : "primary_source",
+      "count" : "405241"
+    }, {
+      "value" : "review_article",
+      "count" : "177608"
+    }, {
+      "value" : "preprint",
+      "count" : "8621"
+    }, {
+      "value" : "publication_corrigendum",
+      "count" : "2914"
+    }, {
+      "value" : "online_first",
+      "count" : "2789"
+    }, {
+      "value" : "retracted_publication",
+      "count" : "2058"
+    }, {
+      "value" : "retraction_notice",
+      "count" : "598"
+    }, {
+      "value" : "open_educational_resource",
+      "count" : "105"
+    }, {
+      "value" : "publication_addendum",
+      "count" : "6"
+    }, {
+      "value" : "publication_exp_concern",
+      "count" : "1"
+    }, {
+      "value" : "withdrawal_notice",
+      "count" : "1"
+    }, {
+      "value" : "withdrawn_publication",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "eng",
+      "count" : "21787517"
+    }, {
+      "value" : "chi",
+      "count" : "2520757"
+    }, {
+      "value" : "fre",
+      "count" : "1020139"
+    }, {
+      "value" : "ger",
+      "count" : "550518"
+    }, {
+      "value" : "spa",
+      "count" : "403116"
+    }, {
+      "value" : "jpn",
+      "count" : "295828"
+    }, {
+      "value" : "kor",
+      "count" : "246252"
+    }, {
+      "value" : "por",
+      "count" : "215832"
+    }, {
+      "value" : "rus",
+      "count" : "139300"
+    }, {
+      "value" : "ita",
+      "count" : "62431"
+    }, {
+      "value" : "dut",
+      "count" : "49415"
+    }, {
+      "value" : "pol",
+      "count" : "49266"
+    }, {
+      "value" : "ara",
+      "count" : "39670"
+    }, {
+      "value" : "swe",
+      "count" : "36184"
+    }, {
+      "value" : "dan",
+      "count" : "34155"
+    }, {
+      "value" : "tur",
+      "count" : "23368"
+    }, {
+      "value" : "fin",
+      "count" : "22135"
+    }, {
+      "value" : "nor",
+      "count" : "20671"
+    }, {
+      "value" : "cze",
+      "count" : "16921"
+    }, {
+      "value" : "hun",
+      "count" : "16331"
+    }, {
+      "value" : "zxx",
+      "count" : "141"
+    }, {
+      "value" : "vie",
+      "count" : "2177"
+    }, {
+      "value" : "heb",
+      "count" : "6632"
+    }, {
+      "value" : "ind",
+      "count" : "6406"
+    }, {
+      "value" : "gre",
+      "count" : "100"
+    }, {
+      "value" : "srp",
+      "count" : "4502"
+    }, {
+      "value" : "afr",
+      "count" : "1216"
+    }, {
+      "value" : "und",
+      "count" : "370"
+    }, {
+      "value" : "per",
+      "count" : "6509"
+    }, {
+      "value" : "fra",
+      "count" : "199"
+    }, {
+      "value" : "hin",
+      "count" : "531"
+    }, {
+      "value" : "rum",
+      "count" : "13298"
+    }, {
+      "value" : "tha",
+      "count" : "10139"
+    }, {
+      "value" : "mul",
+      "count" : "164"
+    }, {
+      "value" : "lat",
+      "count" : "2611"
+    }, {
+      "value" : "hrv",
+      "count" : "11572"
+    } ]
+  } ],
+  "facetsCacheKey" : 1681088597
+}

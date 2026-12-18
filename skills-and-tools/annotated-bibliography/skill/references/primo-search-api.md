@@ -113,6 +113,16 @@ Three caveats from the same run:
 above. If a UI filter cannot be translated confidently, apply it during screening
 and record that decision in the search log.
 
+**Cited/citing retrieval (documented contract, not yet live-verified):** the
+contract allows `qInclude=[facet_citing or facet_citedby],exact,cdi_[citation
+key]` to retrieve the cited or citing references for a community-zone record.
+The citation key is a `FETCH-...` value taken from `citedby`, `cites`, or
+`citing` fields in a prior search response. None of the 2026-12-17 study
+batches contained those fields, so this remains contract-only until a live
+probe confirms the field names and key format. Attempt it only for explicit
+citation-chain requests in a literature review, and report it as unverified if
+the first probe finds no citation keys.
+
 ## Optional Parameters
 
 | Parameter | Type / default | Behavior |
@@ -179,6 +189,31 @@ UC/CSU owner-code to institution-name mappings are maintained in the
 primo-ve-connector skill's `primo-search-api.md` Institution Code Table; harvest
 new codes from API-returned `instName` values, never by guessing.
 
+## Response Envelope (verified 2026-12-17)
+
+Every response carries these top-level keys beyond `docs`. Verified against the
+primo-ve-connector availability-field-study batches
+(`skills-and-tools/primo-ve-connector/testing/artifacts/2026-12-17-availability-field-study/`).
+
+| Key | Contents | Use |
+|---|---|---|
+| `info` | `totalResultsLocal`, `totalResultsPC`, `total`, `first`, `last` | Paging arithmetic. `totalResultsPC` is `-1` when there are no Primo Central results (observed on catalog-tab queries); otherwise `total` equals Local + PC. |
+| `facets` | Aggregated facet array, each entry `{name, values[]}` with `values[].value` and `values[].count` | Harvest candidate facet values here before translating them into `qInclude`/`multiFacets`. Distinct from per-doc `pnx.facets`. |
+| `highlights` | Matched-term snippets keyed `termsUnion`, `subject`, `toc`, `description`, `title`, `addtitle`, `lds61` | Shows which field each search term matched; useful for relevance debugging. |
+| `timelog` | Named timing stages with millisecond strings | Diagnostics only. |
+| `facetsCacheKey` | Integer (observed `1299617233`) | Observed but semantics unmapped; do not rely on it. |
+
+Facet-vocabulary caveat: the response `facets` array uses short names
+(`tlevel`, `rtype`, `creationdate`, `topic`, `lang`) while `qInclude` expects
+the `facet_`-prefixed contract names (`facet_tlevel`,
+`facet_searchcreationdate`, etc.). Response `institution` values are numeric
+codes; verified 2026-12-18 they are the exact values
+`qInclude=facet_institution,exact,<code>` expects (UC campuses only; numeric
+mapping in the primo-ve-connector Institution Code Table). `library` values
+are compound codes; probe before use. Harvest values from the array, but
+verify each harvested value actually filters as intended against a baseline
+probe before using it in a report.
+
 ## Pagination
 
 1. Begin with `offset=0` and `limit=20`.
@@ -207,6 +242,9 @@ after a key change.
   value, unknown field, or a semicolon inside a clause value — all returned
   HTTP 200 with 0 results on 2026-12-17. No HTTP 400 was reproduced. Rebuild
   `q` and re-probe against a known-good baseline.
+- **HTTP 400:** documented for malformed requests in the OpenAPI contract.
+  Not reproduced by 2026-12-17 probes (malformed `q` returned 200 with 0
+  results), but treat a 400 as a request-syntax signal and rebuild `q`.
 - **HTTP 404:** verify the exact `/primo/v1/search` resource path and base URL.
 - **Zero results with a date filter:** use
   `facet_searchcreationdate,exact,[YYYY TO YYYY]`, not the UI deep-link date form.
@@ -220,11 +258,18 @@ after a key change.
 Every request should log the endpoint, complete query parameters, status,
 `info.total`, the number of returned docs, and any retry or manual-filter
 translation.
+Log the `X-Exl-Api-Remaining` response header (governance threshold remaining
+calls) on every request when present; it is the documented rate-limit signal.
 
 ## Source Notes
 
 Ex Libris Primo Search parameter contract:
 `https://developers.exlibrisgroup.com/primo/apis/docs/primoSearch/R0VUIC9wcmltby92MS9zZWFyY2g=/`
+
+Search Output page (JSON/XML envelope samples) and Search API OpenAPI console
+parameter list (Clarivate Developer Network), accessed 2026-12-18:
+`https://developers.exlibrisgroup.com/primo/apis/search-output/`
+and `https://developers.exlibrisgroup.com/console/?url=/wp-content/uploads/primo/openapi/primoSearch.json`
 
 Live verification against UCSD's instance, 2026-12-16 and 2026-12-17: sort
 behavior, facet include/exclude/multiFacets semantics, pagination tier and

@@ -1,0 +1,2746 @@
+{
+  "info" : {
+    "totalResultsLocal" : 37141,
+    "totalResultsPC" : 1034504,
+    "total" : 1100479,
+    "first" : 1,
+    "last" : 10
+  },
+  "highlights" : {
+    "snippet" : [ "Creativity", "creativity" ],
+    "title" : [ "Creativity", "creativity" ],
+    "termsUnion" : [ "Creativity", "creativity", "Creativity's", "creativities" ],
+    "subject" : [ "Creativity", "creativity" ],
+    "toc" : [ "Creativity's", "Creativity", "creativities", "creativity" ],
+    "description" : [ "Creativity", "creativity" ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991007620199706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creativity  / John Brockman, editor." ],
+        "identifier" : [ "$$CLC$$V   92043634 ;$$CISBN$$V0671789260;$$CISBN$$V9780671789268;$$COCLC$$V(OCoLC)27068668;$$COCLC$$V(OCoLC)ocm27068668 " ],
+        "creationdate" : [ "©1993" ],
+        "lds09" : [ "\"A Touchstone book.\"", "\"A Fireside book\"--Cover.", "\"Leading minds in science, psychology, and education explore the sources of creativity\"--Cover.", "Includes bibliographical references." ],
+        "lds01" : [ ".b32450151" ],
+        "publisher" : [ "New York : Simon & Schuster" ],
+        "mms" : [ "991007620199706535" ],
+        "contributor" : [ "Brockman, John, 1941-$$QBrockman, John" ],
+        "series" : [ "Reality Club (Series) ; 4.$$QReality Club (Series) ", "The Reality Club ; 4$$QThe Reality Club " ],
+        "contents" : [ "Questions of Creativity / Teresa M. Amabile and Elizabeth Tighe -- Seven Creators of the Modern Era / Howard Gardner -- Aspects of Scientific Discovery: Aesthetics and Cognition / Howard E. Gruber -- The Sciences of Complexity and \"Origins of Order\" / Stuart A. Kauffman -- Giving It Away at the Macarthur Fellows Program / Kenneth Hope -- Inventing the Universe / Richard Morris -- Reveyesed I's / Pat Perrin -- The Creative Brain / Richard Restak -- Genius and Chance: A Darwinian Perspective / Dean Keith Simonton -- Creativity and the Quantum Self / Danah Zohar." ],
+        "genre" : [ "Case studies", "Études de cas" ],
+        "relation" : [ "$$Cform$$VOnline version: Creativity. New York : Simon & Schuster, ©1993$$QCreativity." ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "221 pages ; 22 cm." ],
+        "subject" : [ "Creative ability -- Case studies", "Creativity", "Aptitud creadora.", "Aptitud creadora -- Estudio de casos", "creativity.", "Creative ability." ],
+        "mesh" : [ "Creativity" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991007620199706535" ],
+        "recordid" : [ "alma991007620199706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b32450151-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "12.582854" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n50041423" ],
+        "aulast" : [ "Brockman" ],
+        "aufirst" : [ "John" ],
+        "auinit" : [ "J" ],
+        "addau" : [ "Brockman, John" ],
+        "contributorfull" : [ "$$NBrockman, John$$LBrockman$$FJohn$$Rcontributor" ],
+        "date" : [ "1993", "©1993" ],
+        "isbn" : [ "0671789260", "9780671789268" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Simon & Schuster" ],
+        "oclcid" : [ "(ocolc)27068668" ],
+        "lccn" : [ "92043634" ],
+        "seriestitle" : [ "The Reality Club ; 4" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creativity" ]
+      },
+      "sort" : {
+        "title" : [ "Creativity /" ],
+        "author" : [ "Brockman, John, 1941-" ],
+        "creationdate" : [ "1993" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9010774466418541966" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor5, Books",
+        "subLocationCode" : "bks_fl5",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF408 .C7533 1993",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991007620199706535",
+        "holdId" : "22123346520006535",
+        "holKey" : "HoldingResultKey [mid=22123346520006535, libraryId=124157410006535, locationCode=bks_fl5, callNumber=BF408 .C7533 1993]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor5, Books",
+        "subLocationCode" : "bks_fl5",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF408 .C7533 1993",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991007620199706535",
+        "holdId" : "22123346520006535",
+        "holKey" : "HoldingResultKey [mid=22123346520006535, libraryId=124157410006535, locationCode=bks_fl5, callNumber=BF408 .C7533 1993]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912427901606531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912427901606531"
+        } ],
+        "instCode" : "01CDL_SCR_INST",
+        "instName" : "University of California Santa Cruz",
+        "instId" : "4876",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912427901606531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991007620199706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780671789268,OCLC:,LCCN:92043634&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "BF408 .C7533 1993",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "bf\"408ǂ c7533 1993",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991024154795906535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "journal" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creativity." ],
+        "identifier" : [ "$$CISSN$$V1541-3403" ],
+        "creationdate" : [ "©2001-" ],
+        "lds09" : [ "Title from cover.", "\"An Ad Age Group publication.\"", "Vols. begin with Feb. issue <2002>-2003; begins with Jan. issue 2004-", "Some volumes complete in eleven issues." ],
+        "publisher" : [ "Chicago, IL : Crain Communications" ],
+        "mms" : [ "991024154795906535" ],
+        "contributor" : [ "Ad Age Group.$$QAd Age Group.", "Crain Communications Inc.$$QCrain Communications Inc." ],
+        "frequency" : [ "Monthly, Feb. 2003-", "Monthly (Dec./Jan. and July/Aug. issues combined), Nov. 2001-Dec./Jan. 2002/2003" ],
+        "genre" : [ "Periodicals" ],
+        "relation" : [ "$$Cearlier_title$$VAdvertising Age's Creativity$$QAdvertising Age's Creativity", "$$Cform$$VAdvertising age (Online)$$Z991014614999706535", "$$Cform$$VPrint version: Creativity (Crain Communications Inc.)$$QCreativity (Crain Communications Inc.)", "$$Clater_title$$VAdvertising Age$$QAdvertising Age$$Z991024154786206535" ],
+        "unititle" : [ "Creativity (Crain Communications Inc.)" ],
+        "place" : [ "Chicago, IL :" ],
+        "version" : [ "1" ],
+        "lds25" : [ "Vol. 9, no. 9 (Nov. 2001)-", "Ceased with v. 17, no. 4 (2009)." ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource" ],
+        "subject" : [ "Advertising -- Periodicals", "Commercial art -- Periodicals", "Advertising agencies -- Periodicals", "Fantasy in advertising -- Periodicals", "Advertising.", "Advertising agencies.", "Commercial art.", "Fantasy in advertising." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991024154795906535" ],
+        "recordid" : [ "alma991024154795906535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "991042728177386" ],
+        "sourcesystem" : [ "CKB" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "10.079113" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "no2003026560", "n50074842" ],
+        "addau" : [ "Ad Age Group.", "Crain Communications Inc." ],
+        "stitle" : [ "Creativity (Crain Commun. Inc.)" ],
+        "date" : [ "2001 - 2009", "©2001-" ],
+        "issn" : [ "1541-3403" ],
+        "cop" : [ "Chicago, IL" ],
+        "pub" : [ "Crain Communications" ],
+        "oclcid" : [ "(ckb)991042728177386", "(conser)--2002212672" ],
+        "format" : [ "journal" ],
+        "genre" : [ "journal" ],
+        "ristype" : [ "JOUR" ],
+        "jtitle" : [ "Creativity (Crain Communications Inc.)" ]
+      },
+      "sort" : {
+        "title" : [ "Creativity (Crain Communications Inc.)" ],
+        "author" : [ "Ad Age Group." ],
+        "creationdate" : [ "2001" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9058599445187919467" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "hf#5801ǂ a292",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991018519829702901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creativity " ],
+        "format" : [ "32, [1] pages : illustrations ; 22 cm", "illustration" ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)22012147;$$COCLC$$V(OCoLC)ocm22012147 " ],
+        "creationdate" : [ "1963" ],
+        "creator" : [ "Torrance, E. Paul (Ellis Paul), 1915-2003.$$QTorrance, E. Paul" ],
+        "publisher" : [ "Washington, D.C. : Association of Classroom Teachers of the American Education Association" ],
+        "mms" : [ "991018519829702901" ],
+        "contributor" : [ "Association of Classroom Teachers.$$QAssociation of Classroom Teachers." ],
+        "edition" : [ "1st ed." ],
+        "series" : [ "What research says to the teacher ; 28$$QWhat research says to the teacher ", "What research says to the teacher ; 28.$$QWhat research says to the teacher " ],
+        "contents" : [ "Explanation -- What is meant by creativity -- How is creativity manifested at different educational levels? -- How are creative thinking abilities measured? -- What pattern of development do the creative abilities follow? -- What is meant by creative ways of learning? -- What can teachers do? -- What are the most common blocks to creative development? -- How may teachers understand and increase their own creativity? -- What should be the goals in guiding creativity? -- Conclusion." ],
+        "place" : [ "Washington, D.C. :" ],
+        "version" : [ "2" ],
+        "lds19" : [ "Creative ability", "Creation (Literary, artistic, etc.)" ],
+        "lds51" : [ "22012147" ],
+        "lds52" : [ "991018519829702901" ],
+        "lds61" : [ "What research says to the teacher ; 28.$$QWhat research says to the teacher " ],
+        "lds63" : [ "Cover title.", "Includes bibliographical references (pages 30-33)." ],
+        "lds64" : [ "1963" ],
+        "subject" : [ "Creative ability", "Creation (Literary, artistic, etc.)" ],
+        "mesh" : [ "Creativity" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991018519829702901" ],
+        "recordid" : [ "alma991018519829702901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "ocm22012147-01cals_network" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.44633284" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n79147959" ],
+        "originatingSystemIDContributor" : [ "n50054834" ],
+        "aulast" : [ "Torrance" ],
+        "aufirst" : [ "E. Paul" ],
+        "auinit" : [ "E" ],
+        "au" : [ "Torrance, E. Paul" ],
+        "addau" : [ "Association of Classroom Teachers." ],
+        "creatorfull" : [ "$$NTorrance, E. Paul$$LTorrance$$FE. Paul$$Rauthor" ],
+        "date" : [ "1963" ],
+        "notes" : [ "Includes bibliographical references (pages 30-33)." ],
+        "cop" : [ "Washington, D.C" ],
+        "pub" : [ "Association of Classroom Teachers of the American Education Association" ],
+        "oclcid" : [ "(ocolc)22012147" ],
+        "edition" : [ "1st ed." ],
+        "seriestitle" : [ "What research says to the teacher ; 28" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creativity" ]
+      },
+      "sort" : {
+        "title" : [ "Creativity /" ],
+        "author" : [ "Torrance, E. Paul (Ellis Paul), 1915-2003." ],
+        "creationdate" : [ "1963" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "5" ],
+        "frbrgroupid" : [ "9059948403139555384" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:22012147,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991018519829702901"
+        } ],
+        "instCode" : "01CALS_UHL",
+        "instName" : "California State University, East Bay",
+        "instId" : "2906",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991018519829702901"
+        } ],
+        "instCode" : "01CALS_USB",
+        "instName" : "California State University, San Bernardino",
+        "instId" : "2916",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:22012147,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991031998779702901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creativity " ],
+        "format" : [ "221 pages ; 22 cm." ],
+        "identifier" : [ "$$CLC$$V   92043634 ;$$CISBN$$V0671789260;$$CISBN$$V9780671789268;$$COCLC$$V(OCoLC)27068668;$$COCLC$$V(OCoLC)ocm27068668 " ],
+        "creationdate" : [ "©1993" ],
+        "publisher" : [ "New York : Simon & Schuster" ],
+        "mms" : [ "991031998779702901" ],
+        "contributor" : [ "Brockman, John, 1941-$$QBrockman, John" ],
+        "series" : [ "Reality Club (Series) ; 4.$$QReality Club (Series) ", "The Reality Club ; 4$$QThe Reality Club " ],
+        "contents" : [ "Questions of Creativity / Teresa M. Amabile and Elizabeth Tighe -- Seven Creators of the Modern Era / Howard Gardner -- Aspects of Scientific Discovery: Aesthetics and Cognition / Howard E. Gruber -- The Sciences of Complexity and \"Origins of Order\" / Stuart A. Kauffman -- Giving It Away at the Macarthur Fellows Program / Kenneth Hope -- Inventing the Universe / Richard Morris -- Reveyesed I's / Pat Perrin -- The Creative Brain / Richard Restak -- Genius and Chance: A Darwinian Perspective / Dean Keith Simonton -- Creativity and the Quantum Self / Danah Zohar." ],
+        "genre" : [ "Estudio de casos", "Case studies", "Études de cas" ],
+        "relation" : [ "$$Cform$$VOnline version: Creativity. New York : Simon & Schuster, ©1993$$QCreativity." ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Creative ability", "Creative ability -- Case studies" ],
+        "lds51" : [ "27068668" ],
+        "lds52" : [ "991031998779702901" ],
+        "lds58" : [ "Case studies." ],
+        "lds61" : [ "Reality Club (Series) ; 4.$$QReality Club (Series) " ],
+        "lds63" : [ "\"A Touchstone book.\"", "\"A Fireside book\"--Cover.", "\"Leading minds in science, psychology, and education explore the sources of creativity\"--Cover.", "Includes bibliographical references." ],
+        "lds64" : [ "©1993" ],
+        "subject" : [ "Creative ability", "Creative ability -- Case studies" ],
+        "mesh" : [ "Creativity" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991031998779702901" ],
+        "recordid" : [ "alma991031998779702901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "ocm27068668-01cals_network" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.4462806" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "n50041423" ],
+        "aulast" : [ "Brockman" ],
+        "aufirst" : [ "John" ],
+        "auinit" : [ "J" ],
+        "addau" : [ "Brockman, John" ],
+        "contributorfull" : [ "$$NBrockman, John$$LBrockman$$FJohn$$Rcontributor" ],
+        "date" : [ "1993", "©1993" ],
+        "isbn" : [ "0671789260", "9780671789268" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Simon & Schuster" ],
+        "oclcid" : [ "(ocolc)27068668" ],
+        "lccn" : [ "92043634" ],
+        "seriestitle" : [ "The Reality Club ; 4" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creativity" ]
+      },
+      "sort" : {
+        "title" : [ "Creativity /" ],
+        "author" : [ "Brockman, John, 1941-" ],
+        "creationdate" : [ "1993" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9017809254399528659" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780671789268,OCLC:,LCCN:92043634&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991031998779702901"
+        } ],
+        "instCode" : "01CALS_SJO",
+        "instName" : "San Jose State University",
+        "instId" : "2919",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991031998779702901"
+        } ],
+        "instCode" : "01CALS_USL",
+        "instName" : "Sacramento State",
+        "instId" : "1671",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991031998779702901"
+        } ],
+        "instCode" : "01CALS_SDL",
+        "instName" : "San Diego State University Library",
+        "instId" : "2917",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991031998779702901"
+        } ],
+        "instCode" : "01CALS_UHL",
+        "instName" : "California State University, East Bay",
+        "instId" : "2906",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991031998779702901"
+        } ],
+        "instCode" : "01CALS_CHI",
+        "instName" : "CSU, Chico",
+        "instId" : "2904",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991031998779702901"
+        } ],
+        "instCode" : "01CALS_PSU",
+        "instName" : "Cal Poly",
+        "instId" : "2920",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991031998779702901"
+        } ],
+        "instCode" : "01CALS_SOL",
+        "instName" : "Sonoma State University",
+        "instId" : "2921",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9780671789268,OCLC:,LCCN:92043634&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9913637641406531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creativity  / E. Paul Torrance." ],
+        "identifier" : [ "$$COCLC$$V(OCoLC)22012147;$$COCLC$$V(OCoLC)ocm22012147 " ],
+        "creationdate" : [ "1963" ],
+        "lds09" : [ "Cover title.", "Includes bibliographical references (pages 30-33)." ],
+        "creator" : [ "Torrance, E. Paul (Ellis Paul), 1915-2003.$$QTorrance, E. Paul" ],
+        "publisher" : [ "Washington, D.C. : Association of Classroom Teachers of the American Education Association" ],
+        "mms" : [ "9913637641406531" ],
+        "contributor" : [ "Association of Classroom Teachers.$$QAssociation of Classroom Teachers." ],
+        "edition" : [ "1st ed." ],
+        "series" : [ "What research says to the teacher ; 28$$QWhat research says to the teacher ", "What research says to the teacher ; 28.$$QWhat research says to the teacher " ],
+        "contents" : [ "Explanation -- What is meant by creativity -- How is creativity manifested at different educational levels? -- How are creative thinking abilities measured? -- What pattern of development do the creative abilities follow? -- What is meant by creative ways of learning? -- What can teachers do? -- What are the most common blocks to creative development? -- How may teachers understand and increase their own creativity? -- What should be the goals in guiding creativity? -- Conclusion." ],
+        "place" : [ "Washington, D.C. :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "32, [1] pages : illustrations ; 22 cm" ],
+        "subject" : [ "Creativity", "creativity.", "Creation (Literary, artistic, etc.)", "Creative ability." ],
+        "mesh" : [ "Creativity" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9913637641406531" ],
+        "recordid" : [ "alma9913637641406531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "UCB-b147466799-01ucs_ber" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.35955405" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n79147959" ],
+        "originatingSystemIDContributor" : [ "n50054834" ],
+        "aulast" : [ "Torrance" ],
+        "aufirst" : [ "E. Paul" ],
+        "auinit" : [ "E" ],
+        "au" : [ "Torrance, E. Paul" ],
+        "addau" : [ "Association of Classroom Teachers." ],
+        "creatorfull" : [ "$$NTorrance, E. Paul$$LTorrance$$FE. Paul$$Rauthor" ],
+        "date" : [ "1963" ],
+        "notes" : [ "Includes bibliographical references (pages 30-33)." ],
+        "cop" : [ "Washington, D.C" ],
+        "pub" : [ "Association of Classroom Teachers of the American Education Association" ],
+        "oclcid" : [ "(ocolc)22012147" ],
+        "edition" : [ "1st ed." ],
+        "seriestitle" : [ "What research says to the teacher ; 28" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creativity" ]
+      },
+      "sort" : {
+        "title" : [ "Creativity /" ],
+        "author" : [ "Torrance, E. Paul (Ellis Paul), 1915-2003." ],
+        "creationdate" : [ "1963" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9070078088974153010" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913637641406531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:22012147,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991036616479702901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "audio" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creativity." ],
+        "format" : [ "1 audiocassette (60 min.) : 1 7/8 ips." ],
+        "identifier" : [ "$$CLC$$V   78740406 ;$$COCLC$$V(OCoLC)07763869;$$COCLC$$V(OCoLC)ocm07763869 " ],
+        "creationdate" : [ "1966" ],
+        "creator" : [ "May, Rollo.$$QMay, Rollo." ],
+        "publisher" : [ "Sausalito, Calif." ],
+        "description" : [ "The author explores various dimensions of consciousness disclosed by an inquiry into creativity." ],
+        "mms" : [ "991036616479702901" ],
+        "series" : [ "Dimensions of consciousness / Rollo May.$$QDimensions of consciousness / Rollo May." ],
+        "place" : [ "Sausalito, Calif.," ],
+        "version" : [ "1" ],
+        "lds19" : [ "Creative ability", "Consciousness" ],
+        "lds51" : [ "07763869" ],
+        "lds52" : [ "991036616479702901" ],
+        "lds61" : [ "Dimensions of consciousness / Rollo May.$$QDimensions of consciousness / Rollo May." ],
+        "lds63" : [ "Big Sur Recordings: 3251.", "Also issued on reel (3 3/4 ips. mono. or stereo. 5 in.).", "Lecture, read by the author.", "Recorded in Big Sur, Calif., Aug. 5, 1966." ],
+        "lds64" : [ "1966" ],
+        "subject" : [ "Creative ability", "Consciousness" ],
+        "mesh" : [ "Creativity", "Consciousness" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991036616479702901" ],
+        "recordid" : [ "alma991036616479702901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "ocm07763869-01cals_network" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.35695368" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n50007062" ],
+        "aulast" : [ "May" ],
+        "aufirst" : [ "Rollo." ],
+        "auinit" : [ "R" ],
+        "au" : [ "May, Rollo." ],
+        "creatorfull" : [ "$$NMay, Rollo.$$LMay$$FRollo.$$Rauthor" ],
+        "date" : [ "1966" ],
+        "abstract" : [ "The author explores various dimensions of consciousness disclosed by an inquiry into creativity." ],
+        "cop" : [ "Sausalito, Calif" ],
+        "oclcid" : [ "(ocolc)7763869" ],
+        "lccn" : [ "78740406" ],
+        "seriestitle" : [ "Dimensions of consciousness / Rollo May." ],
+        "format" : [ "book" ],
+        "genre" : [ "audio" ],
+        "ristype" : [ "SOUND" ],
+        "btitle" : [ "Creativity." ]
+      },
+      "sort" : {
+        "title" : [ "Creativity." ],
+        "author" : [ "May, Rollo." ],
+        "creationdate" : [ "1966" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9069354038943701066" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:,LCCN:78740406&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991036616479702901"
+        } ],
+        "instCode" : "01CALS_SOL",
+        "instName" : "Sonoma State University",
+        "instId" : "2921",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:,OCLC:,LCCN:78740406&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991075429741502901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creativity " ],
+        "format" : [ "1 online resource (206 pages)" ],
+        "identifier" : [ "$$CISBN$$V1-80355-035-X" ],
+        "creationdate" : [ "2022" ],
+        "publisher" : [ "London : IntechOpen" ],
+        "description" : [ "What is creativity? There are many definitions, many of which involve trying different experiences, searching for new solutions, exercising our brains, and meeting and talking with new people. To be creative we need to believe in our skills and step outside our comfort zones in the search for new challenges. This book is a discussion of creativity in four parts: creativity behaviour, creativity learning, creativity in science and arts, and creativity tendencies. Chapters address such topics as creativity in children, creativity in education, creativity at the emotional level, and more." ],
+        "mms" : [ "991075429741502901" ],
+        "dedupmemberids" : [ "991075233379602901" ],
+        "contributor" : [ "Thomaz, João, editor.$$QThomaz, João", "Brito, Sílvio Manuel, editor.$$QBrito, Sílvio Manuel" ],
+        "contents" : [ "1. Introductory Chapter: Creativity in Decision Making -- 2. Indirect Effects of Parenting Style on the Relationship between Maternal Personality and Children's Creativity -- 3. Emotional Creativity -- 4. Promoting Curiosity, Creativity and Clarity in Management Education -- 5. Developing Creative and Meaningful Learning in the Curriculum -- 6. Perspective Chapter: Teaching Intuition and Creativity -- An Interdisciplinary and Playful Approach -- 7. Perspective Chapter: Creative Mapping and Mapping Creativity -- 8. Creativity in Science and Art -- 9. Perspective Chapter: The Importance of Supporting Creativity Development as the Main Skill of the Twenty-First Century -- 10. Sunni, Shia, Whabbi, Salafi, Berelvi, Sufi and Deobandi: The Different Islamic Perspectives on Creativity in Islam -- 11. Perspective Chapter: New Approaches to the Assessment of Domain-Specific Creativity." ],
+        "place" : [ "London :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Creative ability in science" ],
+        "lds63" : [ "Includes bibliographical references." ],
+        "lds64" : [ "2022" ],
+        "subject" : [ "Creative ability in science" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991075429741502901" ],
+        "recordid" : [ "alma991075429741502901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)5580000000514482" ],
+        "sourcesystem" : [ "CKB" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.35682505" ],
+        "isDedup" : true,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "aulast" : [ "Thomaz", "Brito" ],
+        "aufirst" : [ "João", "Sílvio Manuel" ],
+        "auinit" : [ "J", "S" ],
+        "addau" : [ "Thomaz, João", "Brito, Sílvio Manuel" ],
+        "contributorfull" : [ "$$NThomaz, João$$LThomaz$$FJoão$$Reditor", "$$NBrito, Sílvio Manuel$$Reditor" ],
+        "date" : [ "2022" ],
+        "isbn" : [ "1-80355-035-X" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "abstract" : [ "What is creativity? There are many definitions, many of which involve trying different experiences, searching for new solutions, exercising our brains, and meeting and talking with new people. To be creative we need to believe in our skills and step outside our comfort zones in the search for new challenges. This book is a discussion of creativity in four parts: creativity behaviour, creativity learning, creativity in science and arts, and creativity tendencies. Chapters address such topics as creativity in children, creativity in education, creativity at the emotional level, and more." ],
+        "cop" : [ "London" ],
+        "pub" : [ "IntechOpen" ],
+        "oclcid" : [ "(ckb)5580000000514482", "(njhaci)995580000000514482" ],
+        "doi" : [ "10.5772/intechopen.98101" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creativity" ]
+      },
+      "sort" : {
+        "title" : [ "Creativity /" ],
+        "author" : [ "Thomaz, João, editor." ],
+        "creationdate" : [ "2022" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9024140773238710985" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781803550350,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781803550350,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991068928410002901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creativity " ],
+        "format" : [ "xiii, 394 pages : illustrations ; 23 cm.", "illustration" ],
+        "identifier" : [ "$$CLC$$V  2016014440;$$CISBN$$V9781138813434;$$CISBN$$V1138813435;$$CISBN$$V9781138813441;$$CISBN$$V1138813443;$$COCLC$$V(OCoLC)951854394;$$COCLC$$V(OCoLC)ocn951854394" ],
+        "creationdate" : [ "2017" ],
+        "creator" : [ "Hawkins, Harriet, 1980- author.$$QHawkins, Harriet" ],
+        "publisher" : [ "London ; New York : Routledge" ],
+        "description" : [ "Creativity, whether lauded as the oil of the 21st century, touted as a driver of international policy, or mobilised by activities, has been very much part of the zeitgeist of the last few decades. Offering the first accessible, but conceptually sophisticated account of the critical geographies of creativity, this title provides an entry point to the diverse ways in which creativity is conceptualised as a practice, promise, force, concept and rhetoric." ],
+        "mms" : [ "991068928410002901" ],
+        "dedupmemberids" : [ "991011317685502916", "991014429239402919" ],
+        "series" : [ "Key ideas in geography$$QKey ideas in geography", "Key ideas in geography.$$QKey ideas in geography." ],
+        "contents" : [ "Introduction : towards critical geographies of creativities -- Body : embodied creativities and creative labours -- Studios, galleries and beyond -- Home : negotiating creativities -- Clusters, colonies and other geographies -- Community : making places, creating communities -- City : four creative stories -- Margins -- Nation : negotiating global creativities -- Landscape and environment -- Creativity's promises -- Conclusion." ],
+        "place" : [ "London ; New York :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Creative ability -- Social aspects", "Creation (Literary, artistic, etc.) -- Social aspects", "Cultural geography" ],
+        "lds51" : [ "951854394" ],
+        "lds52" : [ "991068928410002901" ],
+        "lds61" : [ "Key ideas in geography.$$QKey ideas in geography." ],
+        "lds63" : [ "Includes bibliographical references (pages 347-386) and index." ],
+        "lds64" : [ "2017" ],
+        "subject" : [ "Creative ability -- Social aspects", "Creation (Literary, artistic, etc.) -- Social aspects", "Cultural geography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991068928410002901" ],
+        "recordid" : [ "alma991068928410002901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "ocn951854394" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.35663965" ],
+        "isDedup" : true,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2013008403" ],
+        "aulast" : [ "Hawkins" ],
+        "aufirst" : [ "Harriet" ],
+        "auinit" : [ "H" ],
+        "au" : [ "Hawkins, Harriet" ],
+        "creatorfull" : [ "$$NHawkins, Harriet$$LHawkins$$FHarriet$$Rauthor" ],
+        "date" : [ "2017" ],
+        "isbn" : [ "9781138813434", "1138813435", "9781138813441", "1138813443" ],
+        "notes" : [ "Includes bibliographical references (pages 347-386) and index." ],
+        "abstract" : [ "Creativity, whether lauded as the oil of the 21st century, touted as a driver of international policy, or mobilised by activities, has been very much part of the zeitgeist of the last few decades. Offering the first accessible, but conceptually sophisticated account of the critical geographies of creativity, this title provides an entry point to the diverse ways in which creativity is conceptualised as a practice, promise, force, concept and rhetoric." ],
+        "cop" : [ "London" ],
+        "pub" : [ "Routledge" ],
+        "oclcid" : [ "(ocolc)951854394" ],
+        "lccn" : [ "2016014440" ],
+        "seriestitle" : [ "Key ideas in geography" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creativity" ]
+      },
+      "sort" : {
+        "title" : [ "Creativity /" ],
+        "author" : [ "Hawkins, Harriet, 1980- author." ],
+        "creationdate" : [ "2017" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9018248432346989992" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1138813435,OCLC:,LCCN:2016014440&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991068928410002901"
+        } ],
+        "instCode" : "01CALS_FUL",
+        "instName" : "California State University, Fullerton",
+        "instId" : "2908",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1138813435,OCLC:,LCCN:2016014440&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9919278930106531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creativity  / Sílvio Manuel Brito, João Thomaz, editors." ],
+        "identifier" : [ "$$CISBN$$V1-80355-035-X" ],
+        "creationdate" : [ "2022" ],
+        "lds09" : [ "Includes bibliographical references." ],
+        "publisher" : [ "London : IntechOpen" ],
+        "description" : [ "What is creativity? There are many definitions, many of which involve trying different experiences, searching for new solutions, exercising our brains, and meeting and talking with new people. To be creative we need to believe in our skills and step outside our comfort zones in the search for new challenges. This book is a discussion of creativity in four parts: creativity behaviour, creativity learning, creativity in science and arts, and creativity tendencies. Chapters address such topics as creativity in children, creativity in education, creativity at the emotional level, and more." ],
+        "mms" : [ "9919278930106531" ],
+        "contributor" : [ "Thomaz, João, editor.$$QThomaz, João", "Brito, Sílvio Manuel, editor.$$QBrito, Sílvio Manuel" ],
+        "contents" : [ "1. Introductory Chapter: Creativity in Decision Making -- 2. Indirect Effects of Parenting Style on the Relationship between Maternal Personality and Children's Creativity -- 3. Emotional Creativity -- 4. Promoting Curiosity, Creativity and Clarity in Management Education -- 5. Developing Creative and Meaningful Learning in the Curriculum -- 6. Perspective Chapter: Teaching Intuition and Creativity -- An Interdisciplinary and Playful Approach -- 7. Perspective Chapter: Creative Mapping and Mapping Creativity -- 8. Creativity in Science and Art -- 9. Perspective Chapter: The Importance of Supporting Creativity Development as the Main Skill of the Twenty-First Century -- 10. Sunni, Shia, Whabbi, Salafi, Berelvi, Sufi and Deobandi: The Different Islamic Perspectives on Creativity in Islam -- 11. Perspective Chapter: New Approaches to the Assessment of Domain-Specific Creativity." ],
+        "place" : [ "London :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (206 pages)" ],
+        "subject" : [ "Creative ability in science." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9919278930106531" ],
+        "recordid" : [ "alma9919278930106531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)5580000000514482" ],
+        "sourcesystem" : [ "CKB" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.28745505" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "aulast" : [ "Thomaz", "Brito" ],
+        "aufirst" : [ "João", "Sílvio Manuel" ],
+        "auinit" : [ "J", "S" ],
+        "addau" : [ "Thomaz, João", "Brito, Sílvio Manuel" ],
+        "contributorfull" : [ "$$NThomaz, João$$LThomaz$$FJoão$$Reditor", "$$NBrito, Sílvio Manuel$$Reditor" ],
+        "date" : [ "2022" ],
+        "isbn" : [ "1-80355-035-X" ],
+        "notes" : [ "Includes bibliographical references." ],
+        "abstract" : [ "What is creativity? There are many definitions, many of which involve trying different experiences, searching for new solutions, exercising our brains, and meeting and talking with new people. To be creative we need to believe in our skills and step outside our comfort zones in the search for new challenges. This book is a discussion of creativity in four parts: creativity behaviour, creativity learning, creativity in science and arts, and creativity tendencies. Chapters address such topics as creativity in children, creativity in education, creativity at the emotional level, and more." ],
+        "cop" : [ "London" ],
+        "pub" : [ "IntechOpen" ],
+        "oclcid" : [ "(ckb)5580000000514482", "(njhaci)995580000000514482" ],
+        "doi" : [ "10.5772/intechopen.98101" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creativity" ]
+      },
+      "sort" : {
+        "title" : [ "Creativity /" ],
+        "author" : [ "Thomaz, João, editor." ],
+        "creationdate" : [ "2022" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9046805246822831992" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "01UCS_NETWORK",
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781803550350,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9912836370006531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Creativity  / Harriet Hawkins." ],
+        "identifier" : [ "$$CLC$$V  2016014440;$$CISBN$$V9781138813434;$$CISBN$$V1138813435;$$CISBN$$V9781138813441;$$CISBN$$V1138813443;$$COCLC$$V(OCoLC)951854394;$$COCLC$$V(OCoLC)ocn951854394" ],
+        "creationdate" : [ "2017" ],
+        "lds09" : [ "Includes bibliographical references (pages 347-386) and index." ],
+        "creator" : [ "Hawkins, Harriet, 1980- author.$$QHawkins, Harriet" ],
+        "publisher" : [ "London ; New York : Routledge" ],
+        "description" : [ "Creativity, whether lauded as the oil of the 21st century, touted as a driver of international policy, or mobilised by activities, has been very much part of the zeitgeist of the last few decades. Offering the first accessible, but conceptually sophisticated account of the critical geographies of creativity, this title provides an entry point to the diverse ways in which creativity is conceptualised as a practice, promise, force, concept and rhetoric." ],
+        "mms" : [ "9912836370006531" ],
+        "dedupmemberids" : [ "991002908389704876" ],
+        "series" : [ "Key ideas in geography$$QKey ideas in geography", "Key ideas in geography.$$QKey ideas in geography." ],
+        "contents" : [ "Introduction : towards critical geographies of creativities -- Body : embodied creativities and creative labours -- Studios, galleries and beyond -- Home : negotiating creativities -- Clusters, colonies and other geographies -- Community : making places, creating communities -- City : four creative stories -- Margins -- Nation : negotiating global creativities -- Landscape and environment -- Creativity's promises -- Conclusion." ],
+        "place" : [ "London ; New York :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "xiii, 394 pages : illustrations ; 23 cm." ],
+        "subject" : [ "Creation (Literary, artistic, etc.) -- Social aspects", "Creative ability -- Social aspects", "Cultural geography.", "Anthropogeografie", "Kreativität", "Psychology." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9912836370006531" ],
+        "recordid" : [ "alma9912836370006531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "8079623-ucladb" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.28730074" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2013008403" ],
+        "aulast" : [ "Hawkins" ],
+        "aufirst" : [ "Harriet" ],
+        "auinit" : [ "H" ],
+        "au" : [ "Hawkins, Harriet" ],
+        "creatorfull" : [ "$$NHawkins, Harriet$$LHawkins$$FHarriet$$Rauthor" ],
+        "date" : [ "2017" ],
+        "isbn" : [ "9781138813434", "1138813435", "9781138813441", "1138813443" ],
+        "notes" : [ "Includes bibliographical references (pages 347-386) and index." ],
+        "abstract" : [ "Creativity, whether lauded as the oil of the 21st century, touted as a driver of international policy, or mobilised by activities, has been very much part of the zeitgeist of the last few decades. Offering the first accessible, but conceptually sophisticated account of the critical geographies of creativity, this title provides an entry point to the diverse ways in which creativity is conceptualised as a practice, promise, force, concept and rhetoric." ],
+        "cop" : [ "London" ],
+        "pub" : [ "Routledge" ],
+        "oclcid" : [ "(ocolc)951854394" ],
+        "lccn" : [ "2016014440" ],
+        "seriestitle" : [ "Key ideas in geography" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Creativity" ]
+      },
+      "sort" : {
+        "title" : [ "Creativity /" ],
+        "author" : [ "Hawkins, Harriet, 1980- author." ],
+        "creationdate" : [ "2017" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9018248432346989992" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912836370006531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912836370006531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912836370006531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1138813435,OCLC:,LCCN:2016014440&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "231",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "455",
+    "PC_SEARCH_TIME_TOTAL" : "686",
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "108",
+    "CALL_SOLR_GET_IDS_LIST" : "1134",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "474",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "1",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "2",
+    "RETRIVE_FROM_DB_RECORDS" : "59",
+    "RETRIVE_FROM_DB_RELATIONS" : "10",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "454",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "20",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "3259",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "4996",
+    "REMOTEVE_CALL_SEARCH" : "1139",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "5",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "1144",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 5873,
+    "COMBINED_SEARCH_TIME" : 6140,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ {
+    "name" : "creator",
+    "values" : [ {
+      "value" : "Creativelive Inc",
+      "count" : "24"
+    }, {
+      "value" : "John W Hartman Center For Sales Advertising Marketing History",
+      "count" : "54"
+    }, {
+      "value" : "National Bureau Of Economic Research",
+      "count" : "51"
+    }, {
+      "value" : "Davis Gary A",
+      "count" : "24"
+    }, {
+      "value" : "Torrance E Paul",
+      "count" : "41"
+    }, {
+      "value" : "Sternberg Robert J",
+      "count" : "73"
+    }, {
+      "value" : "Falola Toyin",
+      "count" : "29"
+    }, {
+      "value" : "Gardner Howard",
+      "count" : "27"
+    }, {
+      "value" : "International Conference On Human Computer Interaction",
+      "count" : "26"
+    }, {
+      "value" : "Werneck Anna Julia",
+      "count" : "25"
+    }, {
+      "value" : "Moyers Bill D",
+      "count" : "29"
+    }, {
+      "value" : "Filmes Do Serro Firm",
+      "count" : "37"
+    }, {
+      "value" : "Kaufman James C",
+      "count" : "45"
+    }, {
+      "value" : "Pacific Film Archive",
+      "count" : "150"
+    }, {
+      "value" : "Educational Testing Service Princeton Nj",
+      "count" : "25"
+    }, {
+      "value" : "Guaranys Lara",
+      "count" : "37"
+    }, {
+      "value" : "Edward Elgar Publishing",
+      "count" : "47"
+    }, {
+      "value" : "Taylor And Francis",
+      "count" : "51"
+    }, {
+      "value" : "Packt Publishing",
+      "count" : "40"
+    }, {
+      "value" : "Stephanidis Constantine",
+      "count" : "25"
+    }, {
+      "value" : "Annenberg Learner Firm",
+      "count" : "40"
+    }, {
+      "value" : "Brook Lapping Productions",
+      "count" : "26"
+    }, {
+      "value" : "Infobase",
+      "count" : "215"
+    }, {
+      "value" : "Bloomsbury Firm",
+      "count" : "86"
+    }, {
+      "value" : "Harvard Smithsonian Center For Astrophysics Science Media Group",
+      "count" : "43"
+    }, {
+      "value" : "Proquest Firm",
+      "count" : "39"
+    }, {
+      "value" : "The Great Courses Firm",
+      "count" : "41"
+    }, {
+      "value" : "Andrade Antonio De",
+      "count" : "37"
+    }, {
+      "value" : "University Of California Berkeley",
+      "count" : "158"
+    }, {
+      "value" : "Aslanian Tatiana",
+      "count" : "25"
+    }, {
+      "value" : "Ebscohost",
+      "count" : "76"
+    }, {
+      "value" : "Istituto Luce Italy",
+      "count" : "59"
+    }, {
+      "value" : "Busch David",
+      "count" : "29"
+    }, {
+      "value" : "Kanopy Firm",
+      "count" : "228"
+    }, {
+      "value" : "Films For The Humanities Sciences Firm",
+      "count" : "84"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "1001",
+      "count" : "1"
+    }, {
+      "value" : "1500",
+      "count" : "205"
+    }, {
+      "value" : "1600",
+      "count" : "267"
+    }, {
+      "value" : "1700",
+      "count" : "65"
+    }, {
+      "value" : "1800",
+      "count" : "489"
+    }, {
+      "value" : "1900",
+      "count" : "842"
+    }, {
+      "value" : "1910",
+      "count" : "438"
+    }, {
+      "value" : "1920",
+      "count" : "170"
+    }, {
+      "value" : "1930",
+      "count" : "267"
+    }, {
+      "value" : "1940",
+      "count" : "334"
+    }, {
+      "value" : "1950",
+      "count" : "389"
+    }, {
+      "value" : "1951",
+      "count" : "65"
+    }, {
+      "value" : "1952",
+      "count" : "77"
+    }, {
+      "value" : "1953",
+      "count" : "97"
+    }, {
+      "value" : "1954",
+      "count" : "106"
+    }, {
+      "value" : "1955",
+      "count" : "168"
+    }, {
+      "value" : "1956",
+      "count" : "164"
+    }, {
+      "value" : "1957",
+      "count" : "191"
+    }, {
+      "value" : "1958",
+      "count" : "246"
+    }, {
+      "value" : "1959",
+      "count" : "271"
+    }, {
+      "value" : "1960",
+      "count" : "332"
+    }, {
+      "value" : "1961",
+      "count" : "462"
+    }, {
+      "value" : "1962",
+      "count" : "511"
+    }, {
+      "value" : "1963",
+      "count" : "694"
+    }, {
+      "value" : "1964",
+      "count" : "776"
+    }, {
+      "value" : "1965",
+      "count" : "712"
+    }, {
+      "value" : "1966",
+      "count" : "877"
+    }, {
+      "value" : "1967",
+      "count" : "881"
+    }, {
+      "value" : "1968",
+      "count" : "1035"
+    }, {
+      "value" : "1969",
+      "count" : "1826"
+    }, {
+      "value" : "1970",
+      "count" : "1278"
+    }, {
+      "value" : "1971",
+      "count" : "1387"
+    }, {
+      "value" : "1972",
+      "count" : "1379"
+    }, {
+      "value" : "1973",
+      "count" : "1694"
+    }, {
+      "value" : "1974",
+      "count" : "1521"
+    }, {
+      "value" : "1975",
+      "count" : "1717"
+    }, {
+      "value" : "1976",
+      "count" : "1732"
+    }, {
+      "value" : "1977",
+      "count" : "1602"
+    }, {
+      "value" : "1978",
+      "count" : "1840"
+    }, {
+      "value" : "1979",
+      "count" : "1805"
+    }, {
+      "value" : "1980",
+      "count" : "1932"
+    }, {
+      "value" : "1981",
+      "count" : "2113"
+    }, {
+      "value" : "1982",
+      "count" : "2246"
+    }, {
+      "value" : "1983",
+      "count" : "2167"
+    }, {
+      "value" : "1984",
+      "count" : "2219"
+    }, {
+      "value" : "1985",
+      "count" : "2586"
+    }, {
+      "value" : "1986",
+      "count" : "2749"
+    }, {
+      "value" : "1987",
+      "count" : "2951"
+    }, {
+      "value" : "1988",
+      "count" : "3563"
+    }, {
+      "value" : "1989",
+      "count" : "3855"
+    }, {
+      "value" : "1990",
+      "count" : "4201"
+    }, {
+      "value" : "1991",
+      "count" : "4473"
+    }, {
+      "value" : "1992",
+      "count" : "4815"
+    }, {
+      "value" : "1993",
+      "count" : "5389"
+    }, {
+      "value" : "1994",
+      "count" : "5506"
+    }, {
+      "value" : "1995",
+      "count" : "5952"
+    }, {
+      "value" : "1996",
+      "count" : "6282"
+    }, {
+      "value" : "1997",
+      "count" : "7118"
+    }, {
+      "value" : "1998",
+      "count" : "8068"
+    }, {
+      "value" : "1999",
+      "count" : "8849"
+    }, {
+      "value" : "2000",
+      "count" : "9671"
+    }, {
+      "value" : "2001",
+      "count" : "10444"
+    }, {
+      "value" : "2002",
+      "count" : "11969"
+    }, {
+      "value" : "2003",
+      "count" : "12806"
+    }, {
+      "value" : "2004",
+      "count" : "14063"
+    }, {
+      "value" : "2005",
+      "count" : "16441"
+    }, {
+      "value" : "2006",
+      "count" : "18045"
+    }, {
+      "value" : "2007",
+      "count" : "19834"
+    }, {
+      "value" : "2008",
+      "count" : "19736"
+    }, {
+      "value" : "2009",
+      "count" : "22739"
+    }, {
+      "value" : "2010",
+      "count" : "24741"
+    }, {
+      "value" : "2011",
+      "count" : "27617"
+    }, {
+      "value" : "2012",
+      "count" : "29501"
+    }, {
+      "value" : "2013",
+      "count" : "33117"
+    }, {
+      "value" : "2014",
+      "count" : "34686"
+    }, {
+      "value" : "2015",
+      "count" : "40423"
+    }, {
+      "value" : "2016",
+      "count" : "38955"
+    }, {
+      "value" : "2017",
+      "count" : "37613"
+    }, {
+      "value" : "2018",
+      "count" : "39259"
+    }, {
+      "value" : "2019",
+      "count" : "41304"
+    }, {
+      "value" : "2020",
+      "count" : "43540"
+    }, {
+      "value" : "2021",
+      "count" : "44811"
+    }, {
+      "value" : "2022",
+      "count" : "45968"
+    }, {
+      "value" : "2023",
+      "count" : "53044"
+    }, {
+      "value" : "2024",
+      "count" : "63853"
+    }, {
+      "value" : "2025",
+      "count" : "78942"
+    }, {
+      "value" : "2026",
+      "count" : "68884"
+    }, {
+      "value" : "2027",
+      "count" : "1704"
+    }, {
+      "value" : "2028",
+      "count" : "5"
+    }, {
+      "value" : "1515",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "newrecords",
+    "values" : [ {
+      "value" : "07 days back",
+      "count" : "11469"
+    }, {
+      "value" : "90 days back",
+      "count" : "57750"
+    }, {
+      "value" : "30 days back",
+      "count" : "35061"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "open_access",
+      "count" : "253214"
+    }, {
+      "value" : "peer_reviewed",
+      "count" : "210098"
+    }, {
+      "value" : "online_resources",
+      "count" : "424967"
+    }, {
+      "value" : "available_p",
+      "count" : "24337"
+    } ]
+  }, {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "collection",
+      "count" : "17"
+    }, {
+      "value" : "manuscripts",
+      "count" : "12"
+    }, {
+      "value" : "text_resources",
+      "count" : "13907"
+    }, {
+      "value" : "journals",
+      "count" : "1238"
+    }, {
+      "value" : "patents",
+      "count" : "6100"
+    }, {
+      "value" : "conference_proceedings",
+      "count" : "28792"
+    }, {
+      "value" : "reviews",
+      "count" : "19766"
+    }, {
+      "value" : "newsletterarticle",
+      "count" : "7094"
+    }, {
+      "value" : "images",
+      "count" : "18535"
+    }, {
+      "value" : "books",
+      "count" : "101832"
+    }, {
+      "value" : "datasets",
+      "count" : "4534"
+    }, {
+      "value" : "reference_entrys",
+      "count" : "4284"
+    }, {
+      "value" : "audios",
+      "count" : "7535"
+    }, {
+      "value" : "book_chapters",
+      "count" : "108138"
+    }, {
+      "value" : "magazinearticle",
+      "count" : "56542"
+    }, {
+      "value" : "nzlooseleaf",
+      "count" : "1"
+    }, {
+      "value" : "realia",
+      "count" : "1"
+    }, {
+      "value" : "web_resources",
+      "count" : "11568"
+    }, {
+      "value" : "archival_material_manuscripts",
+      "count" : "1724"
+    }, {
+      "value" : "scores",
+      "count" : "120"
+    }, {
+      "value" : "dissertations",
+      "count" : "71154"
+    }, {
+      "value" : "articles",
+      "count" : "433199"
+    }, {
+      "value" : "kits",
+      "count" : "1"
+    }, {
+      "value" : "reports",
+      "count" : "7386"
+    }, {
+      "value" : "videos",
+      "count" : "9298"
+    }, {
+      "value" : "newspaper_articles",
+      "count" : "155060"
+    }, {
+      "value" : "nzng",
+      "count" : "3"
+    }, {
+      "value" : "maps",
+      "count" : "11"
+    }, {
+      "value" : "other",
+      "count" : "2472"
+    }, {
+      "value" : "databases",
+      "count" : "3"
+    } ]
+  }, {
+    "name" : "institution",
+    "values" : [ {
+      "value" : "3126",
+      "count" : "7141"
+    }, {
+      "value" : "6536",
+      "count" : "138"
+    }, {
+      "value" : "6535",
+      "count" : "5312"
+    }, {
+      "value" : "6534",
+      "count" : "1261"
+    }, {
+      "value" : "6533",
+      "count" : "11082"
+    }, {
+      "value" : "6532",
+      "count" : "15902"
+    }, {
+      "value" : "4701",
+      "count" : "6722"
+    }, {
+      "value" : "4706",
+      "count" : "4616"
+    }, {
+      "value" : "3776",
+      "count" : "6021"
+    }, {
+      "value" : "4876",
+      "count" : "4190"
+    } ]
+  }, {
+    "name" : "library",
+    "values" : [ {
+      "value" : "6535–124157410006535",
+      "count" : "5079"
+    }, {
+      "value" : "6535–124156770006535",
+      "count" : "211"
+    }, {
+      "value" : "6535–124157730006535",
+      "count" : "45"
+    }, {
+      "value" : "6535–6849217370006535",
+      "count" : "18"
+    }, {
+      "value" : "6535–12900830000231",
+      "count" : "4"
+    } ]
+  }, {
+    "name" : "location_code",
+    "values" : [ {
+      "value" : "6535–124157410006535–bks fl1",
+      "count" : "1499"
+    }, {
+      "value" : "6535–124157410006535–bks fl5",
+      "count" : "1246"
+    }, {
+      "value" : "6535–124157410006535–bks fl7",
+      "count" : "1103"
+    }, {
+      "value" : "6535–124157410006535–bks fl6",
+      "count" : "1037"
+    }, {
+      "value" : "6535–124156770006535–bks",
+      "count" : "147"
+    }, {
+      "value" : "6535–124157410006535–video",
+      "count" : "42"
+    }, {
+      "value" : "6535–124157410006535–ov fl6",
+      "count" : "34"
+    }, {
+      "value" : "6535–124156770006535–audio",
+      "count" : "30"
+    }, {
+      "value" : "6535–124157410006535–bks fl8",
+      "count" : "23"
+    }, {
+      "value" : "6535–124157410006535–ea",
+      "count" : "22"
+    }, {
+      "value" : "6535–124157730006535–anp",
+      "count" : "20"
+    }, {
+      "value" : "6535–6849217370006535–bks",
+      "count" : "18"
+    }, {
+      "value" : "6535–124157410006535–new books",
+      "count" : "15"
+    }, {
+      "value" : "6535–124157410006535–jrnl fl1",
+      "count" : "14"
+    }, {
+      "value" : "6535–124156770006535–jrnl",
+      "count" : "13"
+    }, {
+      "value" : "6535–124157410006535–pop sci",
+      "count" : "11"
+    }, {
+      "value" : "6535–124157410006535–cc fl1",
+      "count" : "10"
+    }, {
+      "value" : "6535–124157730006535–aiwf",
+      "count" : "9"
+    }, {
+      "value" : "6535–124156770006535–video",
+      "count" : "8"
+    }, {
+      "value" : "6535–124156770006535–ea",
+      "count" : "7"
+    }, {
+      "value" : "6535–124157730006535–rare",
+      "count" : "6"
+    }, {
+      "value" : "6535–124157410006535–doc us2",
+      "count" : "5"
+    }, {
+      "value" : "6535–124157410006535–meet spot",
+      "count" : "4"
+    }, {
+      "value" : "6535–124157410006535–ov fl1",
+      "count" : "4"
+    }, {
+      "value" : "6535–124157730006535–sca slfs",
+      "count" : "4"
+    }, {
+      "value" : "6535–12900830000231–in rs req",
+      "count" : "4"
+    }, {
+      "value" : "6535–124156770006535–cc",
+      "count" : "3"
+    }, {
+      "value" : "6535–124157410006535–doc mfiche",
+      "count" : "3"
+    }, {
+      "value" : "6535–124157410006535–graph nov",
+      "count" : "3"
+    }, {
+      "value" : "6535–124157410006535–gsl",
+      "count" : "3"
+    }, {
+      "value" : "6535–124156770006535–film",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157410006535–doc us",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157410006535–in ct req",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157410006535–micro",
+      "count" : "2"
+    }, {
+      "value" : "6535–124157410006535–ref hghuse",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "Taylor & Francis Routledge/HSS ebooks",
+      "count" : "26105"
+    }, {
+      "value" : "EBSCOhost MasterFILE Premier",
+      "count" : "30927"
+    }, {
+      "value" : "YBP/eBrary DDA Purchased",
+      "count" : "113619"
+    }, {
+      "value" : "JSTOR Archival Journals and Primary Sources Collection",
+      "count" : "26160"
+    }, {
+      "value" : "Torrossa",
+      "count" : "26883"
+    }, {
+      "value" : "EBSCOhost Education Source",
+      "count" : "29723"
+    }, {
+      "value" : "Springer Nature - Complete eBooks",
+      "count" : "25059"
+    }, {
+      "value" : "EBSCO Japanese DDA Purchased",
+      "count" : "103466"
+    }, {
+      "value" : "IngentaConnect Journals",
+      "count" : "49715"
+    }, {
+      "value" : "EBSCOhost Academic Search Complete",
+      "count" : "49548"
+    }, {
+      "value" : "Single Journals",
+      "count" : "55115"
+    }, {
+      "value" : "Gale OneFile: Business",
+      "count" : "57386"
+    }, {
+      "value" : "DOAJ Directory of Open Access Journals",
+      "count" : "61123"
+    }, {
+      "value" : "Gale Business: Insights",
+      "count" : "70247"
+    }, {
+      "value" : "Nexis Uni",
+      "count" : "53212"
+    }, {
+      "value" : "EBSCOhost Business Source Complete",
+      "count" : "42344"
+    }, {
+      "value" : "EZB-FREE-00999 freely available EZB journals",
+      "count" : "71651"
+    }, {
+      "value" : "ROAD: Directory of Open Access Scholarly Resources",
+      "count" : "58682"
+    }, {
+      "value" : "Publicly Available Content Database",
+      "count" : "29652"
+    }, {
+      "value" : "Factiva - Classic",
+      "count" : "56735"
+    } ]
+  }, {
+    "name" : "genre",
+    "values" : [ {
+      "value" : "Opinion Papers",
+      "count" : "480"
+    }, {
+      "value" : "Reports Descriptive",
+      "count" : "468"
+    }, {
+      "value" : "Biography",
+      "count" : "1317"
+    }, {
+      "value" : "Études De Cas",
+      "count" : "435"
+    }, {
+      "value" : "History",
+      "count" : "2436"
+    }, {
+      "value" : "Proceedings Reports",
+      "count" : "320"
+    }, {
+      "value" : "Reports Research",
+      "count" : "658"
+    }, {
+      "value" : "Guides Non Classroom",
+      "count" : "334"
+    }, {
+      "value" : "Fiction",
+      "count" : "399"
+    }, {
+      "value" : "Criticism Interpretation Etc",
+      "count" : "1975"
+    }, {
+      "value" : "Guides Classroom Teacher",
+      "count" : "404"
+    }, {
+      "value" : "Abstracts",
+      "count" : "358"
+    }, {
+      "value" : "Speeches Meeting Papers",
+      "count" : "907"
+    }, {
+      "value" : "Academic Theses",
+      "count" : "371"
+    }, {
+      "value" : "Case Studies",
+      "count" : "566"
+    }, {
+      "value" : "Thèses Et Écrits Académiques",
+      "count" : "312"
+    }, {
+      "value" : "Exhibitions",
+      "count" : "565"
+    }, {
+      "value" : "Actes De Congrès",
+      "count" : "415"
+    }, {
+      "value" : "Congresses",
+      "count" : "1012"
+    }, {
+      "value" : "Expositions",
+      "count" : "451"
+    }, {
+      "value" : "Catalogues Dexposition",
+      "count" : "384"
+    }, {
+      "value" : "Ouvrages Illustrés",
+      "count" : "294"
+    }, {
+      "value" : "Electronic Books",
+      "count" : "2288"
+    }, {
+      "value" : "Interviews",
+      "count" : "345"
+    }, {
+      "value" : "Congrès",
+      "count" : "760"
+    }, {
+      "value" : "Biographies",
+      "count" : "1242"
+    }, {
+      "value" : "Books",
+      "count" : "365"
+    }, {
+      "value" : "Handbooks Manuals Etc",
+      "count" : "311"
+    }, {
+      "value" : "Essays",
+      "count" : "292"
+    }, {
+      "value" : "Documentary Films",
+      "count" : "344"
+    }, {
+      "value" : "Exhibition Catalogs",
+      "count" : "566"
+    }, {
+      "value" : "Conference Papers And Proceedings",
+      "count" : "890"
+    }, {
+      "value" : "Aufsatzsammlung",
+      "count" : "778"
+    }, {
+      "value" : "Handbooks And Manuals",
+      "count" : "338"
+    }, {
+      "value" : "Nonfiction",
+      "count" : "306"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Elementary Education",
+      "count" : "373"
+    }, {
+      "value" : "Creative Thinking",
+      "count" : "9750"
+    }, {
+      "value" : "Higher Education",
+      "count" : "747"
+    }, {
+      "value" : "Aufsatzsammlung",
+      "count" : "522"
+    }, {
+      "value" : "Creation Literary Artistic Etc",
+      "count" : "877"
+    }, {
+      "value" : "Literatur",
+      "count" : "359"
+    }, {
+      "value" : "Kunst",
+      "count" : "353"
+    }, {
+      "value" : "Students",
+      "count" : "33141"
+    }, {
+      "value" : "Psychologie",
+      "count" : "397"
+    }, {
+      "value" : "Kreativität",
+      "count" : "981"
+    }, {
+      "value" : "Teaching Methods",
+      "count" : "402"
+    }, {
+      "value" : "Computer Science",
+      "count" : "15277"
+    }, {
+      "value" : "Management",
+      "count" : "21586"
+    }, {
+      "value" : "Usa",
+      "count" : "524"
+    }, {
+      "value" : "Technology",
+      "count" : "25092"
+    }, {
+      "value" : "Creative Ability In Business",
+      "count" : "5151"
+    }, {
+      "value" : "Artificial Intelligence",
+      "count" : "19226"
+    }, {
+      "value" : "Elementary Secondary Education",
+      "count" : "887"
+    }, {
+      "value" : "Creativiteit",
+      "count" : "414"
+    }, {
+      "value" : "Créativité",
+      "count" : "2021"
+    }, {
+      "value" : "Social Sciences",
+      "count" : "79421"
+    }, {
+      "value" : "Human Beings",
+      "count" : "14507"
+    }, {
+      "value" : "Marketing",
+      "count" : "17557"
+    }, {
+      "value" : "Foreign Countries",
+      "count" : "7625"
+    }, {
+      "value" : "Créativité Dans Les Affaires",
+      "count" : "644"
+    }, {
+      "value" : "Entrepreneurship",
+      "count" : "11711"
+    }, {
+      "value" : "2000 2099",
+      "count" : "486"
+    }, {
+      "value" : "Organizational Change",
+      "count" : "4366"
+    }, {
+      "value" : "Art",
+      "count" : "25819"
+    }, {
+      "value" : "Psychology",
+      "count" : "34051"
+    }, {
+      "value" : "Design",
+      "count" : "23354"
+    }, {
+      "value" : "Teachers",
+      "count" : "15032"
+    }, {
+      "value" : "1900 1999",
+      "count" : "1202"
+    }, {
+      "value" : "Education",
+      "count" : "50106"
+    }, {
+      "value" : "United States",
+      "count" : "6727"
+    }, {
+      "value" : "Research",
+      "count" : "14370"
+    }, {
+      "value" : "Great Britain",
+      "count" : "1266"
+    }, {
+      "value" : "Technological Innovations",
+      "count" : "6437"
+    }, {
+      "value" : "Leadership",
+      "count" : "16294"
+    }, {
+      "value" : "Psychoanalysis",
+      "count" : "2991"
+    }, {
+      "value" : "Learning",
+      "count" : "20934"
+    }, {
+      "value" : "Problem Solving",
+      "count" : "13924"
+    }, {
+      "value" : "Music",
+      "count" : "19994"
+    }, {
+      "value" : "Creativity",
+      "count" : "3197"
+    }, {
+      "value" : "Managerial Economics",
+      "count" : "18199"
+    }, {
+      "value" : "Teaching",
+      "count" : "16269"
+    }, {
+      "value" : "Creative Ability",
+      "count" : "18373"
+    } ]
+  }, {
+    "name" : "jtitle",
+    "values" : [ {
+      "value" : "Journal of Innovative and Creativity",
+      "count" : "5510"
+    }, {
+      "value" : "Ce Noticias Financieras",
+      "count" : "8025"
+    }, {
+      "value" : "University Wire",
+      "count" : "17296"
+    }, {
+      "value" : "Knight-Ridder/Tribune Business News",
+      "count" : "7967"
+    }, {
+      "value" : "The New York Times",
+      "count" : "6268"
+    }, {
+      "value" : "News Bites - Private Companies",
+      "count" : "6280"
+    }, {
+      "value" : "Business Wire",
+      "count" : "4967"
+    }, {
+      "value" : "M2 Presswire",
+      "count" : "3955"
+    }, {
+      "value" : "Mena Report",
+      "count" : "4032"
+    }, {
+      "value" : "Pr Newswire",
+      "count" : "11091"
+    } ]
+  }, {
+    "name" : "attribute",
+    "values" : [ {
+      "value" : "preprint",
+      "count" : "4343"
+    }, {
+      "value" : "retraction_notice",
+      "count" : "76"
+    }, {
+      "value" : "online_first",
+      "count" : "714"
+    }, {
+      "value" : "retracted_publication",
+      "count" : "231"
+    }, {
+      "value" : "publication_corrigendum",
+      "count" : "85"
+    }, {
+      "value" : "open_educational_resource",
+      "count" : "60"
+    }, {
+      "value" : "review_article",
+      "count" : "10224"
+    }, {
+      "value" : "primary_source",
+      "count" : "4036"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "dut",
+      "count" : "1501"
+    }, {
+      "value" : "tur",
+      "count" : "2291"
+    }, {
+      "value" : "vie",
+      "count" : "67"
+    }, {
+      "value" : "deu",
+      "count" : "51"
+    }, {
+      "value" : "fin",
+      "count" : "210"
+    }, {
+      "value" : "ind",
+      "count" : "1838"
+    }, {
+      "value" : "san",
+      "count" : "11"
+    }, {
+      "value" : "cat",
+      "count" : "1662"
+    }, {
+      "value" : "jpn",
+      "count" : "8603"
+    }, {
+      "value" : "por",
+      "count" : "9362"
+    }, {
+      "value" : "pol",
+      "count" : "2662"
+    }, {
+      "value" : "ara",
+      "count" : "22568"
+    }, {
+      "value" : "dan",
+      "count" : "362"
+    }, {
+      "value" : "hin",
+      "count" : "44"
+    }, {
+      "value" : "kor",
+      "count" : "25724"
+    }, {
+      "value" : "mul",
+      "count" : "14"
+    }, {
+      "value" : "spa",
+      "count" : "15582"
+    }, {
+      "value" : "lat",
+      "count" : "40"
+    }, {
+      "value" : "zho",
+      "count" : "6"
+    }, {
+      "value" : "zxx",
+      "count" : "41"
+    }, {
+      "value" : "heb",
+      "count" : "612"
+    }, {
+      "value" : "eng",
+      "count" : "928115"
+    }, {
+      "value" : "und",
+      "count" : "81"
+    }, {
+      "value" : "slv",
+      "count" : "320"
+    }, {
+      "value" : "geo",
+      "count" : "47"
+    }, {
+      "value" : "ger",
+      "count" : "8060"
+    }, {
+      "value" : "fre",
+      "count" : "11810"
+    }, {
+      "value" : "fra",
+      "count" : "21"
+    }, {
+      "value" : "swe",
+      "count" : "1725"
+    }, {
+      "value" : "rus",
+      "count" : "5213"
+    }, {
+      "value" : "rum",
+      "count" : "915"
+    }, {
+      "value" : "ben",
+      "count" : "24"
+    }, {
+      "value" : "arm",
+      "count" : "47"
+    }, {
+      "value" : "cze",
+      "count" : "1952"
+    }, {
+      "value" : "chi",
+      "count" : "28936"
+    }, {
+      "value" : "ukr",
+      "count" : "2161"
+    }, {
+      "value" : "ita",
+      "count" : "2331"
+    }, {
+      "value" : "hrv",
+      "count" : "4111"
+    } ]
+  } ],
+  "facetsCacheKey" : -1104097322
+}

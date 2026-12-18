@@ -91,6 +91,20 @@ GET https://api-na.hosted.exlibrisgroup.com/primo/v1/search?
   may differ from the UI. Flag any local-result set that looks narrower than
   the UI for the same query.
 
+**Documented but out-of-scope parameters (contract cross-reference
+2026-12-18):** these exist in the OpenAPI contract but have no connector use
+case yet. Do not send them unless a report explicitly needs them, and mark any
+use as unvetted.
+
+| Parameter | Platform scope | Notes |
+|---|---|---|
+| `journals` | Alma customers | Journal-only search: `journals=any,{text or ISSN}` or `journals=letter,{initial}` |
+| `databases` | Alma customers | Database-only search, same shape as `journals`; `letter` is classic Primo only |
+| `newspapersSearch` | Newspapers | `true` requires pairing with `pcAvailability=true` |
+| `newspapersActive` | Newspapers | Default `true`; indicates newspapers search is active |
+| `personalization` | Primo Central only | Up to five semicolon-delimited disciplines boost matching PC records |
+| `getMore` | Metalib only | Legacy; `0` or `1` to expand result count |
+
 **Sort syntax (documented contract, verified live 2026-12-17):** the Search
 API accepts `rank`, `title`, `author`, `date`, `date_d` (Date-newest), and
 `date_a` (Date-oldest). `date_d` is the correct "most recently published"
@@ -181,6 +195,26 @@ include-only via `qInclude`. Sending it through `qExclude` or `multiFacets`
 does not error or get ignored; it returns unintended result sets (103 and 1,918
 respectively in the probe). Never filter dates through those two parameters.
 
+**Institution facet filtering (verified 2026-12-18):**
+`qInclude=facet_institution,exact,<numeric-code>` filters a result set to
+records held by one institution. The numeric codes come from the response
+`facets` array and are mapped in the Institution Code Table; they are
+view-scoped to `01UCS_SDI:UCSD`. The facet exposes the 9 UC campuses only -
+CSU presence is only visible through `otherInstDelivery`, not through this
+facet. The alphabetical owner-code spelling
+(`facet_institution,exact,01UCS_BER`) was accepted but returned an
+inconsistent, mixed-campus doc set; use numeric codes only.
+
+**Cited/citing retrieval (documented contract, not yet live-verified):** the
+contract allows `qInclude=[facet_citing or facet_citedby],exact,cdi_[citation
+key]` to retrieve the cited or citing references for a community-zone record.
+The citation key is a `FETCH-...` value taken from `citedby`, `cites`, or
+`citing` fields in a prior search response. None of the 2026-12-17 study
+batches contained those fields, so this remains contract-only until a live
+probe confirms the field names and key format. Attempt it only for explicit
+citation-chain requests, and report it as unverified if the first probe finds
+no citation keys.
+
 ## Pagination
 
 1. Begin with `offset=0`.
@@ -199,6 +233,32 @@ respectively in the probe). Never filter dates through those two parameters.
 4. For large result sets, chunk the query - by year range or facet - so each
    request stays within 500, and log each chunk separately. Seven year-pair
    chunks retrieving 2,010 records verified full recall in round 1 testing.
+
+## Response Envelope (verified 2026-12-17)
+
+Every response carries these top-level keys beyond `docs`. Verified against
+the availability-field-study batches; raw responses in
+`testing/artifacts/2026-12-17-availability-field-study/`.
+
+| Key | Contents | Use |
+|---|---|---|
+| `info` | `totalResultsLocal`, `totalResultsPC`, `total`, `first`, `last` | Paging and scope arithmetic. `totalResultsPC` is `-1` when there are no Primo Central results (observed on catalog-tab queries); otherwise `total` equals Local + PC. |
+| `facets` | Aggregated facet array, each entry `{name, values[]}` with `values[].value` and `values[].count` | Harvest candidate facet values here before translating them into `qInclude`/`multiFacets`. Distinct from per-doc `pnx.facets`. |
+| `highlights` | Matched-term snippets keyed `termsUnion`, `subject`, `toc`, `description`, `title`, `addtitle`, `lds61` | Shows which field each search term matched; useful for relevance debugging. |
+| `timelog` | Named timing stages with millisecond strings (`PC_SEARCH_CALL_TIME`, `PRIMA_LOCAL_SEARCH_TOTAL`, etc.) | Diagnostics only; do not interpret for reports. |
+| `facetsCacheKey` | Integer (observed `1299617233`) | Observed but semantics unmapped; do not rely on it. |
+
+Facet-vocabulary caveats from the Everything-tab study batch: the response
+`facets` array uses short names (`tlevel`, `rtype`, `creationdate`, `topic`,
+`lang`), while `qInclude` expects the `facet_`-prefixed contract names
+(`facet_tlevel`, `facet_searchcreationdate`, etc.). Response `institution`
+values are numeric codes; verified 2026-12-18 they are the exact values
+`qInclude=facet_institution,exact,<code>` expects - see the numeric mapping
+in the Institution Code Table. `library` values are compound codes and their
+filtering behavior is unverified - probe before use. Harvest values from the
+array, and verify each harvested value filters as intended against a baseline
+probe before using it in a report. Never assume a response facet name maps
+one-to-one to a `qInclude` category.
 
 ## Verified Zone and Holdings Findings (2026-12-16)
 
@@ -274,8 +334,10 @@ working link the search response did not return.
 
 ## Institution Code Table
 
-Harvested from API-returned `instName` values - never guessed. Extend by
-harvesting new codes the same way (from `delivery.almaInstitutionsList` or
+Harvested from API-returned `instName` values - never guessed. Extended
+2026-12-18 by targeted campus probes (harvest summary:
+`testing/2026-12-18-institution-code-harvest.md`). Extend by harvesting new
+codes the same way (from `delivery.almaInstitutionsList` or
 `otherInstDelivery.almaInstitutionsList` entries), then add the row.
 
 | Code | Institution |
@@ -286,6 +348,7 @@ harvesting new codes the same way (from `delivery.almaInstitutionsList` or
 | `01CDL_IRV_INST` | University of California Irvine |
 | `01CDL_RIV_INST` | University of California Riverside |
 | `01CDL_SCR_INST` | University of California Santa Cruz |
+| `01UCS_SAF` | University of California San Francisco |
 | `01UCD_INST` | University of California Davis |
 | `01UCSB_INST` | University of California Santa Barbara |
 | `01UCS_BER` | University of California Berkeley |
@@ -301,6 +364,43 @@ harvesting new codes the same way (from `delivery.almaInstitutionsList` or
 | `01CALS_UMB` | California State University, Monterey Bay |
 | `01CALS_USL` | Sacramento State |
 | `01CALS_UST` | California State University, Stanislaus |
+| `01CALS_UBA` | CSU Bakersfield |
+| `01CALS_CHI` | CSU, Chico |
+| `01CALS_UCI` | California State University, Channel Islands |
+| `01CALS_UDH` | California State University, Dominguez Hills |
+| `01CALS_UFR` | Fresno State |
+| `01CALS_FUL` | California State University, Fullerton |
+| `01CALS_PSU` | Cal Poly |
+| `01CALS_SJO` | San Jose State University |
+| `01CALS_UNO` | California State University, Northridge |
+| `01CALS_USB` | California State University, San Bernardino |
+| `01CALS_USM` | California State University San Marcos |
+| `01CALS_SOL` | Sonoma State University |
+| `01CALS_ULA` | California State University, Los Angeles |
+
+**Coverage note (2026-12-18):** all 9 UC campuses are mapped. 22 of 23 CSU
+campuses are mapped; Cal Maritime has not appeared in any harvested response
+(four query shapes tried) and stays out of the table until its code is
+observed. Moss Landing Marine Laboratories is a CSU research facility, not a
+campus. Names are recorded exactly as the API returned them.
+
+**Numeric institution-facet codes (verified 2026-12-18, UCSD view):** use
+with `qInclude=facet_institution,exact,<numeric-code>`; see the Filter
+Translation section. Derived from the intersection of `almaInstitutionsList`
+across each filtered doc set (6535 verified via `bestlocation`).
+
+| Numeric | Code | Institution |
+|---|---|---|
+| 3126 | `01UCD_INST` | UC Davis |
+| 3776 | `01UCSB_INST` | UC Santa Barbara |
+| 4876 | `01CDL_SCR_INST` | UC Santa Cruz |
+| 6532 | `01UCS_BER` | UC Berkeley |
+| 6533 | `01UCS_LAL` | UC Los Angeles |
+| 6534 | `01UCS_UCM` | UC Merced |
+| 6535 | `01UCS_SDI` | UC San Diego |
+| 6536 | `01UCS_SAF` | UC San Francisco |
+| 4701 | `01CDL_IRV_INST` | UC Irvine |
+| 4706 | `01CDL_RIV_INST` | UC Riverside |
 
 ## PNX Record Fields (verified 2026-12-17)
 
@@ -376,6 +476,7 @@ must be left blank rather than guessed.
 | HTTP 401 "Restricted offset for guest users" on a keyed request | Pagination past 500 results | Chunk the query; see Pagination |
 | HTTP 404 | Wrong resource path | Use exactly `/primo/v1/search` |
 | Unexpected zero results | Missing field/precision/value, unknown `q` field, or a semicolon inside a clause value | These all returned HTTP 200 with 0 results on 2026-12-17; no HTTP 400 was reproduced. Rebuild `q` and re-probe against a known-good baseline |
+| HTTP 400 | Documented for malformed requests in the OpenAPI contract | Not reproduced by 2026-12-17 probes (malformed `q` returned 200 with 0 results), but treat a 400 as a request-syntax signal and rebuild `q` |
 | HTTP 500 | Invalid scope name (for example `scope=ArticleBooksEtc`, missing the S), or transient server error | Fix the scope name; retry once after a short delay. A valid scope name paired with the other tab was accepted (HTTP 200) on 2026-12-17, so the failure is the scope name itself |
 | Zero results with a date filter | UI deep-link date form | Use `facet_searchcreationdate,exact,[YYYY TO YYYY]` |
 | Facet filter accepted but ignored | Legacy `mfacets` or `facet=` spelling | Use `qInclude`/`qExclude`, or `multiFacets` for OR logic |
@@ -387,6 +488,8 @@ Every request must log: timestamp, endpoint, complete query parameters (key
 redacted), HTTP status, `info.total`, returned doc count, and any retry or
 manual-filter translation. The ISBN report script writes this log
 automatically when `--log` is supplied.
+Log the `X-Exl-Api-Remaining` response header (governance threshold remaining
+calls) on every request when present; it is the documented rate-limit signal.
 
 ## Source Notes
 
@@ -404,3 +507,10 @@ automatically when `--log` is supplied.
 - Availability field study, 2026-12-17: 190 records across held/subject/sorted
   batches; raw responses in `testing/artifacts/2026-12-17-availability-field-study/`.
   Source of the Availability Field Dictionary and Institution Code Table.
+- Search Output page (JSON/XML envelope samples) and Search API OpenAPI
+  console parameter list (Clarivate Developer Network), accessed 2026-12-18:
+  https://developers.exlibrisgroup.com/primo/apis/search-output/
+  and https://developers.exlibrisgroup.com/console/?url=/wp-content/uploads/primo/openapi/primoSearch.json
+- Institution code and numeric-facet harvest, 2026-12-18: 58 probes;
+  repository `testing/2026-12-18-institution-code-harvest.md` with raw
+  responses under `testing/artifacts/2026-12-18-institution-code-harvest/`.
