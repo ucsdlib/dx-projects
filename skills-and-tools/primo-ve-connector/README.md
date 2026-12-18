@@ -97,6 +97,7 @@ developers for registration in a future version.
   and open questions.
 - `skill/` - the skill itself: `SKILL.md`, `references/` (the keyed Search API
   dictionary with verified record-field and institution-code dictionaries,
+  numeric institution-facet codes, and the response-envelope reference,
   report specs, capability discovery, exploratory mode), and `scripts/`
   (report implementations).
 - `testing/` - verification artifacts and fresh-session test rounds: scenario
@@ -121,6 +122,14 @@ developers for registration in a future version.
   discovery: per-campus holdings are reachable via each record's
   `delivery.almaInstitutionsList`, verified live and flagged as a candidate
   registered report variant.
+- **2026-12-18 - API contract cross-reference and institution harvest.** The
+  reference was cross-checked against the official Ex Libris Search Output
+  page and OpenAPI parameter list, adding the response-envelope reference
+  (`info`, response-level `facets`, `highlights`, `timelog`), the
+  cited/citing retrieval contract, and governance-header logging. A 58-probe
+  harvest completed the Institution Code Table: all 9 UC campuses and 22 of
+  23 CSU campuses are mapped (Cal Maritime remains unobserved), and numeric
+  institution-facet codes now enable per-institution filtered queries.
 - **Next.** Register a per-campus holdings variant, persist query logs at the
   exploratory probe stage, and use stakeholder feedback from the pilot demo to
   set the next report formats.

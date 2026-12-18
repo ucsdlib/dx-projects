@@ -73,6 +73,12 @@ designed to grow.
   (`scripts/holdings_pilot.py`), and new live-verified API findings recorded
   in Section 7.0. The project `skill/` directory was re-synced from the
   installed skill on 2026-12-17.
+- **2026-12-18 cross-reference and institution harvest:** the API dictionary
+  was cross-checked against the official Search Output page and OpenAPI
+  parameter list; the response envelope, cited/citing retrieval contract,
+  and out-of-scope parameters were documented, and a 58-probe harvest
+  completed the Institution Code Table (all 9 UC campuses, 22 of 23 CSU
+  campuses; Cal Maritime unobserved). Verified findings are in 7.0.
 
 ## 4. Goals
 
@@ -148,6 +154,22 @@ dictionary and report script:
    `sort=title` for stable page order across resumed runs. Verified via the
    holdings pilot (`scripts/holdings_pilot.py`) with a `PT` prefix; other
    prefixes are untested.
+7. **Institution facet filtering and numeric codes (2026-12-18).**
+   `qInclude=facet_institution,exact,<numeric-code>` filters a result set to
+   one institution; the facet exposes the 9 UC campuses only, and the numeric
+   code map (view-scoped to `01UCS_SDI:UCSD`) is in the Institution Code
+   Table. The alphabetical owner-code form is accepted but returns an
+   inconsistent doc set. CSU presence remains visible only through
+   `otherInstDelivery`. Raw harvest: `testing/2026-12-18-institution-code-harvest.md`.
+8. **Response envelope and contract cross-reference (2026-12-18).** Every
+   response carries `info` (`totalResultsLocal`/`totalResultsPC`, with -1 as
+   the no-PC marker), a response-level `facets` array (the source for
+   `qInclude` value harvesting), `highlights`, `timelog`, and
+   `facetsCacheKey`. The official contract also documents cited/citing
+   retrieval via `qInclude` with `FETCH-` keys (contract-only, unverified
+   live), the `X-Exl-Api-Remaining` governance header (now logged), and an
+   HTTP 400 for malformed requests (not reproduced; malformed `q` returned
+   200 with 0 results).
 
 ### 7.1 Key handling and coaching
 
