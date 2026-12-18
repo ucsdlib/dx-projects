@@ -1,0 +1,201 @@
+{
+  "info" : {
+    "totalResultsLocal" : 1,
+    "totalResultsPC" : -1,
+    "total" : 1,
+    "first" : 1,
+    "last" : 1
+  },
+  "highlights" : {
+    "termsUnion" : [ ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023426938206535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Campbell biology  / Lisa A. Urry, Michael L. Cain, Steven A. Wasserman, Peter V. Minorsky, Rebecca B. Orr." ],
+        "identifier" : [ "$$CLC$$V  2019039139;$$CISBN$$V9780135188743;$$CISBN$$V0135188741;$$COCLC$$V(OCoLC)1119065904;$$COCLC$$V(OCoLC)on1119065904" ],
+        "creationdate" : [ "2021" ],
+        "lds09" : [ "Includes index." ],
+        "creator" : [ "Urry, Lisa A., author.$$QUrry, Lisa A." ],
+        "publisher" : [ "New York, NY : Pearson" ],
+        "description" : [ "\"For the last three decades, Campbell Biology has been the leading college text in the biological sciences. It has been translated into 19 languages and has provided millions of students with a solid foundation in college-level biology. This success is a testament not only to Neil Campbell's original vision but also to the dedication of hundreds of reviewers (listed on pages xxviii-xxxi), who, together with editors, artists, and contributors, have shaped and inspired this work\"-- Provided by publisher." ],
+        "mms" : [ "991023426938206535" ],
+        "contributor" : [ "Cain, Michael L. (Michael Lee), 1956- author.$$QCain, Michael L.", "Wasserman, Steven Alexander, author.$$QWasserman, Steven Alexander", "Minorsky, Peter V., author.$$QMinorsky, Peter V.", "Orr, Rebecca B., author.$$QOrr, Rebecca B.", "Campbell, Neil A., 1946-2004.$$QCampbell, Neil A." ],
+        "edition" : [ "Twelfth edition." ],
+        "contents" : [ "Unit 1. The chemistry of life -- Unit 2. The cell -- Unit 3. Genetics -- Unit 4. Mechanisms of evolution -- Unit 5. The evolutionary history of biological diversity -- Unit 6. Plant form and function -- Unit 7. Animal form and function -- Unit 8. Ecology." ],
+        "genre" : [ "Textbooks" ],
+        "relatedwork" : [ "Campbell, Neil A., 1946-2004. Biology.$$QCampbell, Neil A., 1946-2004. Biology." ],
+        "place" : [ "New York, NY :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©2021" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration", "polychrome", "map" ],
+        "lds39" : [ "various paging : illustrations (chiefly color), maps ; 29 cm" ],
+        "subject" : [ "Biology", "biology.", "Biology." ],
+        "mesh" : [ "Biology" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023426938206535" ],
+        "recordid" : [ "alma991023426938206535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1119065904" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "7.7611055" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2012042649" ],
+        "originatingSystemIDContributor" : [ "n99835918", "n2019053125", "n86807333", "nb2013024657" ],
+        "aulast" : [ "Urry" ],
+        "aufirst" : [ "Lisa A." ],
+        "auinit" : [ "L" ],
+        "au" : [ "Urry, Lisa A." ],
+        "addau" : [ "Cain, Michael L.", "Wasserman, Steven Alexander", "Minorsky, Peter V.", "Orr, Rebecca B.", "Campbell, Neil A." ],
+        "creatorfull" : [ "$$NUrry, Lisa A.$$LUrry$$FLisa A.$$Rauthor" ],
+        "contributorfull" : [ "$$NCain, Michael L.$$LCain$$FMichael L.$$Rcontributor", "$$NWasserman, Steven Alexander$$Rcontributor", "$$NMinorsky, Peter V.$$Rcontributor", "$$NOrr, Rebecca B.$$Rcontributor", "$$NCampbell, Neil A.$$Rcontributor" ],
+        "date" : [ "2021 - 2021", "2021" ],
+        "isbn" : [ "9780135188743", "0135188741" ],
+        "abstract" : [ "\"For the last three decades, Campbell Biology has been the leading college text in the biological sciences. It has been translated into 19 languages and has provided millions of students with a solid foundation in college-level biology. This success is a testament not only to Neil Campbell's original vision but also to the dedication of hundreds of reviewers (listed on pages xxviii-xxxi), who, together with editors, artists, and contributors, have shaped and inspired this work\"-- Provided by publisher." ],
+        "cop" : [ "New York, NY" ],
+        "pub" : [ "Pearson" ],
+        "oclcid" : [ "(ocolc)1119065904", "(ocolc)on1119065904" ],
+        "lccn" : [ "2019039139" ],
+        "edition" : [ "Twelfth edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Campbell biology" ]
+      },
+      "sort" : {
+        "title" : [ "Campbell biology /" ],
+        "author" : [ "Urry, Lisa A., author." ],
+        "creationdate" : [ "2021" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9078938126916399641" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9917090254006531"
+        } ],
+        "instCode" : "01CDL_RIV_INST",
+        "instName" : "University of California Riverside",
+        "instId" : "4706",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9917090254006531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9917090254006531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0135188741,OCLC:,LCCN:2019039139&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "qh\"308.2ǂ c34 2021",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  } ],
+  "timelog" : {
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "14",
+    "CALL_SOLR_GET_IDS_LIST" : "417",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "112",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "1",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "1",
+    "RETRIVE_FROM_DB_RECORDS" : "4",
+    "RETRIVE_FROM_DB_RELATIONS" : "7",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "109",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "3",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "28",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "573",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 583,
+    "COMBINED_SEARCH_TIME" : 586,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ ],
+  "facetsCacheKey" : 404390008
+}

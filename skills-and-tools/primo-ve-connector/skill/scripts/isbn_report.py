@@ -22,11 +22,14 @@ VIEW = "01UCS_SDI:UCSD"
 INST = "01UCS_SDI"
 TAB = "ArticleBooksEtc"
 SCOPE = "ArticlesBooksEtc"
+CATALOG_TAB = "default_tab"
+CATALOG_SCOPE = "default_scope"
 UCSD_ORG = "01UCS_SDI"
 PERMALINK_BASE = "https://search-library.ucsd.edu/permalink/01UCS_SDI/1be9fsd/"
 CSV_FIELDS = [
-    "isbn", "title", "found", "local_zone_ucsd", "network_zone_uc_system",
-    "community_zone_non_uc", "holding_locations", "permalink", "notes",
+    "isbn", "title", "found", "local_zone_ucsd", "ucsd_available_online",
+    "network_zone_uc_system", "community_zone_non_uc", "holding_locations",
+    "permalink", "notes",
 ]
 
 
@@ -80,19 +83,44 @@ def isbn_equivalents(isbn):
 
 
 def record_isbns(doc):
-    identifiers = ((doc.get("pnx") or {}).get("display") or {}).get("identifier") or []
     found = set()
-    for value in identifiers:
-        found.update(m.upper() for m in re.findall(r"\$\$CISBN\$\$V([0-9Xx]+)", str(value)))
+    pnx = doc.get("pnx") or {}
+    for value in (pnx.get("display") or {}).get("identifier") or []:
+        text = str(value)
+        # Alma records use the Primo-internal $$CISBN$$V form; community-zone
+        # records use the human "ISBN: " form. accept both.
+        found.update(m.upper() for m in re.findall(r"\$\$CISBN\$\$V([0-9Xx]+)", text))
+        found.update(m.upper() for m in re.findall(r"ISBN[:\s]+([0-9Xx]+)", text))
+    for value in ((pnx.get("addata") or {}).get("isbn") or []):
+        for token in re.findall(r"[0-9Xx]+", str(value)):
+            found.add(token.upper())
     return found
 
 
 def search(isbn, key, limit):
-    params = {
+    return _fetch({
         "vid": VIEW, "tab": TAB, "scope": SCOPE, "inst": INST,
         "q": f"isbn,contains,{isbn}", "offset": 0, "limit": limit,
-        "lang": "eng", "sort": "rank", "apikey": key,
-    }
+        "lang": "eng", "sort": "rank", "pcAvailability": "true", "apikey": key,
+    })
+
+
+def search_online(isbn, key):
+    """Catalog-tab probe for UCSD "Available online" (tlevel online_resources).
+
+    This mirrors the web UI's own definition. Alma-E signals on network-zone
+    records that only appear in the Everything tab are NOT UCSD access.
+    """
+    return _fetch({
+        "vid": VIEW, "tab": CATALOG_TAB, "scope": CATALOG_SCOPE, "inst": INST,
+        "q": f"isbn,contains,{isbn}",
+        "qInclude": "facet_tlevel,exact,online_resources",
+        "offset": 0, "limit": 10,
+        "lang": "eng", "sort": "rank", "pcAvailability": "true", "apikey": key,
+    })
+
+
+def _fetch(params, timeout=120):
     url = f"{BASE_URL}?{urllib.parse.urlencode(params)}"
     last_status, last_body = None, None
     for attempt in (1, 2):
@@ -218,7 +246,8 @@ def main():
         if not normalized or normalized == "0":
             rows.append({
                 "isbn": raw or "", "title": "Not found", "found": "no",
-                "local_zone_ucsd": "no", "network_zone_uc_system": "no",
+                "local_zone_ucsd": "no", "ucsd_available_online": "no",
+                "network_zone_uc_system": "no",
                 "community_zone_non_uc": "no", "holding_locations": "",
                 "permalink": "", "notes": "no usable ISBN in source row",
             })
@@ -240,7 +269,8 @@ def main():
             entry["notes"] = notes
             rows.append({
                 "isbn": normalized, "title": "Not found", "found": "no",
-                "local_zone_ucsd": "no", "network_zone_uc_system": "no",
+                "local_zone_ucsd": "no", "ucsd_available_online": "no",
+                "network_zone_uc_system": "no",
                 "community_zone_non_uc": "no", "holding_locations": "",
                 "permalink": "", "notes": "; ".join(notes),
             })
@@ -255,6 +285,14 @@ def main():
         equivalents = isbn_equivalents(normalized)
         verified = any(equivalents & record_isbns(doc) for doc in docs)
         zones, candidates, holdings, alma_count, cdi_count = classify(docs)
+        online_status, online_data = search_online(normalized, key)
+        online_docs = (online_data or {}).get("docs") or []
+        online_total = int((online_data or {}).get("info", {}).get("total") or 0) \
+            if isinstance(online_data, dict) else 0
+        available_online = (
+            online_status == 200 and online_total > 0
+            and any(equivalents & record_isbns(doc) for doc in online_docs)
+        )
         found = bool(candidates) and verified
         if found and not any(zones.values()) and not holdings:
             notes.append(
@@ -264,6 +302,9 @@ def main():
         entry.update({
             "total": data.get("info", {}).get("total"), "docs": len(docs),
             "zones": zones, "verified_isbn": verified,
+            "available_online": available_online,
+            "online_probe_status": online_status,
+            "online_probe_total": online_total if online_status == 200 else None,
         })
         if docs and not verified:
             notes.append(
@@ -271,6 +312,8 @@ def main():
             )
             zones = {"local": False, "network": False, "community": False}
             holdings = []
+        if available_online:
+            zones["local"] = True
         if alma_count > 1:
             notes.append(f"{alma_count} Alma records; best match used")
         if cdi_count and alma_count:
@@ -284,6 +327,7 @@ def main():
             "title": title or ("Not found" if not found else "(untitled record)"),
             "found": "yes" if found else "no",
             "local_zone_ucsd": "yes" if zones["local"] else "no",
+            "ucsd_available_online": "yes" if available_online else "no",
             "network_zone_uc_system": "yes" if zones["network"] else "no",
             "community_zone_non_uc": "yes" if zones["community"] else "no",
             "holding_locations": "; ".join(holdings),

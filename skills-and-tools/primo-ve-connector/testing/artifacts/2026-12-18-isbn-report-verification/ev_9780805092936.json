@@ -1,0 +1,336 @@
+{
+  "info" : {
+    "totalResultsLocal" : 0,
+    "totalResultsPC" : 1,
+    "total" : 2,
+    "first" : 1,
+    "last" : 2
+  },
+  "highlights" : {
+    "termsUnion" : [ ]
+  },
+  "docs" : [ {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991067402719702901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Unison spark " ],
+        "format" : [ "232 pages ; 22 cm" ],
+        "identifier" : [ "$$CLC$$V  2011002864;$$CISBN$$V9780805092936;$$CISBN$$V0805092935;$$COCLC$$V(OCoLC)708243689;$$COCLC$$V(OCoLC)ocn708243689" ],
+        "creationdate" : [ "2011" ],
+        "creator" : [ "Marino, Andy, 1980-$$QMarino, Andy" ],
+        "publisher" : [ "New York : Henry Holt" ],
+        "description" : [ "Fifteen-year-old Mistletoe lives in the subcanopy zone amid poverty and outdated technology, but when she meets Ambrose Truax, the privileged sixteen-year-old heir to the Unison empire and they discover they share a sinister link, they begin a frightening journey into the uncharted territory of the Unison 3.0 upgrade." ],
+        "mms" : [ "991067402719702901" ],
+        "edition" : [ "1st ed." ],
+        "genre" : [ "Juvenile fiction", "Romans, nouvelles, etc. pour la jeunesse", "Science fiction, American", "Fiction", "Juvenile works", "Science fiction" ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Online social networks -- Juvenile fiction", "Social classes -- Juvenile fiction", "Computer systems -- Juvenile fiction", "Friendship -- Juvenile fiction" ],
+        "lds51" : [ "708243689" ],
+        "lds52" : [ "991067402719702901" ],
+        "lds58" : [ "Science fiction." ],
+        "lds63" : [ "\"A Junior Library Guild selection\"--Jtk. flap.", "Accelerated Reader AR MG+ 5.8 9.0" ],
+        "lds64" : [ "2011" ],
+        "subject" : [ "Online social networks -- Juvenile fiction", "Social classes -- Juvenile fiction", "Computer systems -- Juvenile fiction", "Friendship -- Juvenile fiction" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991067402719702901" ],
+        "recordid" : [ "alma991067402719702901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "ocn708243689-01cals_network" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "10.503944" ],
+        "isDedup" : false,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2011018235" ],
+        "aulast" : [ "Marino" ],
+        "aufirst" : [ "Andy" ],
+        "auinit" : [ "A" ],
+        "au" : [ "Marino, Andy" ],
+        "creatorfull" : [ "$$NMarino, Andy$$LMarino$$FAndy$$Rauthor" ],
+        "date" : [ "2011" ],
+        "isbn" : [ "9780805092936", "0805092935" ],
+        "abstract" : [ "Fifteen-year-old Mistletoe lives in the subcanopy zone amid poverty and outdated technology, but when she meets Ambrose Truax, the privileged sixteen-year-old heir to the Unison empire and they discover they share a sinister link, they begin a frightening journey into the uncharted territory of the Unison 3.0 upgrade." ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Henry Holt" ],
+        "oclcid" : [ "(ocolc)708243689" ],
+        "lccn" : [ "2011002864" ],
+        "edition" : [ "1st ed." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Unison spark" ]
+      },
+      "sort" : {
+        "title" : [ "Unison spark /" ],
+        "author" : [ "Marino, Andy, 1980-" ],
+        "creationdate" : [ "2011" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9009478805872700219" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0805092935,OCLC:,LCCN:2011002864&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991067402719702901"
+        } ],
+        "instCode" : "01CALS_UFR",
+        "instName" : "Fresno State",
+        "instId" : "2907",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0805092935,OCLC:,LCCN:2011002864&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "pnx" : {
+      "search" : {
+        "description" : [ "Fifteen-year-old Mistletoe lives in the subcanopy zone amid poverty and outdated technology, but when she meets Ambrose Truax, the privileged sixteen-year-old heir to the Unison empire and they discover they share a sinister link, they begin a frightening journey into the uncharted territory of the Unison 3.0 upgrade." ],
+        "title" : [ "Unison spark" ],
+        "creator" : [ "Marino, Andy" ],
+        "creatorcontrib" : [ "Marino, Andy" ],
+        "isbn" : [ "0805092935", "9780805092936", "9781429975810", "1429975814" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Henry Holt" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2011" ],
+        "enddate" : [ "2011" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNpVkLtOAzEQRY1QEHnsP1BCsdLYHo9nShTxiBSJhtQre9cJy1pZhFfA5xMpNFSnuEe3OBeqEs8ajYh3rOFSLYDBgRixbqYWBrQGMEx4peYe2KAllmtVlfIOp4FAiGiuVrtjX8bjTfkIn8NKzfYhl1T9cal2jw-v6-d6-_K0Wd9v6-BJsNYsQtYSOGq5QybXat-xgdjZzlGCKB7RIIcY9s5Hm3TyaKJgci2DhaW6Pf8e8hhDnvopp_7YpZ-mDVPI46HxAoza4km9O6uhDOm7vI15Ks1XTnEch9L8SwC_T3tHDg" ],
+        "scope" : [ "GKADR" ],
+        "contributor" : [ "Marino, Andy" ],
+        "creationdate" : [ "2011" ],
+        "subject" : [ "Science fiction" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "Fifteen-year-old Mistletoe lives in the subcanopy zone amid poverty and outdated technology, but when she meets Ambrose Truax, the privileged sixteen-year-old heir to the Unison empire and they discover they share a sinister link, they begin a frightening journey into the uncharted territory of the Unison 3.0 upgrade." ],
+        "format" : [ "232 pages" ],
+        "type" : [ "book" ],
+        "title" : [ "Unison spark" ],
+        "creator" : [ "Marino, Andy" ],
+        "contributor" : [ "Marino, Andy" ],
+        "edition" : [ "1st ed." ],
+        "publisher" : [ "New York: Henry Holt" ],
+        "creationdate" : [ "2011" ],
+        "identifier" : [ "ISBN: 0805092935", "ISBN: 9780805092936", "EISBN: 9781429975810", "EISBN: 1429975814", "OCLC: 708243689", "LCCN: 2011002864", "LCCallNum: PZ7.M33877 Un 2011" ],
+        "language" : [ "eng" ],
+        "subject" : [ "Science fiction" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "0805092935", "9780805092936" ],
+        "abstract" : [ "Fifteen-year-old Mistletoe lives in the subcanopy zone amid poverty and outdated technology, but when she meets Ambrose Truax, the privileged sixteen-year-old heir to the Unison empire and they discover they share a sinister link, they begin a frightening journey into the uncharted territory of the Unison 3.0 upgrade." ],
+        "edition" : [ "1st ed." ],
+        "au" : [ "Marino, Andy" ],
+        "addau" : [ "Marino, Andy" ],
+        "btitle" : [ "Unison spark" ],
+        "date" : [ "2011" ],
+        "risdate" : [ "2011" ],
+        "eisbn" : [ "9781429975810", "1429975814" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Henry Holt" ],
+        "oclcid" : [ "708243689" ],
+        "tpages" : [ "232 pages" ]
+      },
+      "facets" : {
+        "topic" : [ "Science fiction" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-a7694-18996336056c8d4865c17d820bd3d56e0b9744248abaf57b3e1e742b94e5c8030" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Marino, Andy" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2011" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Unison spark" ],
+        "author" : [ "Marino, Andy" ],
+        "creationdate" : [ "2011" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "globaltitleindex_askew" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_79084134" ],
+        "addsrcrecordid" : [ "eNpVkLtOAzEQRY1QEHnsP1BCsdLYHo9nShTxiBSJhtQre9cJy1pZhFfA5xMpNFSnuEe3OBeqEs8ajYh3rOFSLYDBgRixbqYWBrQGMEx4peYe2KAllmtVlfIOp4FAiGiuVrtjX8bjTfkIn8NKzfYhl1T9cal2jw-v6-d6-_K0Wd9v6-BJsNYsQtYSOGq5QybXat-xgdjZzlGCKB7RIIcY9s5Hm3TyaKJgci2DhaW6Pf8e8hhDnvopp_7YpZ-mDVPI46HxAoza4km9O6uhDOm7vI15Ks1XTnEch9L8SwC_T3tHDg" ],
+        "sourcerecordid" : [ "79084134" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-a7694-18996336056c8d4865c17d820bd3d56e0b9744248abaf57b3e1e742b94e5c8030" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_79084134" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0023367482" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:05&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex_askew&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Unison+spark&rft.au=Marino%2C+Andy&rft.date=2011&rft.isbn=0805092935&rft.eisbn=9781429975810&rft.edition=1st+ed.&rft.pub=Henry+Holt&rft.place=New+York&rft_id=info:oclcnum/708243689&rft_dat=<globaltitleindex_askew>79084134</globaltitleindex_askew>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_79084134"
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "218",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "350",
+    "PC_SEARCH_TIME_TOTAL" : "568",
+    "CALL_SOLR_GET_IDS_LIST" : "16",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "0",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "16",
+    "REMOTEVE_CALL_SEARCH" : "172",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "1",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "173",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 568,
+    "COMBINED_SEARCH_TIME" : 639,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "books",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "2011",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Computer Systems",
+      "count" : "1"
+    }, {
+      "value" : "Teenagers",
+      "count" : "1"
+    }, {
+      "value" : "Social Classes",
+      "count" : "1"
+    }, {
+      "value" : "Science Fiction",
+      "count" : "1"
+    }, {
+      "value" : "Online Social Networks",
+      "count" : "1"
+    }, {
+      "value" : "Friendship",
+      "count" : "1"
+    }, {
+      "value" : "Technology",
+      "count" : "1"
+    }, {
+      "value" : "Young Adult Literature",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "eng",
+      "count" : "1"
+    } ]
+  } ],
+  "facetsCacheKey" : 683663412
+}

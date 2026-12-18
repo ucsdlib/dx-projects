@@ -170,6 +170,15 @@ dictionary and report script:
    live), the `X-Exl-Api-Remaining` governance header (now logged), and an
    HTTP 400 for malformed requests (not reproduced; malformed `q` returned
    200 with 0 results).
+9. **Electronic access is scope-dependent (2026-12-18).** An Alma-E +
+   `not_restricted` signal on a network-zone record that appears only in the
+   Everything tab does not mean UCSD has activated the electronic collection.
+   The authoritative check is the catalog-tab facet filter
+   `qInclude=facet_tlevel,exact,online_resources` - the web UI's own
+   "Available online" definition, verified against a 7-ISBN probe. Also
+   verified the same day: omitting `pcAvailability` defaults to `false` and
+   drops metadata-only community-zone records, so the report script sends
+   `pcAvailability=true` explicitly.
 
 ### 7.1 Key handling and coaching
 
@@ -262,7 +271,8 @@ Requirements:
    (to be verified against live API responses and stakeholder feedback before
    freezing):
    `isbn`, `title`, `found`, `local_zone_ucsd`, `network_zone_uc_system`,
-   `community_zone_non_uc`, `holding_locations`, `permalink`, `notes`.
+   `ucsd_available_online`, `community_zone_non_uc`, `holding_locations`,
+   `permalink`, `notes`.
 3. **Zone classification** is derived from the Primo response (local Alma
    records versus CDI records, and the delivery/zone flags the API exposes).
    Verified live on 2026-12-16 (see 7.0) and documented in the report

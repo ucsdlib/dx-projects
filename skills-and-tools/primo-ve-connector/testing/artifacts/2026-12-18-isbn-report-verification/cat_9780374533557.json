@@ -1,0 +1,340 @@
+{
+  "info" : {
+    "totalResultsLocal" : 1,
+    "totalResultsPC" : -1,
+    "total" : 1,
+    "first" : 1,
+    "last" : 1
+  },
+  "highlights" : {
+    "termsUnion" : [ ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991008760319706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Thinking, fast and slow  / Daniel Kahneman." ],
+        "identifier" : [ "$$CLC$$V  2011027143;$$CISBN$$V9780374275631;$$CISBN$$V0374275637;$$CISBN$$V9780374533557;$$CISBN$$V0374533555;$$CISBN$$V9780606275644;$$CISBN$$V0606275649;$$CISBN$$V9780141033570;$$CISBN$$V0141033576;$$COCLC$$V(OCoLC)706020998;$$COCLC$$V(OCoLC)ocn706020998;$$CISBN$$V9780385676526" ],
+        "creationdate" : [ "2011" ],
+        "lds09" : [ "Includes bibliographical references (pages 481-581) and index." ],
+        "lds44" : [ "ALA Notable Books, 2012.", "Los Angeles Times Book Prize for Current Interest, 2011" ],
+        "lds01" : [ ".b72087146" ],
+        "creator" : [ "Kahneman, Daniel, 1934-2024, author.$$QKahneman, Daniel" ],
+        "publisher" : [ "New York : Farrar, Straus and Giroux" ],
+        "description" : [ "In this work the author, a recipient of the Nobel Prize in Economic Sciences for his seminal work in psychology that challenged the rational model of judgment and decision making, has brought together his many years of research and thinking in one book. He explains the two systems that drive the way we think. System 1 is fast, intuitive, and emotional; System 2 is slower, more deliberative, and more logical. He exposes the extraordinary capabilities, and also the faults and biases, of fast thinking, and reveals the pervasive influence of intuitive impressions on our thoughts and behavior. He reveals where we can and cannot trust our intuitions and how we can tap into the benefits of slow thinking. He offers practical and enlightening insights into how choices are made in both our business and our personal lives, and how we can use different techniques to guard against the mental glitches that often get us into trouble. This author's work has transformed cognitive psychology and launched the new fields of behavioral economics and happiness studies. In this book, he takes us on a tour of the mind and explains the two systems that drive the way we think and the way we make choices." ],
+        "mms" : [ "991008760319706535" ],
+        "edition" : [ "First edition." ],
+        "contents" : [ "Part I. Two Systems. The characters of the story -- Attention and effort -- The lazy controller -- The associative machine -- Cognitive ease -- Norms, surprises, and causes -- A machine for jumping to conclusions -- How judgments happen -- Answering an easier question -- Part II. Heuristics and Biases. The law of small numbers -- Anchors -- The science of availability -- Availability, emotion, and risk -- Tom W's specialty -- Linda: less is more -- Causes trump statistics -- Regression to the mean -- Taming intuitive predictions -- Part III. Overconfidence. The illusion of understanding -- The illusion of validity -- Intuitions vs. formulas -- Expert intuition: when can we trust it? -- The outside view -- The engine of capitalism -- Part IV. Choices. Bernoulli's errors -- Prospect theory -- The endowment effect -- Bad events -- The fourfold pattern -- Rare events -- Risk policies -- Keeping score -- Reversals -- Frames and reality -- Part V. Two Selves. Two selves -- Life as a story -- Experienced well-being -- Thinking about life -- Appendix A. Judgment under uncertainty -- Appendix B. Choices, values, and frames." ],
+        "genre" : [ "Prof's picks -- 2012 -- 05 (May) -- Ferlo", "Self-help publications", "Livres de croissance personnelle" ],
+        "relation" : [ "$$Cform$$VOnline version: Kahneman, Daniel, 1934- Thinking, fast and slow. 1st ed. ©2011$$QThinking, fast and slow." ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©2011" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration" ],
+        "lds39" : [ "ix, 610 pages : illustrations (black and white) ; 20 cm." ],
+        "subject" : [ "Thinking", "Decision Making", "thinking.", "decision making.", "intuition.", "77.32 intelligence, creativity.", "Decision making", "Intuition", "Reasoning", "Thought and thinking", "Besliskunde.", "Tänkande.", "Beslutsfattande -- psykologiska aspekter", "Resonerande.", "Kognition.", "Thought and thinking.", "Intuition.", "Reasoning.", "Decision making." ],
+        "mesh" : [ "Thinking", "Intuition", "Decision Making" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991008760319706535" ],
+        "recordid" : [ "alma991008760319706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "706020998-01ucs_ucm" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "5.0673" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n81055169" ],
+        "aulast" : [ "Kahneman" ],
+        "aufirst" : [ "Daniel" ],
+        "auinit" : [ "D" ],
+        "au" : [ "Kahneman, Daniel" ],
+        "creatorfull" : [ "$$NKahneman, Daniel$$LKahneman$$FDaniel$$Rauthor" ],
+        "date" : [ "2011 - 2011", "2011" ],
+        "isbn" : [ "9780374275631", "0374275637", "9780374533557", "0374533555", "9780606275644", "0606275649", "9780141033570", "0141033576", "9780385676526" ],
+        "notes" : [ "Includes bibliographical references (pages 481-581) and index." ],
+        "abstract" : [ "In this work the author, a recipient of the Nobel Prize in Economic Sciences for his seminal work in psychology that challenged the rational model of judgment and decision making, has brought together his many years of research and thinking in one book. He explains the two systems that drive the way we think. System 1 is fast, intuitive, and emotional; System 2 is slower, more deliberative, and more logical. He exposes the extraordinary capabilities, and also the faults and biases, of fast thinking, and reveals the pervasive influence of intuitive impressions on our thoughts and behavior. He reveals where we can and cannot trust our intuitions and how we can tap into the benefits of slow thinking. He offers practical and enlightening insights into how choices are made in both our business and our personal lives, and how we can use different techniques to guard against the mental glitches that often get us into trouble. This author's work has transformed cognitive psychology and launched the new fields of behavioral economics and happiness studies. In this book, he takes us on a tour of the mind and explains the two systems that drive the way we think and the way we make choices." ],
+        "cop" : [ "New York" ],
+        "pub" : [ "Farrar, Straus and Giroux" ],
+        "oclcid" : [ "(ocolc)706020998" ],
+        "lccn" : [ "2011027143" ],
+        "edition" : [ "First edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Thinking, fast and slow" ]
+      },
+      "sort" : {
+        "title" : [ "Thinking, fast and slow /" ],
+        "author" : [ "Kahneman, Daniel, 1934-2024, author." ],
+        "creationdate" : [ "2011" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9051494722139174671" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "unavailable",
+        "subLocation" : "Lending Circuit Requests",
+        "subLocationCode" : "IN_CT_REQ",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF441 .K238 2011",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991008760319706535",
+        "holdId" : "22143529790006535",
+        "holKey" : "HoldingResultKey [mid=null, libraryId=124157410006535, locationCode=IN_CT_REQ, callNumber=BF441 .K238 2011]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "unavailable",
+        "subLocation" : "Lending Circuit Requests",
+        "subLocationCode" : "IN_CT_REQ",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF441 .K238 2011",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991008760319706535",
+        "holdId" : "22143529790006535",
+        "holKey" : "HoldingResultKey [mid=null, libraryId=124157410006535, locationCode=IN_CT_REQ, callNumber=BF441 .K238 2011]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      }, {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "unavailable",
+        "subLocation" : "Geisel Floor5, Books",
+        "subLocationCode" : "bks_fl5",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "BF441 .K238 2011",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991008760319706535",
+        "holdId" : "22143529790006535",
+        "holKey" : "HoldingResultKey [mid=22143529790006535, libraryId=124157410006535, locationCode=bks_fl5, callNumber=BF441 .K238 2011]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:1"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "unavailable" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : true,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : true,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01CDL_RIV_INST",
+        "instName" : "University of California Riverside",
+        "instId" : "4706",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01CDL_SCR_INST",
+        "instName" : "University of California Santa Cruz",
+        "instId" : "4876",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912312031606531"
+        } ],
+        "instCode" : "01UCS_UCM",
+        "instName" : "University of California Merced",
+        "instId" : "6534",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991008760319706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        }, {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991008760319706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:1"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:0374275637,OCLC:,LCCN:2011027143&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "BF441 .K238 2011",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "bf\"441ǂ k238 2011",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  } ],
+  "timelog" : {
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "18",
+    "CALL_SOLR_GET_IDS_LIST" : "47",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "42",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "1",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "1",
+    "RETRIVE_FROM_DB_RECORDS" : "6",
+    "RETRIVE_FROM_DB_RELATIONS" : "8",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "38",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "4",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "36",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "144",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 1,
+    "BUILD_COMBINED_RESULTS_MAP" : 159,
+    "COMBINED_SEARCH_TIME" : 163,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ ],
+  "facetsCacheKey" : -2027601294
+}

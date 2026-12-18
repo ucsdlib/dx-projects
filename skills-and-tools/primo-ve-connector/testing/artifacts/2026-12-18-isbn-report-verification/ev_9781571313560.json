@@ -1,0 +1,2969 @@
+{
+  "info" : {
+    "totalResultsLocal" : 4,
+    "totalResultsPC" : 15,
+    "total" : 21,
+    "first" : 1,
+    "last" : 21
+  },
+  "highlights" : {
+    "termsUnion" : [ ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991023412894406535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Braiding sweetgrass  / Robin Wall Kimmerer." ],
+        "identifier" : [ "$$CISBN$$V9781571318718;$$CISBN$$V1571318712;$$COCLC$$V(OCoLC)862939983;$$COCLC$$V(OCoLC)868925013;$$CISBN$$V9781571313355;$$CISBN$$V1571313354;$$CISBN$$V9781571313560;$$CISBN$$V1571313567;$$CISBN$$V9780141991955" ],
+        "creationdate" : [ "2013" ],
+        "lds09" : [ "Includes bibliographical references (pages 387-388)." ],
+        "creator" : [ "Kimmerer, Robin Wall, 1953- author.$$QKimmerer, Robin Wall" ],
+        "publisher" : [ "Minneapolis, Minnesota : Milkweed Editions" ],
+        "description" : [ "As a botanist, Robin Wall Kimmerer has been trained to ask questions of nature with the tools of science. As a member of the Citizen Potawatomi Nation, she embraces the notion that plants and animals are our oldest teachers. In Braiding Sweetgrass, Kimmerer brings these two ways of knowledge together. Drawing on her life as an indigenous scientist, a mother, and a woman, Kimmerer shows how other living beings - asters and goldenrod, strawberries and squash, salamanders, algae, and sweetgrass - offer us gifts and lessons, even if we've forgotten how to hear their voices. In a rich braid of reflections that range from the creation of Turtle Island to the forces that threaten its flourishing today, she circles toward a central argument: that the awakening of a wider ecological consciousness requires the acknowledgment and celebration of our reciprocal relationship with the rest of the living world. For only when we can hear the languages of other beings will we be capable of understanding the generosity of the earth, and learn to give our own gifts in return." ],
+        "mms" : [ "991023412894406535" ],
+        "dedupmemberids" : [ "9996818162806533" ],
+        "edition" : [ "First edition." ],
+        "contents" : [ "Planting Sweetgrass. Skywoman falling -- The council of pecans -- The gift of strawberries -- An offering -- Asters and goldenrod -- Learning the grammar of animacy -- Tending Sweetgrass. Maple sugar moon -- Witch hazel -- A mother's work -- The consolation of water lilies -- Allegiance to gratitude -- Picking Sweetgrass. Epiphany in the beans -- The three sisters -- Wisgaak Gokpenagen : a black ash basket -- Mishkos Kenomagwen : the teachings of grass -- Maple nation : a citizenship guide -- The honorable harvest -- Braiding Sweetgrass. In the footsteps of Nanabozho : becoming indigenous to place -- The sound of silverbells -- Sitting in a circle -- Burning cascade head -- Putting down roots -- Umbilicaria : the belly button of the world -- Old-growth children -- Witness to the rain -- Burning Sweetgrass. Windigo footprints -- The sacred and the superfund -- People of corn, people of light -- Collateral damage -- Shkitagen : People of the seventh fire -- Defeating Windigo -- Epilogue: Returning the gift." ],
+        "genre" : [ "Ethnophilosophy" ],
+        "relation" : [ "$$Cform$$VPrint version (hardback): Kimmerer, Robin Wall, 1953- Braiding sweet grass. First edition. Minneapolis, Minnesota : Milkweed Editions, 2013$$QBraiding sweet grass.", "$$Cform$$VPrint version (paperback) Kimmerer, Robin Wall, 1953- Braiding sweet grass. First paperback edition. Minneapolis, Minnesota : Milkweed Editions, 2013$$QBraiding sweet grass." ],
+        "place" : [ "Minneapolis, Minnesota :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (x, 390 pages)" ],
+        "subject" : [ "Kimmerer, Robin Wall, 1953-.", "Indian philosophy.", "Ethnoecology.", "Philosophy of nature.", "Human ecology -- Philosophy", "Nature -- Effect of human beings on", "Human-plant relationships.", "Botany -- Philosophy", "Potawatomi Indians -- Biography", "Potawatomi Indians -- Social life and customs" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991023412894406535" ],
+        "recordid" : [ "alma991023412894406535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(CKB)2670000000491654" ],
+        "sourcesystem" : [ "EBC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "164.7583" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2002160074" ],
+        "originatingSystemIDSubject" : [ "n2002160074" ],
+        "aulast" : [ "Kimmerer" ],
+        "aufirst" : [ "Robin Wall" ],
+        "auinit" : [ "R" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "creatorfull" : [ "$$NKimmerer, Robin Wall$$LKimmerer$$FRobin Wall$$Rauthor" ],
+        "date" : [ "2013" ],
+        "isbn" : [ "9781571318718", "1571318712", "9781571313355", "1571313354", "9781571313560", "1571313567", "9780141991955" ],
+        "notes" : [ "Includes bibliographical references (pages 387-388)." ],
+        "abstract" : [ "As a botanist, Robin Wall Kimmerer has been trained to ask questions of nature with the tools of science. As a member of the Citizen Potawatomi Nation, she embraces the notion that plants and animals are our oldest teachers. In Braiding Sweetgrass, Kimmerer brings these two ways of knowledge together. Drawing on her life as an indigenous scientist, a mother, and a woman, Kimmerer shows how other living beings - asters and goldenrod, strawberries and squash, salamanders, algae, and sweetgrass - offer us gifts and lessons, even if we've forgotten how to hear their voices. In a rich braid of reflections that range from the creation of Turtle Island to the forces that threaten its flourishing today, she circles toward a central argument: that the awakening of a wider ecological consciousness requires the acknowledgment and celebration of our reciprocal relationship with the rest of the living world. For only when we can hear the languages of other beings will we be capable of understanding the generosity of the earth, and learn to give our own gifts in return." ],
+        "cop" : [ "Minneapolis, Minnesota" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "(ocolc)862939983", "(ocolc)868925013" ],
+        "edition" : [ "First edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Braiding sweetgrass" ]
+      },
+      "sort" : {
+        "title" : [ "Braiding sweetgrass /" ],
+        "author" : [ "Kimmerer, Robin Wall, 1953- author." ],
+        "creationdate" : [ "2013" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9052997012360249084" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P", "Alma-E" ],
+      "serviceMode" : [ "howovp", "Viewit" ],
+      "availability" : [ "not_restricted", "no_inventory" ],
+      "availabilityLinks" : null,
+      "availabilityLinksUrl" : null,
+      "displayedAvailability" : "Not available",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1571318712,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "e!98 p5ǂk56 2013eb 0",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9948827397703776",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge, and the teachings of plants" ],
+        "identifier" : [ "$$CISBN$$V9781571313560" ],
+        "creator" : [ "Robin Wall Kimmerer$$QRobin Wall Kimmerer" ],
+        "mms" : [ "9948827397703776" ],
+        "relation" : [ "$$Cform$$VBraiding sweetgrass$$Z9948025958803776" ],
+        "version" : [ "1" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9948827397703776" ],
+        "recordid" : [ "alma9948827397703776" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9948827397703776" ],
+        "sourcesystem" : [ "01UCSB_INST" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "9.41476" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "aulast" : [ "Robin Wall Kimmerer" ],
+        "au" : [ "Robin Wall Kimmerer" ],
+        "creatorfull" : [ "$$NRobin Wall Kimmerer$$LRobin Wall Kimmerer$$F$$Rauthor" ],
+        "isbn" : [ "9781571313560" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge, and the teachings of plants" ]
+      },
+      "sort" : {
+        "title" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge, and the teachings of plants" ],
+        "author" : [ "Robin Wall Kimmerer" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9009949344636775988" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9948827397703776"
+        } ],
+        "instCode" : "01UCSB_INST",
+        "instName" : "University of California Santa Barbara",
+        "instId" : "3776",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCSB_INST",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781571313560,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9923934846106531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Braiding sweetgrass : Indigenous wisdom, scientific knowledge, and the teachings of plants  / Robin Wall Kimmerer." ],
+        "identifier" : [ "$$CLC$$V  2020010509;$$CISBN$$V9781571311771;$$CISBN$$V1571311777;$$COCLC$$V(OCoLC)1143651514;$$COCLC$$V(OCoLC)on1143651514" ],
+        "creationdate" : [ "2020" ],
+        "lds09" : [ "\"©2020, Introduction by Robin Wall Kimmerer\"--Title page verso.", "Includes bibliographical references (pages 379-380)." ],
+        "creator" : [ "Kimmerer, Robin Wall, 1953- author.$$QKimmerer, Robin Wall" ],
+        "publisher" : [ "Minneapolis, Minnesota : Milkweed Editions" ],
+        "description" : [ "\"As a botanist, Robin Wall Kimmerer has been trained to ask questions of nature with the tools of science. As a member of the Citizen Potawatomi Nation, she embraces the notion that plants and animals are our oldest teachers. In 'Braiding sweetgrass,' Kimmerer brings these two lenses of knowledge together to take us on 'a journey that is every bit as mythic as it is scientific, as sacred as it is historical, as clever as it is wise.'\"-- Provided by publisher." ],
+        "mms" : [ "9923934846106531" ],
+        "edition" : [ "Second hardcover edition." ],
+        "contents" : [ "Introduction -- Preface -- Planting sweetgrass: Skywoman falling ; The council of pecans ; The gift of strawberries ; An offering ; Asters and goldenrod ; Learning the grammar of animacy -- Tending sweetgrass: Maple Sugar Moon ; Witch hazel ; A mother's work ; The consolation of water lilies ; Allegiance to gratitude -- Picking sweetgrass: Epiphany in the beans ; The three sisters ; Wisgaak Gokpenagen : a black ash basket ; Mishkos Kenomagwen : the teachings of grass ; Maple nation : a citizenship guide ; The honorable harvest -- Braiding sweetgrass: In the footsteps of Nanabozho : becoming Indigenous to place ; The sound of silverbells ; Sitting in a circle ; Burning cascade head ; Putting down roots ; Umbilicaria : the belly button of the world ; Old-growth children ; Witness to the rain -- Burning sweetgrass: Windigo footprints ; The sacred and the superfund ; People of corn, people of light ; Collateral damage ; Shkitagen : people of the seventh fire ; Defeating Windigo -- Epilogue: Returning the gift." ],
+        "genre" : [ "Autobiography", "autobiographies (literary genre)", "Biographies", "Autobiographies" ],
+        "place" : [ "Minneapolis, Minnesota :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©2013" ],
+        "lds29" : [ "text", "still image" ],
+        "lds30" : [ "volume" ],
+        "lds33" : [ "illustration", "polychrome" ],
+        "lds39" : [ "xx, 382 pages : color illustrations ; 23 cm" ],
+        "subject" : [ "Kimmerer, Robin Wall, 1953-", "Indian philosophy.", "Ethnoecology.", "Philosophy of nature.", "Human-plant relationships.", "Philosophy.", "Indians of North America.", "Botany", "Indians, North American", "Nature", "Philosophy", "botany.", "philosophy.", "Botany -- Philosophy", "Ethnoecology", "Human ecology -- Philosophy", "Human-plant relationships", "Indian philosophy", "Nature -- Effect of human beings on", "Philosophy of nature", "Potawatomi Indians", "Potawatomi Indians -- Social life and customs", "Brauch", "Indianer", "Indigenes Volk", "Lokales Wissen", "Natur", "Naturphilosophie", "Ökologie", "Potawatomi", "Weisheit", "Native American philosophy.", "Nature -- Philosophy", "Human ecology.", "Human influence on nature.", "Ethnobotany.", "Botany.", "Potawatomi Indians -- Biography", "Potawatomi Indians.", "Nordamerika" ],
+        "mesh" : [ "Botany", "Indians, North American", "Nature", "Philosophy", "Autobiography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9923934846106531" ],
+        "recordid" : [ "alma9923934846106531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1143651514" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "7.5318074" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2002160074" ],
+        "originatingSystemIDSubject" : [ "fst00484909", "040424839", "n2002160074" ],
+        "aulast" : [ "Kimmerer" ],
+        "aufirst" : [ "Robin Wall" ],
+        "auinit" : [ "R" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "creatorfull" : [ "$$NKimmerer, Robin Wall$$LKimmerer$$FRobin Wall$$Rauthor" ],
+        "date" : [ "2020 - 2013", "2020" ],
+        "isbn" : [ "9781571311771", "1571311777" ],
+        "notes" : [ "Includes bibliographical references (pages 379-380)." ],
+        "abstract" : [ "\"As a botanist, Robin Wall Kimmerer has been trained to ask questions of nature with the tools of science. As a member of the Citizen Potawatomi Nation, she embraces the notion that plants and animals are our oldest teachers. In 'Braiding sweetgrass,' Kimmerer brings these two lenses of knowledge together to take us on 'a journey that is every bit as mythic as it is scientific, as sacred as it is historical, as clever as it is wise.'\"-- Provided by publisher." ],
+        "cop" : [ "Minneapolis, Minnesota" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "(ocolc)1143651514", "(ocolc)on1143651514" ],
+        "lccn" : [ "2020010509" ],
+        "edition" : [ "Second hardcover edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Braiding sweetgrass : Indigenous wisdom, scientific knowledge, and the teachings of plants" ]
+      },
+      "sort" : {
+        "title" : [ "Braiding sweetgrass : Indigenous wisdom, scientific knowledge, and the teachings of plants /" ],
+        "author" : [ "Kimmerer, Robin Wall, 1953- author." ],
+        "creationdate" : [ "2020" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9052997012360249084" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9923934846106531"
+        } ],
+        "instCode" : "01UCS_UCM",
+        "instName" : "University of California Merced",
+        "instId" : "6534",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9923934846106531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1571311777,OCLC:,LCCN:2020010509&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991075153379302901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Braiding sweetgrass : Indigenous wisdom, scientific knowledge, and the teachings of plants " ],
+        "format" : [ "xx, 382 pages : color illustrations ; 23 cm", "illustration", "polychrome" ],
+        "identifier" : [ "$$CLC$$V  2020010509;$$CISBN$$V9781571311771;$$CISBN$$V1571311777;$$COCLC$$V(OCoLC)1143651514;$$COCLC$$V(OCoLC)on1143651514" ],
+        "creationdate" : [ "2020" ],
+        "creator" : [ "Kimmerer, Robin Wall, 1953- author.$$QKimmerer, Robin Wall" ],
+        "publisher" : [ "Minneapolis, Minnesota : Milkweed Editions" ],
+        "description" : [ "\"As a botanist, Robin Wall Kimmerer has been trained to ask questions of nature with the tools of science. As a member of the Citizen Potawatomi Nation, she embraces the notion that plants and animals are our oldest teachers. In 'Braiding sweetgrass,' Kimmerer brings these two lenses of knowledge together to take us on 'a journey that is every bit as mythic as it is scientific, as sacred as it is historical, as clever as it is wise.'\"-- Provided by publisher." ],
+        "mms" : [ "991075153379302901" ],
+        "dedupmemberids" : [ "991008780578102921" ],
+        "edition" : [ "Second hardcover edition." ],
+        "contents" : [ "Introduction -- Preface -- Planting sweetgrass: Skywoman falling ; The council of pecans ; The gift of strawberries ; An offering ; Asters and goldenrod ; Learning the grammar of animacy -- Tending sweetgrass: Maple Sugar Moon ; Witch hazel ; A mother's work ; The consolation of water lilies ; Allegiance to gratitude -- Picking sweetgrass: Epiphany in the beans ; The three sisters ; Wisgaak Gokpenagen : a black ash basket ; Mishkos Kenomagwen : the teachings of grass ; Maple nation : a citizenship guide ; The honorable harvest -- Braiding sweetgrass: In the footsteps of Nanabozho : becoming Indigenous to place ; The sound of silverbells ; Sitting in a circle ; Burning cascade head ; Putting down roots ; Umbilicaria : the belly button of the world ; Old-growth children ; Witness to the rain -- Burning sweetgrass: Windigo footprints ; The sacred and the superfund ; People of corn, people of light ; Collateral damage ; Shkitagen : people of the seventh fire ; Defeating Windigo -- Epilogue: Returning the gift." ],
+        "genre" : [ "Biography", "autobiographies (literary genre)", "Biographies", "Autobiographies" ],
+        "place" : [ "Minneapolis, Minnesota :" ],
+        "version" : [ "3" ],
+        "lds19" : [ "Indian philosophy", "Ethnoecology", "Philosophy of nature", "Human ecology -- Philosophy", "Nature -- Effect of human beings on", "Human-plant relationships", "Botany -- Philosophy", "Potawatomi Indians -- Biography", "Potawatomi Indians -- Social life and customs", "Botany", "Indians of North America", "Philosophy", "Kimmerer, Robin Wall, 1953-" ],
+        "lds51" : [ "1143651514" ],
+        "lds52" : [ "991075153379302901" ],
+        "lds58" : [ "Autobiographies." ],
+        "lds63" : [ "\"©2020, Introduction by Robin Wall Kimmerer\"--Title page verso.", "Includes bibliographical references (pages 379-380)." ],
+        "lds64" : [ "2020" ],
+        "subject" : [ "Indian philosophy", "Ethnoecology", "Philosophy of nature", "Human ecology -- Philosophy", "Nature -- Effect of human beings on", "Human-plant relationships", "Botany -- Philosophy", "Potawatomi Indians -- Biography", "Potawatomi Indians -- Social life and customs", "Botany", "Indians of North America", "Philosophy", "Kimmerer, Robin Wall, 1953-" ],
+        "mesh" : [ "Botany", "Indians, North American", "Nature", "Philosophy", "Autobiography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991075153379302901" ],
+        "recordid" : [ "alma991075153379302901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "on1143651514" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "7.2516775" ],
+        "isDedup" : true,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2002160074" ],
+        "originatingSystemIDSubject" : [ "fst00484909", "040424839", "n2002160074" ],
+        "aulast" : [ "Kimmerer" ],
+        "aufirst" : [ "Robin Wall" ],
+        "auinit" : [ "R" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "creatorfull" : [ "$$NKimmerer, Robin Wall$$LKimmerer$$FRobin Wall$$Rauthor" ],
+        "date" : [ "2020 - 2013", "2020" ],
+        "isbn" : [ "9781571311771", "1571311777" ],
+        "notes" : [ "Includes bibliographical references (pages 379-380)." ],
+        "abstract" : [ "\"As a botanist, Robin Wall Kimmerer has been trained to ask questions of nature with the tools of science. As a member of the Citizen Potawatomi Nation, she embraces the notion that plants and animals are our oldest teachers. In 'Braiding sweetgrass,' Kimmerer brings these two lenses of knowledge together to take us on 'a journey that is every bit as mythic as it is scientific, as sacred as it is historical, as clever as it is wise.'\"-- Provided by publisher." ],
+        "cop" : [ "Minneapolis, Minnesota" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "(ocolc)1143651514", "(ocolc)on1143651514" ],
+        "lccn" : [ "2020010509" ],
+        "edition" : [ "Second hardcover edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Braiding sweetgrass : Indigenous wisdom, scientific knowledge, and the teachings of plants" ]
+      },
+      "sort" : {
+        "title" : [ "Braiding sweetgrass : Indigenous wisdom, scientific knowledge, and the teachings of plants /" ],
+        "author" : [ "Kimmerer, Robin Wall, 1953- author." ],
+        "creationdate" : [ "2020" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "5" ],
+        "frbrgroupid" : [ "9038719852324406287" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1571311777,OCLC:,LCCN:2020010509&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991075153379302901"
+        } ],
+        "instCode" : "01CALS_PSU",
+        "instName" : "Cal Poly",
+        "instId" : "2920",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991008780578102921"
+        } ],
+        "instCode" : "01CALS_SOL",
+        "instName" : "Sonoma State University",
+        "instId" : "2921",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991075153379302901"
+        } ],
+        "instCode" : "01CALS_HUL",
+        "instName" : "Cal Poly Humboldt",
+        "instId" : "2909",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991075153379302901"
+        } ],
+        "instCode" : "01CALS_SJO",
+        "instName" : "San Jose State University",
+        "instId" : "2919",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1571311777,OCLC:,LCCN:2020010509&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "v2v",
+    "adaptor" : "Primo VE Deep Search",
+    "@id" : "https://na03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991011929639702901",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng;fre" ],
+        "title" : [ "Braiding sweetgrass " ],
+        "format" : [ "x, 390 pages ; 23 cm" ],
+        "identifier" : [ "$$CLC$$V  2013012563;$$CISBN$$V9781571313355;$$CISBN$$V1571313354;$$CISBN$$V9781571313560;$$CISBN$$V1571313567;$$COCLC$$V(OCoLC)829743464;$$COCLC$$V(OCoLC)ocn829743464" ],
+        "creationdate" : [ "2013" ],
+        "creator" : [ "Kimmerer, Robin Wall, 1953- author.$$QKimmerer, Robin Wall" ],
+        "publisher" : [ "Minneapolis, Minnesota : Milkweed Editions" ],
+        "description" : [ "As a botanist and professor of plant ecology, the author has spent a career learning how to ask questions of nature using the tools of science. As a Potawatomi woman, she learned from Elders, family, and history that the Potawatomi, as well as a majority of other cultures Indigenous to the Americas, consider plants and animals to be our oldest teachers. In this book, she brings these two lenses of knowing together to reveal what it means to see humans as \"the younger brothers of creation.\" As she explores these themes, she circles toward a central argument: the awakening of a wider ecological consciousness requires the acknowledgment and celebration of our reciprocal relationship with the world. Once we begin to listen for the languages of other beings, we can begin to understand the innumerable life-giving gifts the world provides us and learn to offer our thanks, our care, and our own gifts in return. -- Description from back cover." ],
+        "mms" : [ "991011929639702901" ],
+        "dedupmemberids" : [ "991067608287402901", "991071249517002901" ],
+        "addtitle" : [ "Braiding sweetgrass : Indigenous wisdom, scientific knowledge and the teachings of plants" ],
+        "edition" : [ "First edition." ],
+        "contents" : [ "Preface -- Planting Sweetgrass. Skywoman falling ; The council of pecans ; The gift of strawberries ; An offering ; Asters and goldenrod ; Learning the grammar of animacy -- Tending Sweetgrass. Maple sugar moon ; Witch hazel ; A mother's work ; The consolation of water lilies ; Allegiance to gratitude -- Picking Sweetgrass. Epiphany in the beans ; The three sisters ; Wisgaak Gokpenagen : a black ash basket ; Mishkos Kenomagwen : the teachings of grass ; Maple nation : a citizenship guide ; The honorable harvest -- Braiding Sweetgrass. In the footsteps of Nanabozho : becoming Indigenous to place ; The sound of silverbells ; Sitting in a circle ; Burning cascade head ; Putting down roots ; Umbilicaria : the belly button of the world ; Old-growth children ; Witness to the rain -- Burning Sweetgrass. Windigo footprints ; The sacred and the superfund ; People of corn, people of light ; Collateral damage ; Shkitagen : People of the seventh fire ; Defeating Windigo -- Epilogue. Returning the gift." ],
+        "genre" : [ "Biography", "autobiographies (literary genre)", "Biographies", "Autobiographies" ],
+        "relation" : [ "$$Cedition$$VLarge print version: Kimmerer, Robin Wall, 1953- Braiding sweetgrass. [Large print edition] Vancouver : Provincial Resource Centre for the Visually Impaired, 2025$$QBraiding sweetgrass.", "$$Cform$$VBraiding sweetgrass$$Z991067608287402901", "$$Cform$$VOnline version: Kimmerer, Robin Wall. Braiding sweetgrass$$QBraiding sweetgrass" ],
+        "place" : [ "Minneapolis, Minnesota :" ],
+        "version" : [ "1" ],
+        "lds19" : [ "Indian philosophy -- North America", "Ethnoecology", "Philosophy of nature", "Human ecology -- Philosophy", "Nature -- Effect of human beings on", "Human-plant relationships", "Botany -- Philosophy", "Potawatomi Indians -- Biography", "Potawatomi Indians -- Social life and customs", "Indians of North America", "Philosophy", "Botany", "Kimmerer, Robin Wall, 1953-" ],
+        "lds51" : [ "829743464" ],
+        "lds52" : [ "991011929639702901" ],
+        "lds56" : [ "Braiding sweetgrass : Indigenous wisdom, scientific knowledge and the teachings of plants" ],
+        "lds58" : [ "Autobiographies." ],
+        "lds63" : [ "Includes bibliographical references (pages [387]-388)." ],
+        "lds64" : [ "2013" ],
+        "subject" : [ "Indian philosophy -- North America", "Ethnoecology", "Philosophy of nature", "Human ecology -- Philosophy", "Nature -- Effect of human beings on", "Human-plant relationships", "Botany -- Philosophy", "Potawatomi Indians -- Biography", "Potawatomi Indians -- Social life and customs", "Indians of North America", "Philosophy", "Botany", "Kimmerer, Robin Wall, 1953-" ],
+        "mesh" : [ "Indians, North American", "Philosophy", "Botany", "Nature", "Autobiography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991011929639702901" ],
+        "recordid" : [ "alma991011929639702901" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "ocn829743464-01cals_network" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "5.438758" ],
+        "isDedup" : true,
+        "v2vScope" : "ArticlesBooksEtc"
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2002160074" ],
+        "originatingSystemIDSubject" : [ "fst00484909", "fst01242475", "n2002160074" ],
+        "aulast" : [ "Kimmerer" ],
+        "aufirst" : [ "Robin Wall" ],
+        "auinit" : [ "R" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "creatorfull" : [ "$$NKimmerer, Robin Wall$$LKimmerer$$FRobin Wall$$Rauthor" ],
+        "addtitle" : [ "Braiding sweetgrass : Indigenous wisdom, scientific knowledge and the teachings of plants" ],
+        "date" : [ "2013 - 2013", "2013" ],
+        "isbn" : [ "9781571313355", "1571313354", "9781571313560", "1571313567" ],
+        "notes" : [ "Includes bibliographical references (pages [387]-388)." ],
+        "abstract" : [ "As a botanist and professor of plant ecology, the author has spent a career learning how to ask questions of nature using the tools of science. As a Potawatomi woman, she learned from Elders, family, and history that the Potawatomi, as well as a majority of other cultures Indigenous to the Americas, consider plants and animals to be our oldest teachers. In this book, she brings these two lenses of knowing together to reveal what it means to see humans as \"the younger brothers of creation.\" As she explores these themes, she circles toward a central argument: the awakening of a wider ecological consciousness requires the acknowledgment and celebration of our reciprocal relationship with the world. Once we begin to listen for the languages of other beings, we can begin to understand the innumerable life-giving gifts the world provides us and learn to offer our thanks, our care, and our own gifts in return. -- Description from back cover." ],
+        "cop" : [ "Minneapolis, Minnesota" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "(ocolc)829743464" ],
+        "lccn" : [ "2013012563" ],
+        "edition" : [ "First edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Braiding sweetgrass" ]
+      },
+      "sort" : {
+        "title" : [ "Braiding sweetgrass /" ],
+        "author" : [ "Kimmerer, Robin Wall, 1953- author." ],
+        "creationdate" : [ "2013" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9031588440361070349" ]
+      }
+    },
+    "delivery" : {
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "link" : [ {
+        "displayLabel" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1571313354,OCLC:,LCCN:2013012563&jscmd=viewapi&callback=updateGBSCover",
+        "linkType" : "thumbnail",
+        "publicNote" : "",
+        "@id" : ":_0"
+      } ]
+    },
+    "enrichment" : { },
+    "otherInstDelivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991011929639702901"
+        } ],
+        "instCode" : "01CALS_HUL",
+        "instName" : "Cal Poly Humboldt",
+        "instId" : "2909",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991011929639702901"
+        } ],
+        "instCode" : "01CALS_USL",
+        "instName" : "Sacramento State",
+        "instId" : "1671",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991011929639702901"
+        } ],
+        "instCode" : "01CALS_UDH",
+        "instName" : "California State University, Dominguez Hills",
+        "instId" : "2905",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991011929639702901"
+        } ],
+        "instCode" : "01CALS_SDL",
+        "instName" : "San Diego State University Library",
+        "instId" : "2917",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991011929639702901"
+        } ],
+        "instCode" : "01CALS_UNO",
+        "instName" : "California State University, Northridge",
+        "instId" : "2914",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991011929639702901"
+        } ],
+        "instCode" : "01CALS_UCI",
+        "instName" : "California State University, Channel Islands",
+        "instId" : "2903",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991011929639702901"
+        } ],
+        "instCode" : "01CALS_CHI",
+        "instName" : "CSU, Chico",
+        "instId" : "2904",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991011929639702901"
+        } ],
+        "instCode" : "01CALS_UMB",
+        "instName" : "California State University, Monterey Bay",
+        "instId" : "2923",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991011929639702901"
+        } ],
+        "instCode" : "01CALS_MLM",
+        "instName" : "California State University Moss Landing Marine Laboratories",
+        "instId" : "2913",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991011929639702901"
+        } ],
+        "instCode" : "01CALS_ULA",
+        "instName" : "California State University, Los Angeles",
+        "instId" : "2911",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991011929639702901"
+        } ],
+        "instCode" : "01CALS_UST",
+        "instName" : "California State University, Stanislaus",
+        "instId" : "2922",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991011929639702901"
+        } ],
+        "instCode" : "01CALS_PSU",
+        "instName" : "Cal Poly",
+        "instId" : "2920",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01CALS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1571313354,OCLC:,LCCN:2013012563&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "addlink",
+        "linkURL" : "http://books.google.com/books?vid=isbn9781571313355",
+        "displayLabel" : "Additional Information at Google Books"
+      } ],
+      "hasD" : null
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9913197177406531",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "Braiding sweetgrass  / Robin Wall Kimmerer." ],
+        "identifier" : [ "$$CISBN$$V9781571318718;$$CISBN$$V1571318712;$$CISBN$$V9781306435529;$$CISBN$$V1306435528;$$CISBN$$V9781571313560;$$CPUBNUM$$VMWT11783580;$$COCLC$$V(OCoLC)868925013;$$COCLC$$V(OCoLC)ocn868925013;$$CISBN$$V1571313354;$$CISBN$$V1571313567" ],
+        "creationdate" : [ "2013" ],
+        "lds09" : [ "Includes bibliographical references (pages [387]-388)." ],
+        "creator" : [ "Kimmerer, Robin Wall, 1953- author.$$QKimmerer, Robin Wall" ],
+        "publisher" : [ "Minneapolis, Minnesota : Milkweed Editions" ],
+        "description" : [ "\"As a botanist, Robin Wall Kimmerer has been trained to ask questions of nature with the tools of science. As a member of the Citizen Potawatomi Nation, she embraces the notion that plants and animals are our oldest teachers. In Braiding Sweetgrass, Kimmerer brings these two lenses of knowledge together to take us on \"a journey that is every bit as mythic as it is scientific, as sacred as it is historical, as clever as it is wise\" (Elizabeth Gilbert). Drawing on her life as an Indigenous scientist, a mother, and a woman, Kimmerer shows how other living beings--asters and goldenrod, strawberries and squash, salamanders, algae, and sweetgrass--offer us gifts and lessons, even if we've forgotten how to hear their voices. In a rich braid of reflections that range from the creation of Turtle Island to the forces that threaten its flourishing today, she circles toward a central argument: that the awakening of a wider ecological consciousness requires the acknowledgment and celebration of our reciprocal relationship with the rest of the living world. For only when we can hear the languages of other beings will we be capable of understanding the generosity of the earth, and learn to give our own gifts in return.\"-- Provided by publisher" ],
+        "mms" : [ "9913197177406531" ],
+        "addtitle" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge and the teachings of plants" ],
+        "edition" : [ "First edition." ],
+        "contents" : [ "Preface -- Planting Sweetgrass: Skywoman falling ; The council of pecans ; The gift of strawberries ; An offering ; Asters and goldenrod ; Learning the grammar of animacy -- Tending Sweetgrass: Maple sugar moon ; Witch hazel ; A mother's work ; The consolation of water lilies ; Allegiance to gratitude -- Picking Sweetgrass: Epiphany in the beans ; The three sisters ; Wisgaak Gokpenagen : a black ash basket ; Mishkos Kenomagwen : the teachings of grass ; Maple nation : a citizenship guide ; The honorable harvest -- Braiding Sweetgrass: In the footsteps of Nanabozho : becoming indigenous to place ; The sound of silverbells ; Sitting in a circle ; Burning cascade head ; Putting down roots ; Umbilicaria : the belly button of the world ; Old-growth children ; Witness to the rain -- Burning Sweetgrass: Windigo footprints ; The sacred and the superfund ; People of corn, people of light ; Collateral damage ; Shkitagen : People of the seventh fire ; Defeating Windigo -- Epilogue: Returning the gift -- Notes ; Sources ; Acknowledgments." ],
+        "genre" : [ "Electronic books", "Biography", "Biographies" ],
+        "relation" : [ "$$Cform$$VBraiding sweetgrass$$Z9916874538506531", "$$Cform$$VLink to related record$$Z9913298870506531", "$$Cform$$VLink to related record$$Z9923985992106531", "$$Cform$$VPrint version: Kimmerer, Robin Wall, 1953- Braiding sweetgrass. First edition. Minneapolis, Minnesota : Milkweed Editions, 2013$$QBraiding sweetgrass..$$Z9913298870506531" ],
+        "place" : [ "Minneapolis, Minnesota :" ],
+        "version" : [ "1" ],
+        "lds13" : [ "©2013" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "online resource" ],
+        "lds39" : [ "1 online resource (x, 390 pages)" ],
+        "subject" : [ "Kimmerer, Robin Wall, 1953-", "Indian philosophy -- North America", "Ethnoecology.", "Philosophy of nature.", "Human-plant relationships.", "Potawatomi Indians -- Biography", "Indians of North America.", "Philosophy.", "Botany.", "Indian philosophy.", "Electronic books.", "Nature -- Essays", "Nature -- Plants -- General", "Science -- Life Sciences -- Botany", "Indians, North American", "Philosophy", "Botany", "Nature", "Native peoples -- Ecology", "e-books.", "philosophy.", "botany.", "SOCIAL SCIENCE -- Discrimination & Race Relations", "SOCIAL SCIENCE -- Minority Studies", "Botany -- Philosophy", "Human ecology -- Philosophy", "Human-plant relationships", "Indian philosophy", "Ethnoecology", "Nature -- Effect of human beings on", "Philosophy of nature", "Potawatomi Indians", "Potawatomi Indians -- Social life and customs", "Indigenes Volk", "Naturphilosophie", "Naturverständnis", "Ökologie", "Botanik", "Potawatomi" ],
+        "mesh" : [ "Indians, North American", "Philosophy", "Botany", "Nature", "Biography" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "9913197177406531" ],
+        "recordid" : [ "alma9913197177406531" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9403039-ucladb" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "4.70738" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2002160074" ],
+        "originatingSystemIDSubject" : [ "fst00484909", "n2002160074" ],
+        "aulast" : [ "Kimmerer" ],
+        "aufirst" : [ "Robin Wall" ],
+        "auinit" : [ "R" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "creatorfull" : [ "$$NKimmerer, Robin Wall$$LKimmerer$$FRobin Wall$$Rauthor" ],
+        "addtitle" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge and the teachings of plants" ],
+        "date" : [ "2013 - 2013", "2013" ],
+        "isbn" : [ "9781571318718", "1571318712", "9781306435529", "1306435528", "9781571313560", "1571313354", "1571313567" ],
+        "notes" : [ "Includes bibliographical references (pages [387]-388)." ],
+        "abstract" : [ "\"As a botanist, Robin Wall Kimmerer has been trained to ask questions of nature with the tools of science. As a member of the Citizen Potawatomi Nation, she embraces the notion that plants and animals are our oldest teachers. In Braiding Sweetgrass, Kimmerer brings these two lenses of knowledge together to take us on \"a journey that is every bit as mythic as it is scientific, as sacred as it is historical, as clever as it is wise\" (Elizabeth Gilbert). Drawing on her life as an Indigenous scientist, a mother, and a woman, Kimmerer shows how other living beings--asters and goldenrod, strawberries and squash, salamanders, algae, and sweetgrass--offer us gifts and lessons, even if we've forgotten how to hear their voices. In a rich braid of reflections that range from the creation of Turtle Island to the forces that threaten its flourishing today, she circles toward a central argument: that the awakening of a wider ecological consciousness requires the acknowledgment and celebration of our reciprocal relationship with the rest of the living world. For only when we can hear the languages of other beings will we be capable of understanding the generosity of the earth, and learn to give our own gifts in return.\"-- Provided by publisher" ],
+        "cop" : [ "Minneapolis, Minnesota" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "(ocolc)868925013" ],
+        "edition" : [ "First edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Braiding sweetgrass" ],
+        "url" : [ "https://samples.overdrive.com/braiding-sweetgrass?.epub-sample.overdrive.com" ]
+      },
+      "sort" : {
+        "title" : [ "Braiding sweetgrass /" ],
+        "author" : [ "Kimmerer, Robin Wall, 1953- author." ],
+        "creationdate" : [ "2013" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9078605940664020800" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913298870506531"
+        } ],
+        "instCode" : "01CDL_SCR_INST",
+        "instName" : "University of California Santa Cruz",
+        "instId" : "4876",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913298870506531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913298870506531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913298870506531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9913298870506531"
+        } ],
+        "instCode" : "01CDL_RIV_INST",
+        "instName" : "University of California Riverside",
+        "instId" : "4706",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1571318712,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://samples.overdrive.com/braiding-sweetgrass?.epub-sample.overdrive.com",
+        "displayLabel" : "Excerpts"
+      }, {
+        "@id" : ":_2",
+        "linkType" : "linktorsrc",
+        "linkURL" : "http://images.contentreserve.com/ImageType-100/1486-1/{0D6F3F9C-7A2A-4731-8E45-A42710B87B2F}Img100.jpg",
+        "displayLabel" : "Image"
+      }, {
+        "@id" : ":_3",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://images.yourcloudlibrary.com/delivery/img?type=DOCUMENTIMAGE&documentID=ek1zdg9&token=nobody",
+        "displayLabel" : "Image"
+      }, {
+        "@id" : ":_4",
+        "linkType" : "linktorsrc",
+        "linkURL" : "https://images.yourcloudlibrary.com/delivery/img?type=DOCUMENTIMAGE&documentID=ek1zdr9&token=nobody",
+        "displayLabel" : "Image"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "pnx" : {
+      "search" : {
+        "description" : [ "A New York Times bestseller A Washington Post bestseller A Los Angeles Times bestseller Named a \"Best Essay Collection of the Decade\" by Literary Hub A Book Riot \"Favorite Summer Read of 2020\" A Food Tank Fall 2020 Reading Recommendation As a botanist, Robin Wall Kimmerer has been trained to ask questions of nature with the tools of science. As a member of the Citizen Potawatomi Nation, she embraces the notion that plants and animals are our oldest teachers. In Braiding Sweetgrass, Kimmerer brings these two lenses of knowledge together to take us on \"a journey that is every bit as mythic as it is scientific, as sacred as it is historical, as clever as it is wise\" (Elizabeth Gilbert). Drawing on her life as an indigenous scientist, and as a woman, Kimmerer shows how other living beings—asters and goldenrod, strawberries and squash, salamanders, algae, and sweetgrass—offer us gifts and lessons, even if we've forgotten how to hear their voices. In reflections that range from the creation of Turtle Island to the forces that threaten its flourishing today, she circles toward a central argument: that the awakening of ecological consciousness requires the acknowledgment and celebration of our reciprocal relationship with the rest of the living world. For only when we can hear the languages of other beings will we be capable of understanding the generosity of the earth, and learn to give our own gifts in return." ],
+        "title" : [ "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge and the Teachings of Plants" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "9781571318718", "1571318712", "9781571313560", "1571313567", "9780141991955", "014199195X", "9781571318718", "1571318712", "9780141991962", "0141991968" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Milkweed Editions", "Penguin Books", "Penguin" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2013" ],
+        "enddate" : [ "2013" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNqFkbtLA0EQh09EMcSrbC0sBLEI7PtRmhgfEEyh2B57u3PnkSWrt2vin--GCwRsrIZhPr7hN3NUlFoqzCWmWEmsjv_0p8VICaUJR5ieFWWMXY241lhTLkfFxbQ3nevW7dXrFiC1vYnxvDhpjI9Q7uu4eH-Yv82eJovl4_PsbjExkkpFJxwx1GhLnVWYkNphhgWqOUI1FWAbRlEmGmUJka6hVBjkjOFOMIc1s6ah4-JyEH9C76ENVR3CKlZZnn08j2-HcetDbXzqkodu7eCnsiYZH9qKCcKEyjEzez2wYQO967sN7GXL-xeEcnRCMNMZu9lv7MPXN8RUwQ6zsE698dV8OsMEE8HVYbmJK9jGj-BTrDYeBmu-MMpxd2cU5H_28A36C5DxeWA" ],
+        "scope" : [ "YSPEL", "GKADR", "AHRNR" ],
+        "contributor" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2013" ],
+        "subject" : [ "Biography", "Botany", "Ecology", "Effect of human beings on", "Ethnoecology", "Human ecology", "Human-plant relationships", "Indian philosophy", "Indigenous peoples", "Manners and customs", "Nature", "Philosophy", "Philosophy of nature", "Potawatomi Indians", "Social life and customs", "Sociology" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "A New York Times bestseller A Washington Post bestseller A Los Angeles Times bestseller Named a \"Best Essay Collection of the Decade\" by Literary Hub A Book Riot \"Favorite Summer Read of 2020\" A Food Tank Fall 2020 Reading Recommendation As a botanist, Robin Wall Kimmerer has been trained to ask questions of nature with the tools of science. As a member of the Citizen Potawatomi Nation, she embraces the notion that plants and animals are our oldest teachers. In Braiding Sweetgrass, Kimmerer brings these two lenses of knowledge together to take us on \"a journey that is every bit as mythic as it is scientific, as sacred as it is historical, as clever as it is wise\" (Elizabeth Gilbert). Drawing on her life as an indigenous scientist, and as a woman, Kimmerer shows how other living beings—asters and goldenrod, strawberries and squash, salamanders, algae, and sweetgrass—offer us gifts and lessons, even if we've forgotten how to hear their voices. In reflections that range from the creation of Turtle Island to the forces that threaten its flourishing today, she circles toward a central argument: that the awakening of ecological consciousness requires the acknowledgment and celebration of our reciprocal relationship with the rest of the living world. For only when we can hear the languages of other beings will we be capable of understanding the generosity of the earth, and learn to give our own gifts in return." ],
+        "format" : [ "1 online resource (320 pages)" ],
+        "type" : [ "book" ],
+        "title" : [ "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge and the Teachings of Plants" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "contributor" : [ "Kimmerer, Robin Wall" ],
+        "edition" : [ "1" ],
+        "publisher" : [ "La Vergne: Milkweed Editions" ],
+        "creationdate" : [ "2013" ],
+        "identifier" : [ "ISBN: 9781571318718", "ISBN: 1571318712", "ISBN: 9781571313560", "ISBN: 1571313567", "ISBN: 9780141991955", "ISBN: 014199195X", "EISBN: 9781571318718", "EISBN: 1571318712", "EISBN: 9780141991962", "EISBN: 0141991968", "OCLC: 868925013" ],
+        "language" : [ "eng" ],
+        "relation" : [ "Penguin Ecology" ],
+        "subject" : [ "Biography ;  Botany ;  Ecology ;  Effect of human beings on ;  Ethnoecology ;  Human ecology ;  Human-plant relationships ;  Indian philosophy ;  Indigenous peoples ;  Manners and customs ;  Nature ;  Philosophy ;  Philosophy of nature ;  Potawatomi Indians ;  Social life and customs ;  Sociology" ],
+        "keyword" : [ "Kimmerer, Robin Wall ;  Nonfiction" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9781571318718", "1571318712", "9781571313560", "1571313567", "9780141991955", "014199195X" ],
+        "abstract" : [ "A New York Times bestseller A Washington Post bestseller A Los Angeles Times bestseller Named a \"Best Essay Collection of the Decade\" by Literary Hub A Book Riot \"Favorite Summer Read of 2020\" A Food Tank Fall 2020 Reading Recommendation As a botanist, Robin Wall Kimmerer has been trained to ask questions of nature with the tools of science. As a member of the Citizen Potawatomi Nation, she embraces the notion that plants and animals are our oldest teachers. In Braiding Sweetgrass, Kimmerer brings these two lenses of knowledge together to take us on \"a journey that is every bit as mythic as it is scientific, as sacred as it is historical, as clever as it is wise\" (Elizabeth Gilbert). Drawing on her life as an indigenous scientist, and as a woman, Kimmerer shows how other living beings—asters and goldenrod, strawberries and squash, salamanders, algae, and sweetgrass—offer us gifts and lessons, even if we've forgotten how to hear their voices. In reflections that range from the creation of Turtle Island to the forces that threaten its flourishing today, she circles toward a central argument: that the awakening of ecological consciousness requires the acknowledgment and celebration of our reciprocal relationship with the rest of the living world. For only when we can hear the languages of other beings will we be capable of understanding the generosity of the earth, and learn to give our own gifts in return." ],
+        "edition" : [ "1" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "addau" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge and the Teachings of Plants" ],
+        "seriestitle" : [ "Penguin Ecology" ],
+        "date" : [ "2013" ],
+        "risdate" : [ "2013" ],
+        "eisbn" : [ "9781571318718", "1571318712", "9780141991962", "0141991968" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "La Vergne" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "868925013" ],
+        "tpages" : [ "1 online resource (320 pages)" ]
+      },
+      "facets" : {
+        "topic" : [ "Biography", "Botany", "Ecology", "Effect of human beings on", "Ethnoecology", "Human ecology", "Human-plant relationships", "Indian philosophy", "Indigenous peoples", "Manners and customs", "Nature", "Philosophy", "Philosophy of nature", "Potawatomi Indians", "Social life and customs", "Sociology" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "Perlego", "Global Title Index", "OverDrive Ebooks" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-a73783-5040f9c3dc8122bd14160b500b36ecf430504f8c227df336a0daa5d64d194caf3" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2013" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Braiding Sweetgrass" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2013" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "proquest_perle" ],
+        "recordid" : [ "cdi_perlego_books_3781225" ],
+        "addsrcrecordid" : [ "eNqFkbtLA0EQh09EMcSrbC0sBLEI7PtRmhgfEEyh2B57u3PnkSWrt2vin--GCwRsrIZhPr7hN3NUlFoqzCWmWEmsjv_0p8VICaUJR5ieFWWMXY241lhTLkfFxbQ3nevW7dXrFiC1vYnxvDhpjI9Q7uu4eH-Yv82eJovl4_PsbjExkkpFJxwx1GhLnVWYkNphhgWqOUI1FWAbRlEmGmUJka6hVBjkjOFOMIc1s6ah4-JyEH9C76ENVR3CKlZZnn08j2-HcetDbXzqkodu7eCnsiYZH9qKCcKEyjEzez2wYQO967sN7GXL-xeEcnRCMNMZu9lv7MPXN8RUwQ6zsE698dV8OsMEE8HVYbmJK9jGj-BTrDYeBmu-MMpxd2cU5H_28A36C5DxeWA" ],
+        "sourcerecordid" : [ "EBC1212658" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-a73783-5040f9c3dc8122bd14160b500b36ecf430504f8c227df336a0daa5d64d194caf3" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC1212658" ],
+        "gtiid" : [ "globaltitleindex_catalog_462468187" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0024164696" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest_perle&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Braiding+Sweetgrass%3A+Indigenous+Wisdom%2C+Scientific+Knowledge+and+the+Teachings+of+Plants&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2013&rft.isbn=9781571318718&rft.eisbn=9781571318718&rft.edition=1&rft.pub=Milkweed+Editions&rft.place=La+Vergne&rft.series=Penguin+Ecology&rft_id=info:oclcnum/868925013&rft_dat=<proquest_perle>EBC1212658</proquest_perle>&svc_dat=viewit&rft_pqid=EBC1212658"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_perlego_books_3781225"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge and the teachings of plants" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "9780141991955", "014199195X" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Penguin" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2020" ],
+        "enddate" : [ "2020" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNotzMtKxDAUgOGCCMrYd8jCpYVz0qQ5caeDNxhwMxtXkstJJ1pTmVT6-iq6-f_dd9K01hCgQmvRan3WtLW-AYC0A4KC8-bl9uhyzGUUdWVexqOrVVyLXGIeucxfVay5xvnjStSQuSw55SDey7xOHEcWrkSxHFgs7MLhR6liTuJzcmWpF81pclPl9v-bZn9_t98-drvnh6ftza4LpKkjhYRRJckGeiON9lF68JzAY0Tn-xh80kNSSXmSFGEgmbRObBQ5TASb5vKPLTm_hvxbtAYNyr5XBpQiq5HgGy6FTW0" ],
+        "scope" : [ "RYH" ],
+        "creationdate" : [ "2020" ],
+        "subject" : [ "Ethnoecology", "Human-plant relationships", "Indian philosophy", "Philosophy of nature" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1971712334704489518$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book" ],
+        "title" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge and the teachings of plants" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "publisher" : [ "London: Penguin" ],
+        "creationdate" : [ "2020" ],
+        "identifier" : [ "ISBN: 9780141991955", "ISBN: 014199195X" ],
+        "language" : [ "eng" ],
+        "subject" : [ "Ethnoecology ;  Human-plant relationships ;  Indian philosophy ;  Philosophy of nature" ],
+        "keyword" : [ "Botany -- Philosophy ;  Human ecology -- Philosophy ;  Kimmerer, Robin Wall ;  Nature -- Effect of human beings on ;  Potawatomi Indians -- Social life and customs" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9780141991955", "014199195X" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge and the teachings of plants" ],
+        "date" : [ "2020" ],
+        "risdate" : [ "2020" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "London" ],
+        "pub" : [ "Penguin" ]
+      },
+      "facets" : {
+        "topic" : [ "Ethnoecology", "Human-plant relationships", "Indian philosophy", "Philosophy of nature" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "CiNii Complete" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-c858-84181d4f2e7037275bd2b0bef0b1d1ab3dcbf56f4f4b828d0682f55fe748a1f80" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2020" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge and the teachings of plants" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2020" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "nii" ],
+        "recordid" : [ "cdi_nii_cinii_1971712334704489518" ],
+        "addsrcrecordid" : [ "eNotzMtKxDAUgOGCCMrYd8jCpYVz0qQ5caeDNxhwMxtXkstJJ1pTmVT6-iq6-f_dd9K01hCgQmvRan3WtLW-AYC0A4KC8-bl9uhyzGUUdWVexqOrVVyLXGIeucxfVay5xvnjStSQuSw55SDey7xOHEcWrkSxHFgs7MLhR6liTuJzcmWpF81pclPl9v-bZn9_t98-drvnh6ftza4LpKkjhYRRJckGeiON9lF68JzAY0Tn-xh80kNSSXmSFGEgmbRObBQ5TASb5vKPLTm_hvxbtAYNyr5XBpQiq5HgGy6FTW0" ],
+        "sourcerecordid" : [ "BC02987315" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-c858-84181d4f2e7037275bd2b0bef0b1d1ab3dcbf56f4f4b828d0682f55fe748a1f80" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0023984264" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-nii&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Braiding+sweetgrass+%3A+indigenous+wisdom%2C+scientific+knowledge+and+the+teachings+of+plants&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2020&rft.isbn=9780141991955&rft.pub=Penguin&rft.place=London&rft_dat=<nii>BC02987315</nii>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_nii_cinii_1971712334704489518"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge, and the teachings of plants" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "9781571311771", "1571311777" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Milkweed Editions" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "2020" ],
+        "enddate" : [ "2020" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNotzMtKxDAUgOGADKhj3yELl1M456TJadzp4A0G3OjGjcRcOtGayqTS11fRzf_vviPRWO5RMypEZlyJUwICQNBgj0VT6xsAkDUIHZyI56uDyyGXQdYlxnk4uFrlhcwl5CGW6avKJdcwfWxk9TmWOafs5XuZljGGIW6kK0HO-yjn6Pz-h6lySvJzdGWuZ2KV3Fhj8_-1eLq5ftzetbuH2_vt5a51WltoO28UJaVUJEcmee1NUOrVWLDkkrfYs2NKrIzqgSKTCx0YthwoJnIMa3H-55acX3z-LVpG7Kzqu15hrzWxgW-VI07h" ],
+        "scope" : [ "RYH" ],
+        "creationdate" : [ "2020" ],
+        "subject" : [ "Ethnoecology", "Human-plant relationships", "Indian philosophy", "Philosophy of nature" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "backlink" : [ "$$Uhttps://cir.nii.ac.jp/crid/1971149384831855276$$DView record in CiNii$$Hfree_for_read$$Pomit_proxy_false" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book" ],
+        "title" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge, and the teachings of plants" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "publisher" : [ "Minneapolis, Minn: Milkweed Editions" ],
+        "creationdate" : [ "2020" ],
+        "identifier" : [ "ISBN: 9781571311771", "ISBN: 1571311777", "LCCN: 2020010509" ],
+        "language" : [ "eng" ],
+        "subject" : [ "Ethnoecology ;  Human-plant relationships ;  Indian philosophy ;  Philosophy of nature" ],
+        "keyword" : [ "Botany -- Philosophy ;  Human ecology -- Philosophy ;  Kimmerer, Robin Wall ;  Nature -- Effect of human beings on ;  Potawatomi Indians -- Biography ;  Potawatomi Indians -- Social life and customs" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9781571311771", "1571311777" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge, and the teachings of plants" ],
+        "date" : [ "2020" ],
+        "risdate" : [ "2020" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "Minneapolis, Minn" ],
+        "pub" : [ "Milkweed Editions" ]
+      },
+      "facets" : {
+        "topic" : [ "Ethnoecology", "Human-plant relationships", "Indian philosophy", "Philosophy of nature" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "CiNii Complete" ],
+        "frbrgroupid" : [ "cdi_FETCH-LOGICAL-a5590-4c632f333e2a26fc5c6d33b69092afc9187a72f7363802e72ad406797d2ef2a70" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2020" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Braiding sweetgrass : indigenous wisdom, scientific knowledge, and the teachings of plants" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2020" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "nii" ],
+        "recordid" : [ "cdi_nii_cinii_1971149384831855276" ],
+        "addsrcrecordid" : [ "eNotzMtKxDAUgOGADKhj3yELl1M456TJadzp4A0G3OjGjcRcOtGayqTS11fRzf_vviPRWO5RMypEZlyJUwICQNBgj0VT6xsAkDUIHZyI56uDyyGXQdYlxnk4uFrlhcwl5CGW6avKJdcwfWxk9TmWOafs5XuZljGGIW6kK0HO-yjn6Pz-h6lySvJzdGWuZ2KV3Fhj8_-1eLq5ftzetbuH2_vt5a51WltoO28UJaVUJEcmee1NUOrVWLDkkrfYs2NKrIzqgSKTCx0YthwoJnIMa3H-55acX3z-LVpG7Kzqu15hrzWxgW-VI07h" ],
+        "sourcerecordid" : [ "BD08952649" ],
+        "originalsourceid" : [ "FETCH-LOGICAL-a5590-4c632f333e2a26fc5c6d33b69092afc9187a72f7363802e72ad406797d2ef2a70" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0023984262" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-nii&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Braiding+sweetgrass+%3A+indigenous+wisdom%2C+scientific+knowledge%2C+and+the+teachings+of+plants&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2020&rft.isbn=9781571311771&rft.pub=Milkweed+Editions&rft.place=Minneapolis%2C+Minn&rft_dat=<nii>BD08952649</nii>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_nii_cinii_1971149384831855276"
+  }, {
+    "pnx" : {
+      "search" : {
+        "description" : [ "As a botanist and professor of plant ecology, Robin Wall Kimmerer has spent a career learning how to ask questions of nature using the tools of science. As a Potawatomi woman, she learned from elders, family, and history that the Potawatomi, as well as a majority of other cultures indigenous to this land, consider plants and animals to be our oldest teachers. In Braiding Sweetgrass, Kimmerer brings these two lenses of knowing together to reveal what it means to see humans as \"the younger brothers of creation.\" As she explores these themes she circles toward a central argument: the awakening of a wider ecological consciousness requires the acknowledgement and celebration of our reciprocal relationship with the world. Once we begin to listen for the languages of other beings, we can begin to understand the innumerable life-giving gifts the world provides us and learn to offer our thanks, our care, and our own gifts in return--From back cover." ],
+        "title" : [ "Braiding sweetgrass / Robin Wall Kimmerer" ],
+        "creator" : [ "Kimmerer, Robin Wall, 1953-" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall, 1953-" ],
+        "isbn" : [ "9781571318718", "1571313567", "1571318712", "1571313354", "9781571313560", "9781571313355" ],
+        "fulltext" : [ "true" ],
+        "rsrctype" : [ "book" ],
+        "startdate" : [ "20130101" ],
+        "enddate" : [ "20130101" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNqVyrEKwjAQANCACIr2HzLqIN4RwyWroghuIjiWVM8SSVvNtfj7Lv6A01veSBWeHFpCg47QTVQh8gQAhA2ghalabnOI99jWWj7MfZ2DiF7rc1fFVl9DSvoUm4Yz57kaP0ISLn7O1OKwv-yOq1fu3gNLXzZRbpxSaLkbpETvPREZS-aP-gVk7zUf" ],
+        "scope" : [ "7S9", "L.6" ],
+        "creationdate" : [ "2013" ],
+        "subject" : [ "Biography", "Botany", "Effect of human beings on", "Essays", "Ethnoecology", "Human ecology", "Human-plant relationships", "Indian philosophy", "Indians of North America", "Life sciences", "Manners and customs", "Nature", "Philosophy", "Philosophy of nature", "Plants", "Potawatomi Indians", "Science", "Social life and customs" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "description" : [ "As a botanist and professor of plant ecology, Robin Wall Kimmerer has spent a career learning how to ask questions of nature using the tools of science. As a Potawatomi woman, she learned from elders, family, and history that the Potawatomi, as well as a majority of other cultures indigenous to this land, consider plants and animals to be our oldest teachers. In Braiding Sweetgrass, Kimmerer brings these two lenses of knowing together to reveal what it means to see humans as \"the younger brothers of creation.\" As she explores these themes she circles toward a central argument: the awakening of a wider ecological consciousness requires the acknowledgement and celebration of our reciprocal relationship with the world. Once we begin to listen for the languages of other beings, we can begin to understand the innumerable life-giving gifts the world provides us and learn to offer our thanks, our care, and our own gifts in return--From back cover." ],
+        "type" : [ "book" ],
+        "title" : [ "Braiding sweetgrass / Robin Wall Kimmerer" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Kimmerer, Robin Wall, 1953-" ],
+        "edition" : [ "First edition" ],
+        "creationdate" : [ "2013" ],
+        "identifier" : [ "ISBN: 9781571318718", "ISBN: 1571313567", "ISBN: 1571318712", "ISBN: 1571313354", "ISBN: 9781571313560", "ISBN: 9781571313355" ],
+        "language" : [ "eng" ],
+        "subject" : [ "Biography ;  Botany ;  Effect of human beings on ;  Essays ;  Ethnoecology ;  Human ecology ;  Human-plant relationships ;  Indian philosophy ;  Indians of North America ;  Life sciences ;  Manners and customs ;  Nature ;  Philosophy ;  Philosophy of nature ;  Plants ;  Potawatomi Indians ;  Science ;  Social life and customs" ],
+        "keyword" : [ "1953 ;  General ;  Kimmerer, Robin Wall" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "9781571318718", "1571313567", "1571318712", "1571313354", "9781571313560", "9781571313355" ],
+        "abstract" : [ "As a botanist and professor of plant ecology, Robin Wall Kimmerer has spent a career learning how to ask questions of nature using the tools of science. As a Potawatomi woman, she learned from elders, family, and history that the Potawatomi, as well as a majority of other cultures indigenous to this land, consider plants and animals to be our oldest teachers. In Braiding Sweetgrass, Kimmerer brings these two lenses of knowing together to reveal what it means to see humans as \"the younger brothers of creation.\" As she explores these themes she circles toward a central argument: the awakening of a wider ecological consciousness requires the acknowledgement and celebration of our reciprocal relationship with the world. Once we begin to listen for the languages of other beings, we can begin to understand the innumerable life-giving gifts the world provides us and learn to offer our thanks, our care, and our own gifts in return--From back cover." ],
+        "edition" : [ "First edition" ],
+        "au" : [ "Kimmerer, Robin Wall, 1953-" ],
+        "btitle" : [ "Braiding sweetgrass / Robin Wall Kimmerer" ],
+        "date" : [ "2013-01-01" ],
+        "risdate" : [ "2013" ],
+        "ristype" : [ "BOOK" ]
+      },
+      "facets" : {
+        "topic" : [ "Biography", "Botany", "Effect of human beings on", "Essays", "Ethnoecology", "Human ecology", "Human-plant relationships", "Indian philosophy", "Indians of North America", "Life sciences", "Manners and customs", "Nature", "Philosophy", "Philosophy of nature", "Plants", "Potawatomi Indians", "Science", "Social life and customs" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "AGRICOLA", "AGRICOLA - Academic" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_miscellaneous_19997773573" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall, 1953-" ],
+        "rsrctype" : [ "books" ],
+        "creationdate" : [ "2013" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Braiding sweetgrass / Robin Wall Kimmerer" ],
+        "author" : [ "Kimmerer, Robin Wall, 1953-" ],
+        "creationdate" : [ "20130101" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_miscellaneous_1999777357" ],
+        "addsrcrecordid" : [ "eNqVyrEKwjAQANCACIr2HzLqIN4RwyWroghuIjiWVM8SSVvNtfj7Lv6A01veSBWeHFpCg47QTVQh8gQAhA2ghalabnOI99jWWj7MfZ2DiF7rc1fFVl9DSvoUm4Yz57kaP0ISLn7O1OKwv-yOq1fu3gNLXzZRbpxSaLkbpETvPREZS-aP-gVk7zUf" ],
+        "sourcerecordid" : [ "1999777357" ],
+        "originalsourceid" : [ "FETCH-proquest_miscellaneous_19997773573" ],
+        "sourcetype" : [ "Aggregation Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "1999777357" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0023585842" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Braiding+sweetgrass+%2F+Robin+Wall+Kimmerer&rft.au=Kimmerer%2C+Robin+Wall%2C+1953-&rft.date=2013-01-01&rft.isbn=9781571318718&rft.edition=First+edition&rft_dat=<proquest>1999777357</proquest>&svc_dat=viewit&rft_pqid=1999777357"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_miscellaneous_1999777357"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Braiding sweetgrass" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "1571313567", "1571313354", "9781571313560", "9781571313355" ],
+        "fulltext" : [ "false" ],
+        "general" : [ "Milkweed Editions" ],
+        "rsrctype" : [ "book" ],
+        "recordtype" : [ "book" ],
+        "recordid" : [ "eNpjZuAyNDU3NDY0NjUzZwNyDE2MzUwNTQ1NOBmEnYoSM1My89IVistTU0vSixKLi3kYWNMSc4pTeaE0N4Omm2uIs4duek5-UmJOSWZJTmpmXkpqRXxyYkliTn56vJGFobm5hYWRhQEpagEe5CxF" ],
+        "scope" : [ "GKADR" ],
+        "contributor" : [ "Kimmerer, Robin Wall" ],
+        "subject" : [ "Effect of human beings on", "Manners and customs", "Philosophy", "Social life and customs" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "thumbnail" : [ "$$Tsyndetics_thumb_exl" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "no_fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "format" : [ "x, 390 Seiten" ],
+        "type" : [ "book" ],
+        "title" : [ "Braiding sweetgrass" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "contributor" : [ "Kimmerer, Robin Wall" ],
+        "edition" : [ "First paperback edition" ],
+        "publisher" : [ "Minneapolis, Minnesota: Milkweed Editions" ],
+        "identifier" : [ "ISBN: 1571313567", "ISBN: 1571313354", "ISBN: 9781571313560", "ISBN: 9781571313355", "OCLC: 1143651514" ],
+        "language" : [ "eng" ],
+        "subject" : [ "Effect of human beings on ;  Manners and customs ;  Philosophy ;  Social life and customs" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "isbn" : [ "1571313567", "1571313354", "9781571313560", "9781571313355" ],
+        "edition" : [ "First paperback edition" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "addau" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding sweetgrass" ],
+        "ristype" : [ "BOOK" ],
+        "cop" : [ "Minneapolis, Minnesota" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "1143651514" ],
+        "tpages" : [ "x, 390 Seiten" ]
+      },
+      "facets" : {
+        "topic" : [ "Effect of human beings on", "Manners and customs", "Philosophy", "Social life and customs" ],
+        "prefilter" : [ "books" ],
+        "collection" : [ "Global Title Index" ],
+        "frbrgroupid" : [ "cdi_FETCH-globaltitleindex_catalog_2817788280" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "books" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Braiding sweetgrass" ],
+        "author" : [ "Kimmerer, Robin Wall" ]
+      },
+      "control" : {
+        "recordtype" : [ "book" ],
+        "sourceid" : [ "globaltitleindex" ],
+        "recordid" : [ "cdi_globaltitleindex_catalog_281778828" ],
+        "addsrcrecordid" : [ "eNpjZuAyNDU3NDY0NjUzZwNyDE2MzUwNTQ1NOBmEnYoSM1My89IVistTU0vSixKLi3kYWNMSc4pTeaE0N4Omm2uIs4duek5-UmJOSWZJTmpmXkpqRXxyYkliTn56vJGFobm5hYWRhQEpagEe5CxF" ],
+        "sourcerecordid" : [ "281778828" ],
+        "originalsourceid" : [ "FETCH-globaltitleindex_catalog_2817788280" ],
+        "sourcetype" : [ "Index Database" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "gtiid" : [ "globaltitleindex_catalog_281778828" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.002282713" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "no_fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "false",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-globaltitleindex&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=book&rft.btitle=Braiding+sweetgrass&rft.au=Kimmerer%2C+Robin+Wall&rft.isbn=1571313567&rft.edition=First+paperback+edition&rft.pub=Milkweed+Editions&rft.place=Minneapolis%2C+Minnesota&rft_id=info:oclcnum/1143651514&rft_dat=<globaltitleindex>281778828</globaltitleindex>&svc_dat=viewit"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_globaltitleindex_catalog_281778828"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "A Note on Indigenous Stories", "Braiding Sweetgrass" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "1571313567", "9781571313560", "9781571318718", "1571318712" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Milkweed Editions" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2013" ],
+        "enddate" : [ "2013" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdyzEOwiAUgGGM0Vi1N3DgAiY8KAVGYzS6uNSd1PrUagMV6P0d9AROf77hH5HcKA1SgQCtQI_J_AshSzUlmS614ZKBmJE8xidjDFjBQLKMrDb05BNS7-jRXds7Oj9EWiUfWoxLMrnVXcT81wUR-915e1j3wb8HjMnixftXgy6FumsedZ8wRAsceCm1LbgVxoj_rg9KBjw6" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2013" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/1212658-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "A Note on Indigenous Stories" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "publisher" : [ "United States: Milkweed Editions" ],
+        "ispartof" : [ "Braiding Sweetgrass, 2013" ],
+        "identifier" : [ "ISBN: 1571313567", "ISBN: 9781571313560", "EISBN: 9781571318718", "EISBN: 1571318712", "OCLC: 868925013", "LCCallNum: E98.P5 K56 2013" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "1571313567", "9781571313560" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding Sweetgrass" ],
+        "atitle" : [ "A Note on Indigenous Stories" ],
+        "date" : [ "2013" ],
+        "risdate" : [ "2013" ],
+        "eisbn" : [ "9781571318718", "1571318712" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "868925013" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_1212658_42_3993" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2013" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "A Note on Indigenous Stories" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2013" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_1212658_42_399" ],
+        "addsrcrecordid" : [ "eNqdyzEOwiAUgGGM0Vi1N3DgAiY8KAVGYzS6uNSd1PrUagMV6P0d9AROf77hH5HcKA1SgQCtQI_J_AshSzUlmS614ZKBmJE8xidjDFjBQLKMrDb05BNS7-jRXds7Oj9EWiUfWoxLMrnVXcT81wUR-915e1j3wb8HjMnixftXgy6FumsedZ8wRAsceCm1LbgVxoj_rg9KBjw6" ],
+        "sourcerecordid" : [ "EBC1212658_42_399" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_1212658_42_3993" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC1212658_42_399" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0017557007" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/1212658-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=A+Note+on+Indigenous+Stories&rft.btitle=Braiding+Sweetgrass&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2013&rft.isbn=1571313567&rft.eisbn=9781571318718&rft.pub=Milkweed+Editions&rft.place=United+States&rft_id=info:oclcnum/868925013&rft_dat=<proquest>EBC1212658_42_399</proquest>&svc_dat=viewit&rft_pqid=EBC1212658_42_399"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_1212658_42_399"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Tending Sweetgrass", "Braiding Sweetgrass" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "1571313567", "9781571313560", "9781571318718", "1571318712" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Milkweed Editions" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2013" ],
+        "enddate" : [ "2013" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdyzsOwjAQAFEjBCJAGk7ABZB27Th2agSiJ71lwhI-kRO8RlyfAk5ANXrFjEReGYvaoEJr0I7F_AulSzMVmS1tJTWgmomc-Q4ACAWghkysagrnW2jXxzdRaqNnXorJxXdM-a8LIfe7envYDLF_voiTo1PfPxoKKfquufohUWSHEmWprUNwplB_TR-iujiP" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2013" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/1212658-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "Tending Sweetgrass" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "publisher" : [ "United States: Milkweed Editions" ],
+        "ispartof" : [ "Braiding Sweetgrass, 2013" ],
+        "identifier" : [ "ISBN: 1571313567", "ISBN: 9781571313560", "EISBN: 9781571318718", "EISBN: 1571318712", "OCLC: 868925013", "LCCallNum: E98.P5 K56 2013" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "1571313567", "9781571313560" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding Sweetgrass" ],
+        "atitle" : [ "Tending Sweetgrass" ],
+        "date" : [ "2013" ],
+        "risdate" : [ "2013" ],
+        "eisbn" : [ "9781571318718", "1571318712" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "868925013" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_1212658_10_743" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2013" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Tending Sweetgrass" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2013" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_1212658_10_74" ],
+        "addsrcrecordid" : [ "eNqdyzsOwjAQAFEjBCJAGk7ABZB27Th2agSiJ71lwhI-kRO8RlyfAk5ANXrFjEReGYvaoEJr0I7F_AulSzMVmS1tJTWgmomc-Q4ACAWghkysagrnW2jXxzdRaqNnXorJxXdM-a8LIfe7envYDLF_voiTo1PfPxoKKfquufohUWSHEmWprUNwplB_TR-iujiP" ],
+        "sourcerecordid" : [ "EBC1212658_10_74" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_1212658_10_743" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC1212658_10_74" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0017557007" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/1212658-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Tending+Sweetgrass&rft.btitle=Braiding+Sweetgrass&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2013&rft.isbn=1571313567&rft.eisbn=9781571318718&rft.pub=Milkweed+Editions&rft.place=United+States&rft_id=info:oclcnum/868925013&rft_dat=<proquest>EBC1212658_10_74</proquest>&svc_dat=viewit&rft_pqid=EBC1212658_10_74"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_1212658_10_74"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Burning Sweetgrass", "Braiding Sweetgrass" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "1571313567", "9781571313560", "9781571318718", "1571318712" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Milkweed Editions" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2013" ],
+        "enddate" : [ "2013" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy00KwjAQQOERUazajSfwAsJM0jTpVlHc6z7EEutPSWsmxeu70BO4enyLN4K80oaUJklGkxnD_AupSj2FzJSmEgpJziBnfiAiYYGkMIPVdojhHpr16e19aqJjXsLk6lr2-a8LkIf9eXfc9LF7DZ6T9Zeue9Y-pOja-ub65CNbEiRKZawUVlIh_7s-FCs4_w" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2013" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/1212658-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "Burning Sweetgrass" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "publisher" : [ "United States: Milkweed Editions" ],
+        "ispartof" : [ "Braiding Sweetgrass, 2013" ],
+        "identifier" : [ "ISBN: 1571313567", "ISBN: 9781571313560", "EISBN: 9781571318718", "EISBN: 1571318712", "OCLC: 868925013", "LCCallNum: E98.P5 K56 2013" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "1571313567", "9781571313560" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding Sweetgrass" ],
+        "atitle" : [ "Burning Sweetgrass" ],
+        "date" : [ "2013" ],
+        "risdate" : [ "2013" ],
+        "eisbn" : [ "9781571318718", "1571318712" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "868925013" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_1212658_32_3143" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2013" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Burning Sweetgrass" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2013" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_1212658_32_314" ],
+        "addsrcrecordid" : [ "eNqdy00KwjAQQOERUazajSfwAsJM0jTpVlHc6z7EEutPSWsmxeu70BO4enyLN4K80oaUJklGkxnD_AupSj2FzJSmEgpJziBnfiAiYYGkMIPVdojhHpr16e19aqJjXsLk6lr2-a8LkIf9eXfc9LF7DZ6T9Zeue9Y-pOja-ub65CNbEiRKZawUVlIh_7s-FCs4_w" ],
+        "sourcerecordid" : [ "EBC1212658_32_314" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_1212658_32_3143" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC1212658_32_314" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0017557007" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/1212658-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Burning+Sweetgrass&rft.btitle=Braiding+Sweetgrass&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2013&rft.isbn=1571313567&rft.eisbn=9781571318718&rft.pub=Milkweed+Editions&rft.place=United+States&rft_id=info:oclcnum/868925013&rft_dat=<proquest>EBC1212658_32_314</proquest>&svc_dat=viewit&rft_pqid=EBC1212658_32_314"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_1212658_32_314"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Planting Sweetgrass", "Braiding Sweetgrass" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "1571313567", "9781571313560", "9781571318718", "1571318712" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Milkweed Editions" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2013" ],
+        "enddate" : [ "2013" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy00KwjAQQOERUazalRfwAsJM0zTpWhSXgu5DWsb6U9qaiXh9F3oCV49v8UaQlsaSNqTIGrJjmH-hdGGmkNjClplGUjNIRe6ISJgjaUxgdWx9F29dsz69mWMTvMgSJhffCqe_LoD2u_P2sBlC_3yxRMdV3z9q7mLwbX31Q-QgjjLKCm2dcpSrf54Pgc04mg" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2013" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/1212658-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "Planting Sweetgrass" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "publisher" : [ "United States: Milkweed Editions" ],
+        "ispartof" : [ "Braiding Sweetgrass, 2013" ],
+        "identifier" : [ "ISBN: 1571313567", "ISBN: 9781571313560", "EISBN: 9781571318718", "EISBN: 1571318712", "OCLC: 868925013", "LCCallNum: E98.P5 K56 2013" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "1571313567", "9781571313560" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding Sweetgrass" ],
+        "atitle" : [ "Planting Sweetgrass" ],
+        "date" : [ "2013" ],
+        "risdate" : [ "2013" ],
+        "eisbn" : [ "9781571318718", "1571318712" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "868925013" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_1212658_3_143" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2013" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Planting Sweetgrass" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2013" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_1212658_3_14" ],
+        "addsrcrecordid" : [ "eNqdy00KwjAQQOERUazalRfwAsJM0zTpWhSXgu5DWsb6U9qaiXh9F3oCV49v8UaQlsaSNqTIGrJjmH-hdGGmkNjClplGUjNIRe6ISJgjaUxgdWx9F29dsz69mWMTvMgSJhffCqe_LoD2u_P2sBlC_3yxRMdV3z9q7mLwbX31Q-QgjjLKCm2dcpSrf54Pgc04mg" ],
+        "sourcerecordid" : [ "EBC1212658_3_14" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_1212658_3_143" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC1212658_3_14" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0017557004" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/1212658-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Planting+Sweetgrass&rft.btitle=Braiding+Sweetgrass&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2013&rft.isbn=1571313567&rft.eisbn=9781571318718&rft.pub=Milkweed+Editions&rft.place=United+States&rft_id=info:oclcnum/868925013&rft_dat=<proquest>EBC1212658_3_14</proquest>&svc_dat=viewit&rft_pqid=EBC1212658_3_14"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_1212658_3_14"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Epilogue: Returning the Gift", "Braiding Sweetgrass" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "1571313567", "9781571313560", "9781571318718", "1571318712" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Milkweed Editions" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2013" ],
+        "enddate" : [ "2013" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdi0sKwjAUAJ-IYtXewEUvILzXmCZ1K1XX0n2p5fWjpalJen8FPYEwMMxiZhCmSpNUJEgr0nNYf0PIRC0h0IlOY4kkVhA690BEwgOSxAB22dj1ppn4GN3YT3bohibyLUeXrvZbWNRl7zj8eQPinOWn63605jWx8wXfjXlWPHhb9lVbjp6tKyimOJG6EOkHIf673mwwPGU" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2013" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/1212658-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "Epilogue: Returning the Gift" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "publisher" : [ "United States: Milkweed Editions" ],
+        "ispartof" : [ "Braiding Sweetgrass, 2013" ],
+        "identifier" : [ "ISBN: 1571313567", "ISBN: 9781571313560", "EISBN: 9781571318718", "EISBN: 1571318712", "OCLC: 868925013", "LCCallNum: E98.P5 K56 2013" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "1571313567", "9781571313560" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding Sweetgrass" ],
+        "atitle" : [ "Epilogue: Returning the Gift" ],
+        "date" : [ "2013" ],
+        "risdate" : [ "2013" ],
+        "eisbn" : [ "9781571318718", "1571318712" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "868925013" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_1212658_39_3933" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2013" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Epilogue: Returning the Gift" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2013" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_1212658_39_393" ],
+        "addsrcrecordid" : [ "eNqdi0sKwjAUAJ-IYtXewEUvILzXmCZ1K1XX0n2p5fWjpalJen8FPYEwMMxiZhCmSpNUJEgr0nNYf0PIRC0h0IlOY4kkVhA690BEwgOSxAB22dj1ppn4GN3YT3bohibyLUeXrvZbWNRl7zj8eQPinOWn63605jWx8wXfjXlWPHhb9lVbjp6tKyimOJG6EOkHIf673mwwPGU" ],
+        "sourcerecordid" : [ "EBC1212658_39_393" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_1212658_39_3933" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC1212658_39_393" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0017557004" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/1212658-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Epilogue%3A+Returning+the+Gift&rft.btitle=Braiding+Sweetgrass&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2013&rft.isbn=1571313567&rft.eisbn=9781571318718&rft.pub=Milkweed+Editions&rft.place=United+States&rft_id=info:oclcnum/868925013&rft_dat=<proquest>EBC1212658_39_393</proquest>&svc_dat=viewit&rft_pqid=EBC1212658_39_393"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_1212658_39_393"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Intro", "Braiding Sweetgrass" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "1571313567", "9781571313560", "9781571318718", "1571318712" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Milkweed Editions" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2013" ],
+        "enddate" : [ "2013" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdi0EKwjAQAFekYtU8RdhNTLI9i6J37yGWiGgxNRv_r6Av8DQMzExAdZ7JejLEnngKi68Y6_wMWnbcaYtk5qBEbohIuEGy2EJzfNSSV9Bc4iBJ_bgE3O9O28N6LPn5SlJDOud879MnjkN_jWNNRQJp0s5yoEDmj-UNt8MypQ" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2013" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/1212658-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "Intro" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "publisher" : [ "United States: Milkweed Editions" ],
+        "ispartof" : [ "Braiding Sweetgrass, 2013" ],
+        "identifier" : [ "ISBN: 1571313567", "ISBN: 9781571313560", "EISBN: 9781571318718", "EISBN: 1571318712", "OCLC: 868925013", "LCCallNum: E98.P5 K56 2013" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "1571313567", "9781571313560" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding Sweetgrass" ],
+        "atitle" : [ "Intro" ],
+        "date" : [ "2013" ],
+        "risdate" : [ "2013" ],
+        "eisbn" : [ "9781571318718", "1571318712" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "868925013" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_1212658_1_13" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2013" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Intro" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2013" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_1212658_1_1" ],
+        "addsrcrecordid" : [ "eNqdi0EKwjAQAFekYtU8RdhNTLI9i6J37yGWiGgxNRv_r6Av8DQMzExAdZ7JejLEnngKi68Y6_wMWnbcaYtk5qBEbohIuEGy2EJzfNSSV9Bc4iBJ_bgE3O9O28N6LPn5SlJDOud879MnjkN_jWNNRQJp0s5yoEDmj-UNt8MypQ" ],
+        "sourcerecordid" : [ "EBC1212658_1_1" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_1212658_1_13" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC1212658_1_1" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0017557004" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/1212658-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Intro&rft.btitle=Braiding+Sweetgrass&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2013&rft.isbn=1571313567&rft.eisbn=9781571318718&rft.pub=Milkweed+Editions&rft.place=United+States&rft_id=info:oclcnum/868925013&rft_dat=<proquest>EBC1212658_1_1</proquest>&svc_dat=viewit&rft_pqid=EBC1212658_1_1"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_1212658_1_1"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "A Note on the Treatment of Plant Names", "Braiding Sweetgrass" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "1571313567", "9781571313560", "9781571318718", "1571318712" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Milkweed Editions" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2013" ],
+        "enddate" : [ "2013" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdi7sKwjAUQCOi-Oo_ZHIT7m2aJh1FFKfi0D3EckvRtqlJ_H8L-gVO55zhzFhSKI1SoUCtUM_Z5htC5mrJ1jrXRSoBxYolITwAACEDlLBm-yMvXSTuBh5b4pUnG3saIncNv3V2ktL2FHZs0dguUPLjlonLuTpdD6N3rzeFaOju3LOeTm-7urVjJB8MppjmUpsMjCi0-O_6AKo3P10" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2013" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/1212658-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "A Note on the Treatment of Plant Names" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "publisher" : [ "United States: Milkweed Editions" ],
+        "ispartof" : [ "Braiding Sweetgrass, 2013" ],
+        "identifier" : [ "ISBN: 1571313567", "ISBN: 9781571313560", "EISBN: 9781571318718", "EISBN: 1571318712", "OCLC: 868925013", "LCCallNum: E98.P5 K56 2013" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "1571313567", "9781571313560" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding Sweetgrass" ],
+        "atitle" : [ "A Note on the Treatment of Plant Names" ],
+        "date" : [ "2013" ],
+        "risdate" : [ "2013" ],
+        "eisbn" : [ "9781571318718", "1571318712" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "868925013" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_1212658_40_3983" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2013" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "A Note on the Treatment of Plant Names" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2013" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_1212658_40_398" ],
+        "addsrcrecordid" : [ "eNqdi7sKwjAUQCOi-Oo_ZHIT7m2aJh1FFKfi0D3EckvRtqlJ_H8L-gVO55zhzFhSKI1SoUCtUM_Z5htC5mrJ1jrXRSoBxYolITwAACEDlLBm-yMvXSTuBh5b4pUnG3saIncNv3V2ktL2FHZs0dguUPLjlonLuTpdD6N3rzeFaOju3LOeTm-7urVjJB8MppjmUpsMjCi0-O_6AKo3P10" ],
+        "sourcerecordid" : [ "EBC1212658_40_398" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_1212658_40_3983" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC1212658_40_398" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0017557004" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/1212658-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=A+Note+on+the+Treatment+of+Plant+Names&rft.btitle=Braiding+Sweetgrass&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2013&rft.isbn=1571313567&rft.eisbn=9781571318718&rft.pub=Milkweed+Editions&rft.place=United+States&rft_id=info:oclcnum/868925013&rft_dat=<proquest>EBC1212658_40_398</proquest>&svc_dat=viewit&rft_pqid=EBC1212658_40_398"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_1212658_40_398"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "A Note on the Treatment of Indigenous Language", "Braiding Sweetgrass" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "1571313567", "9781571313560", "9781571318718", "1571318712" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Milkweed Editions" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2013" ],
+        "enddate" : [ "2013" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdjEEOgjAQAGuMRlT-0A9oupRCORqj0cR44t5UXEDFFtvyf030BZ4mc5gZkbjIJYgcOMgc5JjMv8JFlk9JJDNZJIIBn5HY-ztjDFjKQLCIrDf0bANSa2hokZYOdXiiCdTW9GiutwaNHTw9adMMusElmdS68xj_uCB8vyu3h1Xv7GtAHxRerH1Un4PTXdXqPqDzChJIMiFVCooXkv9XvQES5EKt" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2013" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/1212658-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "A Note on the Treatment of Indigenous Language" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "publisher" : [ "United States: Milkweed Editions" ],
+        "ispartof" : [ "Braiding Sweetgrass, 2013" ],
+        "identifier" : [ "ISBN: 1571313567", "ISBN: 9781571313560", "EISBN: 9781571318718", "EISBN: 1571318712", "OCLC: 868925013", "LCCallNum: E98.P5 K56 2013" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "1571313567", "9781571313560" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding Sweetgrass" ],
+        "atitle" : [ "A Note on the Treatment of Indigenous Language" ],
+        "date" : [ "2013" ],
+        "risdate" : [ "2013" ],
+        "eisbn" : [ "9781571318718", "1571318712" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "868925013" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_1212658_41_3983" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2013" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "A Note on the Treatment of Indigenous Language" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2013" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_1212658_41_398" ],
+        "addsrcrecordid" : [ "eNqdjEEOgjAQAGuMRlT-0A9oupRCORqj0cR44t5UXEDFFtvyf030BZ4mc5gZkbjIJYgcOMgc5JjMv8JFlk9JJDNZJIIBn5HY-ztjDFjKQLCIrDf0bANSa2hokZYOdXiiCdTW9GiutwaNHTw9adMMusElmdS68xj_uCB8vyu3h1Xv7GtAHxRerH1Un4PTXdXqPqDzChJIMiFVCooXkv9XvQES5EKt" ],
+        "sourcerecordid" : [ "EBC1212658_41_398" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_1212658_41_3983" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC1212658_41_398" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0017557004" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/1212658-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=A+Note+on+the+Treatment+of+Indigenous+Language&rft.btitle=Braiding+Sweetgrass&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2013&rft.isbn=1571313567&rft.eisbn=9781571318718&rft.pub=Milkweed+Editions&rft.place=United+States&rft_id=info:oclcnum/868925013&rft_dat=<proquest>EBC1212658_41_398</proquest>&svc_dat=viewit&rft_pqid=EBC1212658_41_398"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_1212658_41_398"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Picking Sweetgrass", "Braiding Sweetgrass" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "1571313567", "9781571313560", "9781571318718", "1571318712" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Milkweed Editions" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2013" ],
+        "enddate" : [ "2013" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy00KwjAQQOERUazajSfwAsJMYn66FsWloPsQy1hrS1uTiNd3oSdw9fgWbwR5YSwpQ5KsITuG-RdSaTOFzGpbCIUkZ5DH-EBEwi2SwgxWp7ps6q5an9_MqQo-xiVMbr6NnP-6AHnYX3bHzRD654tjcnzt-6bkLgXflnc_JA7RkSChlXWkHUkh_7s-C4Y47w" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2013" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/1212658-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "Picking Sweetgrass" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "publisher" : [ "United States: Milkweed Editions" ],
+        "ispartof" : [ "Braiding Sweetgrass, 2013" ],
+        "identifier" : [ "ISBN: 1571313567", "ISBN: 9781571313560", "EISBN: 9781571318718", "EISBN: 1571318712", "OCLC: 868925013", "LCCallNum: E98.P5 K56 2013" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "1571313567", "9781571313560" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding Sweetgrass" ],
+        "atitle" : [ "Picking Sweetgrass" ],
+        "date" : [ "2013" ],
+        "risdate" : [ "2013" ],
+        "eisbn" : [ "9781571318718", "1571318712" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "868925013" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_1212658_16_1323" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2013" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Picking Sweetgrass" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2013" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_1212658_16_132" ],
+        "addsrcrecordid" : [ "eNqdy00KwjAQQOERUazajSfwAsJMYn66FsWloPsQy1hrS1uTiNd3oSdw9fgWbwR5YSwpQ5KsITuG-RdSaTOFzGpbCIUkZ5DH-EBEwi2SwgxWp7ps6q5an9_MqQo-xiVMbr6NnP-6AHnYX3bHzRD654tjcnzt-6bkLgXflnc_JA7RkSChlXWkHUkh_7s-C4Y47w" ],
+        "sourcerecordid" : [ "EBC1212658_16_132" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_1212658_16_1323" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC1212658_16_132" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0017557004" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/1212658-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Picking+Sweetgrass&rft.btitle=Braiding+Sweetgrass&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2013&rft.isbn=1571313567&rft.eisbn=9781571318718&rft.pub=Milkweed+Editions&rft.place=United+States&rft_id=info:oclcnum/868925013&rft_dat=<proquest>EBC1212658_16_132</proquest>&svc_dat=viewit&rft_pqid=EBC1212658_16_132"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_1212658_16_132"
+  }, {
+    "pnx" : {
+      "search" : {
+        "title" : [ "Sources", "Braiding Sweetgrass" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "isbn" : [ "1571313567", "9781571313560", "9781571318718", "1571318712" ],
+        "fulltext" : [ "true" ],
+        "general" : [ "Milkweed Editions" ],
+        "rsrctype" : [ "book_chapter" ],
+        "startdate" : [ "2013" ],
+        "enddate" : [ "2013" ],
+        "recordtype" : [ "book_chapter" ],
+        "recordid" : [ "eNqdy8sKwjAQQNER8VE1nyLM5Dldi-Je9yEtEdFiapL-vwv9AleXs7gzEK1jMo4UsSOew-YLZaxbQsOWW2mQ1BpEKQ9EJNRIBhtYXdKU-1h2sLiFoUTx6xbU6Xg9nPdjTu8plupjl9Kzj6-aw9Dfw1hjLp4kSWvYa-U1ovrv-gBcDzS3" ],
+        "scope" : [ "FFUUA" ],
+        "creationdate" : [ "2013" ]
+      },
+      "links" : {
+        "openurl" : [ "$$Topenurl_article" ],
+        "openurlfulltext" : [ "$$Topenurlfull_article" ],
+        "thumbnail" : [ "$$Uhttps://ebookcentral.proquest.com/covers/1212658-l.jpg" ]
+      },
+      "delivery" : {
+        "fulltext" : [ "fulltext" ],
+        "delcategory" : [ "Remote Search Resource" ]
+      },
+      "display" : {
+        "type" : [ "book_chapter" ],
+        "title" : [ "Sources" ],
+        "source" : [ "Ebook Central Perpetual and DDA" ],
+        "creator" : [ "Kimmerer, Robin Wall" ],
+        "publisher" : [ "United States: Milkweed Editions" ],
+        "ispartof" : [ "Braiding Sweetgrass, 2013" ],
+        "identifier" : [ "ISBN: 1571313567", "ISBN: 9781571313560", "EISBN: 9781571318718", "EISBN: 1571318712", "OCLC: 868925013", "LCCallNum: E98.P5 K56 2013" ],
+        "language" : [ "eng" ]
+      },
+      "addata" : {
+        "format" : [ "book" ],
+        "genre" : [ "bookitem" ],
+        "isbn" : [ "1571313567", "9781571313560" ],
+        "au" : [ "Kimmerer, Robin Wall" ],
+        "btitle" : [ "Braiding Sweetgrass" ],
+        "atitle" : [ "Sources" ],
+        "date" : [ "2013" ],
+        "risdate" : [ "2013" ],
+        "eisbn" : [ "9781571318718", "1571318712" ],
+        "ristype" : [ "CHAP" ],
+        "cop" : [ "United States" ],
+        "pub" : [ "Milkweed Editions" ],
+        "oclcid" : [ "868925013" ]
+      },
+      "facets" : {
+        "prefilter" : [ "book_chapters" ],
+        "collection" : [ "ProQuest Ebook Central - Book Chapters - Demo use only" ],
+        "toplevel" : [ "online_resources" ],
+        "frbrgroupid" : [ "cdi_FETCH-proquest_ebookcentralchapters_1212658_43_4003" ],
+        "frbrtype" : [ "5" ],
+        "creatorcontrib" : [ "Kimmerer, Robin Wall" ],
+        "rsrctype" : [ "book_chapters" ],
+        "creationdate" : [ "2013" ],
+        "language" : [ "eng" ]
+      },
+      "sort" : {
+        "title" : [ "Sources" ],
+        "author" : [ "Kimmerer, Robin Wall" ],
+        "creationdate" : [ "2013" ]
+      },
+      "control" : {
+        "recordtype" : [ "book_chapter" ],
+        "sourceid" : [ "proquest" ],
+        "recordid" : [ "cdi_proquest_ebookcentralchapters_1212658_43_400" ],
+        "addsrcrecordid" : [ "eNqdy8sKwjAQQNER8VE1nyLM5Dldi-Je9yEtEdFiapL-vwv9AleXs7gzEK1jMo4UsSOew-YLZaxbQsOWW2mQ1BpEKQ9EJNRIBhtYXdKU-1h2sLiFoUTx6xbU6Xg9nPdjTu8plupjl9Kzj6-aw9Dfw1hjLp4kSWvYa-U1ovrv-gBcDzS3" ],
+        "sourcerecordid" : [ "EBC1212658_43_400" ],
+        "originalsourceid" : [ "FETCH-proquest_ebookcentralchapters_1212658_43_4003" ],
+        "sourcetype" : [ "Publisher" ],
+        "sourceformat" : [ "XML" ],
+        "sourcesystem" : [ "Other" ],
+        "pqid" : [ "EBC1212658_43_400" ],
+        "iscdi" : [ "true" ],
+        "score" : [ "0.0017557004" ]
+      }
+    },
+    "delivery" : {
+      "link" : [ {
+        "@id" : "_:0",
+        "linkType" : "http://purl.org/pnx/linkType/thumbnail",
+        "linkURL" : "https://ebookcentral.proquest.com/covers/1212658-l.jpg",
+        "displayLabel" : "thumbnail"
+      } ],
+      "deliveryCategory" : [ "Remote Search Resource" ],
+      "availability" : [ "fulltext" ],
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "displayedAvailability" : "true",
+      "holding" : [ ],
+      "almaOpenurl" : "https://na07.alma.exlibrisgroup.com/view/uresolver/01UCS_SDI/openurl?ctx_enc=info:ofi/enc:UTF-8&ctx_id=10_1&ctx_tim=2026-12-18 09:48:03&ctx_ver=Z39.88-2004&url_ctx_fmt=info:ofi/fmt:kev:mtx:ctx&url_ver=Z39.88-2004&rfr_id=info:sid/primo.exlibrisgroup.com-proquest&rft_val_fmt=info:ofi/fmt:kev:mtx:book&rft.genre=bookitem&rft.atitle=Sources&rft.btitle=Braiding+Sweetgrass&rft.au=Kimmerer%2C+Robin+Wall&rft.date=2013&rft.isbn=1571313567&rft.eisbn=9781571318718&rft.pub=Milkweed+Editions&rft.place=United+States&rft_id=info:oclcnum/868925013&rft_dat=<proquest>EBC1212658_43_400</proquest>&svc_dat=viewit&rft_pqid=EBC1212658_43_400"
+    },
+    "context" : "PC",
+    "adaptor" : "Primo Central",
+    "extras" : {
+      "citationTrails" : {
+        "citing" : [ ],
+        "citedby" : [ ]
+      },
+      "timesCited" : { }
+    },
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_ebookcentralchapters_1212658_43_400"
+  } ],
+  "timelog" : {
+    "PC_SEARCH_CALL_TIME" : "239",
+    "PC_BUILD_JSON_AND_HIGLIGHTS" : "486",
+    "PC_SEARCH_TIME_TOTAL" : "725",
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "137",
+    "CALL_SOLR_GET_IDS_LIST" : "278",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "30",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "1",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "2",
+    "RETRIVE_FROM_DB_RECORDS" : "77",
+    "RETRIVE_FROM_DB_RELATIONS" : "10",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "27",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "3",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "115",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "561",
+    "REMOTEVE_CALL_SEARCH" : "323",
+    "REMOTEVE_BUILD_RESULT_CONVERT_TO_JSON" : "1",
+    "REMOTEVE_SEARCH_TIME_TOTAL" : "324",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 727,
+    "COMBINED_SEARCH_TIME" : 838,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 1
+  },
+  "facets" : [ {
+    "name" : "institution",
+    "values" : [ {
+      "value" : "4876",
+      "count" : "1"
+    }, {
+      "value" : "6534",
+      "count" : "1"
+    }, {
+      "value" : "6533",
+      "count" : "1"
+    }, {
+      "value" : "6532",
+      "count" : "1"
+    }, {
+      "value" : "3126",
+      "count" : "1"
+    }, {
+      "value" : "3776",
+      "count" : "1"
+    }, {
+      "value" : "4701",
+      "count" : "1"
+    }, {
+      "value" : "4706",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "rtype",
+    "values" : [ {
+      "value" : "books",
+      "count" : "9"
+    }, {
+      "value" : "book_chapters",
+      "count" : "10"
+    } ]
+  }, {
+    "name" : "creator",
+    "values" : [ {
+      "value" : "Kimmerer Robin Wall",
+      "count" : "3"
+    }, {
+      "value" : "Robin Wall Kimmerer",
+      "count" : "1"
+    } ]
+  }, {
+    "name" : "creationdate",
+    "values" : [ {
+      "value" : "2011",
+      "count" : "1"
+    }, {
+      "value" : "2013",
+      "count" : "18"
+    }, {
+      "value" : "2014",
+      "count" : "2"
+    }, {
+      "value" : "2015",
+      "count" : "1"
+    }, {
+      "value" : "2020",
+      "count" : "4"
+    } ]
+  }, {
+    "name" : "tlevel",
+    "values" : [ {
+      "value" : "online_resources",
+      "count" : "13"
+    }, {
+      "value" : "available_p",
+      "count" : "4"
+    } ]
+  }, {
+    "name" : "domain",
+    "values" : [ {
+      "value" : "EBSCO Japanese DDA Purchased",
+      "count" : "14"
+    }, {
+      "value" : "YBP/eBrary DDA Purchased",
+      "count" : "14"
+    } ]
+  }, {
+    "name" : "genre",
+    "values" : [ {
+      "value" : "Autobiographies",
+      "count" : "2"
+    }, {
+      "value" : "Ethnophilosophy",
+      "count" : "1"
+    }, {
+      "value" : "Electronic Books",
+      "count" : "1"
+    }, {
+      "value" : "Biography",
+      "count" : "3"
+    }, {
+      "value" : "Autobiographies Literary Genre",
+      "count" : "2"
+    }, {
+      "value" : "Biographies",
+      "count" : "2"
+    }, {
+      "value" : "Autobiography",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "topic",
+    "values" : [ {
+      "value" : "Ethnoécologie",
+      "count" : "2"
+    }, {
+      "value" : "Peuples Autochtones Amérique Du Nord",
+      "count" : "2"
+    }, {
+      "value" : "Écologie Humaine Philosophie",
+      "count" : "2"
+    }, {
+      "value" : "E Books",
+      "count" : "1"
+    }, {
+      "value" : "Ökologie",
+      "count" : "2"
+    }, {
+      "value" : "Potawatomi Indians Social Life And Customs",
+      "count" : "3"
+    }, {
+      "value" : "Manners and Customs",
+      "count" : "5"
+    }, {
+      "value" : "Potawatomi Mœurs Et Coutumes",
+      "count" : "2"
+    }, {
+      "value" : "Ethnoecology",
+      "count" : "7"
+    }, {
+      "value" : "Ecology",
+      "count" : "3"
+    }, {
+      "value" : "Indigenes Volk",
+      "count" : "2"
+    }, {
+      "value" : "Effect of Human Beings on",
+      "count" : "5"
+    }, {
+      "value" : "Plants",
+      "count" : "3"
+    }, {
+      "value" : "Potawatomi Biographies",
+      "count" : "2"
+    }, {
+      "value" : "Human Plant Relationships",
+      "count" : "3"
+    }, {
+      "value" : "Botanique Philosophie",
+      "count" : "1"
+    }, {
+      "value" : "Philosophy of Nature",
+      "count" : "7"
+    }, {
+      "value" : "Brauch",
+      "count" : "1"
+    }, {
+      "value" : "Essays",
+      "count" : "3"
+    }, {
+      "value" : "Naturphilosophie",
+      "count" : "2"
+    }, {
+      "value" : "Relations Humain Plante",
+      "count" : "2"
+    }, {
+      "value" : "Science",
+      "count" : "3"
+    }, {
+      "value" : "Philosophie De La Nature",
+      "count" : "2"
+    }, {
+      "value" : "Electronic Books",
+      "count" : "1"
+    }, {
+      "value" : "Biography",
+      "count" : "2"
+    }, {
+      "value" : "Ethnobotany",
+      "count" : "3"
+    }, {
+      "value" : "Philosophy",
+      "count" : "7"
+    }, {
+      "value" : "Nature Effect Of Human Beings On",
+      "count" : "3"
+    }, {
+      "value" : "Potawatomi Indians Biography",
+      "count" : "3"
+    }, {
+      "value" : "Philosophie",
+      "count" : "2"
+    }, {
+      "value" : "Potawatomi Indians",
+      "count" : "6"
+    }, {
+      "value" : "Indigenous Peoples",
+      "count" : "3"
+    }, {
+      "value" : "Indians of North America",
+      "count" : "5"
+    }, {
+      "value" : "Social Life and Customs",
+      "count" : "5"
+    }, {
+      "value" : "Kimmerer Robin Wall 1953",
+      "count" : "3"
+    }, {
+      "value" : "Nature",
+      "count" : "4"
+    }, {
+      "value" : "Life Sciences",
+      "count" : "3"
+    }, {
+      "value" : "Human Ecology Philosophy",
+      "count" : "3"
+    }, {
+      "value" : "Êtres Humains Influence Sur La Nature",
+      "count" : "2"
+    }, {
+      "value" : "Indian Philosophy",
+      "count" : "7"
+    }, {
+      "value" : "Human Ecology",
+      "count" : "4"
+    }, {
+      "value" : "Botanique",
+      "count" : "2"
+    }, {
+      "value" : "Botanik",
+      "count" : "1"
+    }, {
+      "value" : "Botany Philosophy",
+      "count" : "3"
+    }, {
+      "value" : "Botany",
+      "count" : "6"
+    }, {
+      "value" : "Philosophies Des Peuples Autochtones",
+      "count" : "2"
+    }, {
+      "value" : "Potawatomi",
+      "count" : "2"
+    } ]
+  }, {
+    "name" : "lang",
+    "values" : [ {
+      "value" : "eng",
+      "count" : "19"
+    }, {
+      "value" : "fre",
+      "count" : "1"
+    } ]
+  } ],
+  "facetsCacheKey" : -1563880212
+}

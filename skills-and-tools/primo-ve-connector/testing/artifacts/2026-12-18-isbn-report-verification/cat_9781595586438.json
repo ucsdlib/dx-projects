@@ -1,0 +1,537 @@
+{
+  "info" : {
+    "totalResultsLocal" : 2,
+    "totalResultsPC" : -1,
+    "total" : 2,
+    "first" : 1,
+    "last" : 2
+  },
+  "highlights" : {
+    "termsUnion" : [ ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991006355959706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The new Jim Crow : mass incarceration in the age of colorblindness  / Michelle Alexander." ],
+        "identifier" : [ "$$CLC$$V  2009022519;$$CISBN$$V9781595581037;$$CISBN$$V1595581030;$$COCLC$$V(OCoLC)320803432;$$COCLC$$V(OCoLC)ocn320803432;$$CISBN$$V9781595585301" ],
+        "creationdate" : [ "2010" ],
+        "lds09" : [ "Includes bibliographical references and index." ],
+        "lds01" : [ ".b66703281" ],
+        "creator" : [ "Alexander, Michelle, author.$$QAlexander, Michelle" ],
+        "publisher" : [ "New York : New Press" ],
+        "description" : [ "As the United States celebrates the nation's \"triumph over race\" with the election of Barack Obama, the majority of young black men in major American cities are locked behind bars or have been labeled felons for life. Although Jim Crow laws have been wiped off the books, an astounding percentage of the African American community remains trapped in a subordinate status, much like their grandparents before them, who lived under an explicit system of control. In this critique, former litigator-turned-legal-scholar Michelle Alexander provocatively argues that we have not ended racial caste in America: we have simply redesigned it. Alexander shows that, by targeting black men and decimating communities of color, the U.S. criminal justice system functions as a contemporary system of racial control, even as it formally adheres to the principle of color blindness. The New Jim Crow challenges the civil rights community-- and all of us-- to place mass incarceration at the forefront of a new movement for racial justice in America.--Front book jacket flap." ],
+        "mms" : [ "991006355959706535" ],
+        "addtitle" : [ "Mass incarceration in the age of colorblindness" ],
+        "contents" : [ "Acknowledgments -- Preface -- Introduction -- Chapter 1. The rebirth of caste -- Chapter 2. The lockdown -- Chapter 3. The color of justice -- Chapter 4. The cruel hand -- Chapter 5. The new Jim Crow -- Chapter 6. The fire this time. -- Notes (pages [249]-279) -- Index." ],
+        "relation" : [ "$$Cform$$VOnline version: Alexander, Michelle. New Jim Crow. New York : New Press ; [Jackson, Tenn.] : Distributed by Perseus Distribution, 2010$$QNew Jim Crow.$$Z991023410362006535" ],
+        "place" : [ "New York :" ],
+        "version" : [ "1" ],
+        "lds14" : [ "[Jackson, Tennessee] : Distributed by Perseus Distribution." ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "xi, 290 pages ; 24 cm" ],
+        "subject" : [ "Umschulungswerkstätten für Siedler und Auswanderer Bitterfeld", "Discrimination in criminal justice administration -- United States", "Racism in criminal justice administration -- United States", "Criminal justice, Administration of -- United States", "Mass incarceration -- United States", "African American prisoners -- United States", "African American men -- Legal status, laws, etc", "African American men -- Civil rights", "African American men -- Effect of imprisonment on", "Racism in criminology -- United States", "African Americans.", "Racism in criminal justice administration.", "Black or African American", "African American.", "LAW -- Criminal Law", "Mass incarceration", "African American men -- Social conditions", "African American prisoners", "African Americans", "Criminal justice, Administration of", "Discrimination in criminal justice administration", "Race discrimination", "Race relations", "Racism in criminal justice administration", "Racism in criminology", "Strafjustiz", "Rassendiskriminierung", "Afro-amerikanska fångar -- Förenta staterna", "Rasdiskriminering -- Förenta staterna", "Administration of criminal justice -- United States", "African Americans -- United States", "Prisoners -- United States", "Race discrimination -- United States", "United States", "United States -- Race relations", "Schwarze" ],
+        "mesh" : [ "Black or African American", "United States" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991006355959706535" ],
+        "recordid" : [ "alma991006355959706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "b66703281-01ucs_sdi" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "5.7633743" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2009034376" ],
+        "originatingSystemIDSubject" : [ "sh85140494", "D014481", "fst01204155", "973733500" ],
+        "aulast" : [ "Alexander" ],
+        "aufirst" : [ "Michelle" ],
+        "auinit" : [ "M" ],
+        "au" : [ "Alexander, Michelle" ],
+        "creatorfull" : [ "$$NAlexander, Michelle$$LAlexander$$FMichelle$$Rauthor" ],
+        "addtitle" : [ "Mass incarceration in the age of colorblindness" ],
+        "date" : [ "2010" ],
+        "isbn" : [ "9781595581037", "1595581030", "9781595585301" ],
+        "notes" : [ "Includes bibliographical references and index." ],
+        "abstract" : [ "As the United States celebrates the nation's \"triumph over race\" with the election of Barack Obama, the majority of young black men in major American cities are locked behind bars or have been labeled felons for life. Although Jim Crow laws have been wiped off the books, an astounding percentage of the African American community remains trapped in a subordinate status, much like their grandparents before them, who lived under an explicit system of control. In this critique, former litigator-turned-legal-scholar Michelle Alexander provocatively argues that we have not ended racial caste in America: we have simply redesigned it. Alexander shows that, by targeting black men and decimating communities of color, the U.S. criminal justice system functions as a contemporary system of racial control, even as it formally adheres to the principle of color blindness. The New Jim Crow challenges the civil rights community-- and all of us-- to place mass incarceration at the forefront of a new movement for racial justice in America.--Front book jacket flap." ],
+        "cop" : [ "New York" ],
+        "pub" : [ "New Press" ],
+        "oclcid" : [ "(ocolc)320803432" ],
+        "lccn" : [ "2009022519" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The new Jim Crow : mass incarceration in the age of colorblindness" ]
+      },
+      "sort" : {
+        "title" : [ "new Jim Crow : mass incarceration in the age of colorblindness /" ],
+        "author" : [ "Alexander, Michelle, author." ],
+        "creationdate" : [ "2010" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9009401332231949528" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "HV9950 .A437 2010",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991006355959706535",
+        "holdId" : "22133886820006535",
+        "holKey" : "HoldingResultKey [mid=22133886820006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=HV9950 .A437 2010]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "HV9950 .A437 2010",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991006355959706535",
+        "holdId" : "22133886820006535",
+        "holKey" : "HoldingResultKey [mid=22133886820006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=HV9950 .A437 2010]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912405297806531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912405297806531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912405297806531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912405297806531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991006355959706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1595581030,OCLC:,LCCN:2009022519&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "addlink",
+        "linkURL" : "http://books.google.com/books?isbn=9781595581037",
+        "displayLabel" : "Additional Information at Google Books"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "HV9950 .A437 2010",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "hv#9950ǂ a437 2010",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://na07.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991014075949706535",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "eng" ],
+        "title" : [ "The new Jim Crow : mass incarceration in the age of colorblindness  / Michelle Alexander." ],
+        "identifier" : [ "$$CISBN$$V9781595586438;$$CISBN$$V1595586431;$$CISBN$$V9781620971932;$$CISBN$$V1620971933;$$COCLC$$V(OCoLC)948311982;$$COCLC$$V(OCoLC)ocn948311982;$$CISBN$$V9781595588197" ],
+        "creationdate" : [ "2012" ],
+        "lds09" : [ "\"With a new foreword by Cornel West\"--Cover", "Includes bibliographical references (pages 263-296) and index." ],
+        "lds01" : [ ".b9362752x" ],
+        "creator" : [ "Alexander, Michelle, author.$$QAlexander, Michelle" ],
+        "publisher" : [ "New York, NY : New Press" ],
+        "description" : [ "Argues that the War on Drugs and policies that deny convicted felons equal access to employment, housing, education, and public benefits create a permanent under caste based largely on race." ],
+        "mms" : [ "991014075949706535" ],
+        "contributor" : [ "West, Cornel, writer of foreword.$$QWest, Cornel" ],
+        "addtitle" : [ "Mass incarceration in the age of colorblindness" ],
+        "edition" : [ "Revised edition." ],
+        "contents" : [ "The rebirth of caste -- The lockdown -- The color of justice -- The cruel hand -- The new Jim Crow -- The fire this time." ],
+        "genre" : [ "Nonfiction" ],
+        "relation" : [ "$$Cform$$VOnline version: Alexander, Michelle. New Jim Crow. Revised edition. New York, New York : The New Press, 2012$$QNew Jim Crow." ],
+        "place" : [ "New York, NY :" ],
+        "version" : [ "1" ],
+        "lds29" : [ "text" ],
+        "lds30" : [ "volume" ],
+        "lds39" : [ "xvii, 312 pages ; 24 cm" ],
+        "subject" : [ "Discrimination in criminal justice administration -- United States", "Criminal justice, Administration of -- United States", "Racism in criminal justice administration -- United States", "Mass incarceration -- United States", "African American prisoners -- United States", "African American men -- Legal status, laws, etc", "African American men -- Civil rights", "African American men -- Effect of imprisonment on", "Racism in criminology -- United States", "African Americans.", "Criminal law.", "Racism in criminal justice administration.", "Black or African American", "Criminal Law", "Social Discrimination", "African American.", "criminal law.", "LAW -- Criminal Law -- Sentencing", "POLITICAL SCIENCE -- Civil Rights", "SOCIAL SCIENCE -- Criminology", "Crime.", "Mass incarceration", "Criminal law", "African Americans", "Racism in criminal justice administration", "African American men -- Social conditions", "African American prisoners", "Criminal justice, Administration of", "Discrimination in criminal justice administration", "Race discrimination", "Race relations", "Racism in criminology", "Strafjustiz", "Rassendiskriminierung", "Legal status.", "Administration of criminal justice -- United States", "African Americans -- United States", "Prisoners -- United States", "Race discrimination -- United States", "United States", "USA", "Schwärze", "United States -- Race relations", "USA.", "Schwarze." ],
+        "mesh" : [ "Black or African American", "Criminal Law", "Social Discrimination", "United States" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991014075949706535" ],
+        "recordid" : [ "alma991014075949706535" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "7485398-ucladb" ],
+        "sourcesystem" : [ "OCLC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "4.8028116" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "originatingSystemIDAuthor" : [ "n2009034376" ],
+        "originatingSystemIDSubject" : [ "040787044", "sh85140494", "1032831111", "D014481", "fst01204155" ],
+        "originatingSystemIDContributor" : [ "n82065739" ],
+        "aulast" : [ "Alexander" ],
+        "aufirst" : [ "Michelle" ],
+        "auinit" : [ "M" ],
+        "au" : [ "Alexander, Michelle" ],
+        "addau" : [ "West, Cornel" ],
+        "creatorfull" : [ "$$NAlexander, Michelle$$LAlexander$$FMichelle$$Rauthor" ],
+        "contributorfull" : [ "$$NWest, Cornel$$LWest$$FCornel$$Rsecondary contributor" ],
+        "addtitle" : [ "Mass incarceration in the age of colorblindness" ],
+        "date" : [ "2012" ],
+        "isbn" : [ "9781595586438", "1595586431", "9781620971932", "1620971933", "9781595588197" ],
+        "notes" : [ "Includes bibliographical references (pages 263-296) and index." ],
+        "abstract" : [ "Argues that the War on Drugs and policies that deny convicted felons equal access to employment, housing, education, and public benefits create a permanent under caste based largely on race." ],
+        "cop" : [ "New York, NY" ],
+        "pub" : [ "New Press" ],
+        "oclcid" : [ "(ocolc)948311982" ],
+        "lccn" : [ "2009022519" ],
+        "edition" : [ "Revised edition." ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "The new Jim Crow : mass incarceration in the age of colorblindness" ]
+      },
+      "sort" : {
+        "title" : [ "new Jim Crow : mass incarceration in the age of colorblindness /" ],
+        "author" : [ "Alexander, Michelle, author." ],
+        "creationdate" : [ "2012" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9044287737619477875" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "HV9950 .A437 2012",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991014075949706535",
+        "holdId" : "22158249740006535",
+        "holKey" : "HoldingResultKey [mid=22158249740006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=HV9950 .A437 2012]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      },
+      "holding" : [ {
+        "isValidUser" : true,
+        "organization" : "01UCS_SDI",
+        "libraryCode" : "GEISEL",
+        "availabilityStatus" : "available",
+        "subLocation" : "Geisel Floor6, Books",
+        "subLocationCode" : "bks_fl6",
+        "mainLocation" : "Geisel Library",
+        "callNumber" : "HV9950 .A437 2012",
+        "callNumberType" : "0",
+        "holdingURL" : "OVP",
+        "adaptorid" : "ALMA_01",
+        "ilsApiId" : "991014075949706535",
+        "holdId" : "22158249740006535",
+        "holKey" : "HoldingResultKey [mid=22158249740006535, libraryId=124157410006535, locationCode=bks_fl6, callNumber=HV9950 .A437 2012]",
+        "matchForHoldings" : [ {
+          "matchOn" : "MainLocation",
+          "holdingRecord" : "852##b"
+        } ],
+        "stackMapUrl" : "",
+        "relatedTitle" : null,
+        "translateRelatedTitle" : null,
+        "yearFilter" : null,
+        "volumeFilter" : null,
+        "singleUnavailableItemProcessType" : null,
+        "boundWith" : false,
+        "@id" : "_:0"
+      } ],
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "ovp" ],
+      "availability" : [ "available_in_library" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ ],
+      "displayedAvailability" : null,
+      "displayLocation" : true,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : false,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912941371506531"
+        } ],
+        "instCode" : "01CDL_IRV_INST",
+        "instName" : "University of California Irvine",
+        "instId" : "4701",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912941371506531"
+        } ],
+        "instCode" : "01UCS_LAL",
+        "instName" : "University of California Los Angeles",
+        "instId" : "6533",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912941371506531"
+        } ],
+        "instCode" : "01UCS_BER",
+        "instName" : "University of California Berkeley",
+        "instId" : "6532",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912941371506531"
+        } ],
+        "instCode" : "01UCD_INST",
+        "instName" : "University of California Davis",
+        "instId" : "3126",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912941371506531"
+        } ],
+        "instCode" : "01UCS_UCM",
+        "instName" : "University of California Merced",
+        "instId" : "6534",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "9912941371506531"
+        } ],
+        "instCode" : "01CDL_RIV_INST",
+        "instName" : "University of California Riverside",
+        "instId" : "4706",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "01UCS_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_getit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "991014075949706535",
+          "link" : "OVP",
+          "inst4opac" : "01UCS_SDI",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-na.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:1595586431,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      }, {
+        "@id" : ":_1",
+        "linkType" : "addlink",
+        "linkURL" : "http://www.mackin.com/BookPics/Book.aspx?isbn=9781595586438",
+        "displayLabel" : "View cover image provided by Mackin"
+      }, {
+        "@id" : ":_2",
+        "linkType" : "addlink",
+        "linkURL" : "http://catdir.loc.gov/catdir/enhancements/fy1605/2014482312-b.html",
+        "displayLabel" : "Contributor biographical information"
+      }, {
+        "@id" : ":_3",
+        "linkType" : "addlink",
+        "linkURL" : "http://catdir.loc.gov/catdir/enhancements/fy1605/2014482312-d.html",
+        "displayLabel" : "Publisher description"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "HV9950 .A437 2012",
+        "callNumberBrowseField" : "0"
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "hv#9950ǂ a437 2012",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  } ],
+  "timelog" : {
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "49",
+    "CALL_SOLR_GET_IDS_LIST" : "50",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "51",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "1",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "1",
+    "RETRIVE_FROM_DB_RECORDS" : "13",
+    "RETRIVE_FROM_DB_RELATIONS" : "7",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "46",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "5",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "69",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "221",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 0,
+    "BUILD_COMBINED_RESULTS_MAP" : 237,
+    "COMBINED_SEARCH_TIME" : 240,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ ],
+  "facetsCacheKey" : -1018041034
+}

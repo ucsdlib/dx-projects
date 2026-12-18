@@ -1,0 +1,12 @@
+HTTP/1.1 200 
+X-Request-ID: a2Mn8GrafD
+p3p: CP="IDC DSP COR ADM DEVi TAIi PSA PSD IVAi IVDi CONi HIS OUR IND CNT"
+X-Exl-Api-Remaining: 3992514
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET,POST,DELETE,PUT,OPTIONS
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+Content-Type: application/json;charset=UTF-8
+Content-Length: 688
+Date: Fri, 18 Dec 2026 18:18:55 GMT
+Server: Layer7-API-Gateway
+
