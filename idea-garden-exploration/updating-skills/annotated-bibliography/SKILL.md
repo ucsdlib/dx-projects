@@ -39,7 +39,7 @@ In test mode, create and maintain a manifest with `scripts/update_run_log.py`, l
 - Use [scripts/update_run_log.py](scripts/update_run_log.py) in test mode to maintain stage and reference logs; use [scripts/validate_run.py](scripts/validate_run.py) before ending a manifest-backed run.
 - Read [references/response-templates.md](references/response-templates.md) before rendering intake, landscape, reading-list, bibliography, refinement, or search-log responses.
 - Read [references/library-research-toolkit.md](references/library-research-toolkit.md) before the first search: tools, record fields, limits, what the toolkit cannot do, and failure handling.
-- Read [references/boolean-keyword-search.md](references/boolean-keyword-search.md) before building any multi-concept query: AND/OR/NOT, phrases, grouping, and truncation inside the keyword string.
+- Read [references/primo-search-api-recipe.md](references/primo-search-api-recipe.md) before building any query: field clauses, match precision, AND/OR/NOT, phrases, and grouping inside the `query` string.
 - Read [references/search-and-selection.md](references/search-and-selection.md) for query variation, adaptive screening, breadth tiers, curation, themes, questions, database recommendations, source-link resolution, and search-log detail.
 - Read [references/annotation-rules.md](references/annotation-rules.md) before full-bibliography work, confidence assignment, weak-evidence reporting, or closing human next steps.
 

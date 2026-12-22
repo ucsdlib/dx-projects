@@ -37,7 +37,7 @@ Vary the query to cover more ground, because you cannot page deeper:
 4. Judge each call by the share of records that are on-topic, adjacent, or noise. `total_found` is only a rough signal and does not measure relevance.
 5. Stop varying when new calls return mostly records you have already seen.
 
-Build multi-concept queries with [boolean-keyword-search.md](boolean-keyword-search.md): quoted phrases, uppercase `AND`/`OR`/`NOT`, parentheses, and `*` truncation inside the single `query` string.
+Build queries with [primo-search-api-recipe.md](primo-search-api-recipe.md): field clauses, match precision, quoted phrases, uppercase `AND`/`OR`/`NOT`, and parentheses inside the single `query` string.
 
 ## Links
 
