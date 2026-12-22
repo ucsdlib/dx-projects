@@ -4,7 +4,7 @@ Use this reference when building or executing search strategies, screening resul
 
 ## Search via library-research-toolkit
 
-Every search runs through the `library-research-toolkit` MCP server. Read [library-research-toolkit.md](library-research-toolkit.md) for the tools, record fields, limits, and failure handling. If the `uc-library-search` skill is available, use it only to design the focused query, zoom-out ladder, and component queries; run them with `search_catalogue`. Build every multi-concept query with the recipe in [boolean-keyword-search.md](boolean-keyword-search.md).
+Every search runs through the `library-research-toolkit` MCP server. Read [library-research-toolkit.md](library-research-toolkit.md) for the tools, record fields, limits, and failure handling. If the `uc-library-search` skill is available, use it only to design the focused query, zoom-out ladder, and component queries; run them with `search_catalogue`. Build every multi-concept query with the recipe in [primo-search-api-recipe.md](primo-search-api-recipe.md).
 
 1. Use `search_catalogue` for all library searches, with `limit` set by the tier budget below.
 2. If a call fails, retry once, then record a **documented skip — never silent.** State what could not be searched and what that means for the user's conclusions.
